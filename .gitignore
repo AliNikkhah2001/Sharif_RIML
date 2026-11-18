@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and sensitive material (track only explicit documentation/manifests)
+data/raw/**
+data/processed/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model weights and generated checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+checkpoints/
+
+# Generated outputs (keep directories but not bulky outputs by default)
+experiments/logs/**
+artifacts/**
+!experiments/logs/.gitkeep
+!artifacts/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
