@@ -38,6 +38,8 @@ Full Cursor transcripts (optional deep dive) live on the author’s machine unde
 
 `origin` is `https://github.com/AliNikkhah2001/Sharif_RIML.git`.
 
+**GitHub contents.** The remote holds the research code, notebooks, LaTeX/report sources, measured figures/panels, JSON/MD artifacts, and the agent handoff pack (~3.6k files). GitHub’s **100 MB/file** and HTTPS pack limits mean these stay **local / Kaggle only**: upstream SD-Turbo/reward weight caches (`data/raw/`), BLIP `.pth`, multi-GB teacher pair extracts/zips, `.safetensors` / large `.pt` checkpoints, arXiv PDF corpus, and duplicate report PDF variants 2–5. Inventory: [`artifacts/LARGE_FILES_NOT_IN_GIT.md`](artifacts/LARGE_FILES_NOT_IN_GIT.md). Secrets and `.venv*` are never pushed.
+
 Method code this project calls, separate from that remote:
 
 - Teacher: [ExplainableML/ReNO](https://github.com/ExplainableML/ReNO) at `bd6f6acfe369`
