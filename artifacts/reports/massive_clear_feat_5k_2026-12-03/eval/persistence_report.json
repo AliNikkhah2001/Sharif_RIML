@@ -1,32 +1,32 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-02T22:28:53.621964+00:00",
+  "generated_at": "2026-12-02T22:33:32.063345+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
   "ledger_path": "/home/ali/Documents/sharif_riml/artifacts/reports/massive_clear_feat_5k_2026-12-03/ledger.jsonl",
-  "n_ledger_rows": 2,
+  "n_ledger_rows": 12,
   "splits": {
     "train": {
       "split": "train",
-      "attempts": 2,
-      "successes": 2,
-      "majors": 2,
-      "success_rate": 1.0,
-      "major_rate": 1.0,
-      "major_among_successes_rate": 1.0,
+      "attempts": 12,
+      "successes": 11,
+      "majors": 8,
+      "success_rate": 0.9166666666666666,
+      "major_rate": 0.6666666666666666,
+      "major_among_successes_rate": 0.7272727272727273,
       "delta_blip_vs_identity": {
-        "mean": 0.802859905,
-        "median": 0.802859905,
-        "n": 2
+        "mean": 0.5448203774999999,
+        "median": 0.6592872200000001,
+        "n": 12
       },
       "bootstrap_success_rate": null,
       "bootstrap_major_rate": null,
       "by_category": {
         "color": {
-          "attempts": 2,
-          "successes": 2,
-          "majors": 2
+          "attempts": 12,
+          "successes": 11,
+          "majors": 8
         }
       }
     },
@@ -79,7 +79,7 @@
       },
       {
         "id": "G5_val_major_rate_vs_train",
-        "train_major_rate": 1.0,
+        "train_major_rate": 0.6666666666666666,
         "val_major_rate": null,
         "ratio_floor": 0.25,
         "pass": false,
@@ -93,13 +93,12 @@
       }
     ],
     "fail_closed": true,
-    "claim_requested": true,
-    "error": "FAIL CLOSED: --claim-persistence requires val_attempts>=30 (observed 0)."
+    "claim_requested": false
   },
   "artifacts": {
-    "ledger_success_rows": 2,
+    "ledger_success_rows": 11,
     "missing_success_files": [],
-    "png_under_successes_excl_identity": 2,
+    "png_under_successes_excl_identity": 11,
     "artifact_ok": true
   },
   "constants": {
