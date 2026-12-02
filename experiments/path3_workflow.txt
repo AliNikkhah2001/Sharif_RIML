@@ -1,0 +1,95 @@
+Path 3: shared residual refinement, validation only
+==================================================
+Candidate implementation, not findings or permission to run. It consumes the
+existing mapper-real-export-v1 or mapper-synthetic-fixture-v1 train/validation
+export, or its own synthetic smoke fixture. No test data may be attached. Export
+loader checks hashes, normalized prompt IDs/text, any supplied group IDs, split
+shapes, and provenance claims, not semantic separation, authenticity, teacher
+correctness, or test custody. Independent split review and actual frozen teacher
+and text-encoder provenance remain required. Matching pooled embeddings must
+have exactly the same training/inference preprocessing; no preprocessing fit on
+validation. Teacher is the already selected four-reward target; no new teacher
+or generator/reward/VQA call happens here. Train-only global correction standard
+deviation scales residuals; all four unrolled states receive equal normalized
+MSE supervision. A detached state error head predicts log(1 + normalized MSE)
+using only original/state/prompt/step and is trained on training targets; its
+weight is 0.1. Risk is an error proxy, not a probabilistically calibrated
+uncertainty or VQA improvement estimate. Four-step checkpoint is selected by
+minimum validation original-unit MSE, earliest tie. Fixed thresholds are chosen
+on the same validation set by minimum routed MSE under the configured mean-step
+budget; this is optimistic and not an independent validation estimate.
+
+Run CPU smoke from repository root (new output directory):
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m src.path3_refinement --mode smoke --config configs/path3_sweep.json --trial 0 --output /tmp/path3-smoke --device cpu
+  python -m pytest -q tests/test_path3_refinement.py
+Synthetic smoke is solely a software check, never experimental evidence.
+
+Experiment matrix: candidate real-data trials 1, 2, 3 repeat width 16, AdamW
+lr .001, batch 8, 20 epochs, risk weight .1, seeds 42/43/44 and random-policy
+seeds 314/315/316; 4-channel 64x64 latents and 768 pooled dimensions are
+assumptions, adjust only after recording a protocol decision. Identity and shared
+fixed 1/2/4 steps, adaptive, and a random permutation of adaptive step counts
+are computed on exactly the same validation examples. Random control exactly
+matches the observed validation step histogram, not necessarily test-time
+allocation. The same M1 checkpoint from the approved separate M1 experiment is
+an additional required baseline; this runner does not load or compare M1.
+Step counts alone are not proof of cost matching: compare synchronized measured
+mean and p95 mapper latency (including routing head/Python, excluding transfers),
+and GPU memory. Measurements are sequential per-example, cold/unwarmed, and
+not robust end-to-end latency; profile repeated warmed runs in deployment-like
+batches separately. Fixed steps do not have exactly the same distribution as
+adaptive; report this rather than claiming a matched-tail comparison. Preserve
+per-example MSE, steps, correction norm and timing; category summaries are emitted
+when every validation manifest row has a category. Otherwise report them separately
+using independently audited labels and row order. Report risk log-error MAE,
+per-step MSE and correction norms; the validation fit is
+not independent calibration. Risk prediction cannot guarantee VQA gain. Official
+paired image/VQA results, category analyses, uncertainty intervals and held-out
+risk calibration require a separate locked evaluation; none are implemented here.
+Adaptive policies capped separately at two and four passes have independently
+selected thresholds and separately histogram-matched random controls. Selection
+uses the same validation examples and is optimistic. The checkpoint itself is
+selected by four-step MSE, not separately optimized for each adaptive cap.
+
+Only after explicit GPU authorization and data/review/quota readiness, stage
+this repository and a verified train/validation export on Kaggle. Enable the
+GPU explicitly in Kaggle and check torch.cuda.is_available(), GPU model and
+capacity; do not install unpinned dependencies or include credentials. Example,
+with paths adapted to the mounted repository/export, executing from repo root:
+  CUBLAS_WORKSPACE_CONFIG=:4096:8 OMP_NUM_THREADS=1 python -m src.path3_refinement --mode real --data /kaggle/input/VERIFIED-EXPORT --config configs/path3_sweep.json --trial 1 --output /kaggle/working/path3-run-1 --device cuda
+Run one process/trial, unique output; copy run.json, metrics.json, best.pt,
+last.pt and logs to approved durable storage. Resume from a trusted, retained
+last.pt into a new directory with --resume /path/to/last.pt; identical config,
+train/validation inputs, provenance, sources and environment are required.
+Each completed training update atomically replaces last.pt. An interruption in
+validation replays that validation from the latest training state. Local atomic
+replacement does not guarantee survival of provider eviction. Repeat trials 2 and 3 only with authorization.
+No Kaggle notebook is uploaded or accelerator reserved by this workflow. The
+wall cap is checked at batch/evaluation boundaries only; it is not a provider
+hard stop, may be exceeded by a slow kernel, and timeout does not complete the
+policy sweep. Operator watchdog and independent provider stop are required.
+
+Resource planning, explicitly estimates not measurements: for 1080+180 pairs
+with 4x64x64 float32 original/target tensors and 768-dimensional text, raw
+train+validation tensors are about 161 MiB. Allow approximately 1-4 GiB host RAM
+and 0.5-2 GiB disk for inputs, checkpoints and copies as rough planning ranges,
+not guaranteed bounds. GPU VRAM and wall time are unknown: four-step unrolling
+retains training activations and can exceed one-pass M1; all-validation
+trajectories are currently materialized on GPU for threshold selection, so
+memory also scales with validation size. Measure a representative approved batch
+and full calibration with external device-wide and PyTorch peaks, host RAM,
+wall time, storage and p95 timing before extrapolation. No hardware recommendation
+or defensible GPU runtime range until actual shapes and profiling are confirmed.
+Stop if compliance with the 14 GiB assignment limit or provider headroom cannot be verified.
+
+Before scaling: confirm approved scope, complete genuine training pairs, frozen
+and independent train/validation/test groups, reviewed holdout custody, teacher
+and encoder revisions, row/seed mapping, no duplicate prompt/group leakage,
+model dimensions, source hashes and dirty source contents, fixed seed matrix,
+deterministic CUDA support, capacity/quota, external stop and retention. Log
+actual versions, hardware, input hashes, training and random seeds, selection
+rule and checkpoint hash. Determinism does not imply cross-platform identity.
+Reject scaling on failed synthetic tests, nonfinite gradients, invalid checkpoint,
+missing real data/review, inadequate memory/quota or unapproved compute. Test
+release and final comparison require a separately frozen selection and approved
+protocol; no target, reward or VQA may be used to route at inference.

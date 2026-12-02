@@ -1,0 +1,94 @@
+Path 5 conditional stochastic mixture — exploratory, no research results
+
+Scope: this requested Path 5 is a separate stochastic mixture branch, not the
+multi-resolution candidate numbered 5 in hypotheses.md Section 8. It does not
+replace required M1–M3, identity, fixed full teacher, generator, or official VQA.
+The mixture predicts normalized correction means, diagonal variances and a conditional
+gate, trains joint diagonal-Gaussian mixture likelihood and samples one component
+and correction. The optional legacy ranking path remains exploratory and is not
+used by the configured sweep; inference receives no teacher or target.
+A low error proxy is NOT a quality score, and diversity is NOT evidence that
+the teacher has same-input multimodality. One target per input cannot identify
+conditional multimodality. The learned variance and its fixed floor are modeling assumptions.
+
+The configuration now supplies K=1,2,4, a learned diagonal variance with a
+fixed variance floor equal to noise_std squared, joint mixture likelihood, and
+one unranked draw. The summed joint NLL is divided by the coordinate count for
+optimization and the logged likelihood is per coordinate in normalized space.
+The default floor (0.0625) is provisional pending numerical pilot checks. Old
+checkpoints from the fixed-variance model are incompatible. Cross-trial K selection
+is available with path5_compare --select-mixture mse or likelihood; choose the
+metric before examining outcomes and freeze the output before test. Component
+usage/variance summaries and genuine teacher repeatability remain unimplemented;
+do not claim the full report sweep is complete.
+
+Trials: Path5 K=1/2/4, M2 prior, M3 DDIM; equal epochs and width are not equal wall
+budget or parameter count. Configured validation uses one candidate per method;
+its pairwise diversity is necessarily zero and is not a diversity estimate. A
+separate fixed-count multi-draw diagnostic is needed for diversity. Record grouped
+bootstrap uncertainty; optional ranker conditions are not matched to one draw.
+Count every candidate and ranking operation in latency; measured full generator/official evaluator latency and
+VQA are not implemented. Add external paired official VQA, independent quality,
+image diversity, full end-to-end timing, fixed costs and teacher baseline before
+making any quality/efficiency claim. The proxy and latent diversity are not
+image quality or image diversity. Run matched candidate count/cost controls.
+
+Calibration: the supplied grid contains only one draw at unit noise scale and
+no ranking; it is not an adaptive policy selection. Alternative ranking grids
+remain optional exploratory variants, and require a prespecified diversity floor
+and separate budget decision.
+A proxy selector can overfit small validation and may suppress actual image
+diversity. Keep all tried settings, seeds and results; no test-driven
+selection. The last epoch is fixed in advance, not selected on test. Report
+per-group paired uncertainty and avoid treating different noise seeds as
+independent prompts. Test loading is intentionally absent.
+
+Data: mapper-sweep train/validation synthetic fixture or real export schema,
+with required nonempty group IDs for every train and validation prompt, group/exact-text checks and SHA-256; source authenticity, semantic
+isolation, independent review and test custody are not guaranteed by hashes.
+Only train-derived scalar correction mean and standard deviation are used.
+Save source hashes, revision, dataset hashes, model configuration, optimizer,
+RNG states, policy, sampling seeds, hardware and environment. Use trusted local
+checkpoints only. GPU determinism is not guaranteed across environments; set
+CUBLAS_WORKSPACE_CONFIG=:4096:8 before CUDA process start. Final outputs include
+train-only checkpoints; changing data or trial requires a fresh directory.
+
+Resource planning: illustrative fp32 raw input tensor storage ~161 MiB for
+1080 train + 180 validation examples of 4x64x64 paired latents plus 768 text
+features; training clones can multiply host RAM. Model/optimizer/activations,
+CUDA context, saved checkpoints, validation outputs and framework overhead are
+additional and unmeasured. GPU VRAM, host peak RAM, disk and runtime ranges are unknown and cannot be
+estimated reliably without a representative local batch and system profiling;
+no hardware recommendation is implied. Profile one batch and actual validation
+under the intended shapes, GPU and environment; measure allocated/reserved VRAM,
+external device and process RAM, output size and synchronized wall time. Include
+setup, repeated sampling, image generation, scoring, retries and allocation costs.
+There is no built-in wall-time cap; use an external watchdog/provider stop.
+Trusted last.pt supports resume into a fresh directory with --resume /path/to/last.pt,
+using identical data, config, source and environment. Each completed update
+atomically replaces last.pt and updates metrics.json; validation restarts after
+interruption. Local replacement cannot ensure persistence after provider eviction.
+Treat interrupted runs as incomplete. User authorized
+GPU use, but the parent controls jobs; do not independently submit them.
+
+Kaggle execution, once the verified train/validation mapper export and this source
+are mounted, with compatible preinstalled torch and safetensors (no installation):
+  cd /kaggle/input/PROJECT
+  CUBLAS_WORKSPACE_CONFIG=:4096:8 OMP_NUM_THREADS=1 python -m src.path5_experiment --data /kaggle/input/EXPORT --config configs/path5_sweep.json --trial 0 --output /kaggle/working/path5-trial-0 --device cuda
+Repeat trial 1 (K=2), trial 2 (K=4), trial 3 (M2), trial 4 (M3) using unique output directories. Compare only
+completed, provenance-matched runs with:
+  python -m src.path5_compare --select-mixture likelihood /kaggle/working/path5-trial-0 /kaggle/working/path5-trial-1 /kaggle/working/path5-trial-2
+Choose likelihood or mse BEFORE examining outcomes; the command requires identical trial settings except component count.
+The PROJECT attachment needs the src/ and configs/ trees with their relative
+structure. The EXPORT mount must be the directory containing manifest.json and
+train/validation safetensors, not the original per-record teacher dataset.
+CPU software checks only: PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m pytest -q tests/path5_test.py
+
+Go/no-go: verified genuine pairs and provenance, split/group independence,
+frozen teacher and generator, predeclared margins, equal comparison budgets,
+resource caps and quota, completed representative profiling, validation-only
+selection, untouched test custody, deterministic seed/checkpoint logging and
+explicit authorization. Stop on nonfinite loss/gradients, inability to meet the
+fixed diversity floor, invalid data, missing budget or evidence of leakage.
+Bootstrap intervals with very few groups are exploratory and not proof of no
+difference. Synthetic smoke output is software verification only.

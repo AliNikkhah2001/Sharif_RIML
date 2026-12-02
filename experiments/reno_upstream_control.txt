@@ -1,0 +1,50 @@
+ReNO controlled upstream/adapter one-point diagnostic — prepared, not executed
+
+Scope: one synthetic prompt, one SD-Turbo 512x512 generation, four differentiable
+reward losses, one backward and one Nesterov SGD update in each matched arm. This
+is not a research metric or a dataset split. Do not alter teacher generation.
+
+Matrix: upstream pinned LatentNoiseTrainer, patched/local constructors and a
+proxy explicitly forcing guidance=0, size=512, steps=1; versus adapter joint
+objective using the same resident model objects, same prompt and saved/reloaded
+FP16 tensor bytes. Both use weights HPS=5, ImageReward=1, CLIP=1, PickScore=.05;
+regularization 0.01, clipping 0.1, SGD lr=5, momentum=.9, Nesterov. The original
+trainer default guidance=1 is intentionally overridden; upstream CLI CLIP default
+is .01, not this fixed experiment. Independently recomputed single-component
+weighted image and latent gradients and regularizer gradients compare isolated
+source formulas rather than additional trainer executions. Trainer's own transform
+factory is used. The pipeline proxy resets the same CUDA seed for each call.
+
+Reproducibility: upstream commit bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb,
+memsave 154f88c432c3c7db404d1e96aaad421f168b503a, fixed model revisions and
+file hashes in embedded plan. CPU FP32 RNG seed 1729, cast to FP16 and save
+safetensors before reloading to GPU; pipeline CUDA generator seed 2718. Capture
+staged manifest, package versions, pip freeze/check, device, driver, scheduler,
+latent preparation, inputs and outputs, first GPU momentum and hashes. Package
+transitives are not fully locked, source integrity is not a sandbox, and model
+file provenance is not proof of historical paper identity. Review logs for
+secrets before sharing. Offline flags are not a network firewall.
+
+Resources: approximately 18.19 GB staged downloads plus at least 5 GiB staging
+reserve, installed packages, extracted source, output archive, and scratch space.
+One previous joint diagnostic reached 13.50 GB allocated before completing its
+generator forward; it is NOT the peak for this experiment. Full VRAM, RAM and
+runtime are unknown: setup/network and ten model passes can take substantially
+longer than a single diagnostic, and OOM, timeouts or hard termination are possible.
+Do not infer that a T4 will fit; its physical capacity exceeds the original 14 GiB
+constraint. Existing sequential-vs-joint mismatch remains unresolved.
+
+No-go on staging/hash/import failure, unexpected model configuration, nonfinite
+values, OOM or incomplete artifacts. Compare both summaries and all saved tensors
+using the fixed prior pilot gates (atol/rtol 1e-4; gradient relative L2 <= 1e-4,
+max abs <= 1e-3, cosine >= .9999), reporting every failure and never retrofitting
+limits. Current automatic report gives differences and an allclose flag, not a
+complete pass gate. Before scaling, independently verify artifact hashes and
+provenance, repeat on actual GPU, inspect objective/component/first-update
+comparisons, check 0-vs-1 guidance separately, validate compatibility patches,
+then run a complete trajectory with persistence, memory and timing measured.
+One-point shared-model agreement cannot validate constructors or trajectories.
+
+Build: python src/build_reno_upstream_control.py
+Future submission, only after a slot is free: kaggle kernels push -p notebooks/kaggle_reno_upstream_control
+No submission is performed by the builder.

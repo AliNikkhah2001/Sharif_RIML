@@ -291,6 +291,10 @@ def record(quota: dict, push: dict | None, mode: str) -> dict:
         "kernel_path": "notebooks/kaggle_short_reno_gate",
         "account": "primary",
         "secondary_used": False,
+        "riml_gate_multiseed_k_default": 4,
+        "riml_gate_multiseed_note": (
+            "Notebook sets RIML_GATE_MULTISEED_K=4 for REQUIRED_NOUN extras after baseline 15."
+        ),
         "texture_kernels_pushed": False,
         "gpu_remaining": quota.get("gpu_remaining"),
         "gpu_used": quota.get("gpu_used"),

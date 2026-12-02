@@ -6,3 +6,4 @@ huggingface-hub==0.29.3
 safetensors==0.5.3
 hpsv2==1.2.0
 image-reward==1.5
+# protobuf pinned in short_reno_gate_entry after installs (image-reward conflicts with protobuf 5.x)

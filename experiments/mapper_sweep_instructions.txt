@@ -1,0 +1,126 @@
+Mapper sweep: real export interface and synthetic software checks
+================================================================
+The independent --mode real adapter consumes exporter-declared genuine teacher
+pairs. The exporter is responsible for actually deriving records from the real
+teacher; hashes do not establish origin, correctness, independent review,
+semantic disjointness, or test custody. Do not fabricate or relabel fixtures.
+The legacy teacher_dataset module remains synthetic-only; this is a separate
+interface, not a change or bypass to its API. No submission or teacher
+generation is performed here. Construct exports from the selected bounded split
+and document its design and limitations; the adapter checks only visible
+train/validation records. Test rows and test file references are prohibited.
+
+Real export directory contains exactly the following required inputs:
+  manifest.json
+  train.safetensors
+  validation.safetensors
+The manifest is a JSON object with exactly schema, prompts, files, provenance:
+  schema: "mapper-real-export-v1"
+  prompts: nonempty list of objects; each has id (unique string), text
+    (nonempty string), split ("train" or "validation"), noise_seeds (nonempty
+    list of globally unique canonical decimal uint64 strings), and optionally
+    group_id (nonempty string; identical group must not cross splits).
+    Normalize text using t2i_prompt_manifest.normalize; normalized duplicates
+    are rejected, including across splits. No semantic overlap guarantee.
+  files: exactly {"train": "<lowercase SHA-256>",
+                  "validation": "<lowercase SHA-256>"}, hashes of complete
+    safetensors file bytes. No paths or test entries are accepted.
+  provenance: exactly four nonempty objects with these minimum fields:
+    source: {"name": "...", "revision": "..."}
+    teacher: {"name": "...", "revision": "...", "configuration": {...}}
+    text_encoder: {"name": "...", "revision": "...", "pooling": "..."}
+    split: {"design": "..."}
+    These fields are exporter assertions, not checks that the recorded revisions
+    or teacher are genuine. Add nonsecret pinned model/checkpoint hashes, source
+    identities, scheduler, optimization settings, latent convention, embedding
+    tokenizer/truncation, split selection seed and rationale to these objects.
+    configuration must be a nonempty JSON object; names/revisions/pooling/design
+    must be nonempty strings. Never include credentials or secrets.
+
+Each safetensors file contains exactly initial_latent [N,C,H,W],
+prompt_embedding [N,D], optimized_latent [N,C,H,W]. Each is finite float32.
+Within each split, N equals the number of pairs, ordered by the manifest's
+prompt order filtered to that split, then each prompt's noise_seeds list order.
+The optimized latent must be the actual teacher target for the corresponding
+input; the exporter is responsible for this alignment. Prompt embeddings must
+be bit-identical across seeds for each prompt. Both splits must have identical
+latent shape and text dimension, with at least one pair in each. The adapter
+validates file hashes before and after load, but file hashes stored alongside
+files are integrity checks, not signatures or trusted provenance.
+
+Synthetic software checks use --mode synthetic-fixture and schema
+mapper-synthetic-fixture-v1, with prompts and files in the same order/shape
+convention. Its output is labeled synthetic_fixture_not_research; real export
+output is labeled real_teacher_export_supplier_declared. Labels do not prove
+data authenticity. Tests in tests/test_mapper_sweep.py construct fabricated
+fixture data for both interface modes; these are software tests, not findings.
+
+Select one zero-based --trial index and a new --output directory per process.
+Example, after obtaining actual genuine data in the schema above:
+  python -m src.mapper_sweep --mode real --data EXPORT_DIR --config configs/mapper_sweep_draft.json --trial 0 --output /kaggle/working/mapper-trial-0 --device cuda
+Choose distinct trial IDs/output directories per session, mount verified source
+and exports, and retain outputs. Do not put secrets in artifacts. Multiple
+allocated GPUs may incur multiple GPU-hours; check actual quota and retention.
+No notebook auto-launch, cloud submission or provider stop is performed.
+
+The proposed nine-trial matrix covers M1/M2/M3 widths 16 and 32, M1/M3 learning
+rates 0.001 and 0.0003 at width 32, and M2 latent dimensions 16 and 32 at width
+32, with seed 42. Dimensions, data and budgets must match the actual experiment;
+these are candidates, not observed results. Best validation original-unit
+latent MSE selects checkpoints per trial (first tie wins); compare trials only
+on validation and freeze selection before separate test evaluation. Identity
+validation MSE is recorded. M2 samples its standard-normal prior using the fixed
+validation seed; M3 uses fixed-seed DDIM. The generator resets at each epoch;
+results also depend on the fixed validation order, batch size, hardware and
+PyTorch version. One stochastic draw/seed cannot establish variability. Repeat
+seeds, sampler-step 1/2/4/8 sweeps, correction cosine, official image metrics,
+latency and cross-run aggregation are not implemented in this runner.
+
+Local development: see README for the isolated uv environment and group-specific
+commands. Use `uv sync --locked --python 3.11 --group fid --group semantic` for
+the full local test dependencies, then `uv run --locked --python 3.11 --group
+fid --group semantic pytest`. The lock includes TensorBoard, FID and selected
+text dependencies, but is not a Kaggle image lock, CUDA driver specification,
+pretrained model inventory, or a guarantee that diffusers/evaluator workflows
+run. Kaggle notebooks use provider-installed libraries; record and verify those
+separately. No remote execution is authorized by this setup.
+
+Each trial records config, source hashes, revision, seed, supplier provenance,
+hardware, metrics, best.pt and last.pt. Checkpoints include model/training
+configuration, seeds and RNG states, selected runtime/library/hardware facts,
+and source hashes; sweep checkpoints also include full trial configuration and
+validation seed. Hashes identify local files, not a complete dependency or code
+bundle. No environment variables or machine names are automatically logged;
+caller-supplied provenance must contain no secrets. Checkpoints are trusted-only.
+Training and validation scalars are flushed to metrics.jsonl each step/epoch and
+mirrored to TensorBoard event files if installed. `--tensorboard required` fails
+clearly if the dependency is missing; `--tensorboard off` disables event files.
+The default auto mode warns and keeps JSONL when TensorBoard is absent or cannot
+initialize. Flush is not an fsync or a guarantee of retention after cloud
+termination. TensorBoard errors during logging are surfaced rather than ignored.
+The cap is cooperative at step and
+validation boundaries: a stalled operation may overshoot, so use an external
+stop when a hard budget matters. Resume a trusted prior run with --resume-from
+PRIOR_TRIAL_DIR and a fresh --output directory. The most recent intact snapshot
+is selected; data, config, source and runtime must match. Optimizer and explicit
+RNG states, partial epoch losses, validation history and best model are restored.
+Each session gets a fresh wall cap and separate JSONL/TensorBoard files; retain
+prior sessions. A provider hard stop may prevent checkpoint/output persistence.
+
+Resource estimate: assuming 1,260 float32 pairs with two 4x64x64 latents and
+768-dimensional float32 text, raw tensors are about 161 MiB. Training copies
+training tensors and temporarily uses float64 normalization; model/optimizer,
+workspace, OS and checkpoint storage add overhead. Total host RAM, storage,
+runtime and VRAM are unmeasured. Profile a representative batch, validation
+and write speed; record allocated/reserved GPU and separate device-wide peaks,
+host RAM, actual GPU capacity, throughput and checkpoint size. Allocator peaks
+are not total device usage. Physical capacity above the assignment's literal
+14 GiB maximum is a disclosed user-directed deviation, not compliance.
+
+Go/no-go: obtain and inspect genuine teacher pairs with complete pinned teacher,
+source and embedding provenance; document the selected bounded split and its
+residual leakage/holdout limitations; verify train/validation compatibility and
+that test is not used for selection; confirm batch fit, quota and retention.
+Record configuration, seeds, code and input hashes, software/hardware, training
+normalization and selection rule. Determinism does not guarantee bitwise identity
+across hardware or library versions. Do not report synthetic metrics as results.

@@ -1,0 +1,74 @@
+Path 2: frequency-aware multiscale residual prediction — candidate only
+========================================================================
+Scope: Predict teacher residual z*−z from input z and frozen pooled text.
+Low band is radial FFT frequency <= 0.125 cycles/latent pixel; high is the
+complement. This is not image-frequency or perceptual-frequency ground truth.
+A coarse branch pools 64x64 to 16x16, predicts then bilinearly upsamples and
+projects to the low band; a local branch predicts and projects to the high
+band. Training uses train-only scalar correction mean/std and minimizes
+normalized low MSE + weight * high MSE. Frequency MSEs are normalized by
+all elements, add up to full MSE, and are not per-band conditional averages.
+
+Controls: identity; single-resolution M1 conditional CNN; coarse-only;
+multiscale with weight 1 or 2. Three initialization/shuffle seeds 42/43/44;
+20 epochs, batch 8, AdamW lr .001, width 16, pool 4; exact trials in config.
+Same epoch and data budget; multiscale has approximately twice the parameters
+of single and coarse, so comparisons are not parameter- or compute-matched.
+Record parameter counts and wall times; the architecture is an exploratory
+candidate and needs approval as a material protocol change if not previously
+agreed. The config includes quarter- and half-width grids (pool=4 and pool=2),
+for coarse and multiscale branches, across all three seeds. Approximately
+matched capacity and automatic validation selection of branch and scale remain
+unimplemented; compare predeclared validation metrics manually and freeze before test. Compare per-seed best validation MSE, low/high error, identity and
+train-only correction spectrum. Inference seconds include batches, transfers,
+FFT, metrics and device synchronization; they are not mapper-only latency.
+Image quality, VQA, diversity and official held-out testing are separate.
+
+Split discipline: loaders accept only train and validation manifests and
+safetensors from the existing mapper export pipeline. They check exact and
+normalized prompts, group and seed overlap, shapes, hashes and declared
+provenance; these checks do not establish semantic separation, real teacher
+correctness, independent review or sealed test custody. Do not attach or inspect
+test material in tuning; freeze selection before a separately authorized test.
+Train-only normalization and train correction spectral diagnostic are explicit.
+No validation statistics are used for preprocessing.
+
+CPU synthetic smoke tests (not empirical findings):
+  python -m pytest -q tests/path2_test_experiment.py
+
+Kaggle execution pathway (manual, no submission or resource reservation):
+1. Attach this repository at /kaggle/input/PROJECT and a previously exported,
+   verified train/validation-only mapper-real-export-v1 dataset at
+   /kaggle/input/EXPORT. The existing src.export_teacher_mapper produces the
+   export; review experiments/mapper_kaggle_workflow.txt and the split release
+   limitations first. Actual mounts are operator supplied.
+2. Enable a Kaggle GPU only after explicit approval, inspect installed PyTorch,
+   CUDA and safetensors versions, quotas, GPU capacity and available storage.
+   No network installation or credential is needed if dependencies exist.
+3. From a notebook cell, replace mounts and run one candidate per fresh output:
+   %cd /kaggle/input/PROJECT
+   !CUBLAS_WORKSPACE_CONFIG=:4096:8 python -m src.path2_experiment --mode real --data /kaggle/input/EXPORT --config configs/path2_sweep.json --trial 0 --output /kaggle/working/path2-trial-0 --device cuda
+   Repeat indices 1..20 only after profiling and budget review. Preserve output directory.
+   Resume from a trusted saved last.pt in a NEW output directory with --resume
+   /kaggle/input/PRIOR/path2-trial-0/last.pt. Identical source, data, spec,
+   PyTorch/CUDA version and device type are required; seed, optimizer, cursor,
+   permutation and RNG state are restored. Epoch budget is total, not additional.
+   Sessions on differing hardware may not be bitwise identical.
+
+Resource estimate, assumptions and gates:
+For 1080 train + 180 validation samples, two float32 4x64x64 latents plus
+768-dimensional vectors are about 161 MiB raw. Budget host RAM 1–4 GiB and
+output disk 0.2–1 GiB per run as rough planning ranges including libraries,
+input, workspaces and checkpoints; GPU VRAM and runtime are unknown until a
+representative full-size batch and validation pass are profiled. These are not
+measurements or capacity guarantees. 21 x 1800 s = 10.5 GPU-hours is a cap sum,
+not a runtime prediction; initialization, loading and final saves are outside
+that cap, and it is cooperative, not a provider hard stop. Record actual GPU
+allocated/reserved peaks plus external GPU memory, host RSS, storage and step /
+validation times. Do not scale if memory/time/quota is insufficient.
+Capture code/data hashes, manifest and provenance, versions, device, RNG seeds,
+config, last/best checkpoints and output logs; hashes are not authenticity.
+Go only with genuine complete pairs, independently reviewed split/custody,
+verified teacher and embedding conventions, predeclared protocol approval,
+CPU smoke pass, successful approved representative GPU profiling, sufficient
+quota, and storage retention. Otherwise no-go. No actual results are implied.
