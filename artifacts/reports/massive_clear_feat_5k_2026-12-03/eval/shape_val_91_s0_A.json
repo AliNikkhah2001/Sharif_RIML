@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-02T22:42:36.723850+00:00",
+  "attempt_key": "A|shape_val:91|stream0|N8",
+  "prompt_id": "shape_val:91",
+  "category": "shape",
+  "split": "val",
+  "text": "a big tiger and a small kitten",
+  "gen_text": "a big tiger and a small kitten",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "big tiger",
+    "small kitten"
+  ],
+  "slots_source": "ATTRIBUTE_SLOTS",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_91_s0_A/k00.png",
+    "noun_sims": [
+      0.2646486163139343,
+      0.2010451704263687
+    ],
+    "noun_min": 0.2010451704263687,
+    "noun_product": 0.05320632616993759,
+    "blip_slots": [
+      0.9775,
+      0.9085
+    ],
+    "blip_product": 0.88805875
+  },
+  "best": {
+    "k": 3,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_91_s0_A/k03.png",
+    "noun_sims": [
+      0.2687535881996155,
+      0.2201472520828247
+    ],
+    "noun_min": 0.2201472520828247,
+    "noun_product": 0.05916536392954441,
+    "blip_slots": [
+      0.9831,
+      0.9924
+    ],
+    "blip_product": 0.9756284399999999
+  },
+  "delta_blip_vs_identity": 0.08756968999999992,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_91_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_91_s0_A/k03.png",
+  "wall_sec": 18.623764753341675,
+  "generated_dir": "generated/shape_val_91_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_91_s0_A_d0.088_k3.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_91_s0_A_identity.png"
+}
