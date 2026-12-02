@@ -134,12 +134,14 @@ Together with bird/bear, this is a **repeated sample-level feat class**: noun-mi
 
 ---
 
-## 7. BLIP-rerank BoN on bird/bear (N=32) — stronger clear feat
+## 7. BLIP-rerank BoN — bird/bear + merged 4-prompt clear feat
 
-Source: `artifacts/reports/blip_rerank_bird_bear_2026-12-02/`  
+Sources: `artifacts/reports/blip_rerank_bird_bear_2026-12-02/`, `artifacts/reports/blip_rerank_merged_2026-12-02/`  
 Gallery: `artifacts/reports/clear_feat_gallery_2026-12-02/`
 
-N=32 draws → CLIP noun-product shortlist 8 → Disentangled BLIP slot-product pick. **Not** Equal-cat 180 / not 0.6135.
+Protocol: N draws → CLIP noun-product shortlist → Disentangled BLIP slot-product pick. **Not** Equal-cat 180 / not 0.6135.
+
+### Bird/bear (N=32)
 
 | Method | k | BLIP brown bird | BLIP blue bear | product |
 |--------|--:|----------------:|---------------:|--------:|
@@ -147,7 +149,18 @@ N=32 draws → CLIP noun-product shortlist 8 → Disentangled BLIP slot-product 
 | CLIP noun-min | 17 | 0.870 | 0.143 | 0.125 |
 | **BLIP-rerank** | **24** | **0.951** | **0.913** | **0.868** |
 
-Δ product **+0.868**. Read: two-bear identity → **blue-bodied bear + brown birds**. CLIP shortlist still under-recovers blue bear; BLIP selection does.
+Read: two-bear identity → **blue-bodied bear + brown birds**.
+
+### Merged (4/4↑; summary recovered after path bug)
+
+| prompt | id → BLIP-rr | Δ |
+|--------|-------------:|--:|
+| bird/bear | ~0 → **0.868** | +0.868 |
+| cookie/tin | 0.423 → **0.862** | +0.439 |
+| mountain/volcano | 0.302 → **0.655** | +0.353 |
+| wallet/window | 0.341 → **0.775** | +0.434 |
+
+Mean Δ product **+0.523**. Save-path bug after BLIP `chdir` fixed for next runs.
 
 ## 8. What would amplify next
 

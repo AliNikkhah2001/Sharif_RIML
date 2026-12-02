@@ -1,6 +1,6 @@
 {
   "schema": "riml-agent-handoff-state-v1",
-  "written_local": "2026-12-02T15:35:00+03:30",
+  "written_local": "2026-12-02T17:50:00+03:30",
   "workspace": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro",
   "git": {
     "branch": "main",
@@ -14,7 +14,7 @@
     "clears_random_0_6135": false,
     "random_equal_cat": 0.6135,
     "teacher_equal_cat": 0.7427,
-    "m1_equal_cat": 0.5890,
+    "m1_equal_cat": 0.589,
     "m2_equal_cat": 0.5881,
     "campaign_threshold_optional": 0.6435,
     "vqa_source": "artifacts/kaggle_vqa_v9_primary/vqa_summary.json"
@@ -33,12 +33,21 @@
       "path": "notebooks/kaggle_short_reno_gate",
       "n_points": 50,
       "updates": 49,
-      "rewards": {"HPS": 5, "ImageReward": 1, "CLIP": 1, "PickScore": 0.05},
+      "rewards": {
+        "HPS": 5,
+        "ImageReward": 1,
+        "CLIP": 1,
+        "PickScore": 0.05
+      },
       "saved_frame": "joint_weighted_loss_argmin",
       "pushed": false,
       "runbook": "notebooks/kaggle_short_reno_gate/README.md",
       "acceptance": "artifacts/gate_dec5_acceptance_checklist.md",
-      "required_noun_reads": ["color_val:136", "shape_val:83", "shape_val:181"]
+      "required_noun_reads": [
+        "color_val:136",
+        "shape_val:83",
+        "shape_val:181"
+      ]
     },
     "texture_resume": {
       "after": "phase_a_session_idle_and_gpu_gt_0",
@@ -99,10 +108,29 @@
     }
   ],
   "next_actions": [
-    "Poll primary GPU quota",
-    "If gpu_remaining>0 and pushed=false: push notebooks/kaggle_short_reno_gate",
-    "Download gate; analyze scores; Read bird/tin/volcano",
-    "Only then equal-cat-180 + BLIP",
-    "Append measured notes to durable log; keep Equal-cat claims fail-closed"
-  ]
+    "Continue from README Latest improvement research + blip_rerank_merged REPORT",
+    "Poll primary GPU quota; if >0 push notebooks/kaggle_short_reno_gate",
+    "Noun Read bird/tin/volcano then equal-cat-180 + BLIP",
+    "Do not claim Equal-cat from BLIP-rerank 15-prompt diagnostic"
+  ],
+  "latest_improvement": {
+    "name": "blip_rerank_merged_gate15",
+    "report": "artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md",
+    "summary": "artifacts/reports/blip_rerank_merged_2026-12-02/summary.json",
+    "n_prompts": 15,
+    "frac_improves": 0.9333333333333333,
+    "mean_delta_blip_product": 0.36224125066666674,
+    "core4_mean_delta": 0.523423875,
+    "largest_deltas": {
+      "color_val:136_bird_bear": 0.868,
+      "shape_val:96_elephant_cricket": 0.779,
+      "texture_val:30_container_jar": 0.65
+    },
+    "only_negative": {
+      "color_val:193_leaf_butterfly": -0.012
+    },
+    "not_equal_cat": true,
+    "clears_random_0_6135": false,
+    "note": "Local BLIP slot-product BoN after CLIP shortlist; continue Dec-5 joint ReNO for Equal-cat"
+  }
 }

@@ -2220,3 +2220,39 @@ Goal open until official Equal-cat >0.6135.
 Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
 
 Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+### BLIP-rerank merged 4 prompts (~2026-12-02 16:47)
+
+`artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md` — **4/4**↑, mean Δ BLIP product **+0.523** (bird +0.868, tin +0.439, volcano +0.353, wallet +0.434). Not Equal-cat. Path bug in summary write fixed in `src/blip_rerank_bon_candidates.py`.
+
+### BLIP-rerank expanded (~2026-12-02 16:50)
+
+Merged **7** prompts, mean Δ product **+0.469**, 7/7↑ — `artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md`. Weak-set: book/vase +0.353, elephant/cricket +0.779. Post-joint Dec5 plan: `artifacts/gate_post_joint_rerank_plan_2026-12-02.json`. Not Equal-cat.
+
+
+## Autopush poll 2026-12-02 16:53 +0330
+
+Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
+
+Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+### BLIP-rerank full-gate merge (~2026-12-02 17:00)
+
+`artifacts/reports/blip_rerank_merged_2026-12-02/` — **15** prompts, frac↑ **0.93**, mean Δ product **+0.362**. Not Equal-cat; GPU still 0 until Dec 5.
+
+
+## Autopush poll 2026-12-02 17:23 +0330
+
+Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
+
+Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+## BLIP-rerank merged gate-15 (2026-12-02) — README sync
+
+Resumed after mid-run kill. All **15** Phase-A gate prompts scored with local Disentangled BLIP slot-product after CLIP shortlist.
+
+- **14/15** Δ>0; mean Δ **+0.362**; core4 **+0.523**
+- Largest: bird/bear **+0.868**, elephant/cricket **+0.779**, container/jar **+0.650**; leaf/butterfly **−0.012**
+- Report: `artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md`
+- **Not** Equal-cat; **0.6135** unmet; GPU still 0h until Dec 5
+- Synced into root `README.md` § Latest improvement research for agent continuation

@@ -6,6 +6,41 @@ Prompt-conditioned mappers that try to replace ReNO’s per-image noise optimiza
 
 Scores are compatibility-adapted CompBench Disentangled BLIP-VQA (60 images per category per method, 720 records). Official numerical equivalence of the evaluator build is unverified. M3 is omitted: its generations soft-failed. Recovery percent is withheld because no teacher-gain gate was predeclared. Source: `artifacts/kaggle_vqa_v9_primary/vqa_summary.json` (2026-11-29).
 
+## Latest improvement research (continue from here)
+
+**BLIP slot-product Best-of-N rerank on all 15 Phase-A gate prompts** (resumed after a mid-run kill; local Disentangled BLIP product after CLIP shortlist). Full write-up: [`artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md`](artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md) · `summary.json` beside it.
+
+| | |
+|--|--:|
+| Prompts scored | **15 / 15** |
+| Fraction with Δ &gt; 0 | **14 / 15** (0.93) |
+| Mean Δ BLIP product | **+0.362** |
+| Core-4 mean Δ (bird / tin / volcano / wallet) | **+0.523** |
+
+Largest gains: bird/bear (`color_val:136`) **+0.868**, elephant/cricket (`shape_val:96`) **+0.779**, plastic container / glass jar (`texture_val:30`) **+0.650**. Only leaf/butterfly (`color_val:193`) dropped slightly (**−0.012**); identity was already strong.
+
+| prompt_id | Identity product | BLIP-rerank product | Δ |
+|-----------|-----------------:|--------------------:|--:|
+| color_val:136 (bird/bear) | 0.000 | 0.868 | **+0.868** |
+| shape_val:96 (elephant/cricket) | 0.162 | 0.941 | **+0.779** |
+| texture_val:30 (container/jar) | 0.032 | 0.682 | **+0.650** |
+| texture_val:72 (tire/bottle) | 0.392 | 0.975 | +0.583 |
+| shape_val:83 (square tin) | 0.423 | 0.862 | +0.439 |
+| texture_val:15 (wallet/window) | 0.341 | 0.775 | +0.434 |
+| texture_val:132 (tire/rug) | 0.567 | 0.939 | +0.372 |
+| shape_val:181 (volcano) | 0.302 | 0.655 | +0.353 |
+| color_val:134 (book/vase) | 0.381 | 0.733 | +0.353 |
+| shape_val:297 (elephant/mouse) | 0.207 | 0.491 | +0.284 |
+| color_val:281 (stoplights) | 0.801 | 0.983 | +0.182 |
+| shape_val:91 | 0.894 | 0.981 | +0.086 |
+| color_val:12 | 0.833 | 0.894 | +0.061 |
+| texture_val:207 | 0.953 | 0.955 | +0.002 |
+| color_val:193 (leaf/butterfly) | 0.958 | 0.946 | −0.012 |
+
+**Honesty fence (do not over-claim):** this is **not** sealed Equal-cat BLIP-VQA and does **not** clear **0.6135**. It is a 15-prompt gate diagnostic. Elephant/cricket’s large Δ is partly **metric-only** (readable cricket may still fail Read). Clear visual feats called out in the report include bird/bear, book/vase, tin, wallet, volcano, tire/rug, jar. GPU remaining was still **0.00 h** until **2026-12-05** when this landed — next measurable Equal-cat path remains Dec-5 joint 50-pt ReNO gate → noun Read → `kaggle_equal_cat_180`.
+
+Related prior improvement screens (also not Equal-cat): noun-min CLIP BoN [`artifacts/reports/enhancement_campaign_2026-12-02/REPORT.md`](artifacts/reports/enhancement_campaign_2026-12-02/REPORT.md); IR-vs-binding [`artifacts/reports/ir_vs_binding_findings_2026-12-01.md`](artifacts/reports/ir_vs_binding_findings_2026-12-01.md).
+
 ## For AI agents — read history here first
 
 Do **not** restart the research from scratch. Read in this order, then continue from the open Dec-5 gate:
@@ -13,19 +48,20 @@ Do **not** restart the research from scratch. Read in this order, then continue 
 | Order | Path | What it gives you |
 |------:|------|-------------------|
 | 1 | [`.cursor/skills/riml-continue/SKILL.md`](.cursor/skills/riml-continue/SKILL.md) | Resume skill: goal, falsified paths, Phase A→D, fail-closed rules |
-| 2 | [`research/notes/agent-handoff/HANDOFF.md`](research/notes/agent-handoff/HANDOFF.md) | Current blockers, next commands, what not to do |
-| 3 | [`research/notes/agent-handoff/CONVERSATION_COMPACT.md`](research/notes/agent-handoff/CONVERSATION_COMPACT.md) | Compacted multi-chat timeline (Nov 19 → Dec 2) |
-| 4 | [`artifacts/agent_handoff_state.json`](artifacts/agent_handoff_state.json) | Machine-readable goal / quota / kernel snapshot |
-| 5 | This README (results below) | Audited tables, plots, sample panels |
-| 6 | [`AGENTS.md`](AGENTS.md) | Durable user preferences |
-| 7 | [`research/notes/durable-results-log-2026-12-01.md`](research/notes/durable-results-log-2026-12-01.md) | Running measured log (long) |
-| 8 | [`artifacts/IMPROVEMENT_LOG.md`](artifacts/IMPROVEMENT_LOG.md) | Mapper campaign notes |
-| 9 | [`notebooks/kaggle_short_reno_gate/README.md`](notebooks/kaggle_short_reno_gate/README.md) | Dec-5 Phase A joint ReNO runbook |
-| 10 | [`artifacts/gate_dec5_acceptance_checklist.md`](artifacts/gate_dec5_acceptance_checklist.md) | Noun-Read acceptance (bird / tin / volcano) |
+| 2 | This README § **Latest improvement research** (above) | BLIP-rerank 15/15 gate results — continue from here |
+| 3 | [`artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md`](artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md) | Full per-prompt BLIP-rerank table |
+| 4 | [`research/notes/agent-handoff/HANDOFF.md`](research/notes/agent-handoff/HANDOFF.md) | Current blockers, next commands, what not to do |
+| 5 | [`research/notes/agent-handoff/CONVERSATION_COMPACT.md`](research/notes/agent-handoff/CONVERSATION_COMPACT.md) | Compacted multi-chat timeline (Nov 19 → Dec 2) |
+| 6 | [`artifacts/agent_handoff_state.json`](artifacts/agent_handoff_state.json) | Machine-readable goal / quota / kernel snapshot |
+| 7 | Held-out tables / samples below | Audited vqav9 baseline (mappers still below random) |
+| 8 | [`AGENTS.md`](AGENTS.md) | Durable user preferences |
+| 9 | [`research/notes/durable-results-log-2026-12-01.md`](research/notes/durable-results-log-2026-12-01.md) | Running measured log (long) |
+| 10 | [`notebooks/kaggle_short_reno_gate/README.md`](notebooks/kaggle_short_reno_gate/README.md) | Dec-5 Phase A joint ReNO runbook |
+| 11 | [`artifacts/gate_dec5_acceptance_checklist.md`](artifacts/gate_dec5_acceptance_checklist.md) | Noun-Read acceptance (bird / tin / volcano) |
 
 Full Cursor transcripts (optional deep dive) live on the author’s machine under agent-transcripts; cite [Research project setup](a88bb9c7-bd26-4af1-abef-5f2da467f648), [Model validation research](9719a601-8bd4-4233-aaa9-866705f664b8), [Project location and README](5419112c-0143-4431-b60c-e17029c897dc). Skill reference: [`.cursor/skills/riml-continue/reference.md`](.cursor/skills/riml-continue/reference.md).
 
-**Open goal:** sealed Equal-cat BLIP-VQA &gt; **0.6135** with Read-validated binding samples. Phase A kernel is staged, not pushed, while Kaggle GPU remaining is **0.00 h** until **2026-12-05**.
+**Open goal:** sealed Equal-cat BLIP-VQA &gt; **0.6135** with Read-validated binding samples. BLIP-rerank BoN on 15 gate prompts is a positive diagnostic only. Phase A joint ReNO kernel is staged, not pushed, while Kaggle GPU remaining is **0.00 h** until **2026-12-05**.
 
 ## Where it lives
 

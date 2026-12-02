@@ -11,15 +11,16 @@ description: >-
 
 ## Read these first (in order)
 
-1. `research/notes/agent-handoff/HANDOFF.md` — current state, next actions, fail-closed rules
-2. `research/notes/agent-handoff/CONVERSATION_COMPACT.md` — compacted chat timeline
-3. `artifacts/agent_handoff_state.json` — machine-readable snapshot
-4. Root `README.md` — audited results, plots, samples
-5. `AGENTS.md` — durable preferences
-6. `notebooks/kaggle_short_reno_gate/README.md` — Dec-5 Phase A runbook
-7. `artifacts/gate_dec5_acceptance_checklist.md` — noun gate acceptance
+1. Root `README.md` § **Latest improvement research** — BLIP-rerank 15/15 gate (mean Δ +0.362); continue from here
+2. `artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md` — full per-prompt table
+3. `research/notes/agent-handoff/HANDOFF.md` — current state, next actions, fail-closed rules
+4. `research/notes/agent-handoff/CONVERSATION_COMPACT.md` — compacted chat timeline
+5. `artifacts/agent_handoff_state.json` — machine-readable snapshot
+6. `AGENTS.md` — durable preferences
+7. `notebooks/kaggle_short_reno_gate/README.md` — Dec-5 Phase A runbook
+8. `artifacts/gate_dec5_acceptance_checklist.md` — noun gate acceptance
 
-Do **not** re-litigate settled falsifications below. Do **not** invent Equal-cat scores.
+Do **not** re-litigate settled falsifications below. Do **not** invent Equal-cat scores. BLIP-rerank BoN ≠ sealed Equal-cat **0.6135**.
 
 ## Goal (still open)
 

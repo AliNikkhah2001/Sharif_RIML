@@ -6,7 +6,7 @@
 
 ## One-paragraph status
 
-We are amortizing ReNO-style initial-noise optimization for frozen SD-Turbo on T2I-CompBench-style prompts. The four-reward teacher clearly beats random initial noise on audited held-out Disentangled BLIP-VQA (**0.7427** vs **0.6135**). Learned mappers M1/M2 sit **below** random (**0.5890 / 0.5881**). Supervised latent-MSE paths collapse to identity; ImageReward-only TTO raises IR without reliable attribute binding. The open goal is still sealed Equal-cat BLIP-VQA &gt; **0.6135** with Read-validated samples. Phase A joint 50-point ReNO gate notebook is ready but **not pushed** because primary/secondary GPU remaining is **0.00h** until **2026-12-05**. launchd `com.riml.push-reno-gate` watches quota.
+We are amortizing ReNO-style initial-noise optimization for frozen SD-Turbo on T2I-CompBench-style prompts. The four-reward teacher clearly beats random initial noise on audited held-out Disentangled BLIP-VQA (**0.7427** vs **0.6135**). Learned mappers M1/M2 sit **below** random (**0.5890 / 0.5881**). Supervised latent-MSE paths collapse to identity; ImageReward-only TTO raises IR without reliable attribute binding. **Latest diagnostic (2026-12-02):** BLIP slot-product BoN rerank finished on **all 15** Phase-A gate prompts — **14/15**↑, mean Δ **+0.362** (bird/bear +0.868); see root README § Latest improvement research and `artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md`. That is **not** Equal-cat. Open goal remains sealed Equal-cat BLIP-VQA &gt; **0.6135**. Phase A joint 50-point ReNO gate notebook is ready but **not pushed** while GPU remaining is **0.00h** until **2026-12-05**.
 
 ## Where things are
 
