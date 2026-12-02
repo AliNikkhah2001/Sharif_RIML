@@ -1,0 +1,129 @@
+Matched held-out image generation — implementation, not a release
+================================================================
+No GPU submission or real result is created by this workflow. Freeze the three
+validation-selected runs and SHA-256 of each best.pt BEFORE releasing test.
+The selection JSON has exactly m1, m2, m3 keys; each value has exactly run
+(path relative to selection file or absolute) and checkpoint_sha256. Do not
+choose a trial using held-out images. This selection is operator-asserted;
+validation-minimum epoch, training-export fingerprint and hashes are checked,
+but cross-trial selection and timing of the freeze are not certified.
+
+Use a complete merged teacher dataset whose manifest and provenance match the
+train/validation export used by all selected trials. Test records must already
+exist and be explicitly released. The input configuration must be the same
+reviewed roots/revisions/hashes/checkout JSON used by teacher generation; local
+model files and independent fp16 LFS anchors are checked, network is forbidden,
+and the exact ReNO checkout is verified. The current production mapper source
+must match the training source hash; changed implementations fail closed. Check
+the offline environment, code versions and hardware separately. Inputs and outputs may contain prompt text.
+
+Example only (replace every placeholder; release test after validation is frozen):
+  HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 CUBLAS_WORKSPACE_CONFIG=:4096:8 \
+    python -m src.heldout_images --dataset /path/teacher-dataset \
+      --export /path/train-validation-export --selection /path/frozen.json \
+      --inputs /path/teacher-inputs.json --output /new/heldout-images \
+      --mapper-seed 1234 --release-test --vqa-source /path/pinned/T2I-CompBench
+
+The unique output directory contains per-pair PNGs and non-pickled original
+and generated .npy latents, plus generation.json with per-image hashes, prompt
+identities, teacher record hashes, seeds, checkpoints, scheduler configuration,
+package versions, code hashes and measured synchronized generation duration.
+Method matrix: random and teacher; M1 one forward; M2 one seeded prior sample;
+M3 eta=0 DDIM at 1, 2, 4 and 8 steps. All M3 variants share a per-pair mapper
+seed. All methods share the same raw initial noise; teacher target is the stored
+best scored point. Raw latents are passed unscaled to the exact ReNO apply path,
+with FP16 cast, one SD-Turbo step, guidance 0, pipeline RNG reset to 2718 and
+512 resolution. Mapping is FP32; stored output records the FP16-quantized latent
+actually fed to SD-Turbo. Verify runtime scheduler scaling and fixed-latent
+identity reconstruction against teacher generation before relying on images.
+Deterministic settings cannot guarantee cross-device reproducibility.
+
+With --vqa-source, per-category/method directories under vqa/ are prepared via
+the existing pinned official adapter. This is staging, NOT VQA execution. The
+24 directories must be evaluated with the pinned official BLIP-VQA environment
+and then audited using src.t2i_blip_vqa_adapter.read_run. The adapter may reject
+unsupported prompt filenames; no prompts are silently rewritten. Verify actual
+evaluator checkpoint, package versions, and invocation separately. Outputs must
+remain intact. Generation can resume into a fresh directory from an explicitly
+trusted prior generated directory using --resume-from /path/prior/generated.
+VQA staging and evaluation restart from scratch; VQA progress is not resumed.
+Neither staging nor hashes establish real model execution.
+
+The measured generation_seconds covers the mapper (if applicable), device
+transfer, image generation and synchronization, excluding model loading and PNG
+encoding. Teacher optimization time is NOT in records; therefore these values
+must not be passed off as teacher end-to-end time. Existing main_results expects
+an exact records schema and full teacher end-to-end timing evidence; conversion
+requires independently captured per-pair teacher optimization measurements and
+appropriate timing evidence. Do not invent or infer these measurements. FID and
+other evidence, split audit, threshold and VQA result auditing remain separate.
+
+Kaggle execution builder (unsubmitted)
+--------------------------------------
+python -m src.build_heldout_kaggle --destination /new/bundle --config /path/config.json \
+  --owner OWNER --run-tag TAG --dataset-source OWNER/SLUG --watchdog-seconds 3600 \
+  --release-test
+Use --release-test only after fixed validation checkpoint selection; omitting it
+builds a notebook that fails closed until explicitly enabled. This flag is the
+operator's release assertion, not an additional authorization workflow. Attach
+all staged dependencies using repeated --dataset-source options. The notebook
+uses no internet and installs nothing; provision compatible dependencies in the
+runtime, and a reviewed provider timeout and external quota monitoring separately.
+
+The config JSON requires absolute /kaggle/input paths for dataset, export,
+selection, inputs, vqa_source (clean pinned checkout), vqa_checkpoint and bert_dir.
+Also include manifest_sha256, selection_sha256, inputs_sha256,
+vqa_checkpoint_sha256, bert_sha256 (relative file-name to digest for the entire
+tokenizer directory), mapper_seed and package_versions (exact distribution
+versions for torch, torchvision, diffusers, transformers, safetensors, Pillow,
+memsave-torch, spacy, en-core-web-sm, timm, ruamel.yaml and numpy; other pins can
+be added). Supply paths inside inputs and relative paths inside selection that
+resolve correctly on the mounted runtime. Frozen checkpoint hashes and dataset
+provenance are checked by heldout_images itself. Merely calculating digests from
+an untrusted mount does not establish identity. Provider attachments may be
+private and licensed; avoid credentials in config. This builder embeds source
+and config only, not datasets or model weights.
+
+The copied evaluator uses the existing diagnostic compatibility patches and the
+same adapter for staging and output audit, once per available category/method.
+All eight checkpoint load reports per run must show no missing/unexpected keys.
+It retains evaluator logs, audited outputs, copied code, generation artifacts,
+error status and a byte/hash inventory under /kaggle/working/heldout-TAG.
+Retrieve the entire directory, not only the aggregate results. For another run,
+mount the trusted previous output and pass --resume-from /kaggle/input/SLUG/.../generated
+and add that dataset as a --dataset-source; use a new run tag/output. A completed
+per-method checkpoint is published atomically only after the image and latent
+files are published. Every retained checkpoint is validated against the current
+full run identity, pair metadata, teacher record, mapper selection/config, model
+and code hashes, runtime, and referenced artifact hashes before any are skipped.
+Unknown or corrupt checkpoints fail closed; missing checkpoints are regenerated.
+Uncommitted files and completed-images.jsonl are not trusted for resume. Output
+files are copied into the new output and checkpointed again; prior is not edited.
+This assumes trusted custody and immutable input; hashes are not signatures. Old
+outputs without resume-identity.json and checkpoints are incompatible. Setup and
+VQA always restart. Retain matching code, config, packages and hardware, including
+identical staged paths; identity mismatch stops the run. Atomic filesystem writes
+are not a durable remote checkpoint: provider hard kills may lose even flushed
+local files and interrupt inventory creation. Explicit external retrieval and
+restaging are necessary and are not performed automatically. The
+process-group watchdog covers the complete runner; sampled nvidia-smi device-wide
+usage, host meminfo and free disk are not continuous peaks or per-process memory.
+The known synthetic VQA diagnostic completed with no missing/unexpected keys;
+this does not validate real runs, full environment identity or equivalence.
+Inspect each run log for model load errors and package incompatibility. Teacher
+end-to-end timing, identity/scaling, semantic split review, and resource sizing
+still require independent evidence.
+
+Resource scope and gate: 15 test prompts x 12 seeds x 8 methods = 1,440 images,
+180 unique test pairs, one 512px image per call. The float32 .npy latent payload
+is about 2 x 64 KiB per pair plus 8 x 64 KiB mapped outputs per pair, ~113 MiB
+before headers; PNGs, VQA copies (up to another 1,440 PNGs), model weights,
+checkpoints, logs, temporary files and storage transfers add unknown overhead.
+Image-generation VRAM, host RAM and wall time are unmeasured; teacher diagnostic
+failed before full backward at ~13.5 GB allocated, not a generation estimate.
+No GPU type, rental, quota or time estimate is justified without a representative
+profile. No-go until genuine complete teacher data and frozen trained
+checkpoints exist; split/test exposure is acknowledged; identity reconstruction,
+scaling, model provenance and VQA environment are verified; one representative
+batch fits with measured external/torch VRAM, host RAM, disk, throughput and
+remaining quota; teacher timing is available; and the operator releases test.

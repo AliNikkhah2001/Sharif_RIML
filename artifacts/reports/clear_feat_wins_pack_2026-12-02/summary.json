@@ -1,0 +1,44 @@
+{
+  "schema": "clear-feat-wins-pack-v1",
+  "ts": "2026-12-02T16:09:28.823957+00:00",
+  "not_equal_cat_blip": true,
+  "method": "offline BLIP-rr / attr-decompose on SD-Turbo candidates; CUDA joint ReNO pending tertiary queue",
+  "kaggle": {
+    "account": "cyrusgreatpowerful",
+    "clear_feat_kernel": "https://www.kaggle.com/code/cyrusgreatpowerful/reno-clear-feat-wins-v1",
+    "full_gate_kernel": "https://www.kaggle.com/code/cyrusgreatpowerful/reno-short-multireward-gate-v1",
+    "status_at_pack": "QUEUED"
+  },
+  "rows": [
+    {
+      "name": "bird",
+      "grid": "artifacts/reports/blip_rerank_bird_bear_n32_fresh_2026-12-02/samples/compare_grid.png",
+      "note": "+0.868 BLIP-rr"
+    },
+    {
+      "name": "tin",
+      "grid": "artifacts/reports/blip_rerank_tin_n32_2026-12-02/samples/compare_grid.png",
+      "note": "tin_square 0.36\u21920.96"
+    },
+    {
+      "name": "tire_bottle",
+      "grid": "artifacts/reports/blip_rerank_tire_bottle_n32_2026-12-02/samples/compare_grid.png",
+      "note": "bottle 0.30\u21920.99"
+    },
+    {
+      "name": "book_vase",
+      "grid": "artifacts/reports/blip_rerank_book_vase_n32_2026-12-02/samples/compare_grid.png",
+      "note": "yellow off vase"
+    },
+    {
+      "name": "tire_rug",
+      "grid": "artifacts/reports/blip_rerank_tire_rug_n32_2026-12-02/samples/compare_grid.png",
+      "note": "rug 0.38\u21920.97"
+    },
+    {
+      "name": "elephant_mouse",
+      "grid": "artifacts/reports/blip_rerank_elephant_mouse_n32_2026-12-02/samples/compare_grid.png",
+      "note": "mouse 0.10\u21920.82"
+    }
+  ]
+}

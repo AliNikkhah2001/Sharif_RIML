@@ -1,0 +1,98 @@
+Original M1/M2/M3 mapper workflow — staging only
+================================================
+Shared input preparation for paths 1–5: given a complete verified genuine
+per-record teacher dataset (not merely a partial shard), export only train and
+validation once from the repository root into a new directory:
+  python -m src.export_teacher_mapper --dataset /path/to/teacher-dataset --output /path/to/trainval-export
+The teacher dataset must have manifest.json, provenance.json and all required
+train/validation records. Attach the resulting directory as a Kaggle dataset; it
+must contain manifest.json, train.safetensors and validation.safetensors. Verify
+checksums and independent provenance/split review before using it. The export
+is not evidence of teacher validity or holdout custody. Path 1 additionally
+requires a matching encoder snapshot and token sidecar. Paths 2–5 expect a
+separate source attachment preserving src/ and configs/ relative layout.
+No submission, teacher generation, dataset release or GPU reservation is done by
+the builder. These are candidate experiments, not an approved protocol or real
+findings. The teacher implementation and semantic split are not certified.
+
+Build one unsubmitted notebook per candidate (trial indices 0 through 8):
+  python -m src.build_mapper_kaggle --destination /tmp/mapper-trial-0 \
+    --config configs/mapper_sweep_draft.json --trial 0 --owner OWNER \
+    --run-tag trial-0 --dataset-source OWNER/TEACHER-DATASET \
+    --teacher-mount /kaggle/input/TEACHER-DATASET/dataset
+Replace all examples with the actual owner, attachment and exact mount after
+independent checks. The destination and output run tag must be new. The dataset
+must contain manifest.json, provenance.json and complete records/ for train and
+validation; any test records are neither opened nor exported. Merged shards or
+an otherwise complete verified teacher dataset are inputs. Incomplete datasets
+fail rather than train on a subset. The manifest file may describe test prompts;
+this is not protected test custody. Never attach unapproved test material.
+
+The private, internet-disabled template embeds the exact source bytes and matrix.
+It expects provider-installed compatible torch/CUDA and dependencies. Optionally
+embed a local offline wheelhouse using --wheel-dir /path/to/wheels, or attach
+one using --wheel-source OWNER/WHEELS --wheel-mount /kaggle/input/WHEELS, to
+install compatible safetensors/numpy/pillow/matplotlib/tqdm and, when
+--tensorboard required, TensorBoard. The wheelhouse must include compatible
+transitive wheels; it is not automatically provisioned. Matplotlib
+and tqdm are optional and use provider packages; missing matplotlib omits plots.
+Use --device cpu for a CPU probe; --tensorboard required requires real events.
+Confirm dependencies and actual versions in the provider image first.
+
+Each batch writes an atomic checkpoint and keeps two checksummed snapshots.
+Resume uses a new --run-tag and --destination, with --resume-source OWNER/OUTPUT
+--resume-mount /kaggle/input/OUTPUT/mapper-OLDTAG/trial after making the prior
+output available as a trusted attached dataset. Identical config, validation and
+training data, source and runtime/hardware are required; elapsed time caps reset
+per session. Checkpoints are trusted-only; checksums do not authenticate them.
+History and best model are restored; metrics.jsonl and TensorBoard logs are per
+session, so retain all prior output bundles. A watchdog requests cooperative stop
+and waits 30 seconds before forced kill; hard termination can prevent persistence
+or archive creation. The output directory and zip are under /kaggle/working and
+include a versioned SHA-256 inventory, export, source, metrics, models and plot
+when available. Retention, quotas and available storage depend on Kaggle. Output
+includes data and prompt text: follow data-handling rules. No credentials.
+
+Candidate matrix: M1 width 16/lr .001, width 32/lr .001 or .0003; M2 width
+16/latent 16, width 32/latent 16 or 32 (lr .001); M3 width 16/lr .001, width
+32/lr .001 or .0003. Seed 42, batch 8, 20 epochs, candidate dimensions 4 and
+768; verify shapes first. Each epoch selects the minimum original-unit validation
+latent MSE, first tie wins; M2 uses one fixed-seed prior draw and M3 four-step
+DDIM. Compare trials on validation only and explicitly freeze chosen checkpoints
+before test release. Cross-trial selection is not automated by this template.
+
+Inference uses the selected trial checkpoint and validation only: M1 one pass;
+M2 standard-normal prior mean and one fixed seeded draw; M3 eta=0 DDIM at
+1/2/4/8 steps, with the same per-pair seed across variants. Outputs include
+per-example MSE, correction cosine (null for zero-norm corrections), mapper-only
+wall time and seeds. Per-example streams differ from training's batched validation
+RNG, so these MSEs are not checkpoint-selection scores. Timings include Python,
+the final synchronization and cold-start effects; input device transfers and
+prediction-to-CPU transfers are outside the timer. They are not end-to-end
+generation latencies. No images or official evaluator are
+run. One stochastic draw does not characterize variability.
+
+Resources, reproducibility and gates
+-----------------------------------
+For 1,080 train and 180 validation pairs with two float32 4x64x64 latents and
+768 float32 text values, raw storage is ~161 MiB. Export serialization and
+copies, float64 normalization, optimizer, activations, CUDA workspaces, OS,
+checkpoint copies and archive add overhead. Total host RAM, disk, VRAM and
+runtime are unknown until profiled; 9 x 1800 seconds is only the sum of
+cooperative training caps, not an expected runtime or GPU-hour estimate.
+Record wall time, examples/sec, device capacity, PyTorch allocated/reserved
+peaks, external device-wide memory, host RAM and disk from a representative
+batch and full validation, plus staging and archive overhead. The 14 GiB
+assignment limit and actual provider capacity require separate verification.
+
+Retain source and checkpoint hashes, full input/teacher and text-encoder
+provenance, prompt and seed manifest, train-only normalization, config and
+selection rule, code revision, package/runtime/hardware versions and deterministic
+settings. Hashes do not establish authenticity or semantic isolation, and
+determinism is not guaranteed across hardware or library versions. Go only after
+verified complete genuine records, valid independent semantic split review and
+holdout custody, matching latent/embedding convention, successful exact teacher
+feasibility diagnostics, quota/storage checks, and an approved representative
+batch profile. No-go otherwise. Final held-out image evaluation, category scores,
+paired uncertainty, robust latency and reference-backed FID remain separate and
+are not implemented here.

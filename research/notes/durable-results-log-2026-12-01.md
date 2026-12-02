@@ -2537,3 +2537,11 @@ Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00
 Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
 
 Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+## Continuation 2026-12-02 19:13 UTC (T4 queue drained — gates RUNNING)
+
+- meysam + cyrus GPU quota now showing use (~0.05h / ~0.03h).
+- Live kernels: `reno-short-multireward-gate-v1` **RUNNING** on both (longrun slug no longer listable).
+- Watcher retargeted to download gate outputs on COMPLETE → noun Read path.
+- Equal-cat still open pending download + Read + official BLIP.
+

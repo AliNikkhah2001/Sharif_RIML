@@ -1212,6 +1212,21 @@ def run_cuda(out: Path) -> None:
             timeout=600,
             log=out / "pip-memsave.log",
         )
+        # Kaggle py3.13 + transformers need protobuf.runtime_version; image-reward
+        # rejects protobuf 5.x, so pin 4.25.x after the rest of the stack.
+        _run(
+            [
+                sys.executable,
+                "-m",
+                "pip",
+                "install",
+                "--quiet",
+                "--upgrade",
+                "protobuf>=4.25.3,<5",
+            ],
+            timeout=300,
+            log=out / "pip-protobuf.log",
+        )
         _stage_bpe(out)
         _checkout(work / "reno", RENO_URL, RENO_COMMIT, out / "reno-clone.log")
         generate, preprocess, rewards = _load_models(work / "reno", cache)

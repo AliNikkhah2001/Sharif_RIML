@@ -22,22 +22,26 @@ OUT.mkdir(parents=True, exist_ok=True)
 STATUS = OUT / "status.json"
 EVENTS = OUT / "events.jsonl"
 
+# 2026-12-02 evening: T4 queue drained; live jobs are short ReNO gates (RUNNING).
+# Do not cancel — download on COMPLETE, then noun Read. Lane-B longrun can follow
+# on remaining weekly quota if noun gate needs more trajectories.
 ACCOUNTS = (
     {
         "slot": "quaternary",
         "user": "meysamaghili425354",
-        # Monitor Lane-B longrun directly (smokes deleted under deep-queue policy).
-        "smoke": "meysamaghili425354/riml-clear-feat-longrun-10h-v1",
-        "gate_dir": "notebooks/kaggle_clear_feat_longrun",
-        "gate_id": "meysamaghili425354/riml-clear-feat-longrun-10h-v1",
+        "smoke": "meysamaghili425354/reno-short-multireward-gate-v1",
+        "gate_dir": "notebooks/kaggle_short_reno_gate_selfcontained_meysam",
+        "gate_id": "meysamaghili425354/reno-short-multireward-gate-v1",
+        "download_dir": "artifacts/kaggle_meysam_gate_download",
         "download_on_complete": True,
     },
     {
         "slot": "tertiary",
         "user": "cyrusgreatpowerful",
-        "smoke": "cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1",
-        "gate_dir": "notebooks/kaggle_clear_feat_longrun_cyrus",
-        "gate_id": "cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1",
+        "smoke": "cyrusgreatpowerful/reno-short-multireward-gate-v1",
+        "gate_dir": "notebooks/kaggle_short_reno_gate_selfcontained_cyrus",
+        "gate_id": "cyrusgreatpowerful/reno-short-multireward-gate-v1",
+        "download_dir": "artifacts/kaggle_cyrus_gate_download",
         "download_on_complete": True,
     },
 )
@@ -129,8 +133,11 @@ def main() -> int:
             if acc["gate_id"] in pushed:
                 continue
             if st == "COMPLETE":
-                # Lane-B already ran — download outputs; do not re-push the same kernel.
-                out_dir = ROOT / "artifacts" / f"kaggle_{acc['user']}_longrun_download"
+                # Download completed kernel outputs; do not re-push the same kernel.
+                out_dir = ROOT / acc.get(
+                    "download_dir",
+                    f"artifacts/kaggle_{acc['user']}_gate_download",
+                )
                 out_dir.mkdir(parents=True, exist_ok=True)
                 code, text = run_as(
                     acc["slot"],
