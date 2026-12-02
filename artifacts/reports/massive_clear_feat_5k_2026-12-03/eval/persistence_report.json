@@ -1,11 +1,11 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-02T22:40:47.846792+00:00",
+  "generated_at": "2026-12-02T22:42:18.814590+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
   "ledger_path": "/home/ali/Documents/sharif_riml/artifacts/reports/massive_clear_feat_5k_2026-12-03/ledger.jsonl",
-  "n_ledger_rows": 30,
+  "n_ledger_rows": 35,
   "splits": {
     "train": {
       "split": "train",
@@ -32,24 +32,29 @@
     },
     "val": {
       "split": "val",
-      "attempts": 3,
-      "successes": 2,
-      "majors": 2,
-      "success_rate": 0.6666666666666666,
-      "major_rate": 0.6666666666666666,
-      "major_among_successes_rate": 1.0,
+      "attempts": 8,
+      "successes": 4,
+      "majors": 3,
+      "success_rate": 0.5,
+      "major_rate": 0.375,
+      "major_among_successes_rate": 0.75,
       "delta_blip_vs_identity": {
-        "mean": 0.3665543999999999,
-        "median": 0.27261601999999996,
-        "n": 3
+        "mean": 0.22080890625,
+        "median": 0.08933829500000001,
+        "n": 8
       },
       "bootstrap_success_rate": null,
       "bootstrap_major_rate": null,
       "by_category": {
         "color": {
-          "attempts": 3,
-          "successes": 2,
+          "attempts": 5,
+          "successes": 3,
           "majors": 2
+        },
+        "shape": {
+          "attempts": 3,
+          "successes": 1,
+          "majors": 1
         }
       }
     },
@@ -63,7 +68,7 @@
       {
         "id": "G1_min_val_attempts",
         "required": 30,
-        "observed": 3,
+        "observed": 8,
         "pass": false
       },
       {
@@ -74,19 +79,19 @@
       {
         "id": "G3_min_val_majors",
         "required": 3,
-        "observed": 2,
-        "pass": false
+        "observed": 3,
+        "pass": true
       },
       {
         "id": "G4_val_success_rate_floor",
         "required": 0.15,
-        "observed": 0.6666666666666666,
+        "observed": 0.5,
         "pass": true
       },
       {
         "id": "G5_val_major_rate_vs_train",
         "train_major_rate": 0.4444444444444444,
-        "val_major_rate": 0.6666666666666666,
+        "val_major_rate": 0.375,
         "ratio_floor": 0.25,
         "pass": false,
         "skipped_compare": true
@@ -102,9 +107,9 @@
     "claim_requested": false
   },
   "artifacts": {
-    "ledger_success_rows": 18,
+    "ledger_success_rows": 20,
     "missing_success_files": [],
-    "png_under_successes_excl_identity": 18,
+    "png_under_successes_excl_identity": 20,
     "artifact_ok": true
   },
   "constants": {

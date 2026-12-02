@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-02T22:41:22.659348+00:00",
+  "attempt_key": "A|color_val:281|stream0|N8",
+  "prompt_id": "color_val:281",
+  "category": "color",
+  "split": "val",
+  "text": "Many stoplights flash yellow on a snow covered street.",
+  "gen_text": "Many stoplights flash yellow on a snow covered street.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "yellow stoplights",
+    "snow covered street"
+  ],
+  "slots_source": "ATTRIBUTE_SLOTS",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_281_s0_A/k00.png",
+    "noun_sims": [
+      0.2889387309551239,
+      0.2588862180709839
+    ],
+    "noun_min": 0.2588862180709839,
+    "noun_product": 0.07480225531120155,
+    "blip_slots": [
+      0.8459,
+      0.9896
+    ],
+    "blip_product": 0.83710264
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_281_s0_A/k05.png",
+    "noun_sims": [
+      0.2677317261695862,
+      0.2843298316001892
+    ],
+    "noun_min": 0.2677317261695862,
+    "noun_product": 0.07612411661582641,
+    "blip_slots": [
+      0.9302,
+      0.9966
+    ],
+    "blip_product": 0.92703732
+  },
+  "delta_blip_vs_identity": 0.08993468000000004,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_281_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_281_s0_A/k05.png",
+  "wall_sec": 18.342166900634766,
+  "generated_dir": "generated/color_val_281_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_281_s0_A_d0.090_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_281_s0_A_identity.png"
+}
