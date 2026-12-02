@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-02T22:47:12.980447+00:00",
+  "attempt_key": "A|color_val:5|stream0|N8",
+  "prompt_id": "color_val:5",
+  "category": "color",
+  "split": "val",
+  "text": "a blue horse and a brown vase",
+  "gen_text": "a blue horse and a brown vase",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "blue horse",
+    "brown vase"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_5_s0_A/k00.png",
+    "noun_sims": [
+      0.3073979914188385,
+      0.29190707206726074
+    ],
+    "noun_min": 0.29190707206726074,
+    "noun_product": 0.08973164763443009,
+    "blip_slots": [
+      0.848,
+      0.9858
+    ],
+    "blip_product": 0.8359584
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_5_s0_A/k05.png",
+    "noun_sims": [
+      0.3239678740501404,
+      0.2884981632232666
+    ],
+    "noun_min": 0.2884981632232666,
+    "noun_product": 0.09346413660681208,
+    "blip_slots": [
+      0.9331,
+      0.9772
+    ],
+    "blip_product": 0.91182532
+  },
+  "delta_blip_vs_identity": 0.07586692000000006,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_5_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_5_s0_A/k05.png",
+  "wall_sec": 18.404836416244507,
+  "generated_dir": "generated/color_val_5_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_5_s0_A_d0.076_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_5_s0_A_identity.png"
+}

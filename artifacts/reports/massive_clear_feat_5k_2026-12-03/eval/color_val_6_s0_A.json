@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-02T22:47:31.477881+00:00",
+  "attempt_key": "A|color_val:6|stream0|N8",
+  "prompt_id": "color_val:6",
+  "category": "color",
+  "split": "val",
+  "text": "a blue backpack and a brown cow",
+  "gen_text": "a blue backpack and a brown cow",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "blue backpack",
+    "brown cow"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_6_s0_A/k00.png",
+    "noun_sims": [
+      0.296438068151474,
+      0.28510579466819763
+    ],
+    "noun_min": 0.28510579466819763,
+    "noun_product": 0.08451621099023132,
+    "blip_slots": [
+      0.8767,
+      0.7712
+    ],
+    "blip_product": 0.67611104
+  },
+  "best": {
+    "k": 4,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_6_s0_A/k04.png",
+    "noun_sims": [
+      0.2896847128868103,
+      0.2913903594017029
+    ],
+    "noun_min": 0.2896847128868103,
+    "noun_product": 0.08441133260126676,
+    "blip_slots": [
+      0.9367,
+      0.9731
+    ],
+    "blip_product": 0.9115027699999999
+  },
+  "delta_blip_vs_identity": 0.2353917299999999,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_6_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_6_s0_A/k04.png",
+  "wall_sec": 18.49535298347473,
+  "generated_dir": "generated/color_val_6_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_6_s0_A_d0.235_k4.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_6_s0_A_identity.png"
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-02T22:52:27.372871+00:00",
+  "attempt_key": "A|color_val:23|stream0|N8",
+  "prompt_id": "color_val:23",
+  "category": "color",
+  "split": "val",
+  "text": "a brown apple and a green horse",
+  "gen_text": "a brown apple and a green horse",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "brown apple",
+    "green horse"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_23_s0_A/k00.png",
+    "noun_sims": [
+      0.30832961201667786,
+      0.30858731269836426
+    ],
+    "noun_min": 0.30832961201667786,
+    "noun_product": 0.0951466063975559,
+    "blip_slots": [
+      0.7461,
+      0.3471
+    ],
+    "blip_product": 0.25897131
+  },
+  "best": {
+    "k": 1,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_23_s0_A/k01.png",
+    "noun_sims": [
+      0.3116269111633301,
+      0.32026734948158264
+    ],
+    "noun_min": 0.3116269111633301,
+    "noun_product": 0.09980392486541234,
+    "blip_slots": [
+      0.9523,
+      0.8369
+    ],
+    "blip_product": 0.79697987
+  },
+  "delta_blip_vs_identity": 0.53800856,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_23_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_23_s0_A/k01.png",
+  "wall_sec": 18.372754335403442,
+  "generated_dir": "generated/color_val_23_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_23_s0_A_d0.538_k1.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_23_s0_A_identity.png"
+}

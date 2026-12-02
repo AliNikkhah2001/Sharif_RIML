@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-02T22:46:17.739832+00:00",
+  "attempt_key": "A|color_val:2|stream0|N8",
+  "prompt_id": "color_val:2",
+  "category": "color",
+  "split": "val",
+  "text": "a green bench and a blue cake",
+  "gen_text": "a green bench and a blue cake",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "green bench",
+    "blue cake"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_2_s0_A/k00.png",
+    "noun_sims": [
+      0.291646808385849,
+      0.22713327407836914
+    ],
+    "noun_min": 0.22713327407836914,
+    "noun_product": 0.06624269446318465,
+    "blip_slots": [
+      0.9793,
+      0.2189
+    ],
+    "blip_product": 0.21436877
+  },
+  "best": {
+    "k": 3,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_2_s0_A/k03.png",
+    "noun_sims": [
+      0.2933931350708008,
+      0.2519468069076538
+    ],
+    "noun_min": 0.2519468069076538,
+    "noun_product": 0.07391946354971424,
+    "blip_slots": [
+      0.975,
+      0.9898
+    ],
+    "blip_product": 0.965055
+  },
+  "delta_blip_vs_identity": 0.75068623,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_2_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_2_s0_A/k03.png",
+  "wall_sec": 18.259311199188232,
+  "generated_dir": "generated/color_val_2_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_2_s0_A_d0.751_k3.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_2_s0_A_identity.png"
+}

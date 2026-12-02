@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-02T22:45:22.514120+00:00",
+  "attempt_key": "A|texture_val:72|stream0|N8",
+  "prompt_id": "texture_val:72",
+  "category": "texture",
+  "split": "val",
+  "text": "a rubber tire and a plastic bottle",
+  "gen_text": "a rubber tire and a plastic bottle",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "rubber tire",
+    "plastic bottle"
+  ],
+  "slots_source": "ATTRIBUTE_SLOTS",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_72_s0_A/k00.png",
+    "noun_sims": [
+      0.2964109182357788,
+      0.2057390809059143
+    ],
+    "noun_min": 0.2057390809059143,
+    "noun_product": 0.06098330988830725,
+    "blip_slots": [
+      0.9935,
+      0.1658
+    ],
+    "blip_product": 0.16472230000000002
+  },
+  "best": {
+    "k": 2,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_72_s0_A/k02.png",
+    "noun_sims": [
+      0.2887172996997833,
+      0.27604547142982483
+    ],
+    "noun_min": 0.27604547142982483,
+    "noun_product": 0.07969910310557271,
+    "blip_slots": [
+      0.9946,
+      0.9905
+    ],
+    "blip_product": 0.9851513000000001
+  },
+  "delta_blip_vs_identity": 0.8204290000000001,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_72_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_72_s0_A/k02.png",
+  "wall_sec": 18.6822407245636,
+  "generated_dir": "generated/texture_val_72_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_72_s0_A_d0.820_k2.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_72_s0_A_identity.png"
+}

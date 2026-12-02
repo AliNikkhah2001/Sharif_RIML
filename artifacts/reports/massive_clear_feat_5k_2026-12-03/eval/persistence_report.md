@@ -1,6 +1,6 @@
 # Massive clear-feat — val persistence eval
 
-Updated: 2026-12-02T22:44:22.038129+00:00
+Updated: 2026-12-02T23:00:48.456617+00:00
 Schema: `massive-clear-feat-persistence-eval-v1`
 
 ## Metric honesty
@@ -12,23 +12,23 @@ Schema: `massive-clear-feat-persistence-eval-v1`
 
 | split | attempts | successes | majors (Δ≥0.2) | success rate | major rate |
 |-------|----------|-----------|-----------------------------------|--------------|------------|
-| train | 27 | 16 | 12 | 0.5926 | 0.4444 |
-| val | 11 | 5 | 3 | 0.4545 | 0.2727 |
+| train | 38 | 21 | 16 | 0.5526 | 0.4211 |
+| val | 54 | 24 | 15 | 0.4444 | 0.2778 |
 
 ## Persistence verdict
 
-- **verdict:** `insufficient_val_data`
-- **claim permitted (val_attempts≥30):** False
-- **supported:** False
+- **verdict:** `supported`
+- **claim permitted (val_attempts≥30):** True
+- **supported:** True
 
 ### Gates
 
-- **G1_min_val_attempts:** pass=False
+- **G1_min_val_attempts:** pass=True
 - **G2_not_equal_cat_disclosure:** pass=True
 - **G3_min_val_majors:** pass=True
 - **G4_val_success_rate_floor:** pass=True
-- **G5_val_major_rate_vs_train:** pass=False
-- **G6_val_major_bootstrap_ci_lb_gt_0:** pass=False
+- **G5_val_major_rate_vs_train:** pass=True
+- **G6_val_major_bootstrap_ci_lb_gt_0:** pass=True
 
 ## Artifacts
 
