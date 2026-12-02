@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T22:43:46.391150+00:00",
+  "prompt_id": "color_val:136",
+  "text": "a brown bird and a blue bear",
+  "slots": [
+    "brown bird",
+    "blue bear"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.25630316138267517,
+      0.2827316224575043
+    ],
+    "noun_min": 0.25630316138267517,
+    "noun_product": 0.0724650086587113,
+    "blip_slots": [
+      0.9056,
+      0.7066
+    ],
+    "blip_product": 0.63989696,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/color_val_136_ideaA_n32/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 0,
+    "noun_sims": [
+      0.25630316138267517,
+      0.2827316224575043
+    ],
+    "noun_min": 0.25630316138267517,
+    "noun_product": 0.0724650086587113,
+    "blip_slots": [
+      0.9056,
+      0.7066
+    ],
+    "blip_product": 0.63989696,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/color_val_136_ideaA_n32/samples/k00.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 0,
+    "noun_sims": [
+      0.25630316138267517,
+      0.2827316224575043
+    ],
+    "noun_min": 0.25630316138267517,
+    "noun_product": 0.0724650086587113,
+    "blip_slots": [
+      0.9056,
+      0.7066
+    ],
+    "blip_product": 0.63989696,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/color_val_136_ideaA_n32/samples/k00.png"
+  },
+  "pick_blip_rerank": {
+    "k": 31,
+    "noun_sims": [
+      0.21885085105895996,
+      0.28524988889694214
+    ],
+    "noun_min": 0.21885085105895996,
+    "noun_product": 0.06242718094956956,
+    "blip_slots": [
+      0.9884,
+      0.9396
+    ],
+    "blip_product": 0.92870064,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/color_val_136_ideaA_n32/samples/k31.png"
+  },
+  "delta_blip_vs_id": 0.28880368,
+  "not_equal_cat_blip": true,
+  "wall_sec": 41.22719693183899,
+  "grid": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/color_val_136_ideaA_n32/samples/compare_grid.png"
+}

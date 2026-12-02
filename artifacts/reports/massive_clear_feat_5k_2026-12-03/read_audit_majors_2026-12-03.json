@@ -1,19 +1,21 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-02T22:42:00Z",
+  "ts": "2026-12-02T22:44:21Z",
   "not_equal_cat_blip": true,
-  "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success ≠ Tier B Read PASS.",
+  "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
     {
       "prompt_id": "color_val:136",
       "text": "a brown bird and a blue bear",
-      "required_nouns": ["bird"],
+      "required_nouns": [
+        "bird"
+      ],
       "delta_blip_vs_identity": 0.738,
       "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_136_s0_A_identity.png",
       "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_136_s0_A_d0.738_k4.png",
       "agent_inspected": true,
       "verdict": "FAIL-CLOSED",
-      "read_note": "Identity: two brown bears, no clear brown bird co-subject. Pick: blue bear + brown bear; small brown furry blobs near blue bear are not a clear brown bird. Binding noun bird not Read-validated despite high BLIP Δ. Metric success only."
+      "read_note": "Identity: two brown bears, no clear brown bird co-subject. Pick: blue bear + brown bear; small brown furry blobs near blue bear are not a clear brown bird. Binding noun bird not Read-validated despite high BLIP \u0394. Metric success only."
     },
     {
       "prompt_id": "color_val:12",
@@ -24,8 +26,33 @@
       "agent_inspected": true,
       "verdict": "FAIL-CLOSED",
       "read_note": "Identity: reddish-brown bear + book with red cover visible. Pick: brown teddy + tan book; no clear red bear. Color binding not clearly improved for red bear; Tier A only."
+    },
+    {
+      "prompt_id": "color_val:136",
+      "run": "amplify_n32_ideaA",
+      "text": "a brown bird and a blue bear",
+      "required_nouns": [
+        "bird"
+      ],
+      "n": 32,
+      "delta_blip_vs_identity": 0.28880368,
+      "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/color_val_136_ideaA_n32/samples/k00.png",
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/color_val_136_ideaA_n32/samples/k31.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Pick k31: clear brown bird in flight + blue-tinted bear cub + brown bear. Required noun bird present as co-subject. Improves on N=8 campaign FAIL-CLOSED (no bird). Aligns with prior laptop smoke Read PASS pattern. not_equal_cat_blip."
+    },
+    {
+      "prompt_id": "color_train:0",
+      "text": "a green bench and a red car",
+      "delta_blip_vs_identity": 0.959,
+      "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_0_s0_A_identity.png",
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_0_s0_A_d0.959_k5.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Identity: red car fused with green bench. Pick: distinct green park bench + red car(s) in scene (surreal extras). Color objects more separable; surreal artifacts remain."
     }
   ],
-  "tier_b_pass_count": 0,
-  "tier_a_metric_successes_at_audit": 19
+  "tier_b_pass_count": 2,
+  "tier_a_metric_successes_at_audit": 21
 }
