@@ -25,17 +25,32 @@ We are amortizing ReNO-style initial-noise optimization for frozen SD-Turbo on T
 3. No invented metrics; label dry-runs / smoke / partials honestly.
 4. Do not claim Recovery% without a predeclared teacher-gain gate.
 
+## Local enhancement evidence (2026-12-02; **not** Equal-cat)
+
+- Noun-min CLIP BoN: gate **15/15**↑, mean Δ **+0.032**. IR BoN often anti-binds.
+- Local BLIP slot product (5 pairs): **5/5**↑, mean Δ **+0.308**.
+- BLIP-rerank BoN merged (4): mean Δ product **+0.523** (bird **+0.868**, tin **+0.439**, volcano **+0.353**, wallet **+0.434**). Reports under `artifacts/reports/blip_rerank_*` and `clear_feat_gallery_2026-12-02/`.
+- Dec5 add-on: multi-seed joint finals → noun-min / BLIP product pick — `src/gate_post_joint_rerank.py`, `artifacts/gate_post_joint_rerank_plan_2026-12-02.json`.
+- Caveat: wallet BLIP-rr can score “glass window” via ID-window plastic; still Read for true window.
+
 ## What to do next (ordered)
 
 1. Run `src/riml_goal_status.py` and read `artifacts/push_reno_gate_when_quota/status.json`.
 2. Poll `artifacts/kaggle_accounts/kaggle_as.sh primary quota`.
-3. If GPU remaining is **0**: do not push kernels. Optional offline work only (noun-min BoN, report sync, residual analysis). Append to durable log.
+3. If GPU remaining is **0**: do not push kernels. Optional offline work only (noun-min / BLIP-rerank BoN, report sync). Append to durable log.
 4. If GPU remaining **&gt; 0** and `pushed=false`:
    - Push `notebooks/kaggle_short_reno_gate` (50-pt joint ReNO). Follow `notebooks/kaggle_short_reno_gate/README.md`.
+   - Prefer K-seed joint on `REQUIRED_NOUN_IDS` then noun-min/BLIP rerank (`gate_post_joint_rerank` plan).
    - Download outputs; run score analyzers; **Read** bird / square tin / volcano best PNGs.
    - Only if noun gate passes: proceed to equal-cat 180 + BLIP follow-on.
    - After gate session idle: texture resume shards for 29 missing pairs.
 5. Sync report claims only after measured numbers exist.
+
+## Credentials / large files
+
+- Decrypt keys: `bash secrets/restore_credentials.sh` (password in `secrets/README.md`).
+- What GitHub omitted and how to re-download: `artifacts/LARGE_FILES_NOT_IN_GIT.md` and root `README.md` § “What is / is not on GitHub”.
+- Do not commit decrypted plaintext tokens.
 
 ## Do not do
 
@@ -44,7 +59,7 @@ We are amortizing ReNO-style initial-noise optimization for frozen SD-Turbo on T
 - Promote MSE≈identity checkpoints.
 - Treat IR↑, CLIP↑, or noun-min BoN as Equal-cat BLIP.
 - Load a second local SD-Turbo while a long MPS TTO still holds unified memory (if any).
-- Commit credentials, KGAT tokens, or Vast keys (historical chats may contain pastes — never re-emit them into files).
+- Commit decrypted credentials or paste tokens into new files/chats.
 
 ## Key measured numbers (pinned)
 

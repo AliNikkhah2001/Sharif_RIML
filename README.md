@@ -38,7 +38,34 @@ Full Cursor transcripts (optional deep dive) live on the author’s machine unde
 
 `origin` is `https://github.com/AliNikkhah2001/Sharif_RIML.git`.
 
-**GitHub contents.** The remote holds the research code, notebooks, LaTeX/report sources, measured figures/panels, JSON/MD artifacts, and the agent handoff pack (~3.6k files). GitHub’s **100 MB/file** and HTTPS pack limits mean these stay **local / Kaggle only**: upstream SD-Turbo/reward weight caches (`data/raw/`), BLIP `.pth`, multi-GB teacher pair extracts/zips, `.safetensors` / large `.pt` checkpoints, arXiv PDF corpus, and duplicate report PDF variants 2–5. Inventory: [`artifacts/LARGE_FILES_NOT_IN_GIT.md`](artifacts/LARGE_FILES_NOT_IN_GIT.md). Secrets and `.venv*` are never pushed.
+## What is / is not on GitHub
+
+**On GitHub:** research code, notebooks, configs, tests, LaTeX + measured figures/panels, `reports/variant-1-balanced.pdf`, JSON/MD artifacts and logs, agent handoff + `riml-continue` skill, and an **encrypted** credentials bundle under `secrets/`.
+
+**Not on GitHub (too large for GitHub’s 100 MB/file and HTTPS pack limits):**
+
+| Omitted | How the next agent gets it |
+|---------|----------------------------|
+| `data/raw/reno-staging/**` (~18 GB model/reward caches) | Re-download SD-Turbo + ReNO reward weights (HF / ReNO); helpers in `src/stage_reno_inputs.py` |
+| `data/external/blip/*.pth` (~1.4 GB) | BLIP-VQA checkpoint; `src/stage_blip_vqa_weights.py` |
+| Teacher zip/extract trees under `artifacts/kaggle_teacher_*` and root `teacher-expscale-*.zip` | After decrypting Kaggle creds, download kernels `alinikkhah2001/reno-teacher-expscale-{0,1}-of-2` (and related) |
+| Large `*.safetensors` / `*.pt` mapper–teacher exports | Kaggle dataset `alinikkhah2001/mapper-expscale-partial-v1`, or re-export / copy from author’s disk |
+| `research/literature/papers/*.pdf` | ArXiv via links in `research/literature/*.md` |
+| Report PDF variants 2–5 | Rebuild with `reports/Makefile`; variant-1 is uploaded |
+| `.venv*` | `uv sync` from the lockfile |
+
+Full table: [`artifacts/LARGE_FILES_NOT_IN_GIT.md`](artifacts/LARGE_FILES_NOT_IN_GIT.md).
+
+### Credentials for the continuing agent (owner-authorized)
+
+Plaintext keys are **not** committed. Decrypt the bundle, then use Kaggle/Vast/OpenRouter as needed for this project:
+
+1. Read [`secrets/README.md`](secrets/README.md).
+2. Password: `btpacetttcctw`
+3. Run `bash secrets/restore_credentials.sh` (or the `openssl` commands in that README).
+4. Confirm: `artifacts/kaggle_accounts/kaggle_as.sh primary quota`
+
+Encrypted file: [`secrets/agent_credentials.enc`](secrets/agent_credentials.enc) (Kaggle primary `alinikkhah2001` + secondary `alinikkhahiyan`, Vast API key, OpenRouter API key). Do not paste decrypted secrets into chat or new commits. The repo is public — rotate tokens if this password is exposed beyond trusted agents.
 
 Method code this project calls, separate from that remote:
 

@@ -62,7 +62,7 @@ Source: `artifacts/kaggle_vqa_v9_primary/vqa_summary.json`. Compatibility-adapte
 | Autopush | launchd `com.riml.push-reno-gate` → `src/push_reno_gate_when_quota.py` |
 | Status JSON | `artifacts/push_reno_gate_when_quota/status.json` |
 
-Never commit secrets. Credentials live in `~/.kaggle` and `artifacts/kaggle_accounts/` wrappers. Re-auth with refresh flow if CLI says Authentication required — do not paste tokens into repo files.
+Credentials for resume are AES-encrypted at `secrets/agent_credentials.enc`. Decrypt with the password in `secrets/README.md` / `bash secrets/restore_credentials.sh` (owner-authorized). Do not commit plaintext tokens. Re-auth with refresh flow if CLI says Authentication required.
 
 ## Immediate commands for a new agent
 

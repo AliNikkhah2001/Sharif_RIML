@@ -11,7 +11,7 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# Local secrets / credentials (never commit)
+# Local secrets / credentials (never commit plaintext)
 **/*credentials*.json
 **/.kaggle/
 **/mcp_access_token
@@ -19,6 +19,14 @@ venv/
 **/kaggle.json
 *.pem
 *.key
+# Encrypted handoff bundle is allowed
+!secrets/
+!secrets/README.md
+!secrets/restore_credentials.sh
+!secrets/agent_credentials.enc
+secrets/**/*.tar.gz
+secrets/**/plaintext/
+
 
 # Upstream model weight caches (re-download from HF / BLIP; too large for GitHub free)
 data/raw/**
