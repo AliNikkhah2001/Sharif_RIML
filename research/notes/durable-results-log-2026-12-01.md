@@ -2498,3 +2498,42 @@ User interactive Edit on GPU smoke: **position 1377** in "Waiting for the next a
 
 Codified lesson: deep T4 queues (pos **1377**) must not host toy smokes. **Lane A** = CPU/local short proofs; **Lane B** = ≥10h self-contained GPU notebooks with checkpoints, plots, samples, learning curves, REPORT, resume. Queue ETA anchors ~2–10 positions/min → **~2.5–10h** wait at 1377, then ≥10h run. Upgraded `notebooks/kaggle_clear_feat_longrun` narrative + `progress.jsonl` curves. Watcher now pushes longrun after smoke COMPLETE. Equal-cat still unmet.
 
+
+## Autopush poll 2026-12-02 20:23 +0330
+
+Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
+
+Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+## Continuation 2026-12-02 17:05 UTC (Lane-B longrun requeued; cricket fail-closed)
+
+- Deleted GPU smokes; pushed **riml-clear-feat-longrun-10h-v1** on meysam+cyrus → both **QUEUED** (Lane-B policy).
+- Cricket decomp n=32: Δprod **+0.150** but Read **FAIL-CLOSED** (no cricket). Not Equal-cat.
+- Volcano decomp resumed (partial n=16). Goal still open vs **0.6135**.
+
+
+## Continuation 2026-12-02 17:06 UTC (augprompt Reads; longruns still QUEUED)
+
+- Volcano aug-prompt clarity: **soft PASS candidate** (cone + crater; sep +0.20). Not Equal-cat.
+- Cricket aug-prompt: **FAIL-CLOSED** (humanoid/stick, not cricket) despite BLIP↑.
+- meysam/cyrus `riml-clear-feat-longrun-10h-v1` still **QUEUED**. Goal open vs **0.6135**.
+
+
+## Continuation 2026-12-02 17:08 UTC (volcano aug wired into Lane-B)
+
+- N=32 volcano decomp top frames (k01/k19) Read as twin geometric peaks — **fail-closed** vs distinct mountain+volcano; prefer **aug-prompt** gen text.
+- `clear_feat_wins_entry.py` now overrides `shape_val:181` gen text with crater/erupting cone; longrun **v2** pushed meysam+cyrus (still QUEUED).
+- Volcano decomp progress: 28/32. Equal-cat still open.
+
+
+## Continuation 2026-12-02 17:09 UTC (volcano N=32 decomp complete)
+
+- Volcano decomp **32/32** pick=k01 Δprod **+0.349** — Read **FAIL-CLOSED** (twin peaks). Aug-prompt clarity remains soft-pass candidate; Lane-B longrun v2 uses aug gen_text.
+- Longruns still QUEUED. Equal-cat open.
+
+
+## Autopush poll 2026-12-02 22:13 +0330
+
+Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
+
+Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.

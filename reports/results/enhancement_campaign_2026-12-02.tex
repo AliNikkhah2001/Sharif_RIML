@@ -12,7 +12,14 @@ Sources:
 \path{summary.json},
 \path{artifacts/reports/blip\_rerank\_bird\_bear\_2026-12-02/REPORT.md}
 (+\,\path{summary.json}),
-\path{artifacts/reports/clear\_feat\_gallery\_2026-12-02/REPORT.md}.}
+\path{artifacts/reports/blip\_rerank\_merged\_2026-12-02/REPORT.md}
+(+\,\path{summary.json} schema \texttt{blip-rerank-merged-v3-gate15}:
+full Phase-A gate $n{=}15$; core4 retained),
+\path{artifacts/reports/clear\_feat\_gallery\_2026-12-02/REPORT.md},
+\path{artifacts/reports/enhancement\_campaign\_results\_2026-12-02.md},
+\path{artifacts/reports/n32\_amplify\_campaign\_2026-12-02/REPORT.md},
+\path{artifacts/reports/read\_gallery\_clear\_vs\_fail\_2026-12-02/REPORT.md},
+\path{artifacts/reports/attr\_decompose\_pack\_2026-12-02/REPORT.md}.}
 
 \paragraph{Protocol (decode-only MPS).}
 SD-Turbo 1-step; master seed $20261202$.
@@ -246,17 +253,417 @@ See also gallery Reads for wallet/window, cookie/tin, book/vase, tire/rug
 \if@twocolumn\end{figure*}\else\end{figure}\fi
 \makeatother
 
+\paragraph{Merged BLIP-rerank BoN (4 prompts) --- local slot-product, not Equal-cat.}
+\label{sec:blip-rerank-merged}
+\noindent\textit{Merged local Disentangled BLIP slot-product probe on four inspected prompts ---
+\textbf{not} Equal-cat 180, \textbf{not} the $0.6135$ claim.
+Sources:
+\path{artifacts/reports/blip\_rerank\_merged\_2026-12-02/REPORT.md},
+\path{summary.json}
+(recovered from scored logs after a first-pass \path{summary.json} write failed
+due to a path bug after BLIP \texttt{chdir}; save-path fixed for the next run);
+updated gallery / campaign notes under
+\path{artifacts/reports/clear\_feat\_gallery\_2026-12-02/}
+and
+\path{artifacts/reports/enhancement\_campaign\_results\_2026-12-02.md}.}
+
+Protocol (per prompt): $N$ SD-Turbo draws $\to$ CLIP noun-product shortlist $\to$
+Disentangled BLIP slot-product pick.
+Frac $\Delta{>}0$: $\mathbf{4/4}$ ($1.0$); mean $\Delta$ BLIP product
+$\mathbf{+0.523}$.
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\texttt{prompt\_id} & id prod & BLIP-rr & $\Delta$ & slots (BLIP-rr) & $N$ & $k$ \\
+\midrule
+\texttt{color\_val:136} (bird/bear)
+  & ${\sim}0$ & $0.8681$ & $+0.8680$ & $[0.9509,\,0.9129]$ & $32$ & $24$ \\
+\texttt{shape\_val:83} (cookie/tin)
+  & $0.4230$ & $0.8616$ & $+0.4386$ & $[0.9603,\,0.8972]$ & $24$ & $7$ \\
+\texttt{shape\_val:181} (mtn/volcano)
+  & $0.3024$ & $0.6552$ & $+0.3528$ & $[0.9673,\,0.6774]$ & $24$ & $18$ \\
+\texttt{texture\_val:15} (wallet/window)
+  & $0.3412$ & $0.7754$ & $+0.4342$ & $[0.9824,\,0.7893]$ & $24$ & $20$ \\
+\midrule
+Mean / frac & --- & --- & $\mathbf{+0.523}$ & --- & --- & $4/4$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\footnotesize
+These are \emph{local} slot-product lifts on four prompts, not a sealed
+Equal-cat mean. Bird/bear remains the largest $\Delta$; cookie/tin, mountain/volcano,
+and wallet/window also improve under BLIP-rerank selection among draws.
+Still \textbf{not} Equal-cat BLIP-VQA ($0.6135$ unmet).}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cccc@{}}
+\includegraphics[width=0.23\linewidth]{figures/blip_rerank_merged_2026-12-02/bird_blip_rr.png} &
+\includegraphics[width=0.23\linewidth]{figures/blip_rerank_merged_2026-12-02/tin_blip_rr.png} &
+\includegraphics[width=0.23\linewidth]{figures/blip_rerank_merged_2026-12-02/volcano_blip_rr.png} &
+\includegraphics[width=0.23\linewidth]{figures/blip_rerank_merged_2026-12-02/wallet_blip_rr.png} \\
+bird/bear ($0.868$) & cookie/tin ($0.862$) & mtn/volcano ($0.655$) & wallet/window ($0.775$) \\
+\end{tabular}
+\caption*{Merged BLIP-rerank bests (\path{figures/blip\_rerank\_merged\_2026-12-02/}):
+four local slot-product winners; mean $\Delta{+}0.523$, frac $4/4$.
+\textbf{Not} Equal-cat $0.6135$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering\footnotesize
+\begin{tabular}{@{}ccc@{}}
+\includegraphics[width=0.31\linewidth]{figures/blip_rerank_tin_2026-12-02/compare_grid.png} &
+\includegraphics[width=0.31\linewidth]{figures/blip_rerank_volcano_2026-12-02/compare_grid.png} &
+\includegraphics[width=0.31\linewidth]{figures/blip_rerank_wallet_2026-12-02/compare_grid.png} \\
+cookie/tin & mountain/volcano & wallet/window \\
+\end{tabular}
+\caption*{Per-tag BLIP-rerank compare grids (identity $|$ CLIP shortlist $|$ BLIP-rr)
+for tin / volcano / wallet (\path{figures/blip\_rerank\_\{tin,volcano,wallet\}\_2026-12-02/}).
+Bird/bear grid above. Local probe only; \textbf{not} Equal-cat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{Extended finished BLIP-rerank subset ($n{=}7$; superseded by gate-15).}
+\label{sec:blip-rerank-extended}
+\noindent\textit{Earlier merge under schema \texttt{blip-rerank-merged-v2}
+(core~4 mean $\Delta{+}0.523$ plus book/vase, bear/book, elephant/cricket;
+all-finished $n{=}7$ mean $\Delta{\approx}{+}0.469$).
+Superseded by the full Phase-A gate merge below (\texttt{v3-gate15}).
+\textbf{Not} Equal-cat.}
+
+{\footnotesize
+Book/vase remains a Read-validated yellow-book recovery ($\Delta{+}0.353$).
+Elephant/cricket remains \textbf{Read fail-closed} / metric-only
+($\Delta{+}0.779$ at prior $N$, then $N{=}32$ $\Delta{+}0.755$; no clear insect)
+--- do not promote. Core~4 mean $+0.523$ is unchanged.}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/blip_rerank_book_vase_2026-12-02/compare_grid.png}
+\caption*{BLIP-rerank book/vase compare grid (\texttt{color\_val:134}):
+identity $|$ CLIP shortlist $|$ BLIP-rr.
+Local product $0.381\!\to\!0.733$ ($\Delta{+}0.353$); Read: yellow book recovered.
+\textbf{Not} Equal-cat $0.6135$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/blip_rerank_elephant_cricket_2026-12-02/compare_grid.png}
+\caption*{BLIP-rerank elephant/cricket compare grid (\texttt{shape\_val:96}):
+local BLIP product $0.162\!\to\!0.941$ ($\Delta{+}0.779$) --- \textbf{metric lift only};
+no readable cricket; Read \textbf{fail-closed} (same fence at $N{=}32$, $\Delta{+}0.755$).
+\textbf{Not} Equal-cat $0.6135$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{Full Phase-A gate BLIP-rerank merge ($n{=}15$) --- still not Equal-cat.}
+\label{sec:blip-rerank-gate15}
+\noindent\textit{Merged local Disentangled BLIP slot-product over all fifteen Phase-A gate
+prompts --- \textbf{not} Equal-cat 180, \textbf{not} the $0.6135$ claim.
+Sources:
+\path{artifacts/reports/blip\_rerank\_merged\_2026-12-02/REPORT.md},
+\path{summary.json} schema \texttt{blip-rerank-merged-v3-gate15},
+\path{artifacts/reports/enhancement\_campaign\_results\_2026-12-02.md}.}
+
+Protocol (per prompt): $N$ SD-Turbo draws $\to$ CLIP noun-product shortlist $\to$
+Disentangled BLIP slot-product pick.
+Aggregates: $n{=}15$; frac $\Delta{>}0$ $\mathbf{0.93}$ ($14/15$);
+mean $\Delta$ BLIP product $\mathbf{+0.362}$;
+\textbf{core4 mean unchanged} $\mathbf{+0.523}$.
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\texttt{prompt\_id} & id prod & BLIP-rr & $\Delta$ \\
+\midrule
+\texttt{color\_val:136} (bird/bear) & ${\sim}0$ & $0.868$ & $+0.868$ \\
+\texttt{shape\_val:96} (elephant/cricket)
+  & $0.162$ & $0.941$ & $+0.779$ \\
+\texttt{texture\_val:30} (container/jar)
+  & $0.032$ & $0.682$ & $+0.650$ \\
+\texttt{texture\_val:72} (tire/bottle)
+  & $0.392$ & $0.975$ & $+0.583$ \\
+\texttt{shape\_val:83} (cookie/tin)
+  & $0.423$ & $0.862$ & $+0.439$ \\
+\texttt{texture\_val:15} (wallet/window)
+  & $0.341$ & $0.775$ & $+0.434$ \\
+\texttt{texture\_val:132} (tire/rug)
+  & $0.567$ & $0.939$ & $+0.372$ \\
+\texttt{shape\_val:181} (mtn/volcano)
+  & $0.302$ & $0.655$ & $+0.353$ \\
+\texttt{color\_val:134} (book/vase)
+  & $0.381$ & $0.733$ & $+0.353$ \\
+\texttt{shape\_val:297} (elephant/mouse)
+  & $0.207$ & $0.491$ & $+0.284$ \\
+\texttt{color\_val:281} (stoplights)
+  & $0.801$ & $0.983$ & $+0.182$ \\
+\texttt{shape\_val:91} (tiger/kitten)
+  & $0.894$ & $0.981$ & $+0.086$ \\
+\texttt{color\_val:12} (bear/book)
+  & $0.833$ & $0.894$ & $+0.061$ \\
+\texttt{texture\_val:207} (bracelet/jacket)
+  & $0.953$ & $0.955$ & $+0.002$ \\
+\texttt{color\_val:193} (leaf/butterfly)
+  & $0.958$ & $0.946$ & $-0.012$ \\
+\midrule
+Gate-15 mean / frac & --- & --- & $\mathbf{+0.362}$ / $14/15$ \\
+Core4 mean (unchanged) & --- & --- & $\mathbf{+0.523}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\footnotesize
+Honesty: clear visual feats remain bird/bear, book/vase, tin, wallet, volcano,
+tire/rug, and container/jar (Read as applicable).
+Elephant/cricket: large $\Delta$ \textbf{without} a readable cricket ---
+\textbf{metric-only} / Read fail-closed (N${=}32$ amplify $\Delta{+}0.755$ same fence;
+\S\ref{sec:read-gallery-n32-attr}).
+Leaf/butterfly: slight negative $\Delta$ ($-0.012$); identity already strong
+($0.958$). Still \textbf{not} Equal-cat BLIP-VQA ($0.6135$ unmet;
+GPU $0.00$\,h until 2026-12-05).}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.48\linewidth]{figures/blip_rerank_container_jar_2026-12-02/compare_grid.png} &
+\includegraphics[width=0.48\linewidth]{figures/blip_rerank_tire_bottle_2026-12-02/compare_grid.png} \\
+container/jar ($\Delta{+}0.650$) & tire/bottle ($\Delta{+}0.583$) \\
+\end{tabular}
+\caption*{Gate-15 BLIP-rerank compare strips (identity $|$ CLIP shortlist $|$ BLIP-rr)
+for container/jar and tire/bottle
+(\path{figures/blip\_rerank\_\{container\_jar,tire\_bottle\}\_2026-12-02/}).
+Local slot-product only; \textbf{not} Equal-cat $0.6135$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.48\linewidth]{figures/blip_rerank_tire_rug_2026-12-02/compare_grid.png} &
+\includegraphics[width=0.48\linewidth]{figures/blip_rerank_stoplights_2026-12-02/compare_grid.png} \\
+tire/rug ($\Delta{+}0.372$) & stoplights ($\Delta{+}0.182$) \\
+\end{tabular}
+\caption*{Additional gate-15 BLIP-rerank compare strips
+(\path{figures/blip\_rerank\_\{tire\_rug,stoplights\}\_2026-12-02/}).
+\textbf{Not} Equal-cat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+
+\paragraph{Amplify: elephant/mouse BLIP-rerank $N{=}32$.}
+\label{sec:blip-rerank-mouse-n32}
+\noindent\textit{Not Equal-cat.} Source:
+\path{artifacts/reports/blip_rerank_elephant_mouse_n32_2026-12-02/}.
+Identity BLIP product $0.207$ $\rightarrow$ BLIP-rr $k{=}23$ product $\mathbf{0.798}$ ($\Delta\mathbf{+0.591}$).
+Visual Read: identity is gazelle/calf fail; BLIP-rr recovers a small \textbf{rodent-like} co-subject (partial clear feat; anatomy imperfect).
+Larger $N$ improved vs prior $N{=}16$ ($\Delta{+}0.284$).
+Attr-decompose follow-up: \texttt{mouse\_present} $0.104\!\to\!0.8173$
+(\S\ref{sec:read-gallery-n32-attr}).
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/blip_rerank_elephant_mouse_n32_2026-12-02/compare_grid.png}
+\caption*{Elephant/mouse $N{=}32$ compare grid --- BLIP-rr partial mouse recovery. Not Equal-cat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{$N{=}32$ amplify + Read gallery + attr-decompose (evening batch).}
+\label{sec:read-gallery-n32-attr}
+\noindent\textit{Local probe honesty batch --- \textbf{not} Equal-cat BLIP-VQA $0.6135$.
+Sources:
+\path{artifacts/reports/n32\_amplify\_campaign\_2026-12-02/REPORT.md}
+(gate-15 complete; mean $\Delta$ product $\mathbf{+0.360}$),
+\path{artifacts/reports/read\_gallery\_clear\_vs\_fail\_2026-12-02/REPORT.md}
+(+\,\path{gallery.png}),
+\path{artifacts/reports/attr\_decompose\_pack\_2026-12-02/REPORT.md},
+\path{artifacts/reports/blip\_attr\_decompose\_elephant\_mouse\_2026-12-02/summary.json},
+\path{artifacts/reports/blip\_attr\_decompose\_tire\_rug\_2026-12-02/summary.json},
+\path{artifacts/reports/enhancement\_campaign\_results\_2026-12-02.md}.}
+
+\subparagraph{What may help / tested.}
+\begin{center}\footnotesize
+\begin{tabular}{@{}lp{0.62\linewidth}@{}}
+\toprule
+Idea & Outcome \\
+\midrule
+Best-of-$N$ $+$ ImageReward & IR$\uparrow$ often hurts binding (prior) \\
+Best-of-$N$ $+$ noun-min CLIP & Small proxy lift; can fix nouns \\
+BLIP-rerank $N{=}32$ (gate-15) & Mean $\Delta$ product $\mathbf{+0.36}$; $14/15$$\uparrow$ --- \textbf{not} Equal-cat \\
+Augmented prompts (jar / cricket / wallet / mouse)
+  & Jar/cricket/wallet aug \textbf{fail-closed}; mouse aug \textbf{partial} \\
+Attr-decompose (\texttt{mouse\_present} / \texttt{rug\_present})
+  & Mouse $\mathbf{0.10\!\to\!0.82}$; rug $\mathbf{0.38\!\to\!0.97}$ --- explains compound lifts \\
+Decomp-guided re-rank on existing $N{=}32$ pools
+  & Cricket product ${\approx}0\!\to\!0.150$ \textbf{Read fail-closed}; volcano $0.008\!\to\!0.357$ \textbf{partial} shape lift --- \textbf{not} Equal-cat \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subparagraph{Clear feats (promote as binding examples).}
+Named promote examples from the Read gallery: \textbf{tin} (square tin recovered),
+\textbf{tire/bottle} (bottle presence recovered), \textbf{book/vase} (yellow moves onto book).
+Tire/rug is supported by attr-decompose \texttt{rug\_present} $0.38\!\to\!0.97$;
+elephant/mouse remains \textbf{partial} Read with \texttt{mouse\_present} $0.10\!\to\!0.82$.
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/read_gallery_clear_vs_fail_2026-12-02/gallery.png}
+\caption*{Read gallery strip --- clear wins vs fail-closed
+(\path{figures/read\_gallery\_clear\_vs\_fail\_2026-12-02/gallery.png};
+source \path{artifacts/reports/read\_gallery\_clear\_vs\_fail\_2026-12-02/}).
+Promote: tin, tire/bottle, book/vase. Fail-closed rows include cricket / aug-prompt fails.
+\textbf{Not} Equal-cat $0.6135$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering\footnotesize
+\begin{tabular}{@{}ccc@{}}
+\includegraphics[width=0.31\linewidth]{figures/blip_rerank_tin_n32_2026-12-02/compare_grid.png} &
+\includegraphics[width=0.31\linewidth]{figures/blip_rerank_tire_bottle_n32_2026-12-02/compare_grid.png} &
+\includegraphics[width=0.31\linewidth]{figures/blip_rerank_book_vase_n32_2026-12-02/compare_grid.png} \\
+tin $N{=}32$ & tire/bottle $N{=}32$ & book/vase $N{=}32$ \\
+\end{tabular}
+\caption*{Clear-feat $N{=}32$ compare grids (identity $|$ CLIP shortlist $|$ BLIP-rr)
+for tin, tire/bottle, book/vase
+(\path{figures/blip\_rerank\_\{tin,tire\_bottle,book\_vase\}\_n32\_2026-12-02/}).
+\textbf{Not} Equal-cat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.92\linewidth]{figures/blip_rerank_tire_rug_n32_2026-12-02/compare_grid.png}
+\caption*{Tire/rug $N{=}32$ compare grid --- binding lift supported by
+\texttt{rug\_present} $0.3799\!\to\!0.9735$ (attr-decompose).
+\textbf{Not} Equal-cat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\subparagraph{Fail-closed (do not promote).}
+\begin{center}\footnotesize
+\begin{tabular}{@{}llp{0.42\linewidth}@{}}
+\toprule
+Prompt & $\Delta$ / status & Note \\
+\midrule
+Cricket $N{=}32$ & $\Delta\mathbf{+0.755}$ & BLIP$\uparrow$ but \textbf{no clear insect} ---
+  Read \textbf{fail-closed} (prefer over any older ``strong cricket recovery'' wording) \\
+Stoplights $N{=}32$ & $\Delta\mathbf{+0.180}$ & Moderate lift; yellow/snow already partly in pool \\
+Jar / cricket / wallet aug-prompt & fail-closed & Glass-only / no insect / ID-window fusion \\
+Mouse aug-prompt & partial only & Not a sealed clear feat \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.48\linewidth]{figures/blip_rerank_elephant_cricket_n32_2026-12-02/compare_grid.png} &
+\includegraphics[width=0.48\linewidth]{figures/blip_rerank_stoplights_n32_2026-12-02/compare_grid.png} \\
+cricket $N{=}32$ ($\Delta{+}0.755$; metric$\uparrow$, fail-closed visually) &
+stoplights $N{=}32$ ($\Delta{+}0.180$) \\
+\end{tabular}
+\caption*{Fail-closed / moderate $N{=}32$ strips:
+cricket metric lift with \textbf{no readable insect} (Read fail-closed);
+stoplights moderate $+0.180$.
+\textbf{Not} Equal-cat $0.6135$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\subparagraph{Attr-decompose follow-up.}
+Local presence probes on identity vs BLIP-rr frames
+(\textbf{not} Equal-cat sealed VQA):
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Probe & Identity & BLIP-rr & Note \\
+\midrule
+\texttt{mouse\_present} & $0.104$ & $0.8173$ & Supports partial mouse recovery \\
+\texttt{rug\_present} & $0.3799$ & $0.9735$ & Supports tire/rug clear binding \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\footnotesize
+Rounded user batch facts: mouse\_present $\mathbf{0.10\!\to\!0.82}$;
+rug\_present $\mathbf{0.38\!\to\!0.97}$.
+Full pack: \path{artifacts/reports/attr\_decompose\_pack\_2026-12-02/REPORT.md}.}
+
+\subparagraph{Decomp-guided re-rank on existing $N{=}32$ pools.}
+\label{sec:decomp-rerank-n32}
+\noindent\textit{Honest Read on attribute-decomp product re-selection among already-drawn
+$N{=}32$ pools --- \textbf{not} Equal-cat BLIP-VQA $0.6135$, \textbf{not} a sealed
+clear-feat promote.
+Sources:
+\path{artifacts/reports/blip\_decomp\_rerank\_cricket\_n32\_2026-12-02/}
+(+\,\path{summary.json}),
+\path{artifacts/reports/blip\_decomp\_rerank\_volcano\_n32\_2026-12-02/}
+(+\,\path{summary.json});
+figures under
+\path{reports/figures/blip\_decomp\_rerank\_\{cricket,volcano\}\_n32\_2026-12-02/}.}
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}llp{0.42\linewidth}@{}}
+\toprule
+Prompt & Decomp product & Read / note \\
+\midrule
+Cricket (\texttt{shape\_val:96})
+  & ${\approx}0.0\!\to\!0.150$ ($k{=}06$; $\Delta{+}0.150$)
+  & \textbf{FAIL-CLOSED}: metric-only; still no clear insect/cricket \\
+Volcano (\texttt{shape\_val:181})
+  & $0.008\!\to\!0.357$ ($k{=}01$; $\Delta{+}0.349$)
+  & \textbf{PARTIAL}: more natural conical/volcano-like peaks vs identity pyramids;
+    not compound-binding clear feat (cf.\ tin / book-vase) \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\footnotesize
+Cricket questions (pick probs): a cricket? $0.696$; an insect? $0.284$;
+a small insect? $0.837$; is there a cricket? $0.904$.
+Volcano questions (pick probs): a volcano? $0.548$; a conical volcano? $0.822$;
+a cone-shaped mountain? $0.915$; is the volcano conical? $0.866$.
+Do \textbf{not} promote cricket as clear feat; volcano is a decomp-guided
+\emph{shape-attribute} lift only.}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.48\linewidth]{figures/blip_decomp_rerank_cricket_n32_2026-12-02/compare_grid.png} &
+\includegraphics[width=0.48\linewidth]{figures/blip_decomp_rerank_volcano_n32_2026-12-02/compare_grid.png} \\
+cricket decomp re-rank $N{=}32$ (metric$\uparrow$, Read fail-closed) &
+volcano decomp re-rank $N{=}32$ (partial shape lift) \\
+\end{tabular}
+\caption*{Decomp-guided re-rank compare grids (identity $|$ decomp-pick) on existing
+$N{=}32$ pools:
+cricket product ${\approx}0\!\to\!0.150$ with \textbf{no readable insect} (Read fail-closed);
+volcano $0.008\!\to\!0.357$ with partial conical/volcano-like improvement.
+\textbf{Not} Equal-cat $0.6135$; \textbf{not} sealed clear feat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
 \paragraph{Honesty fence and next measured steps.}
 \begin{itemize}\setlength{\itemsep}{0.1em}\footnotesize
-\item Broader lesson reinforced: $\mathrm{IR}\!\uparrow \neq$ binding$\uparrow$.
+\item Broader lesson reinforced: $\mathrm{IR}\!\uparrow \neq$ binding$\uparrow$;
+  metric$\uparrow$ $\neq$ visual clear feat (cricket $N{=}32$ $\Delta{+}0.755$ and
+  decomp re-rank $\Delta{+}0.150$ both Read fail-closed).
 \item Noun-min BoN repeatedly recovers missing nouns at sample level
   (bird/bear; book/vase; wallet/window; tire/rug) while hard size/shape cases
   stay fail-closed --- promising \emph{inference} wrapper, not a CompBench seal.
-\item BLIP-rerank after CLIP shortlist further lifts the hard bird/bear case on the
-  \emph{local} Disentangled BLIP slot-product probe ($\Delta$ product $+0.868$);
-  ship that wrapper on remaining gate nouns / Dec~5 multi-seed finals --- still not Equal-cat.
+\item BLIP-rerank after CLIP shortlist lifts \textbf{core 4/4} on the
+  \emph{local} Disentangled BLIP slot-product probe (mean $\Delta$ product
+  $\mathbf{+0.523}$; bird/bear $+0.868$); full Phase-A gate $n{=}15$ mean
+  $\Delta$ $\mathbf{+0.362}$, frac $\Delta{>}0$ $0.93$ ($14/15$), with
+  container/jar $+0.650$ and tire/bottle $+0.583$ among new lifts;
+  $N{=}32$ amplify + Read gallery promote tin / tire-bottle / book-vase;
+  cricket remains \textbf{Read fail-closed}; jar/cricket/wallet aug fail-closed;
+  mouse aug partial; attr-decompose supports mouse\_present / rug\_present lifts;
+  decomp-guided re-rank: cricket still fail-closed, volcano \textbf{partial}
+  shape-attribute lift only; leaf/butterfly slight negative ($-0.012$) ---
+  ship the wrapper on Dec~5 multi-seed finals with Read gates; still
+  \textbf{not} Equal-cat.
 \item Latent-MSE longer train and IR-only TTO remain rejected as binding promotion paths.
-\item Equal-cat $>0.6135$ still unmet; Kaggle GPU $0$\,h until Dec~5 --- next measured bar
-  remains Dec~5 joint four-reward ReNO + official Disentangled BLIP-VQA
-  (Phases~A--D numeric slots stay empty).
+\item Equal-cat $>0.6135$ still \textbf{unmet}; Kaggle GPU $\mathbf{0.00}$\,h until
+  \textbf{2026-12-05} --- next measured bar remains Dec~5 joint four-reward ReNO
+  + official Disentangled BLIP-VQA (Phases~A--D numeric slots stay empty).
 \end{itemize}

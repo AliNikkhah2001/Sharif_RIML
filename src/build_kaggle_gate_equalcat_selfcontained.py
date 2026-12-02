@@ -111,6 +111,27 @@ for name, b64 in EMBEDDED.items():
     dest = WORKDIR / name
     dest.write_bytes(data)
     print("wrote", name, len(data))
+# Sibling kernel-metadata.json is not uploaded with notebook pushes; synthesize it.
+meta_path = WORKDIR / "kernel-metadata.json"
+if not meta_path.is_file():
+    meta = {{
+        "id": "runtime/reno-short-multireward-gate-v1",
+        "title": "Reno Short Multireward Gate V1",
+        "code_file": "short_reno_gate.ipynb",
+        "language": "python",
+        "kernel_type": "notebook",
+        "is_private": False,
+        "enable_gpu": True,
+        "enable_tpu": False,
+        "enable_internet": True,
+        "machine_shape": "NvidiaTeslaT4",
+        "dataset_sources": [],
+        "competition_sources": [],
+        "kernel_sources": [],
+        "model_sources": [],
+    }}
+    meta_path.write_text(json.dumps(meta, indent=2) + "\\n")
+    print("wrote kernel-metadata.json synthesized", flush=True)
 print("n_embedded", len(EMBEDDED))
 '''
     run = '''import runpy
