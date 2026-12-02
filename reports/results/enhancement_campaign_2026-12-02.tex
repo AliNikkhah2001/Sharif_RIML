@@ -495,7 +495,7 @@ Augmented prompts (jar / cricket / wallet / mouse)
 Attr-decompose (\texttt{mouse\_present} / \texttt{rug\_present})
   & Mouse $\mathbf{0.10\!\to\!0.82}$; rug $\mathbf{0.38\!\to\!0.97}$ --- explains compound lifts \\
 Decomp-guided re-rank on existing $N{=}32$ pools
-  & Cricket product ${\approx}0\!\to\!0.150$ \textbf{Read fail-closed}; volcano $0.008\!\to\!0.357$ \textbf{partial} shape lift --- \textbf{not} Equal-cat \\
+  & Cricket ${\approx}0\!\to\!0.150$ \textbf{Read fail-closed}; volcano $0.008\!\to\!0.357$ \textbf{partial}; jar $0.0324\!\to\!0.8739$ \textbf{partial / metric-strong}, plastic visual fail-closed or weak --- \textbf{not} Equal-cat \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -642,11 +642,59 @@ volcano $0.008\!\to\!0.357$ with partial conical/volcano-like improvement.
 \if@twocolumn\end{figure*}\else\end{figure}\fi
 \makeatother
 
+\subparagraph{Jar decomp-guided re-rank ($N{=}32$; metric-strong / plastic visual weak).}
+\label{sec:decomp-rerank-jar-n32}
+\noindent\textit{Honest Read on attribute-decomp product re-selection for
+\texttt{texture\_val:30} (``a plastic container and a glass jar'') among the
+existing container/jar $N{=}32$ pool --- \textbf{not} Equal-cat BLIP-VQA
+$0.6135$, \textbf{not} a sealed clear-feat promote, and \textbf{not} a
+promotion of the prior jar aug-prompt (which remains fail-closed).
+Source: \path{artifacts/reports/blip\_decomp\_rerank\_jar\_n32\_2026-12-02/}
+(+\,\path{summary.json});
+figures under
+\path{reports/figures/blip\_decomp\_rerank\_jar\_n32\_2026-12-02/}.}
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}llp{0.42\linewidth}@{}}
+\toprule
+Prompt & Decomp product & Read / note \\
+\midrule
+Jar (\texttt{texture\_val:30})
+  & $0.0324\!\to\!0.8739$ ($k{=}21$; $\Delta{+}0.8415$)
+  & \textbf{PARTIAL / metric-strong}: panels are glass jars;
+    plastic-container co-object is \textbf{not} a clear visual win
+    (metric may overstate material binding) --- visual plastic
+    \textbf{fail-closed or weak} \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\footnotesize
+Questions / pick probs ($k{=}21$): a glass jar? $0.988$; a jar? $0.988$;
+is there glass? $0.997$; a plastic container? $0.898$.
+Identity product bottleneck was plastic-container $0.033$
+(glass/jar already ${\approx}0.995$).
+Label \textbf{partial / metric-strong, visual plastic fail-closed or weak}.
+Prior jar aug-prompt remains fail-closed. \textbf{Not} Equal-cat.}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/blip_decomp_rerank_jar_n32_2026-12-02/compare_grid.png}
+\caption*{Jar decomp-guided re-rank compare grid (identity $|$ compound-BLIP-rr $|$
+decomp-pick $k{=}21$) on the existing $N{=}32$ pool:
+decomp product $0.0324\!\to\!0.8739$ ($\Delta{+}0.8415$).
+Read: glass jars are clear; plastic-container co-object is \textbf{not}
+a clear visual material win --- metric may overstate binding.
+\textbf{Not} Equal-cat $0.6135$; prior jar aug-prompt remains fail-closed.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
 \paragraph{Honesty fence and next measured steps.}
 \begin{itemize}\setlength{\itemsep}{0.1em}\footnotesize
 \item Broader lesson reinforced: $\mathrm{IR}\!\uparrow \neq$ binding$\uparrow$;
   metric$\uparrow$ $\neq$ visual clear feat (cricket $N{=}32$ $\Delta{+}0.755$ and
-  decomp re-rank $\Delta{+}0.150$ both Read fail-closed).
+  decomp re-rank $\Delta{+}0.150$ both Read fail-closed; jar decomp
+  $\Delta{+}0.8415$ is metric-strong but plastic visual fail-closed/weak).
 \item Noun-min BoN repeatedly recovers missing nouns at sample level
   (bird/bear; book/vase; wallet/window; tire/rug) while hard size/shape cases
   stay fail-closed --- promising \emph{inference} wrapper, not a CompBench seal.
@@ -659,9 +707,10 @@ volcano $0.008\!\to\!0.357$ with partial conical/volcano-like improvement.
   cricket remains \textbf{Read fail-closed}; jar/cricket/wallet aug fail-closed;
   mouse aug partial; attr-decompose supports mouse\_present / rug\_present lifts;
   decomp-guided re-rank: cricket still fail-closed, volcano \textbf{partial}
-  shape-attribute lift only; leaf/butterfly slight negative ($-0.012$) ---
-  ship the wrapper on Dec~5 multi-seed finals with Read gates; still
-  \textbf{not} Equal-cat.
+  shape-attribute lift only, jar \textbf{partial / metric-strong} with plastic
+  visual fail-closed or weak ($\Delta{+}0.8415$); leaf/butterfly slight negative
+  ($-0.012$) --- ship the wrapper on Dec~5 multi-seed finals with Read gates;
+  still \textbf{not} Equal-cat.
 \item Latent-MSE longer train and IR-only TTO remain rejected as binding promotion paths.
 \item Equal-cat $>0.6135$ still \textbf{unmet}; Kaggle GPU $\mathbf{0.00}$\,h until
   \textbf{2026-12-05} --- next measured bar remains Dec~5 joint four-reward ReNO

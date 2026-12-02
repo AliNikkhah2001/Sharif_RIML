@@ -6,3 +6,7 @@ huggingface-hub==0.29.3
 safetensors==0.5.3
 hpsv2==1.2.0
 image-reward==1.5
+# Do not `pip install -r` this file as one resolver solve on Kaggle py3.13:
+# image-reward caps protobuf<5; TF gencode on the image needs protobuf 6.x runtime.
+# short_reno_gate_entry: force protobuf==6.31.1 → base deps → image-reward --no-deps
+# → memsave → force protobuf==6.31.1 again → import check.

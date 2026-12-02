@@ -2545,3 +2545,41 @@ Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00
 - Watcher retargeted to download gate outputs on COMPLETE → noun Read path.
 - Equal-cat still open pending download + Read + official BLIP.
 
+
+## Autopush poll 2026-12-02 22:51 +0330
+
+Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
+
+Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+## Continuation 2026-12-02 19:21 UTC (gate ERROR = protobuf / image-reward resolver)
+
+- **Root cause (measured):** Kaggle py3.13 `pip install -r requirements-kaggle.txt` fails because `image-reward` caps protobuf<5 while transformers need `google.protobuf.runtime_version` (protobuf 5.x). Prior pin `protobuf>=4.25,<5` reached import but then failed `runtime_version`.
+- **Fix:** staged install in `short_reno_gate_entry.py` — base reqs without image-reward → `image-reward==1.5 --no-deps` → force `protobuf==5.28.3 --no-deps` + import check. Self-contained notebooks rebuilt.
+- **Push:** cyrus `reno-short-multireward-gate-v1` **v6 QUEUED** with fix. meysam push blocked: `Maximum batch GPU session count of 2 reached` while gate still QUEUED on old code — re-push after that slot frees / ERRORs.
+- Equal-cat still open; no new BLIP score.
+
+## Continuation 2026-12-02 22:34 UTC (both gates ERROR again; meysam still old pip -r)
+
+- Status check: cyrus+meysam **ERROR** (~0.11h GPU each). Local volcano MPS job dead; no new summary.
+- Meysam remote still had pre-staged entry (`pip install -r` → ResolutionImpossible). Cyrus remote had staged fix but ERROR log still showed `runtime_version` miss / protobuf 3.20.3 (pin did not stick or stale output).
+- Hardened entry: force **protobuf==5.29.5** before and after deps; rebuilt; re-pushed both accounts.
+
+## Continuation 2026-12-02 22:36 UTC (Lane-B longrun push with protobuf==6.31.1)
+
+- Short gates ERROR after protobuf 5.29.5: `protobuf_runtime_ok` then TF **VersionError** (gencode 6.31.1 vs runtime 5.29.5).
+- Fix: force **protobuf==6.31.1** + AutoProcessor import check.
+- Switched GPU slots to Lane-B `riml-clear-feat-longrun-10h-v1` (documented ≥10h, checkpoints, REPORT). Meysam v2 RUNNING; cyrus v1 pushed.
+- Short `reno-short-multireward-gate-v1` is **not** the deep-queue format.
+
+## Continuation 2026-12-02 22:49 UTC
+
+- Lane-B still RUNNING past 0.5h GPU (meysam ~0.54h, cyrus ~0.39h). kernels_logs still empty via API — treating as install/model-download phase, not proven healthy yet.
+- Local volcano N=2 diag Read: soft-pass twin cones; N=16 restarted with HF offline.
+
+## Continuation 2026-12-02 22:51 UTC
+
+- Goal locked to plan **steps 2–3** (short joint ReNO gate + download).
+- **steps 2-3 goal: cyrus reno-short gate RUNNING** (proto6 pack). Hourly monitor active; will download on COMPLETE.
+- Meysam still on Lane-B longrun; short-gate slug 404 until slot frees.
+- Not Equal-cat.
