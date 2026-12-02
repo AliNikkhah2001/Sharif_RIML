@@ -558,7 +558,7 @@ def main() -> None:
     # Interleave val early so persistence can be measured before 5k train-only stop.
     queue: list[tuple[dict, int]] = []
     val_i = 0
-    val_every = 15  # one val attempt after every 15 train attempts (stream0-heavy first)
+    val_every = 5  # one val attempt after every 5 new train attempts
     train_added = 0
     for stream in range(max(1, args.streams)):
         for row in train_rows:
@@ -578,6 +578,40 @@ def main() -> None:
             key = attempt_key(row["prompt_id"], stream, args.n, args.idea)
             if key not in completed and (row, stream) not in queue:
                 queue.append((row, stream))
+    # Priority front-load: gate prompts + early val probes (persistence evidence).
+    priority: list[tuple[dict, int]] = []
+    by_id = {r["prompt_id"]: r for r in bank}
+    for gid in GATE_TEXT:
+        row = by_id.get(gid)
+        if row is None:
+            # synthesize row from GATE text if id not in CompBench line map
+            cat = gid.split("_", 1)[0]
+            sp = "val" if "_val:" in gid else "train"
+            row = {
+                "prompt_id": gid,
+                "category": cat,
+                "split": sp if sp in ("train", "val") else "val",
+                "text": GATE_TEXT[gid],
+                "line": -1,
+            }
+        key = attempt_key(row["prompt_id"], 0, args.n, args.idea)
+        if key not in completed:
+            priority.append((row, 0))
+    for row in val_rows[:40]:
+        key = attempt_key(row["prompt_id"], 0, args.n, args.idea)
+        if key not in completed and (row, 0) not in priority:
+            priority.append((row, 0))
+    # Dedupe preserving order: priority first, then remainder
+    seen = set()
+    merged: list[tuple[dict, int]] = []
+    for item in priority + queue:
+        k = attempt_key(item[0]["prompt_id"], item[1], args.n, args.idea)
+        if k in seen:
+            continue
+        seen.add(k)
+        merged.append(item)
+    queue = merged
+
     if args.max_prompts is not None:
         queue = queue[: args.max_prompts]
 
@@ -638,7 +672,7 @@ def main() -> None:
         if n_success >= args.target_successes:
             break
         key = attempt_key(row["prompt_id"], stream, args.n, args.idea)
-        print(f"prompt {key}: {row['text'][:80]}", flush=True)
+        print(f"prompt {key}: {GATE_TEXT.get(row['prompt_id'], row['text'])[:80]}", flush=True)
         try:
             if pipe is None:
                 pipe = load_sd_pipeline()
