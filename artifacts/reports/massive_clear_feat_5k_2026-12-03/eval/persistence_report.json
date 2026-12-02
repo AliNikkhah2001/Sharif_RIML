@@ -1,51 +1,57 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-02T22:38:55.020904+00:00",
+  "generated_at": "2026-12-02T22:40:47.846792+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
   "ledger_path": "/home/ali/Documents/sharif_riml/artifacts/reports/massive_clear_feat_5k_2026-12-03/ledger.jsonl",
-  "n_ledger_rows": 25,
+  "n_ledger_rows": 30,
   "splits": {
     "train": {
       "split": "train",
-      "attempts": 25,
-      "successes": 14,
-      "majors": 11,
-      "success_rate": 0.56,
-      "major_rate": 0.44,
-      "major_among_successes_rate": 0.7857142857142857,
+      "attempts": 27,
+      "successes": 16,
+      "majors": 12,
+      "success_rate": 0.5925925925925926,
+      "major_rate": 0.4444444444444444,
+      "major_among_successes_rate": 0.75,
       "delta_blip_vs_identity": {
-        "mean": 0.4755845175000001,
+        "mean": 0.47768333136363644,
         "median": 0.6332343249999999,
-        "n": 20
+        "n": 22
       },
       "bootstrap_success_rate": null,
       "bootstrap_major_rate": null,
       "by_category": {
         "color": {
-          "attempts": 25,
-          "successes": 14,
-          "majors": 11
+          "attempts": 27,
+          "successes": 16,
+          "majors": 12
         }
       }
     },
     "val": {
       "split": "val",
-      "attempts": 0,
-      "successes": 0,
-      "majors": 0,
-      "success_rate": null,
-      "major_rate": null,
-      "major_among_successes_rate": null,
+      "attempts": 3,
+      "successes": 2,
+      "majors": 2,
+      "success_rate": 0.6666666666666666,
+      "major_rate": 0.6666666666666666,
+      "major_among_successes_rate": 1.0,
       "delta_blip_vs_identity": {
-        "mean": null,
-        "median": null,
-        "n": 0
+        "mean": 0.3665543999999999,
+        "median": 0.27261601999999996,
+        "n": 3
       },
       "bootstrap_success_rate": null,
       "bootstrap_major_rate": null,
-      "by_category": {}
+      "by_category": {
+        "color": {
+          "attempts": 3,
+          "successes": 2,
+          "majors": 2
+        }
+      }
     },
     "other_split_counts": {}
   },
@@ -57,7 +63,7 @@
       {
         "id": "G1_min_val_attempts",
         "required": 30,
-        "observed": 0,
+        "observed": 3,
         "pass": false
       },
       {
@@ -68,19 +74,19 @@
       {
         "id": "G3_min_val_majors",
         "required": 3,
-        "observed": 0,
+        "observed": 2,
         "pass": false
       },
       {
         "id": "G4_val_success_rate_floor",
         "required": 0.15,
-        "observed": null,
-        "pass": false
+        "observed": 0.6666666666666666,
+        "pass": true
       },
       {
         "id": "G5_val_major_rate_vs_train",
-        "train_major_rate": 0.44,
-        "val_major_rate": null,
+        "train_major_rate": 0.4444444444444444,
+        "val_major_rate": 0.6666666666666666,
         "ratio_floor": 0.25,
         "pass": false,
         "skipped_compare": true
@@ -96,9 +102,9 @@
     "claim_requested": false
   },
   "artifacts": {
-    "ledger_success_rows": 14,
+    "ledger_success_rows": 18,
     "missing_success_files": [],
-    "png_under_successes_excl_identity": 14,
+    "png_under_successes_excl_identity": 18,
     "artifact_ok": true
   },
   "constants": {
