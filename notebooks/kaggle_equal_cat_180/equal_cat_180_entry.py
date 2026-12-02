@@ -51,7 +51,24 @@ from short_reno_gate_entry import (  # noqa: E402
 )
 
 METHOD = "reno_joint_50"
-KERNEL_ID = "alinikkhah2001/reno-equal-cat-180-v1"
+
+
+def _resolve_kernel_id() -> str:
+    env = os.environ.get("RIML_EQUAL_CAT_KERNEL_ID") or os.environ.get("KAGGLE_KERNEL_ID")
+    if env:
+        return env.strip()
+    meta_path = Path(__file__).resolve().parent / "kernel-metadata.json"
+    if meta_path.is_file():
+        try:
+            mid = json.loads(meta_path.read_text()).get("id")
+            if isinstance(mid, str) and mid:
+                return mid
+        except Exception:
+            pass
+    return "meysamaghili425354/reno-equal-cat-180-v1"
+
+
+KERNEL_ID = _resolve_kernel_id()
 WEEKLY_GPU_HOURS = 30.0
 WALL_SECONDS = 9 * 3600
 PHASE_A_IMAGES = 15

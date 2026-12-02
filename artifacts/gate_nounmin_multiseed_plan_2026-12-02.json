@@ -1,5 +1,5 @@
 {
-  "schema": "gate-nounmin-multiseed-plan-v1",
+  "schema": "gate-nounmin-multiseed-plan-v2",
   "gate_digest": "1baef4609b6c51f05305304f4d4c1e7453500ac7e3171d510f3ca9d447a4910a",
   "required_noun_ids": [
     "color_val:136",
@@ -9,6 +9,7 @@
   "k_candidates_per_required": 4,
   "n_trajectories": 12,
   "est_opt_gpu_hours_p50": 0.24,
+  "select_after": "noun_min_clip_over_slots",
   "trajectories": [
     {
       "prompt_id": "color_val:136",
@@ -181,12 +182,5 @@
   ],
   "not_equal_cat_blip": true,
   "human_read_still_required": true,
-  "ts": "2026-12-02T12:32:25.935626+00:00",
-  "base_seed": 1,
-  "note": "Add-on after single-seed Phase A or instead for required nouns only. Human Read still required. Does not clear Equal-cat 0.6135.",
-  "local_evidence": [
-    "artifacts/reports/noun_min_bon_gate_nouns_2026-12-02/REPORT.md",
-    "artifacts/reports/noun_min_bon_gate15_merged_2026-12-02/REPORT.md",
-    "artifacts/gate_dec5_nounmin_rerank_note.md"
-  ]
+  "blip_slot_product_is_not_equal_cat": true
 }

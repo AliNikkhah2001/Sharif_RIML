@@ -1,6 +1,6 @@
 # reno-short-multireward-gate-v1
 
-Phase A binding screen for the 15 vqav9 validation prompts. One seed each. Joint ReNO, **50 points** (49 SGD steps, lr 5, momentum 0.9, Nesterov, grad clip 0.1, guidance 0, one step, 512). Rewards: HPS 5, ImageReward 1, CLIP 1, PickScore 0.05. Saved frame is the joint weighted-loss argmin. ImageReward alone is logged and is not the saved latent.
+Phase A binding screen for the 15 vqav9 validation prompts. One seed each by default. Optional env **`RIML_GATE_MULTISEED_K=4`**: after the baseline 15, runs (K−1) extra joint seeds for `REQUIRED_NOUN_IDS` (bird / tin / volcano) and writes `multiseed_candidates.json` + `ms_*` PNGs for post-download noun-min/BLIP pick (~+0.24 GPU-h at K=4). Joint ReNO, **50 points** (49 SGD steps, lr 5, momentum 0.9, Nesterov, grad clip 0.1, guidance 0, one step, 512). Rewards: HPS 5, ImageReward 1, CLIP 1, PickScore 0.05. Saved frame is the joint weighted-loss argmin. ImageReward alone is logged and is not the saved latent.
 
 This is not Equal-cat BLIP-VQA. Random is still **0.6135**. Teacher is **0.7427**. Fifteen images cannot be that mean. `clears_random_0_6135` stays false until a later 12-seed official score says otherwise.
 

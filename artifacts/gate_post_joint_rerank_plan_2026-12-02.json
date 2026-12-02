@@ -1,0 +1,233 @@
+{
+  "schema": "gate-post-joint-rerank-plan-v2",
+  "ts": "2026-12-02T13:37:36.105112+00:00",
+  "required_noun_ids": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181"
+  ],
+  "attribute_slots": {
+    "color_val:136": [
+      "brown bird",
+      "blue bear"
+    ],
+    "shape_val:83": [
+      "round cookie",
+      "square tin"
+    ],
+    "shape_val:181": [
+      "pyramidal mountain",
+      "conical volcano"
+    ]
+  },
+  "select_after": "blip_slot_product",
+  "joint_multiseed": {
+    "schema": "gate-nounmin-multiseed-plan-v2",
+    "gate_digest": "1baef4609b6c51f05305304f4d4c1e7453500ac7e3171d510f3ca9d447a4910a",
+    "required_noun_ids": [
+      "color_val:136",
+      "shape_val:83",
+      "shape_val:181"
+    ],
+    "k_candidates_per_required": 4,
+    "n_trajectories": 12,
+    "est_opt_gpu_hours_p50": 0.24,
+    "select_after": "blip_slot_product",
+    "trajectories": [
+      {
+        "prompt_id": "color_val:136",
+        "prompt_index": 2,
+        "candidate_index": 0,
+        "noun_slots": [
+          "brown bird",
+          "blue bear"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 10035,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "color_val:136",
+        "prompt_index": 2,
+        "candidate_index": 1,
+        "noun_slots": [
+          "brown bird",
+          "blue bear"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 20035,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "color_val:136",
+        "prompt_index": 2,
+        "candidate_index": 2,
+        "noun_slots": [
+          "brown bird",
+          "blue bear"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 30035,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "color_val:136",
+        "prompt_index": 2,
+        "candidate_index": 3,
+        "noun_slots": [
+          "brown bird",
+          "blue bear"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 40035,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "shape_val:83",
+        "prompt_index": 7,
+        "candidate_index": 0,
+        "noun_slots": [
+          "round cookie",
+          "square tin"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 10120,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "shape_val:83",
+        "prompt_index": 7,
+        "candidate_index": 1,
+        "noun_slots": [
+          "round cookie",
+          "square tin"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 20120,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "shape_val:83",
+        "prompt_index": 7,
+        "candidate_index": 2,
+        "noun_slots": [
+          "round cookie",
+          "square tin"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 30120,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "shape_val:83",
+        "prompt_index": 7,
+        "candidate_index": 3,
+        "noun_slots": [
+          "round cookie",
+          "square tin"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 40120,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "shape_val:181",
+        "prompt_index": 5,
+        "candidate_index": 0,
+        "noun_slots": [
+          "pyramidal mountain",
+          "conical volcano"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 10086,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "shape_val:181",
+        "prompt_index": 5,
+        "candidate_index": 1,
+        "noun_slots": [
+          "pyramidal mountain",
+          "conical volcano"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 20086,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "shape_val:181",
+        "prompt_index": 5,
+        "candidate_index": 2,
+        "noun_slots": [
+          "pyramidal mountain",
+          "conical volcano"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 30086,
+        "select_after": "blip_slot_product"
+      },
+      {
+        "prompt_id": "shape_val:181",
+        "prompt_index": 5,
+        "candidate_index": 3,
+        "noun_slots": [
+          "pyramidal mountain",
+          "conical volcano"
+        ],
+        "n_points": 50,
+        "mode": "joint",
+        "pipe_seed": 2718,
+        "noise_seed": 40086,
+        "select_after": "blip_slot_product"
+      }
+    ],
+    "not_equal_cat_blip": true,
+    "human_read_still_required": true,
+    "blip_slot_product_is_not_equal_cat": true
+  },
+  "rerank_order": [
+    "decode each joint best latent",
+    "score noun-min CLIP over ATTRIBUTE_SLOTS",
+    "optional: BLIP slot-product on shortlist (src/blip_rerank_bon_candidates.py)",
+    "pick_argmax_noun_min or pick_argmax_blip_slot_product",
+    "human Read still required"
+  ],
+  "local_evidence": [
+    "artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md",
+    "artifacts/reports/noun_min_bon_gate15_merged_2026-12-02/REPORT.md",
+    "artifacts/gate_dec5_acceptance_checklist.md",
+    "artifacts/gate_blip_slot_multiseed_plan_2026-12-02.json"
+  ],
+  "pick_helpers": {
+    "noun_min": "short_reno_gate_entry.pick_argmax_noun_min",
+    "blip_slot_product": "short_reno_gate_entry.pick_argmax_blip_slot_product"
+  },
+  "gate15_blip_rr_mean_delta": 0.362,
+  "gate15_blip_rr_frac_improves": 0.93,
+  "not_equal_cat_blip": true,
+  "human_read_still_required": true,
+  "demo_pick_id": "strong",
+  "demo_blip_pick_id": "strong"
+}

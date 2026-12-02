@@ -1,5 +1,19 @@
 # Agent handoff — Sharif RIML Intro
 
+## Tertiary account gate (2026-12-02)
+- Fresh account **cyrusgreatpowerful** → `kaggle_as.sh tertiary` → **30h GPU**.
+- Gate pushed: `cyrusgreatpowerful/reno-short-multireward-gate-v1` (was QUEUED at push).
+- Next: poll until COMPLETE → download `/kaggle/working/short_reno_gate/` → noun Read bird/tin/volcano.
+- More accounts: drop `kaggle.json` into `~/.kaggle/accounts/<slot>/` or Downloads; do not commit keys.
+
+
+## Offline N=32 / aug-prompt (2026-12-02 evening)
+- Gate-15 N=32 complete: mean Δ **+0.360** (`artifacts/reports/n32_amplify_campaign_2026-12-02/`).
+- Flat: bracelet/jacket (+0.006), leaf/butterfly.
+- Aug-prompt: volcano helpful earlier; container/jar **fail-closed**; cricket **fail-closed**; mouse **partial**.
+- Equal-cat still blocked: GPU **0.00h** until **2026-12-05**; autopush watching.
+
+
 **Written:** 2026-12-02 (local).  
 **For:** any new Cursor / coding agent continuing this project.  
 **Skill entrypoint:** `.cursor/skills/riml-continue/SKILL.md`
@@ -30,26 +44,43 @@ We are amortizing ReNO-style initial-noise optimization for frozen SD-Turbo on T
 - Noun-min CLIP BoN: gate **15/15**↑, mean Δ **+0.032**. IR BoN often anti-binds.
 - Local BLIP slot product (5 pairs): **5/5**↑, mean Δ **+0.308**.
 - BLIP-rerank BoN merged (4): mean Δ product **+0.523** (bird **+0.868**, tin **+0.439**, volcano **+0.353**, wallet **+0.434**). Reports under `artifacts/reports/blip_rerank_*` and `clear_feat_gallery_2026-12-02/`.
-- Dec5 add-on: multi-seed joint finals → noun-min / BLIP product pick — `src/gate_post_joint_rerank.py`, `artifacts/gate_post_joint_rerank_plan_2026-12-02.json`.
-- Caveat: wallet BLIP-rr can score “glass window” via ID-window plastic; still Read for true window.
+- **Method comparison pack** (train+eval side-by-side): `artifacts/reports/method_comparison_2026-12-02/` — fresh **12** prompts, BLIP-rr mean Δ **+0.331** (11/12↑). Clear train Reads: bench/car, dog/horse. See `PROGRESS_OVERVIEW.md` + `REPORT.md` + `figures/`.
+- **Required-noun N=32:** `artifacts/reports/required_noun_n32_comparison_2026-12-02/` mean Δ **+0.540** (bird +0.868, tin +0.507, volcano +0.353 fail-closed Read, wallet +0.434).
+- Dec5 notebook sets `RIML_GATE_MULTISEED_K=4`; helpers + `extra_required_multiseed_jobs` in `short_reno_gate_entry.py`.
+- Caveat: wallet BLIP-rr can score “glass window” via ID-window plastic; volcano standard N=32 still mostly pyramids.
+- **Volcano aug-prompt BoN** (`blip_rerank_volcano_augprompt_n24_2026-12-02`): expanded gen prompt → score original slots; sep 0.500→**0.695**, two volcanic forms (better Read than twin pyramids). Script: `src/volcano_augprompt_bon.py`.
+- **N=32 campaign:** `artifacts/reports/n32_amplify_campaign_2026-12-02/` (growing; mean Δ ~0.44–0.48).
+
+## Scarce-GPU path (meysam / cyrus) — 2026-12-02
+
+- **Policy:** `research/notes/kaggle-cpu-short-vs-gpu-long-policy-2026-12-02.md` — CPU/local = short proofs; GPU queue = **≥10h** self-contained longrun with checkpoints/plots/REPORT.
+- Plan: `research/notes/equal_cat_scarce_gpu_plan_2026-12-02.md` (deep queue → longrun first; then local BLIP → Read → equal-cat 180).
+- Queue: interactive T4 position **1377** (~2.5–10h ETA from public drain rates) — stay in queue; when live, Run All **`kaggle_clear_feat_longrun`**, not smoke.
+- Packs: `notebooks/kaggle_clear_feat_longrun/` (+ `_cyrus`); self-contained gate/equal-cat still available for shallow queues — `research/notes/kaggle-selfcontained-gate-equalcat-2026-12-02.md`.
+
+## Laptop GPU continuation (same path as validation agent)
+
+Detailed downloads + Steps A–E: **`LAPTOP_GPU_CONTINUE.md`** (source chat [Model validation research](9719a601-8bd4-4233-aaa9-866705f664b8)).
+
+Working loop while Kaggle primary is 0.00h: SD-Turbo × N → CLIP shortlist → BLIP slot-product → Read. Script: `src/blip_rerank_bon_candidates.py --device cuda …`. Do **not** restart MSE mapper training.
 
 ## What to do next (ordered)
 
-1. Run `src/riml_goal_status.py` and read `artifacts/push_reno_gate_when_quota/status.json`.
-2. Poll `artifacts/kaggle_accounts/kaggle_as.sh primary quota`.
-3. If GPU remaining is **0**: do not push kernels. Optional offline work only (noun-min / BLIP-rerank BoN, report sync). Append to durable log.
-4. If GPU remaining **&gt; 0** and `pushed=false`:
-   - Push `notebooks/kaggle_short_reno_gate` (50-pt joint ReNO). Follow `notebooks/kaggle_short_reno_gate/README.md`.
-   - Prefer K-seed joint on `REQUIRED_NOUN_IDS` then noun-min/BLIP rerank (`gate_post_joint_rerank` plan).
-   - Download outputs; run score analyzers; **Read** bird / square tin / volcano best PNGs.
-   - Only if noun gate passes: proceed to equal-cat 180 + BLIP follow-on.
-   - After gate session idle: texture resume shards for 29 missing pairs.
-5. Sync report claims only after measured numbers exist.
+1. Read `LAPTOP_GPU_CONTINUE.md`; stage SD-Turbo + CompBench + BLIP `.pth` if missing.
+2. Run `src/riml_goal_status.py` and read `artifacts/push_reno_gate_when_quota/status.json`.
+3. On laptop GPU: bird/bear N=32 smoke → amplify hard gate prompts → attr-decompose → fail-closed Read. Log under `artifacts/reports/`.
+4. Poll `artifacts/kaggle_accounts/kaggle_as.sh primary quota` and tertiary/quaternary status.
+5. If primary GPU remaining is **0**: do not push on primary. On meysam/cyrus: wait out T4 queue; when live run Lane-B ≥10h longrun (`kaggle_clear_feat_longrun`), not smoke.
+6. When a T4 session is live for joint ReNO:
+   - Self-contained `reno-short-multireward-gate-v1` with `RIML_GATE_MULTISEED_K=4`.
+   - Download; local BLIP pick; **Read** bird / square tin / volcano.
+   - Only if noun gate passes: equal-cat 180 + CUDA BLIP follow-on.
+7. Sync report claims only after measured numbers exist.
 
 ## Credentials / large files
 
 - Decrypt keys: `bash secrets/restore_credentials.sh` (password in `secrets/README.md`).
-- What GitHub omitted and how to re-download: `artifacts/LARGE_FILES_NOT_IN_GIT.md` and root `README.md` § “What is / is not on GitHub”.
+- What GitHub omitted and how to re-download: `artifacts/LARGE_FILES_NOT_IN_GIT.md`, `LAPTOP_GPU_CONTINUE.md` §3, and root `README.md` § “What is / is not on GitHub”.
 - Do not commit decrypted plaintext tokens.
 
 ## Do not do

@@ -2256,3 +2256,245 @@ Resumed after mid-run kill. All **15** Phase-A gate prompts scored with local Di
 - Report: `artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md`
 - **Not** Equal-cat; **0.6135** unmet; GPU still 0h until Dec 5
 - Synced into root `README.md` § Latest improvement research for agent continuation
+
+## Method comparison train+eval (2026-12-02 ~17:50 +0330)
+
+`artifacts/reports/method_comparison_2026-12-02/` — same-pool identity | CLIP-full | noun-min | BLIP-rr.
+
+- Fresh **9** prompts (6 train CompBench + 3 eval): BLIP-rr mean Δ **+0.432**, **8/9↑**
+- Train mean Δ **+0.465**; eval mean Δ **+0.364**
+- Clear train Reads: bench/car Δ **+0.872** (fused→separated); dog/horse Δ **+0.826** (brown dog + blue horse)
+- CLIP-full/noun-min can hurt (gloves_teddy, car_desk); BLIP-rr best or tied
+- Plots: `figures/method_blip_products.png`, `blip_rr_delta_vs_id.png`, `train_vs_eval_mean_delta.png`, gate15 archive Δ
+- **Not** Equal-cat; **0.6135** still unmet; GPU 0h until 2026-12-05
+
+
+## Bird/bear N=32 amplify re-run (2026-12-02 ~17:52 +0330)
+
+`artifacts/reports/blip_rerank_bird_bear_n32_fresh_2026-12-02/` — fresh N=32 BLIP-rr vs identity.
+
+- Identity BLIP product ~**0**; BLIP-rr k24 product **0.868** (slots bird 0.951 / bear 0.913); Δ **+0.868**
+- Matches prior clear-feat bird result; N=8 method-comparison bird was weaker (+0.251) — pool size matters
+- **Not** Equal-cat; GPU still 0 until 2026-12-05
+
+
+## Autopush poll 2026-12-02 17:53 +0330
+
+Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
+
+Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+## Extra hard train method grids (2026-12-02 ~17:55)
+
+Added cat/apple, egg/pillow, marble/sofa to method comparison. Small Δ (+0.01–0.04); identity already strong. Pack n=12, mean Δ +0.331, 11/12↑. Not Equal-cat.
+
+## Attribute-decomposed BLIP bird probe (2026-12-02 ~17:57)
+
+`artifacts/reports/blip_attr_decompose_bird_2026-12-02/` — identity vs N=32 BLIP-rr.
+
+- Compound product Δ **+0.868**; decomposed product Δ **+0.906**
+- BLIP-rr: `is the bear blue?` **0.960** (identity 0.008) — not compound-only gaming
+- **Not** Equal-cat
+
+Also: Dec5 kernel now honors `RIML_GATE_MULTISEED_K` for REQUIRED_NOUN extras; tests 7/7 pass.
+
+## Tin N=32 BLIP-rr amplify (2026-12-02 ~18:03)
+
+`artifacts/reports/blip_rerank_tin_n32_2026-12-02/` — identity 0.423 → BLIP-rr **0.930** (Δ **+0.507**, k29). Read: clear square tin + round cookie on plate. Beats prior N=24 product 0.862. Not Equal-cat.
+
+## Volcano N=32 BLIP-rr amplify (2026-12-02 ~18:06)
+
+`artifacts/reports/blip_rerank_volcano_n32_2026-12-02/` — see summary.json. Not Equal-cat. Required-noun N=32 set: bird / tin / volcano.
+- identity 0.302 → BLIP-rr 0.655 (Δ +0.353, k18)
+
+## Wallet N=32 + required-noun N=32 merge (2026-12-02 ~18:08)
+
+- Wallet: identity 0.341 → BLIP-rr **0.775** (Δ **+0.434**, k20) — same ballpark as N=24; Read: possible ID-window gaming
+- Merge `artifacts/reports/blip_rerank_n32_required_merge_2026-12-02/`: bird/tin/volcano/wallet mean Δ **+0.540**. Not Equal-cat.
+
+## Continue after pause (2026-12-02 ~18:15)
+
+- Wired `RIML_GATE_MULTISEED_K=4` into `short_reno_gate.ipynb` (setdefault).
+- Required-noun N=32 comparison pack: `artifacts/reports/required_noun_n32_comparison_2026-12-02/` (mean Δ **+0.540**).
+- Volcano attr-decompose: `artifacts/reports/blip_attr_decompose_volcano_2026-12-02/` (fail-closed Read).
+- GPU still 0 until 2026-12-05; Equal-cat unmet.
+
+
+## Volcano clarity-rerank among N=32 (2026-12-02 ~18:18)
+
+`artifacts/reports/blip_volcano_clarity_rerank_2026-12-02/` — scored all 32 with sep×con×pyr product.
+- Best = **k18** (same as prior compound BLIP-rr); clarity prod 0.060→**0.320** (Δ **+0.260**)
+- No new visual pick; volcano Read still fail-closed. Not Equal-cat.
+
+## Book/vase N=32 BLIP-rr (2026-12-02 ~18:19)
+
+`artifacts/reports/blip_rerank_book_vase_n32_2026-12-02/` — see summary. Not Equal-cat.
+- identity 0.381 → BLIP-rr 0.737 (Δ +0.356, k20)
+
+## Container/jar N=32 (2026-12-02 ~18:20)
+- identity 0.032 → BLIP-rr 0.280 (Δ +0.249)
+- Campaign n=6 mean Δ +0.461. Not Equal-cat.
+
+## Tire/bottle N=32 (2026-12-02 ~18:22)
+- identity 0.392 → BLIP-rr 0.990 (Δ +0.599, k20)
+- Campaign n=7 mean Δ +0.481. Not Equal-cat.
+
+## Autopush poll 2026-12-02 18:23 +0330
+
+Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
+
+Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+## Tire/rug N=32 (2026-12-02 ~18:24)
+- identity 0.567 → BLIP-rr 0.939 (Δ +0.372)
+- Campaign n=8 mean Δ +0.467. Not Equal-cat.
+
+## Volcano aug-prompt BoN N=24 (2026-12-02 ~18:26)
+
+`artifacts/reports/blip_rerank_volcano_augprompt_n24_2026-12-02/` — gen with expanded prompt, score original slots+sep.
+- id prod 0.608 sep 0.500 → pick k20 prod 0.701 sep 0.695 (Δprod +0.093, Δsep +0.195)
+- Not Equal-cat; Read still required for conical/separate volcano.
+
+## Bear/book N=32 (2026-12-02 ~18:30)
+- identity 0.833 → BLIP-rr 0.894 (Δ +0.061)
+- Campaign n=10 mean Δ +0.439. Not Equal-cat.
+
+## Leaf/butterfly N=32 (2026-12-02 ~18:32)
+- identity 0.958 → BLIP-rr 0.948 (Δ -0.010)
+- Campaign n=11 mean Δ +0.398. Not Equal-cat.
+
+## Tiger/kitten N=32 (2026-12-02 ~18:34)
+- identity 0.894 → BLIP-rr 0.980 (Δ +0.085)
+- Campaign n=12 mean Δ +0.372. Not Equal-cat.
+
+## N=32 amplify continue 2026-12-02 ~18:47 +0330
+
+- bracelet/jacket `texture_val:207`: Δ=**+0.0058** (flat; already-high BLIP).
+- elephant/cricket `shape_val:96`: Δ=**+0.755** (confirms N=16 cricket recovery).
+- Campaign n=14 mean Δ **+0.373** — still **not** Equal-cat; GPU 0.00h until 2026-12-05.
+
+### Stoplights N=32
+- `color_val:281` Δ=+0.180 (matches N=16). Gate-15 N=32 campaign complete, mean Δ +0.360. Next: container/jar aug-prompt.
+
+### Container/jar aug-prompt N=24
+- Gen with plastic+mason wording; score original slots. Δ product **+0.036**, pick prod **0.115**, sep **0.682**.
+- **FAIL-CLOSED Read:** both panels glass jars; no plastic container. Standard N=32 (prod≈0.28) still stronger than this aug path.
+- Gate-15 N=32 mean Δ **+0.360**; Equal-cat still blocked (GPU 0h → 2026-12-05).
+
+## Autopush poll 2026-12-02 18:53 +0330
+
+Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
+
+Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+### Cricket aug-prompt N=24
+- Δ product **+0.098**, pick prod **0.965**, sep **0.946** — BLIP high.
+- **FAIL-CLOSED Read:** no clear cricket insect; aug pick shows malformed bipedal artifact. Same failure mode as standard N=32 (score≠visible cricket).
+- GPU still **0.00h** both accounts; autopush watching until 2026-12-05.
+
+### Mouse aug-prompt N=24
+- Δ product **+0.696**, pick prod **0.959**, sep **0.946**.
+- **Partial Read:** small rodents present with tails/ears vs identity blobs; anatomy still imperfect (not clean house mice). Better than cricket fail-closed; still not a noun-gate pass.
+- Gate-15 N=32 comparison: `artifacts/reports/method_comparison_gate15_n32_2026-12-02/` mean Δ **+0.360** (n=15). Not Equal-cat.
+
+### Wallet attr-decompose
+- Identity compound 0.341 → BLIP-rr 0.775 (Δ=+0.434); decomp product 0.015 → 0.218.
+- **ID-card risk still high** (id 0.643 → rr 0.517). Do not treat wallet as clean texture-binding pass.
+
+### Book/vase + wallet Read notes
+- Book/vase attr-decompose: compound Δ=+0.356; decomp Δ=+0.572. yellow_on_vase **0.955→0.052**, book_yellow **0.231→0.741** — real color rebinding on BLIP-rr pick.
+- Wallet Read **FAIL-CLOSED** for separate glass window: BLIP-rr favors wallet ID-window / fused leather-window (id_card_risk still ~0.52).
+
+### Wallet aug-prompt N=24
+- Δ product **−0.017**, Δ sep **+0.289**, idrisk 0.35→0.31.
+- **FAIL-CLOSED Read:** window remains background; aug pick fragments wallet. Sep metric ↑ without clean dual-object scene.
+
+### Tiger/kitten attr-decompose
+- Compound already high (0.894→0.980); decomp 0.667→0.913 (Δ=+0.246).
+- same_size risk 0.193→0.270 (not improved). Marginal prompt for BoN amplify.
+
+### Tire/bottle attr-decompose
+- bottle_present **0.295→0.994**; decomp **0.160→0.901** (Δ=+0.741). Confirms N=32 clear recovery is real on presence, not just compound slot luck.
+
+### Tin attr-decompose
+- compound Δ=+0.507; decomp Δ=+0.517; tin_square id=0.355→rr=0.958.
+
+### Elephant/mouse decomp + Read gallery
+- mouse_present lift on N=32; decomp Δ=+0.620.
+- Gallery: `artifacts/reports/read_gallery_clear_vs_fail_2026-12-02/gallery.png`.
+
+### Tire/rug attr-decompose
+- compound Δ=+0.372; decomp Δ=+0.659; rug_present 0.380→0.974.
+
+## Autopush poll 2026-12-02 19:23 +0330
+
+Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
+
+Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+## Tertiary Kaggle gate push 2026-12-02 ~19:36 +0330
+
+- Account **cyrusgreatpowerful** installed at `~/.kaggle/accounts/tertiary/kaggle.json` (not committed).
+- Helper: `kaggle_as.sh tertiary` (shadows primary OAuth `access_token` for the call).
+- Quota: **GPU 30.00h remaining** (primary/secondary still 0.00h).
+- Pushed Phase A: https://www.kaggle.com/code/cyrusgreatpowerful/reno-short-multireward-gate-v1 (QUEUED).
+- Local metadata restored to `alinikkhah2001/...` after push.
+
+## Tertiary clear-feat kernel push 2026-12-02 ~19:39 +0330
+
+- Account **cyrusgreatpowerful** (30h GPU).
+- Pushed `cyrusgreatpowerful/reno-clear-feat-wins-v1` — 7 clear-feat prompts, joint 50-pt ReNO, multiseed K=4 for bird/tin/volcano.
+- Also watching full gate `reno-short-multireward-gate-v1` (still QUEUED at push).
+- Local CPU dry-run plan OK: `artifacts/clear_feat_wins_cpu_dryrun/plan.json`.
+- URL: https://www.kaggle.com/code/cyrusgreatpowerful/reno-clear-feat-wins-v1
+
+## Quaternary account + kernel restore 2026-12-02 ~19:50 +0330
+
+- Installed **meysamaghili425354** → `kaggle_as.sh quaternary` (30h GPU).
+- Pushed clear-feat: https://www.kaggle.com/code/meysamaghili425354/reno-clear-feat-wins-v1 (QUEUED)
+- Pushed full gate: https://www.kaggle.com/code/meysamaghili425354/reno-short-multireward-gate-v1 (QUEUED)
+- Cyrus CPU smoke **COMPLETE** (proves account runs). GPU kernels were deleted earlier when batch session cap hit 2 while stuck QUEUED — that is why the Code list looked empty/smoke-only. Re-pushed clear-feat + gate on Cyrus (QUEUED again).
+- Pattern: CPU runs; GPU stays QUEUED → likely phone/accelerator verify on new accounts.
+
+## Autopush poll 2026-12-02 19:53 +0330
+
+Goal still unmet. No new held-out Equal-cat BLIP-VQA. Random remains **0.6135**, teacher **0.7427**. `clears_random_0_6135` is false. `goal_complete` is false.
+
+Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00. Nothing was pushed. Texture-resume kernels were not pushed.
+
+## Longrun notebook + nonexistent diagnosis 2026-12-02 ~19:55 +0330
+
+- Root cause of "empty / nonexistent" Code view: notebook kernels only ship the `.ipynb`; companion `.py` files were not on Kaggle. Thin wrapper notebooks called missing files.
+- Fix: dataset `meysamaghili425354/riml-clear-feat-src-v1` + public longrun notebook with markdown, 10h wall, checkpoint resume via `riml-clear-feat-ckpt-v1`.
+- URL: https://www.kaggle.com/code/meysamaghili425354/riml-clear-feat-longrun-10h-v1 (status QUEUED at push; CPU smoke on cyrus COMPLETED earlier — GPU queue is the remaining blocker).
+- MCP `user-kaggle` auth is for the Cursor-linked account (not meysam); owner CLI via `kaggle_as.sh quaternary` works for list/push/pull/status.
+
+## Public longrun visible + still Queued 2026-12-02 ~19:57 +0330
+- Confirmed via public fetch: notebooks exist and show Logs → Queued... / GPU T4.
+- Self-contained embed push on meysam+cyrus. Local clear-feat Reads pack: `artifacts/reports/clear_feat_validated_read_2026-12-02/`.
+- Equal-cat still blocked until a GPU session actually runs.
+
+## Continuation 2026-12-02 16:32 UTC (phone verify confirmed; GPU still QUEUED)
+
+User confirmed **meysam** + **cyrus** are phone-verified. Both still have **30.00h** GPU remaining and **0.00h** used. Minimal `gpu-queue-smoke-v1` remains **QUEUED** on both (`failureMessage` empty). Cursor browser was logged out of owner accounts so interactive Run could not be started from the agent. Ranked cause is now **T4 x2 batch scheduler capacity** (and possible batch-vs-interactive bug), not missing phone verify and not dual GPU plans.
+
+Equal-cat still unmet (`clears_random_0_6135=false`). Local clear-feat Reads remain diagnostic only.
+
+
+## Continuation 2026-12-02 16:32 UTC (queue depth 1377)
+
+User interactive Edit on GPU smoke: **position 1377** in "Waiting for the next available notebook." Confirms **high T4 volume / capacity**, not phone verify / VPN / dual-plan. Stay in queue; do not thrash resubmits. Equal-cat still unmet.
+
+
+## Continuation 2026-12-02 16:34 UTC (cricket Read fail-closed; gate watcher armed)
+
+- Interactive T4 queue depth **1377** still governing; smokes QUEUED on meysam+cyrus.
+- Cricket BLIP-rr / decomp (partial n=27): top product frames Read **fail-closed** (no cricket). Not Equal-cat.
+- Armed `src/push_gate_when_fresh_gpu_unstuck.py --watch` → pushes self-contained gate only after smoke **COMPLETE**.
+- Goal still open: Equal-cat > **0.6135** unmet.
+
+
+## Continuation 2026-12-02 16:37 UTC (CPU-short vs GPU-long policy)
+
+Codified lesson: deep T4 queues (pos **1377**) must not host toy smokes. **Lane A** = CPU/local short proofs; **Lane B** = ≥10h self-contained GPU notebooks with checkpoints, plots, samples, learning curves, REPORT, resume. Queue ETA anchors ~2–10 positions/min → **~2.5–10h** wait at 1377, then ≥10h run. Upgraded `notebooks/kaggle_clear_feat_longrun` narrative + `progress.jsonl` curves. Watcher now pushes longrun after smoke COMPLETE. Equal-cat still unmet.
+

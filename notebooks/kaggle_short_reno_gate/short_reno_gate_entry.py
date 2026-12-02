@@ -184,8 +184,40 @@ def pick_argmax_noun_min(candidates: list[dict]) -> dict:
     return candidates[best_i]
 
 
-def required_noun_multiseed_plan(k: int = 4) -> dict:
-    """CPU-only plan for Dec5 multi-seed noun-min rerank on REQUIRED_NOUN_IDS."""
+def pick_argmax_blip_slot_product(candidates: list[dict]) -> dict:
+    """Pick argmax Disentangled BLIP slot-product (local probe; not Equal-cat 180).
+
+    Each candidate needs ``blip_product`` or a non-empty ``blip_slots`` list.
+    Local evidence: merged BLIP-rr mean Δ product +0.523 on 4 prompts; always Read.
+    """
+    if not candidates:
+        raise ValueError("need at least one candidate")
+    best_i = 0
+    best_v = None
+    for i, cand in enumerate(candidates):
+        if "blip_product" in cand and cand["blip_product"] is not None:
+            v = float(cand["blip_product"])
+        else:
+            slots = cand.get("blip_slots")
+            if not slots:
+                raise KeyError("candidate missing blip_product and blip_slots")
+            v = 1.0
+            for s in slots:
+                v *= max(float(s), 1e-8)
+        if best_v is None or v > best_v:
+            best_v = v
+            best_i = i
+    return candidates[best_i]
+
+
+def required_noun_multiseed_plan(k: int = 4, select_after: str = "noun_min_clip_over_slots") -> dict:
+    """CPU-only plan for Dec5 multi-seed rerank on REQUIRED_NOUN_IDS.
+
+    ``select_after`` is ``noun_min_clip_over_slots`` (default) or
+    ``blip_slot_product`` (local disentangled probe; still not Equal-cat).
+    """
+    if select_after not in ("noun_min_clip_over_slots", "blip_slot_product"):
+        raise ValueError(f"unsupported select_after={select_after}")
     trajectories = []
     for prompt_id in REQUIRED_NOUN_IDS:
         seeds = noun_min_multiseed_noise_seeds(prompt_id, k=k)
@@ -200,21 +232,62 @@ def required_noun_multiseed_plan(k: int = 4) -> dict:
                     "mode": "joint",
                     "pipe_seed": PIPE_SEED,
                     "noise_seed": noise_seed,
-                    "select_after": "noun_min_clip_over_slots",
+                    "select_after": select_after,
                 }
             )
     p50 = TEACHER_OPT_SECONDS["p50"]
     return {
-        "schema": "gate-nounmin-multiseed-plan-v1",
+        "schema": "gate-nounmin-multiseed-plan-v2",
         "gate_digest": gate_digest(),
         "required_noun_ids": list(REQUIRED_NOUN_IDS),
         "k_candidates_per_required": k,
         "n_trajectories": len(trajectories),
         "est_opt_gpu_hours_p50": round(len(REQUIRED_NOUN_IDS) * k * p50 / 3600.0, 3),
+        "select_after": select_after,
         "trajectories": trajectories,
         "not_equal_cat_blip": True,
         "human_read_still_required": True,
+        "blip_slot_product_is_not_equal_cat": True,
     }
+
+
+def multiseed_k_from_env() -> int:
+    """``RIML_GATE_MULTISEED_K`` — extra joint seeds for REQUIRED_NOUN_IDS only (default 1)."""
+    raw = os.environ.get("RIML_GATE_MULTISEED_K", "1").strip()
+    try:
+        k = int(raw)
+    except ValueError as exc:
+        raise ValueError(f"RIML_GATE_MULTISEED_K must be int, got {raw!r}") from exc
+    if k < 1:
+        raise ValueError("RIML_GATE_MULTISEED_K must be >= 1")
+    return k
+
+
+def extra_required_multiseed_jobs(k: int) -> list[dict]:
+    """Jobs beyond the baseline 15×1 seed: candidates j=1..k-1 for required nouns.
+
+    Candidate j=0 is the normal ``seed_for(prompt_index)`` row already in the main loop.
+    Alternate seeds use ``noun_min_multiseed_noise_seeds`` (base+10000*(j+1)).
+    """
+    if k <= 1:
+        return []
+    jobs = []
+    for prompt_id in REQUIRED_NOUN_IDS:
+        index = prompt_index_for_id(prompt_id)
+        row = GATE_PROMPTS[index]
+        seeds = noun_min_multiseed_noise_seeds(prompt_id, k=k)
+        for j in range(1, k):
+            jobs.append(
+                {
+                    "prompt_id": prompt_id,
+                    "prompt_index": index,
+                    "candidate_index": j,
+                    "row": row,
+                    "noise_seed": seeds[j],
+                    "noun_slots": list(ATTRIBUTE_SLOTS[prompt_id]),
+                }
+            )
+    return jobs
 
 
 def component_deltas(identity: dict, best: dict) -> dict:
@@ -694,7 +767,6 @@ def assert_plan_files() -> None:
     meta_path = HERE / "kernel-metadata.json"
     meta = json.loads(meta_path.read_text())
     expected_meta = {
-        "id": "alinikkhah2001/reno-short-multireward-gate-v1",
         "enable_gpu": True,
         "enable_tpu": False,
         "enable_internet": True,
@@ -702,6 +774,10 @@ def assert_plan_files() -> None:
         "dataset_sources": [],
         "code_file": "short_reno_gate.ipynb",
     }
+    # Owner slug may be primary or a fresh-quota account; only require GPU shape fields.
+    kid = str(meta.get("id") or "")
+    if "/" not in kid or not kid.endswith("/reno-short-multireward-gate-v1"):
+        raise ValueError(f"kernel-metadata id={kid!r} must end with /reno-short-multireward-gate-v1")
     for key, value in expected_meta.items():
         if meta.get(key) != value:
             raise ValueError(f"kernel-metadata {key}={meta.get(key)!r} != {value!r}")
@@ -744,8 +820,17 @@ def plan_payload(cuda: bool) -> dict:
         "equal_cat_random": RANDOM_EQUAL_CAT,
         "equal_cat_teacher": TEACHER_EQUAL_CAT,
         "not_sufficient_for_equal_cat": (
-            "Phase A is 15 prompts x 1 seed. Equal-cat is the mean of three category means, "
+            "Phase A is 15 prompts x 1 seed (plus optional REQUIRED_NOUN multiseed extras "
+            "via RIML_GATE_MULTISEED_K). Equal-cat is the mean of three category means, "
             "each over 5 prompts x 12 seeds. Do not compare these scores to 0.6135."
+        ),
+        "multiseed_k_env": "RIML_GATE_MULTISEED_K",
+        "multiseed_k_default": 1,
+        "multiseed_k_recommended_for_required_nouns": 4,
+        "multiseed_note": (
+            "When RIML_GATE_MULTISEED_K>1, after the baseline 15 trajectories the kernel "
+            "runs (K-1) extra joint 50-pt seeds for REQUIRED_NOUN_IDS only and writes "
+            "multiseed_candidates.json + ms_* PNGs for post-download noun-min/BLIP pick."
         ),
         "status": "cuda_ready" if cuda else "cpu_dry_run",
         "cuda": cuda,
@@ -1219,12 +1304,157 @@ def run_cuda(out: Path) -> None:
                 break
         write_json(out / "scores.json", score_envelope(results, failures, status="in_progress"))
 
+    # Optional: extra joint seeds for REQUIRED_NOUN_IDS (env RIML_GATE_MULTISEED_K, default 1).
+    # Saves ms_* PNGs/latents for post-download noun-min / BLIP-rr pick. Does not replace
+    # the baseline 15 score rows and does not clear Equal-cat.
+    ms_k = multiseed_k_from_env()
+    ms_candidates: list[dict] = []
+    if ms_k > 1 and time.monotonic() - started < WALL_SECONDS:
+        print(f"\n=== required-noun multiseed extras K={ms_k} ===", flush=True)
+        for job in extra_required_multiseed_jobs(ms_k):
+            if time.monotonic() - started >= WALL_SECONDS:
+                failures.append(
+                    {
+                        "prompt_id": job["prompt_id"],
+                        "error_type": "GateDeadline",
+                        "error": "wall clock before multiseed job",
+                        "candidate_index": job["candidate_index"],
+                    }
+                )
+                break
+            row = job["row"]
+            index = job["prompt_index"]
+            seed = job["noise_seed"]
+            j = job["candidate_index"]
+            tag = f"ms_{index:02d}_c{j}"
+            partial = images / f"{tag}_latents.partial.pt"
+            print(
+                f"\n=== multiseed {row['prompt_id']} c{j} seed={seed}: {row['text']} ===",
+                flush=True,
+            )
+
+            def on_point_ms(snapshot, _partial=partial, _row=row, _seed=seed, _index=index, _j=j):
+                if time.monotonic() - started >= WALL_SECONDS:
+                    raise TimeoutError("wall clock after a scored point")
+                point = snapshot["row"]
+                _atomic_torch_save(
+                    {
+                        "partial": True,
+                        "multiseed": True,
+                        "candidate_index": _j,
+                        "prompt_id": _row["prompt_id"],
+                        "prompt": _row["text"],
+                        "seed": _seed,
+                        "index": _index,
+                        "best_index": snapshot["best_index"],
+                        "updates": snapshot["updates"],
+                        "point_index": point["index"],
+                        "losses": point["losses"],
+                        "weighted_reward_loss": point["weighted_reward_loss"],
+                        "z0": snapshot["initial_latent"],
+                        "z_best": snapshot["best_latent"],
+                        "z_current": snapshot["current_latent_after_update"],
+                    },
+                    _partial,
+                )
+
+            try:
+                generator = torch.Generator(device="cpu").manual_seed(seed)
+                latent = torch.randn(
+                    (1, 4, 64, 64), generator=generator, dtype=torch.float32
+                ).to("cuda", dtype=torch.float16)
+                result = run_trajectory(
+                    latent,
+                    row["text"],
+                    generate,
+                    preprocess,
+                    rewards,
+                    mode="joint",
+                    n_points=N_POINTS,
+                    on_point=on_point_ms,
+                )
+                if result.updates != N_POINTS - 1:
+                    raise RuntimeError(f"expected {N_POINTS - 1} updates, got {result.updates}")
+                best_name = f"{tag}_best.png"
+                identity_name = f"{tag}_identity.png"
+                _save_png(result.initial_image, images / identity_name)
+                _save_png(result.best_image, images / best_name)
+                _atomic_torch_save(
+                    {
+                        "partial": False,
+                        "multiseed": True,
+                        "candidate_index": j,
+                        "z0": result.initial_latent,
+                        "z_best": result.best_latent,
+                        "z_final": result.final_latent,
+                        "prompt": row["text"],
+                        "prompt_id": row["prompt_id"],
+                        "seed": seed,
+                        "best_index": result.best_index,
+                    },
+                    images / f"{tag}_latents.pt",
+                )
+                partial.unlink(missing_ok=True)
+                ms_candidates.append(
+                    {
+                        "prompt_id": row["prompt_id"],
+                        "prompt_index": index,
+                        "candidate_index": j,
+                        "seed": seed,
+                        "best_index": result.best_index,
+                        "identity_png": identity_name,
+                        "best_png": best_name,
+                        "noun_slots": job["noun_slots"],
+                        "select_after": "noun_min_or_blip_post_download",
+                        "not_equal_cat_blip": True,
+                    }
+                )
+            except Exception as exc:
+                failures.append(
+                    {
+                        "ok": False,
+                        "multiseed": True,
+                        "index": index,
+                        "candidate_index": j,
+                        "prompt_id": row["prompt_id"],
+                        "seed": seed,
+                        "error_type": type(exc).__name__,
+                        "error": str(exc),
+                        "traceback": traceback.format_exc()[-4000:],
+                    }
+                )
+                print(
+                    f"FAILED multiseed {row['prompt_id']} c{j}: {type(exc).__name__}: {exc}",
+                    flush=True,
+                )
+                if isinstance(exc, (TimeoutError, torch.cuda.OutOfMemoryError)):
+                    break
+        write_json(
+            out / "multiseed_candidates.json",
+            {
+                "schema": "gate-multiseed-candidates-v1",
+                "k": ms_k,
+                "required_noun_ids": list(REQUIRED_NOUN_IDS),
+                "n_extra_ok": len(ms_candidates),
+                "candidates": ms_candidates,
+                "post_download": (
+                    "Pick among baseline best + ms_* bests with noun-min CLIP or "
+                    "BLIP slot-product (src/gate_post_joint_rerank.py / "
+                    "src/blip_rerank_bon_candidates.py). Human Read required. "
+                    "Not Equal-cat 0.6135."
+                ),
+                "not_equal_cat_blip": True,
+            },
+        )
+
     payload = plan_payload(True)
     payload["gpu_path_executed"] = True
     payload["n_ok"] = len(results)
     payload["n_failed"] = len(failures)
     payload["results"] = results
     payload["failures"] = failures
+    payload["multiseed_k"] = ms_k
+    payload["multiseed_extra_ok"] = len(ms_candidates)
     payload["elapsed_seconds"] = time.monotonic() - started
     payload["phase_a_passed"] = None
     payload["equal_cat_scored"] = False

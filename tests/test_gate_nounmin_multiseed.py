@@ -47,3 +47,45 @@ def test_required_noun_plan_shape():
     assert plan["not_equal_cat_blip"] is True
     ids = {t["prompt_id"] for t in plan["trajectories"]}
     assert ids == set(m.REQUIRED_NOUN_IDS)
+
+
+def test_pick_argmax_blip_slot_product():
+    m = _load()
+    cands = [
+        {"id": "low", "blip_product": 0.10},
+        {"id": "high_slots", "blip_slots": [0.90, 0.90]},  # product 0.81
+        {"id": "mid", "blip_product": 0.50},
+    ]
+    pick = m.pick_argmax_blip_slot_product(cands)
+    assert pick["id"] == "high_slots"
+
+
+def test_required_noun_plan_blip_select_after():
+    m = _load()
+    plan = m.required_noun_multiseed_plan(k=2, select_after="blip_slot_product")
+    assert plan["schema"] == "gate-nounmin-multiseed-plan-v2"
+    assert plan["select_after"] == "blip_slot_product"
+    assert plan["blip_slot_product_is_not_equal_cat"] is True
+    assert plan["n_trajectories"] == 6
+    assert all(t["select_after"] == "blip_slot_product" for t in plan["trajectories"])
+
+
+def test_extra_required_multiseed_jobs():
+    m = _load()
+    assert m.extra_required_multiseed_jobs(1) == []
+    jobs = m.extra_required_multiseed_jobs(4)
+    assert len(jobs) == 9  # 3 required × (4-1)
+    assert {j["candidate_index"] for j in jobs} == {1, 2, 3}
+    assert {j["prompt_id"] for j in jobs} == set(m.REQUIRED_NOUN_IDS)
+    # alternate seeds must differ from baseline seed_for(index)
+    for j in jobs:
+        base = m.seed_for(j["prompt_index"])
+        assert j["noise_seed"] != base
+
+
+def test_multiseed_k_from_env(monkeypatch):
+    m = _load()
+    monkeypatch.delenv("RIML_GATE_MULTISEED_K", raising=False)
+    assert m.multiseed_k_from_env() == 1
+    monkeypatch.setenv("RIML_GATE_MULTISEED_K", "4")
+    assert m.multiseed_k_from_env() == 4

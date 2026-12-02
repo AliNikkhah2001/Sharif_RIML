@@ -1,12 +1,12 @@
 {
   "schema": "riml-agent-handoff-state-v1",
-  "written_local": "2026-12-02T17:50:00+03:30",
+  "written_local": "2026-12-02T20:15:00+03:30",
   "workspace": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro",
   "git": {
     "branch": "main",
     "remote_origin": "https://github.com/AliNikkhah2001/Sharif_RIML.git",
-    "remote_was_empty_at_handoff": true,
-    "note": "Local commits exist; GitHub repo had no commits when origin was set."
+    "remote_was_empty_at_handoff": false,
+    "note": "Lean publish on GitHub; large weights omitted — see LARGE_FILES_NOT_IN_GIT.md and LAPTOP_GPU_CONTINUE.md"
   },
   "goal": {
     "description": "Sealed Equal-cat Disentangled BLIP-VQA beat random baseline; Read-validated binding samples",
@@ -27,6 +27,28 @@
     "imagereward_only_tto_as_compbench_promotion",
     "amortize_ir_tto_holdout"
   ],
+  "clear_feat_path": {
+    "source_chat": "9719a601-8bd4-4233-aaa9-866705f664b8",
+    "laptop_guide": "research/notes/agent-handoff/LAPTOP_GPU_CONTINUE.md",
+    "loop": "sd_turbo_n_seeds -> clip_noun_shortlist -> blip_slot_product_rerank -> human_read",
+    "primary_script": "src/blip_rerank_bon_candidates.py",
+    "device_flag": "--device cuda",
+    "required_downloads": [
+      "stabilityai/sd-turbo@b261bac6fd2c -> data/raw/reno-staging/sd_turbo",
+      "CLIP ViT-B/32 (openai-clip first-run cache)",
+      "model_base_vqa_capfilt_large.pth -> data/external/blip/",
+      "Karine-Huang/T2I-CompBench -> data/external/T2I-CompBench",
+      "optional ExplainableML/ReNO@bd6f6acfe369 + HPS/IR/PickScore/CLIP rewards for joint gate"
+    ],
+    "not_required_for_clear_feat": [
+      "M1/M2 mapper checkpoints",
+      "teacher expscale pair trees",
+      "mapper-expscale-partial-v1"
+    ],
+    "gate15_blip_rr_mean_delta": 0.36224125066666674,
+    "gate15_n32_mean_delta": 0.3604,
+    "not_equal_cat": true
+  },
   "mainline": {
     "phase_a": {
       "kernel_id": "alinikkhah2001/reno-short-multireward-gate-v1",
@@ -87,7 +109,9 @@
   "docs": {
     "skill": ".cursor/skills/riml-continue/SKILL.md",
     "handoff": "research/notes/agent-handoff/HANDOFF.md",
+    "laptop_continue": "research/notes/agent-handoff/LAPTOP_GPU_CONTINUE.md",
     "conversation_compact": "research/notes/agent-handoff/CONVERSATION_COMPACT.md",
+    "large_files": "artifacts/LARGE_FILES_NOT_IN_GIT.md",
     "results_readme": "README.md",
     "durable_log": "research/notes/durable-results-log-2026-12-01.md",
     "improvement_log": "artifacts/IMPROVEMENT_LOG.md",
@@ -108,6 +132,7 @@
     }
   ],
   "next_actions": [
+    "Follow LAPTOP_GPU_CONTINUE.md: stage SD-Turbo+CompBench+BLIP; run clear-feat on laptop CUDA",
     "Continue from README Latest improvement research + blip_rerank_merged REPORT",
     "Poll primary GPU quota; if >0 push notebooks/kaggle_short_reno_gate",
     "Noun Read bird/tin/volcano then equal-cat-180 + BLIP",
@@ -132,5 +157,12 @@
     "not_equal_cat": true,
     "clears_random_0_6135": false,
     "note": "Local BLIP slot-product BoN after CLIP shortlist; continue Dec-5 joint ReNO for Equal-cat"
-  }
+  },
+  "ts": "2026-12-02T16:45:00+00:00",
+  "gate15_n32_mean_delta": 0.3604,
+  "equal_cat_blocked_until": "2026-12-05T00:00:00",
+  "gpu_remaining": "0.00h",
+  "offline_focus": "laptop clear-feat amplify + attr-decompose; fail-closed where Read fails",
+  "goal_complete": false,
+  "clears_random_0_6135": false
 }

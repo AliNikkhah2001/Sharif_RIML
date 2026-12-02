@@ -11,14 +11,16 @@ description: >-
 
 ## Read these first (in order)
 
-1. Root `README.md` § **Latest improvement research** — BLIP-rerank 15/15 gate (mean Δ +0.362); continue from here
-2. `artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md` — full per-prompt table
-3. `research/notes/agent-handoff/HANDOFF.md` — current state, next actions, fail-closed rules
-4. `research/notes/agent-handoff/CONVERSATION_COMPACT.md` — compacted chat timeline
-5. `artifacts/agent_handoff_state.json` — machine-readable snapshot
-6. `AGENTS.md` — durable preferences
-7. `notebooks/kaggle_short_reno_gate/README.md` — Dec-5 Phase A runbook
-8. `artifacts/gate_dec5_acceptance_checklist.md` — noun gate acceptance
+1. `research/notes/agent-handoff/LAPTOP_GPU_CONTINUE.md` — **same path as chat [Model validation research](9719a601-8bd4-4233-aaa9-866705f664b8)** on a laptop CUDA/MPS GPU (downloads + Steps A–E)
+2. Root `README.md` § **Latest improvement research** — N=32 / BLIP-rerank numbers; continue from here
+3. `artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md` — full per-prompt table
+4. `research/notes/agent-handoff/HANDOFF.md` — current state, next actions, fail-closed rules
+5. `research/notes/agent-handoff/CONVERSATION_COMPACT.md` — compacted chat timeline
+6. `artifacts/agent_handoff_state.json` — machine-readable snapshot
+7. `AGENTS.md` — durable preferences
+8. `notebooks/kaggle_short_reno_gate/README.md` — Dec-5 Phase A runbook
+9. `artifacts/gate_dec5_acceptance_checklist.md` — noun gate acceptance
+10. `artifacts/LARGE_FILES_NOT_IN_GIT.md` — omitted weights/datasets + fetch commands
 
 Do **not** re-litigate settled falsifications below. Do **not** invent Equal-cat scores. BLIP-rerank BoN ≠ sealed Equal-cat **0.6135**.
 
@@ -59,9 +61,19 @@ Source: `artifacts/kaggle_vqa_v9_primary/vqa_summary.json`. Compatibility-adapte
 | Git remote | `https://github.com/AliNikkhah2001/Sharif_RIML.git` (public; empty as of 2026-12-02 until push) |
 | Primary Kaggle | `alinikkhah2001` via `artifacts/kaggle_accounts/kaggle_as.sh primary` |
 | Secondary | `alinikkhahiyan` via `kaggle_as.sh secondary` |
-| GPU as of last poll | **0.00h** remaining both accounts; refresh **2026-12-05T00:00:00** |
+| Tertiary / quaternary | `cyrusgreatpowerful` / `meysamaghili425354` via `kaggle_as.sh tertiary\|quaternary` (API-key; not MCP) |
+| GPU as of last poll | primary/secondary **0.00h** until **2026-12-05**; tertiary/quaternary **30.00h** but GPU batch stays QUEUED |
+| Queue diagnosis | `research/notes/kaggle-gpu-queue-diagnosis-2026-12-02.md` (interactive position **1377**) |
+| Scarce-GPU Equal-cat plan | `research/notes/equal_cat_scarce_gpu_plan_2026-12-02.md` |
+| Self-contained gate/equal-cat | `research/notes/kaggle-selfcontained-gate-equalcat-2026-12-02.md` + `notebooks/kaggle_short_reno_gate_{meysam,cyrus}/` |
 | Autopush | launchd `com.riml.push-reno-gate` → `src/push_reno_gate_when_quota.py` |
 | Status JSON | `artifacts/push_reno_gate_when_quota/status.json` |
+
+### Kaggle hard rules
+- Notebook pushes upload **only the `.ipynb`** — embed code or mount a code dataset.
+- Free GPU shape `NvidiaTeslaT4` = **GPU T4 x2** (not a single-vs-multi plan choice).
+- Cursor `user-kaggle` MCP = one OAuth user; extra accounts stay on `kaggle_as.sh`.
+- **CPU-short vs GPU-long:** prove on CPU/local; GPU queue jobs ≥10h, self-contained, checkpointed, documented (`research/notes/kaggle-cpu-short-vs-gpu-long-policy-2026-12-02.md`). Deep queue (pos **1377**) → run `kaggle_clear_feat_longrun` when live, not smoke.
 
 Credentials for resume are AES-encrypted at `secrets/agent_credentials.enc`. Decrypt with the password in `secrets/README.md` / `bash secrets/restore_credentials.sh` (owner-authorized). Do not commit plaintext tokens. Re-auth with refresh flow if CLI says Authentication required.
 
@@ -74,7 +86,15 @@ cat artifacts/push_reno_gate_when_quota/status.json
 artifacts/kaggle_accounts/kaggle_as.sh primary quota
 ```
 
-If GPU remaining &gt; 0 and `pushed=false`, follow `notebooks/kaggle_short_reno_gate/README.md` push order. If remaining is 0, do **not** push; do offline diagnostics only and keep logging honestly.
+**Laptop GPU (preferred while Kaggle remaining is 0):** follow `LAPTOP_GPU_CONTINUE.md` — stage SD-Turbo + CompBench BLIP, then:
+
+```bash
+python src/blip_rerank_bon_candidates.py --device cuda \
+  --prompt-id color_val:136 --text "a brown bird and a blue bear" --n 32 \
+  --out artifacts/reports/blip_rerank_bird_bear_laptop_smoke
+```
+
+If Kaggle GPU remaining &gt; 0 and `pushed=false`, follow `notebooks/kaggle_short_reno_gate/README.md` push order. If remaining is 0, do **not** push on primary; continue clear-feat locally and keep logging honestly.
 
 ## Evidence rules
 

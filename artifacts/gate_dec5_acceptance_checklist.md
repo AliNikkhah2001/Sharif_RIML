@@ -14,6 +14,7 @@ Use after downloading `notebooks/kaggle_short_reno_gate` output. Stop at the fir
 - Saved PNG/latent is **joint** weighted-loss argmin (`joint_best_idx` = `best_index`).
 - `ir_best_idx` is logged only; **ImageReward-only argmin is never the saved frame**.
 - CPU pre-download dry-run: `artifacts/kaggle_short_reno_gate_dryrun/selection_check.json` must show joint ≠ IR indices on manufactured tensors.
+- **Optional multiseed (recommended):** set kernel env `RIML_GATE_MULTISEED_K=4` so after the baseline 15×1, the runner adds (K−1) extra joint seeds for `REQUIRED_NOUN_IDS` only → `multiseed_candidates.json` + `ms_*` PNGs. Post-download pick with noun-min / BLIP-rr (`src/gate_post_joint_rerank.py`). Default K=1 preserves old behavior. Local evidence: N=32 bird BLIP-rr Δ **+0.868** vs N=8 **+0.251**.
 
 ## Noun gate (human Read — pixels cannot pass alone)
 
@@ -87,3 +88,8 @@ Actionable joint-term ideas to penalize **missing counted nouns** (log only unti
 ## Phase B (only after noun gate)
 
 - `notebooks/kaggle_equal_cat_180` + `noun_gate_pass.json`; then `equal_cat_blip_vqa_followon.py` on CUDA.
+
+### Optional: augmented generation prompt for volcano (offline evidence)
+
+For `shape_val:181`, generating with an expanded prompt (*separate conical erupting volcano with a crater*) then scoring the **original** CompBench slots + “separate volcano?” raised sep **0.500→0.695** vs identity in the aug pool (`artifacts/reports/blip_rerank_volcano_augprompt_n24_2026-12-02/`). This is a candidate diversification trick for post-joint BoN, not Equal-cat and not a Phase A pass by itself. Script: `src/volcano_augprompt_bon.py`.
+

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T21:44:24.679878+00:00",
+  "updated_at": "2026-12-02T16:19:36.092347+00:00",
   "accounts": {
     "primary": {
       "username": "alinikkhah2001",
@@ -13,6 +13,18 @@
       "label": "secondary",
       "token_file": "/Users/alinikkhah/.kaggle/accounts/secondary/access_token",
       "role": "parallel GPU capacity"
+    },
+    "tertiary": {
+      "username": "cyrusgreatpowerful",
+      "label": "tertiary",
+      "kaggle_json": "~/.kaggle/accounts/tertiary/kaggle.json",
+      "role": "fresh GPU quota (batch GPU queue stuck earlier; CPU smoke worked)"
+    },
+    "quaternary": {
+      "username": "meysamaghili425354",
+      "label": "quaternary",
+      "kaggle_json": "~/.kaggle/accounts/quaternary/kaggle.json",
+      "role": "fresh GPU quota; clear-feat + gate"
     }
   },
   "kernels": [
@@ -95,6 +107,8 @@
   "token_locations": {
     "primary": "~/.kaggle/accounts/primary/mcp_access_token (default CLI also uses ~/.kaggle/mcp_access_token)",
     "secondary": "~/.kaggle/accounts/secondary/access_token",
-    "helper": "artifacts/kaggle_accounts/kaggle_as.sh primary|secondary ..."
+    "helper": "artifacts/kaggle_accounts/kaggle_as.sh primary|secondary|tertiary|quaternary ...",
+    "tertiary": "~/.kaggle/accounts/tertiary/kaggle.json via kaggle_as.sh tertiary (shadows OAuth)",
+    "quaternary": "~/.kaggle/accounts/quaternary/kaggle.json via kaggle_as.sh quaternary"
   }
 }

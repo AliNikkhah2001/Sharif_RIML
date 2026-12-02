@@ -7,6 +7,8 @@
 | Workspace | `/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro` |
 | Related older path | `/Users/alinikkhah/Documents/RIML/Intro` (history only) |
 | Git remote | `origin` → `https://github.com/AliNikkhah2001/Sharif_RIML.git` |
+| Laptop continue | `research/notes/agent-handoff/LAPTOP_GPU_CONTINUE.md` (chat `9719a601-8bd4-4233-aaa9-866705f664b8`) |
+| Large-file fetch | `artifacts/LARGE_FILES_NOT_IN_GIT.md` |
 | Transcripts | `~/.cursor/projects/Users-alinikkhah-Documents-02-Research-Labs-RIML-Sharif-Intro/agent-transcripts/` |
 | Continual-learning index | `.cursor/hooks/state/continual-learning-index.json` |
 | Role agents | `.cursor/agents/{researcher,ml-engineer,implementation-engineer,report-styler,evaluator}.md` |

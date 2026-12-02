@@ -74,10 +74,10 @@ Source: `artifacts/reports/local_blip_slot_probe_2026-12-02/summary.json`
 - Frac noun-min wins: **1.00**; mean Δ product **+0.308**
 - Bird slot: `brown bird?` yes **0.013 → 0.954**; `blue bear?` still weak (0.053) on the **noun-min** pick.
 
-### BLIP-rerank Best-of-N on bird/bear (N=32) — **clear feat**
+### BLIP-rerank Best-of-N — bird/bear + merged 4-prompt (clear feat)
 
-Source: `artifacts/reports/blip_rerank_bird_bear_2026-12-02/` (`summary.json`, `REPORT.md`, `samples/compare_grid.png`).  
-Protocol: 32 SD-Turbo draws → CLIP noun-product shortlist 8 → **Disentangled BLIP slot-product** pick. **Not** Equal-cat 180.
+**Bird/bear (N=32):** `artifacts/reports/blip_rerank_bird_bear_2026-12-02/`  
+Protocol: N draws → CLIP noun-product shortlist → **Disentangled BLIP slot-product** pick. **Not** Equal-cat 180.
 
 | Method | k | BLIP brown bird | BLIP blue bear | product |
 |--------|--:|----------------:|---------------:|--------:|
@@ -85,11 +85,43 @@ Protocol: 32 SD-Turbo draws → CLIP noun-product shortlist 8 → **Disentangled
 | CLIP noun-min / noun-prod | 17 | 0.870 | 0.143 | 0.125 |
 | **BLIP-rerank** | **24** | **0.951** | **0.913** | **0.868** |
 
-- Δ BLIP product vs identity: **+0.868**
-- Read: identity = two brown bears / **no bird**; BLIP-rr = **blue-bodied bear + brown birds** (binding recovered vs CLIP shortlist’s brown bear + blue-tinged bird). Anatomy still imperfect (extra cub).
-- Gallery strip: `artifacts/reports/clear_feat_gallery_2026-12-02/bird_blip_rerank_grid.png`
+Read: identity = two brown bears / **no bird**; BLIP-rr = **blue-bodied bear + brown birds**.
 
-This upgrades the bird/bear story: CLIP noun-min recovers a bird; **BLIP slot-product selection among draws recovers both slots** on the local disentangled probe.
+**Merged core 4/4 (recovered after summary path bug):** `artifacts/reports/blip_rerank_merged_2026-12-02/`  
+Frac Δ>0 **1.00**; mean Δ BLIP product **+0.523**.
+
+| prompt | id → BLIP-rr | Δ | N / k |
+|--------|-------------:|--:|------|
+| bird/bear | ~0 → **0.868** | +0.868 | 32 / k24 |
+| cookie/tin | 0.423 → **0.862** | +0.439 | 24 / k7 |
+| mountain/volcano | 0.302 → **0.655** | +0.353 | 24 / k18 |
+| wallet/window | 0.341 → **0.775** | +0.434 | 24 / k20 |
+
+**Full Phase-A gate BLIP-rr (n=15):** `artifacts/reports/blip_rerank_merged_2026-12-02/`  
+Frac Δ>0 **0.93** (14/15); mean Δ BLIP product **+0.362**; core4 mean still **+0.523**.
+
+Largest Δ: bird/bear +0.868, cricket +0.779 (**metric-only** / no readable cricket), container/jar +0.650, tire/bottle +0.583, tin +0.439, wallet +0.434, tire/rug +0.372, volcano +0.353, book/vase +0.353.  
+Only leaf/butterfly slightly negative (−0.012; identity already 0.958).
+
+**Amplify N=32 elephant/mouse:** `artifacts/reports/blip_rerank_elephant_mouse_n32_2026-12-02/` — BLIP product 0.207→**0.798** (Δ **+0.591**). Read: identity gazelle/calf fail → BLIP-rr **rodent-like** co-subject (partial clear feat; anatomy still imperfect).
+
+### N=32 batch + Read gallery + attr-decompose (2026-12-02 evening)
+
+Sources: `artifacts/reports/n32_amplify_campaign_2026-12-02/REPORT.md`, `artifacts/reports/read_gallery_clear_vs_fail_2026-12-02/`, `artifacts/reports/attr_decompose_pack_2026-12-02/REPORT.md`.
+
+| Batch item | Outcome |
+|------------|---------|
+| Cricket N=32 | Δ **+0.755** — **Read fail-closed** (no clear insect) |
+| Stoplights N=32 | Δ **+0.180** |
+| Jar / cricket / wallet aug-prompt | **fail-closed** |
+| Mouse aug-prompt | **partial** |
+| Clear gallery | tin, tire/bottle, book/vase (promote) |
+| mouse_present decomp | **0.10 → 0.82** |
+| rug_present decomp | **0.38 → 0.97** |
+
+Gallery strip: `artifacts/reports/read_gallery_clear_vs_fail_2026-12-02/gallery.png`
+
+Save-path bug fixed. Still **not** Equal-cat. GPU **0h** until Dec 5.
 
 ### Still blocked
 
@@ -97,4 +129,15 @@ This upgrades the bird/bear story: CLIP noun-min recovers a bird; **BLIP slot-pr
 
 ## Hypothesis status for the durable goal
 
-Noun-min BoN is a **validated** binding aid on Read + CLIP noun-min + local BLIP slot product. **BLIP-rerank BoN** further lifts the hard bird/bear case on the same local BLIP probe (+0.868 product). Neither clears Equal-cat alone. Dec5: joint 50-pt ReNO → noun-min / BLIP-slot multi-seed rerank on required nouns → Read → official Equal-cat BLIP.
+Noun-min BoN is a **validated** binding aid. **BLIP-rerank BoN** covers all 15 Phase-A gate prompts (14/15↑, mean Δ **+0.362**; core4 **+0.523**; bird/bear **+0.868**). Extra Read wins include book/vase, tire/bottle (bottle recovered), jar dual-container. Cricket shows metric↑ can be non-visual — always Read. Neither clears Equal-cat alone. Dec5: joint 50-pt ReNO → noun-min / BLIP-slot multi-seed rerank (`gate_blip_slot_multiseed_plan_2026-12-02.json`) → Read → official Equal-cat BLIP.
+
+### Method comparison pack (train + eval side-by-side)
+
+Source: `artifacts/reports/method_comparison_2026-12-02/`
+
+Same-pool identity | CLIP-full | noun-min | BLIP-rr on **9** prompts (6 train CompBench + 3 eval).  
+**Headline:** BLIP-rr mean Δ **+0.432**, **8/9↑**; train mean **+0.465**; eval mean **+0.364**.  
+Largest train: bench/car **+0.872**, dog/horse **+0.826**. Flat: gloves/teddy (identity already 0.786).  
+CLIP-full/noun-min can *hurt* (gloves, car/desk) while BLIP-rr stays best or tied.  
+Artifacts: `REPORT.md`, `PROGRESS_OVERVIEW.md`, `samples/*_methods_grid.png`, `figures/method_blip_products.png`, eval archive grids. **Not** Equal-cat.
+

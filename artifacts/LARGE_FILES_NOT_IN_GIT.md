@@ -2,6 +2,9 @@
 
 GitHub rejects single blobs **≥ 100 MB**. HTTPS also failed on multi‑GB packs. The public repo therefore ships code, reports, figures, JSON/MD metrics, and the agent handoff — **not** the multi‑GB tensors or upstream weight caches.
 
+For the **laptop clear-feat continuation** (what to download first, what you can skip):  
+[`research/notes/agent-handoff/LAPTOP_GPU_CONTINUE.md`](../research/notes/agent-handoff/LAPTOP_GPU_CONTINUE.md) §3.
+
 Local machine still has the full tree at  
 `/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro`.
 
