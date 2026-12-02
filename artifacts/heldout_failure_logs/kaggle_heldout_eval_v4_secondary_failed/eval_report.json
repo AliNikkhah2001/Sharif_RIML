@@ -1,0 +1,98 @@
+{
+  "schema": "eval-pipeline-report-v1",
+  "tag": "heldoutv4",
+  "steps": [
+    {
+      "step": "mounts_resolved",
+      "elapsed": 11.20775784,
+      "export": "/kaggle/input/datasets/alinikkhah2001/mapper-real-export-v1",
+      "teacher": "/kaggle/input/datasets/alinikkhah2001/teacher-test-180-v1",
+      "selection": "/kaggle/input/datasets/alinikkhah2001/mapper-selection-v1",
+      "input_children": [
+        "datasets"
+      ]
+    },
+    {
+      "step": "stage_begin",
+      "elapsed": 11.247210731999985,
+      "staging": "/kaggle/working/eval-pipeline-heldoutv4/teacher-inputs",
+      "free_gib": 19.5
+    },
+    {
+      "step": "stage_inventory",
+      "elapsed": 12.247735398000003,
+      "n_files": 18,
+      "bytes": 2590941936
+    },
+    {
+      "step": "stage_manifest",
+      "elapsed": 55.742500955999986,
+      "path": "/kaggle/working/eval-pipeline-heldoutv4/teacher-inputs/manifest.json",
+      "roles_staged": [
+        "bert_tokenizer",
+        "environment",
+        "hps_tokenizer",
+        "sd_turbo"
+      ]
+    },
+    {
+      "step": "memsave_install",
+      "elapsed": 60.793071277999985,
+      "code": 0
+    },
+    {
+      "step": "stage_done",
+      "elapsed": 60.79407806099999,
+      "exists": true,
+      "free_gib": 17.06
+    },
+    {
+      "step": "selection_flat",
+      "elapsed": 60.837905938999995,
+      "path": "/kaggle/working/eval-pipeline-heldoutv4/selection_flat.json",
+      "kinds": [
+        "m1",
+        "m2",
+        "m3"
+      ]
+    },
+    {
+      "step": "inputs_manifest",
+      "elapsed": 60.83886599600001,
+      "path": "/kaggle/working/eval-pipeline-heldoutv4/teacher-inputs/manifest.json"
+    },
+    {
+      "step": "heldout_cmd",
+      "elapsed": 60.848247569999984,
+      "cmd": [
+        "/usr/bin/python3",
+        "-m",
+        "src.heldout_images",
+        "--dataset",
+        "/kaggle/input/datasets/alinikkhah2001/teacher-test-180-v1",
+        "--export",
+        "/kaggle/input/datasets/alinikkhah2001/mapper-real-export-v1",
+        "--selection",
+        "/kaggle/working/eval-pipeline-heldoutv4/selection_flat.json",
+        "--inputs",
+        "/kaggle/working/eval-pipeline-heldoutv4/teacher-inputs/manifest.json",
+        "--output",
+        "/kaggle/working/eval-pipeline-heldoutv4/heldout-images",
+        "--mapper-seed",
+        "1234",
+        "--release-test"
+      ]
+    },
+    {
+      "step": "heldout_exit",
+      "elapsed": 136.90680486600002,
+      "code": 1
+    }
+  ],
+  "errors": [
+    "heldout_images failed; see heldout.log"
+  ],
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_23/4152407176.py\", line 239, in <cell line: 0>\n    raise RuntimeError('heldout_images failed; see heldout.log')\nRuntimeError: heldout_images failed; see heldout.log\n",
+  "elapsed_seconds": 136.909091666
+}

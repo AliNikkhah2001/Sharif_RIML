@@ -1,0 +1,42 @@
+[{"stream_name":"stderr","time":7.083426902,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.083464393,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.083468331,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.083470842,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.669274368,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.669308014,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.669330214,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.669335188,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.48825995,"data":"Kaggle output directory: /kaggle/working/mapper-trial0-m1w16 \n"}
+,{"stream_name":"stdout","time":14.488292325,"data":"Output archive: /kaggle/working/mapper-trial0-m1w16.zip\n"}
+,{"stream_name":"stderr","time":17.245997742,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":17.246572506,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":17.246581661,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":17.246586276,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":17.246589281,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":17.246591891,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":17.246594397,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":17.246597388,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":17.246616987,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":17.246621326,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":17.24662572,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":17.246630091,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":17.24663431,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":17.246638158,"data":"FileNotFoundError                         Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":17.24664234,"data":"/tmp/ipykernel_23/1503523595.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":17.246646664,"data":"     44     for required in ('manifest.json', 'train.safetensors', 'validation.safetensors'):\n"}
+,{"stream_name":"stderr","time":17.246650369,"data":"     45         if not (export / required).is_file():\n"}
+,{"stream_name":"stderr","time":17.24665384,"data":"---\u003e 46             raise FileNotFoundError('missing export file: ' + required)\n"}
+,{"stream_name":"stderr","time":17.246679214,"data":"     47     command = ['src.mapper_sweep', '--mode', 'real', '--data', str(export), '--config', str(code / 'matrix.json'),\n"}
+,{"stream_name":"stderr","time":17.246682579,"data":"     48                '--trial', str(TRIAL), '--output', str(root / 'trial'), '--device', DEVICE, '--tensorboard', TENSORBOARD, '--progress']\n"}
+,{"stream_name":"stderr","time":17.24668526,"data":"\n"}
+,{"stream_name":"stderr","time":17.246687638,"data":"FileNotFoundError: missing export file: manifest.json\n"}
+,{"stream_name":"stderr","time":17.24669011,"data":"\n"}
+,{"stream_name":"stderr","time":19.55148035,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19.551526552,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19.694279152,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19.694320783,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20.450862338,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":20.526956901,"data":"[NbConvertApp] Writing 172832 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":23.234151364,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":23.797359929,"data":"[NbConvertApp] Writing 465064 bytes to __results__.html\n"}
+]

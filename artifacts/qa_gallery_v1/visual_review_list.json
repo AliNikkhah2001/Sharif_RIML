@@ -1,0 +1,170 @@
+[
+  {
+    "pair_id": "f22e390e8c00581585cd338c779965f61e5794d1fc63cd1530257d9972b80b2e",
+    "path": "artifacts/teacher_test_180_v1/pairs/f22e390e8c00581585cd338c779965f61e5794d1fc63cd1530257d9972b80b2e/image.png",
+    "prompt": "a brown log and a green moss",
+    "prompt_id": "color_val:220",
+    "seed": "6940621142207768797",
+    "split": "test",
+    "category": "color",
+    "best_index": 45,
+    "weighted_reward_loss": 48.15625,
+    "losses": {
+      "CLIP": 43.3125,
+      "HPS": 0.68310546875,
+      "ImageReward": 1.095703125,
+      "PickScore": 6.875
+    },
+    "image_width": 512,
+    "image_height": 512,
+    "image_mode": "RGB",
+    "checks": {
+      "exists": true,
+      "finite_size": true,
+      "rgb_compatible": true,
+      "prompt_pair_form": true
+    },
+    "gallery_index": 1,
+    "gallery_path": "artifacts/qa_gallery_v1/selected/001_color_f22e390e8c.png"
+  },
+  {
+    "pair_id": "e5e177f2dcdf62cbde163e826363a2991c34f7f7b7aa7c48018a576fa7a3f4a2",
+    "path": "artifacts/teacher_test_180_v1/pairs/e5e177f2dcdf62cbde163e826363a2991c34f7f7b7aa7c48018a576fa7a3f4a2/image.png",
+    "prompt": "a brown log and a green moss",
+    "prompt_id": "color_val:220",
+    "seed": "5698976088129421594",
+    "split": "test",
+    "category": "color",
+    "best_index": 49,
+    "weighted_reward_loss": 48.21875,
+    "losses": {
+      "CLIP": 43.59375,
+      "HPS": 0.6689453125,
+      "ImageReward": 0.9306640625,
+      "PickScore": 7.0625
+    },
+    "image_width": 512,
+    "image_height": 512,
+    "image_mode": "RGB",
+    "checks": {
+      "exists": true,
+      "finite_size": true,
+      "rgb_compatible": true,
+      "prompt_pair_form": true
+    },
+    "gallery_index": 2,
+    "gallery_path": "artifacts/qa_gallery_v1/selected/002_color_e5e177f2dc.png"
+  },
+  {
+    "pair_id": "4fcf1747e6e11541935ac460c2f91ecdda9713babb954109784b500118bce452",
+    "path": "artifacts/teacher_test_180_v1/pairs/4fcf1747e6e11541935ac460c2f91ecdda9713babb954109784b500118bce452/image.png",
+    "prompt": "an oblong eggplant and a teardrop fig.",
+    "prompt_id": "shape_val:192",
+    "seed": "1844353289986349631",
+    "split": "test",
+    "category": "shape",
+    "best_index": 49,
+    "weighted_reward_loss": 45.625,
+    "losses": {
+      "CLIP": 40.96875,
+      "HPS": 0.71484375,
+      "ImageReward": 0.732421875,
+      "PickScore": 6.921875
+    },
+    "image_width": 512,
+    "image_height": 512,
+    "image_mode": "RGB",
+    "checks": {
+      "exists": true,
+      "finite_size": true,
+      "rgb_compatible": true,
+      "prompt_pair_form": true
+    },
+    "gallery_index": 41,
+    "gallery_path": "artifacts/qa_gallery_v1/selected/041_shape_4fcf1747e6.png"
+  },
+  {
+    "pair_id": "1eec94dcf793978a6b4232509654a63509bc1b2a13db76b0d4ea245aa5610055",
+    "path": "artifacts/teacher_test_180_v1/pairs/1eec94dcf793978a6b4232509654a63509bc1b2a13db76b0d4ea245aa5610055/image.png",
+    "prompt": "a pentagonal postbox and a pyramidal obelisk",
+    "prompt_id": "shape_val:12",
+    "seed": "2912481777926972893",
+    "split": "test",
+    "category": "shape",
+    "best_index": 49,
+    "weighted_reward_loss": 47.125,
+    "losses": {
+      "CLIP": 42.90625,
+      "HPS": 0.6943359375,
+      "ImageReward": 0.439453125,
+      "PickScore": 6.453125
+    },
+    "image_width": 512,
+    "image_height": 512,
+    "image_mode": "RGB",
+    "checks": {
+      "exists": true,
+      "finite_size": true,
+      "rgb_compatible": true,
+      "prompt_pair_form": true
+    },
+    "gallery_index": 42,
+    "gallery_path": "artifacts/qa_gallery_v1/selected/042_shape_1eec94dcf7.png"
+  },
+  {
+    "pair_id": "624bb81e666912140b69b76b9d2231aae11f92cd30a3a8d938ce887c99611695",
+    "path": "artifacts/teacher_test_180_v1/pairs/624bb81e666912140b69b76b9d2231aae11f92cd30a3a8d938ce887c99611695/image.png",
+    "prompt": "a fabric dress and a fluffy towel",
+    "prompt_id": "texture_val:176",
+    "seed": "9643776791787177164",
+    "split": "test",
+    "category": "texture",
+    "best_index": 49,
+    "weighted_reward_loss": 45.90625,
+    "losses": {
+      "CLIP": 42.03125,
+      "HPS": 0.685546875,
+      "ImageReward": 0.1396484375,
+      "PickScore": 6.25
+    },
+    "image_width": 512,
+    "image_height": 512,
+    "image_mode": "RGB",
+    "checks": {
+      "exists": true,
+      "finite_size": true,
+      "rgb_compatible": true,
+      "prompt_pair_form": true
+    },
+    "gallery_index": 81,
+    "gallery_path": "artifacts/qa_gallery_v1/selected/081_texture_624bb81e66.png"
+  },
+  {
+    "pair_id": "59e3334046c78397a6ae149b7aaf6bab746c2d92a4a587480c8a34c575155cb4",
+    "path": "artifacts/teacher_test_180_v1/pairs/59e3334046c78397a6ae149b7aaf6bab746c2d92a4a587480c8a34c575155cb4/image.png",
+    "prompt": "a plastic container and a metallic jewelry",
+    "prompt_id": "texture_val:174",
+    "seed": "4828089244994025579",
+    "split": "test",
+    "category": "texture",
+    "best_index": 49,
+    "weighted_reward_loss": 45.96875,
+    "losses": {
+      "CLIP": 42.03125,
+      "HPS": 0.67724609375,
+      "ImageReward": 0.16796875,
+      "PickScore": 7.21875
+    },
+    "image_width": 512,
+    "image_height": 512,
+    "image_mode": "RGB",
+    "checks": {
+      "exists": true,
+      "finite_size": true,
+      "rgb_compatible": true,
+      "prompt_pair_form": true
+    },
+    "gallery_index": 82,
+    "gallery_path": "artifacts/qa_gallery_v1/selected/082_texture_59e3334046.png"
+  }
+]

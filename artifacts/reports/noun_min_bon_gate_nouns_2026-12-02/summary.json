@@ -1,0 +1,181 @@
+{
+  "schema": "noun-min-bon-select-v1",
+  "ts": "2026-12-02T12:01:21.734656+00:00",
+  "n": 8,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.04725923637549082,
+  "frac_noun_min_improves": 1.0,
+  "results": [
+    {
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "nouns": [
+        "brown bird",
+        "blue bear"
+      ],
+      "required": [
+        "bird"
+      ],
+      "n": 8,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.27479174733161926,
+        "noun_min": 0.17114102840423584,
+        "noun_sims": [
+          0.17114102840423584,
+          0.245523601770401
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.27479174733161926,
+        "noun_min": 0.17114102840423584,
+        "noun_sims": [
+          0.17114102840423584,
+          0.245523601770401
+        ]
+      },
+      "pick_noun_min": {
+        "k": 6,
+        "ir": null,
+        "clip_full": 0.3296157717704773,
+        "noun_min": 0.24534691870212555,
+        "noun_sims": [
+          0.24699676036834717,
+          0.24534691870212555
+        ]
+      },
+      "pick_clip": {
+        "k": 6,
+        "ir": null,
+        "clip_full": 0.3296157717704773,
+        "noun_min": 0.24534691870212555,
+        "noun_sims": [
+          0.24699676036834717,
+          0.24534691870212555
+        ]
+      },
+      "delta_noun_min": 0.07420589029788971,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_gate_nouns_2026-12-02/samples/color_val_136_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_gate_nouns_2026-12-02/samples/color_val_136_nounmin_best.png"
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "text": "a round cookie and a square tin",
+      "nouns": [
+        "round cookie",
+        "square tin"
+      ],
+      "required": [
+        "square tin"
+      ],
+      "n": 8,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3332946300506592,
+        "noun_min": 0.24272307753562927,
+        "noun_sims": [
+          0.2876961827278137,
+          0.24272307753562927
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3332946300506592,
+        "noun_min": 0.24272307753562927,
+        "noun_sims": [
+          0.2876961827278137,
+          0.24272307753562927
+        ]
+      },
+      "pick_noun_min": {
+        "k": 7,
+        "ir": null,
+        "clip_full": 0.350461483001709,
+        "noun_min": 0.2756618857383728,
+        "noun_sims": [
+          0.2763266861438751,
+          0.2756618857383728
+        ]
+      },
+      "pick_clip": {
+        "k": 7,
+        "ir": null,
+        "clip_full": 0.350461483001709,
+        "noun_min": 0.2756618857383728,
+        "noun_sims": [
+          0.2763266861438751,
+          0.2756618857383728
+        ]
+      },
+      "delta_noun_min": 0.03293880820274353,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_gate_nouns_2026-12-02/samples/shape_val_83_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_gate_nouns_2026-12-02/samples/shape_val_83_nounmin_best.png"
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "text": "a pyramidal mountain and a conical volcano",
+      "nouns": [
+        "pyramidal mountain",
+        "conical volcano"
+      ],
+      "required": [
+        "conical volcano"
+      ],
+      "n": 8,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3005463480949402,
+        "noun_min": 0.26655006408691406,
+        "noun_sims": [
+          0.293365478515625,
+          0.26655006408691406
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3005463480949402,
+        "noun_min": 0.26655006408691406,
+        "noun_sims": [
+          0.293365478515625,
+          0.26655006408691406
+        ]
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3258152902126312,
+        "noun_min": 0.3011830747127533,
+        "noun_sims": [
+          0.3011830747127533,
+          0.30254578590393066
+        ]
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3258152902126312,
+        "noun_min": 0.3011830747127533,
+        "noun_sims": [
+          0.3011830747127533,
+          0.30254578590393066
+        ]
+      },
+      "delta_noun_min": 0.03463301062583923,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_gate_nouns_2026-12-02/samples/shape_val_181_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_gate_nouns_2026-12-02/samples/shape_val_181_nounmin_best.png"
+    }
+  ],
+  "wall_sec": 4126.823059797287
+}

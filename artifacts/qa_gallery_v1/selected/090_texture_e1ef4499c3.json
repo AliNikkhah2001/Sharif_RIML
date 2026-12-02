@@ -1,0 +1,28 @@
+{
+  "pair_id": "e1ef4499c358b194d8cd4a0493157df55f831472dded8b8f069eb1b8cb55573b",
+  "path": "artifacts/teacher_test_180_v1/pairs/e1ef4499c358b194d8cd4a0493157df55f831472dded8b8f069eb1b8cb55573b/image.png",
+  "prompt": "a plastic container and a metallic jewelry",
+  "prompt_id": "texture_val:174",
+  "seed": "9686449301212813611",
+  "split": "test",
+  "category": "texture",
+  "best_index": 44,
+  "weighted_reward_loss": 47.84375,
+  "losses": {
+    "CLIP": 43.6875,
+    "HPS": 0.6884765625,
+    "ImageReward": 0.349609375,
+    "PickScore": 7.578125
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 90,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/090_texture_e1ef4499c3.png"
+}

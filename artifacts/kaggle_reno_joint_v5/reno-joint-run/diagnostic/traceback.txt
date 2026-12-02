@@ -1,0 +1,44 @@
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py", line 1863, in _get_module
+    return importlib.import_module("." + module_name, self.__name__)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1404, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1369, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1340, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1027, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/timm_wrapper/configuration_timm_wrapper.py", line 25, in <module>
+    from timm.data import ImageNetInfo, infer_imagenet_subset
+ImportError: cannot import name 'ImageNetInfo' from 'timm.data' (/usr/local/lib/python3.13/dist-packages/timm/data/__init__.py)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/kaggle/working/reno-joint-run/code/src/reno_kaggle_diagnostic.py", line 209, in run
+    pipe, generate, preprocess, scores = load_objects(config['checkout'], config['roots'], config['revisions'], config['hashes'])
+                                         ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/reno-joint-run/code/src/reno_kaggle_diagnostic.py", line 151, in load_objects
+    model = AutoModel.from_pretrained(roots['pickscore'], local_files_only=True, use_safetensors=True)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py", line 543, in from_pretrained
+    has_local_code = type(config) in cls._model_mapping.keys()
+                                     ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py", line 781, in keys
+    self._load_attr_from_module(key, name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py", line 777, in _load_attr_from_module
+    return getattribute_from_module(self._modules[module_name], attr)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py", line 693, in getattribute_from_module
+    if hasattr(module, attr):
+       ~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py", line 1851, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py", line 1865, in _get_module
+    raise RuntimeError(
+    ...<2 lines>...
+    ) from e
+RuntimeError: Failed to import transformers.models.timm_wrapper.configuration_timm_wrapper because of the following error (look up to see its traceback):
+cannot import name 'ImageNetInfo' from 'timm.data' (/usr/local/lib/python3.13/dist-packages/timm/data/__init__.py)

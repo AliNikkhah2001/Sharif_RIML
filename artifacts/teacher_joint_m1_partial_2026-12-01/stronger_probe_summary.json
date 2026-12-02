@@ -1,0 +1,98 @@
+{
+  "schema": "teacher-joint-m1-probe-v1",
+  "ts": "2026-12-01T15:14:23.032636+00:00",
+  "identity_val_mse": 0.04110501706600189,
+  "not_a_promotion": true,
+  "trials": [
+    {
+      "label": "m1_d2_w64_zinit",
+      "identity_val_mse": 0.04110501706600189,
+      "best_val_mse": 0.04097188963932299,
+      "best_epoch": 8,
+      "relative_improvement_vs_identity": 0.0032387147891252046,
+      "epochs": 12,
+      "device": "mps",
+      "wall_sec": 84.7506811618805,
+      "checkpoint": "artifacts/teacher_joint_m1_partial_2026-12-01/m1_d2_w64_zinit_last.pt",
+      "model_config": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 64,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100,
+        "token_dim": 0,
+        "attention_heads": 1,
+        "routing_blocks": 0,
+        "no_prompt": false,
+        "depth": 2,
+        "cosine_weight": 0.0,
+        "zero_init_output": true
+      },
+      "history_tail": [
+        {
+          "epoch": 10,
+          "step": 900,
+          "val_mse": 0.041071766841576006
+        },
+        {
+          "epoch": 11,
+          "step": 990,
+          "val_mse": 0.0410698451904022
+        },
+        {
+          "epoch": 12,
+          "step": 1080,
+          "val_mse": 0.04106903791175638
+        }
+      ]
+    },
+    {
+      "label": "m1_d3_w64_zinit",
+      "identity_val_mse": 0.04110501706600189,
+      "best_val_mse": 0.04101219921322608,
+      "best_epoch": 2,
+      "relative_improvement_vs_identity": 0.00225806627514042,
+      "epochs": 12,
+      "device": "mps",
+      "wall_sec": 122.90876889228821,
+      "checkpoint": "artifacts/teacher_joint_m1_partial_2026-12-01/m1_d3_w64_zinit_last.pt",
+      "model_config": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 64,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100,
+        "token_dim": 0,
+        "attention_heads": 1,
+        "routing_blocks": 0,
+        "no_prompt": false,
+        "depth": 3,
+        "cosine_weight": 0.0,
+        "zero_init_output": true
+      },
+      "history_tail": [
+        {
+          "epoch": 10,
+          "step": 900,
+          "val_mse": 0.04107018472775303
+        },
+        {
+          "epoch": 11,
+          "step": 990,
+          "val_mse": 0.0410692203492579
+        },
+        {
+          "epoch": 12,
+          "step": 1080,
+          "val_mse": 0.04106857798746957
+        }
+      ]
+    }
+  ]
+}

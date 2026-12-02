@@ -1,0 +1,75 @@
+{
+  "checkout": "/tmp/reno-inputs-dfobs5ms/reno",
+  "environment_note": "INCOMPLETE; not a solved or tested environment lock.",
+  "hashes": {
+    "bert_tokenizer": {
+      "config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+      "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "environment": {
+      "environment.lock": "6743b6c340965de303dea1669ed18978de30f28c66257d2428342649b9c060e7",
+      "hpsv2-1.2.0-py3-none-any.whl": "3ee638b06847bef24e1de43d0b5e3890a4a850034b4bf618e4bb3e78e2d806a1",
+      "image_reward-1.5-py3-none-any.whl": "b4917a680c3caa68a1ce3847cebab3ae6d5b4c409d7f8804f537b9d42662cf12"
+    },
+    "hps": {
+      "HPS_v2.1_compressed.pt": "c57a38fb4a2f7e7c15bf00da2ea377cdf165448b4dd1052a484c215a998c9837"
+    },
+    "hps_tokenizer": {
+      "bpe_simple_vocab_16e6.txt.gz": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a"
+    },
+    "image_reward": {
+      "ImageReward.pt": "d71dc8d4912bc633c06ab8ef1ef6a81e8199d4369f14b47b29baf1d19de561f6",
+      "med_config.json": "d8b5029cc3c0124313d17009d043f0701bbe497f3721fa4ceb818720fe665326"
+    },
+    "laion_clip": {
+      "config.json": "50150597fccadc90f3198d1c2caf2c41d88a40908c38fb428ea56c249b501d85",
+      "merges.txt": "f1cd414c2d113a28b296afc0fd66ae854c0e0c34d5de373a2f5b7f62e0c02344",
+      "model.safetensors": "036e6e2bd49697511f4f8b8cb5ee465f93025f7a69a145eadeb9a881ace9b18d",
+      "open_clip_pytorch_model.bin": "9a78ef8e8c73fd0df621682e7a8e8eb36c6916cb3c16b291a082ecd52ab79cc4",
+      "preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+      "special_tokens_map.json": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+      "tokenizer.json": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842",
+      "tokenizer_config.json": "e19f34ef773563fb695f96cfcae1e4c7b112ab6ad532f6962061df5242d924f0",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+    },
+    "pickscore": {
+      "config.json": "bfa2a8243d3f82ad7c4746a0b62817e895f9f225926e6caecfc9dbb9171647ce",
+      "model.safetensors": "ef31ef6fc5ff4d9bb90dd232df4e145887ba62c5a03aa2841415f8c25f18d52e"
+    },
+    "sd_turbo": {
+      "model_index.json": "679fe7c2a03a419a046f4330bb2e32570d96e7a6da51b7df147d4a87bc7f775c",
+      "scheduler/scheduler_config.json": "5599066c725fc2747a201fa3165ad7c8c3de3be629ce325451752e8f94c0d1ae",
+      "text_encoder/config.json": "9f6935d3d41bf8ce49b1d7ed912b29e770649d1aa3f3972215284f9397cd97d2",
+      "text_encoder/model.fp16.safetensors": "bc1827c465450322616f06dea41596eac7d493f4e95904dcb51f0fc745c4e13f",
+      "tokenizer/merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "tokenizer/special_tokens_map.json": "c2d0fb8b86ad86b1f46134d4a5f93fd1e688c932a78efc8d149087c33a53ad06",
+      "tokenizer/tokenizer_config.json": "516314ccab66918d7cb647480ac27abd3520d14e1e5825aac99f50c851c16071",
+      "tokenizer/vocab.json": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+      "unet/config.json": "ca09d494527ebe13343006e22b4468d45bf12aa34e76cf03639b6dbba1fb5c6d",
+      "unet/diffusion_pytorch_model.fp16.safetensors": "40ec400881e27d1376c7c95c5bd495f407b33756e80eb6365e301c33a07af6e5",
+      "vae/config.json": "699a58ef7ecf3bffa201a507a3eaa3eed7efabab457ac547bf82df798b52a9be",
+      "vae/diffusion_pytorch_model.fp16.safetensors": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a"
+    }
+  },
+  "revisions": {
+    "bert_tokenizer": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "hps": "697403c78157020a1ae59d23f111aa58ced35b0a",
+    "image_reward": "5736be03b2652728fb87788c9797b0570450ab72",
+    "laion_clip": "1c2b8495b28150b8a4922ee1c8edee224c284c0c",
+    "pickscore": "a4e4367c6dfa7288a00c550414478f865b875800",
+    "sd_turbo": "b261bac6fd2cf515557d5d0707481eafa0485ec2"
+  },
+  "rights_note": "User reports permission; correspondence not independently inspected.",
+  "rights_reviewed_for_exact_use": true,
+  "roots": {
+    "bert_tokenizer": "/tmp/reno-inputs-dfobs5ms/bert_tokenizer",
+    "environment": "/tmp/reno-inputs-dfobs5ms/environment",
+    "hps": "/tmp/reno-inputs-dfobs5ms/hps",
+    "hps_tokenizer": "/tmp/reno-inputs-dfobs5ms/hps_tokenizer",
+    "image_reward": "/tmp/reno-inputs-dfobs5ms/image_reward",
+    "laion_clip": "/tmp/reno-inputs-dfobs5ms/laion_clip",
+    "pickscore": "/tmp/reno-inputs-dfobs5ms/pickscore",
+    "sd_turbo": "/tmp/reno-inputs-dfobs5ms/sd_turbo"
+  }
+}

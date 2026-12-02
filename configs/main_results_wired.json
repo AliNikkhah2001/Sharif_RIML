@@ -1,0 +1,90 @@
+{
+  "schema": "main-results-config-v1",
+  "status": "Wired to merged teacher + export; evidence slots empty until mapper/VQA runs complete",
+  "analysis_kind": "research",
+  "records_kind": "research",
+  "manifest": {
+    "path": "artifacts/teacher_merged_1260_v1/manifest.json",
+    "sha256": "0b7a10d74c1945b378c279ba88c13caca05399c0ede06feb93f4129607d32df1"
+  },
+  "evidence": {
+    "protocol": {
+      "path": "",
+      "sha256": ""
+    },
+    "generator": {
+      "path": "",
+      "sha256": ""
+    },
+    "teacher": {
+      "path": "",
+      "sha256": ""
+    },
+    "evaluator": {
+      "path": "",
+      "sha256": ""
+    },
+    "timing": {
+      "path": "",
+      "sha256": ""
+    },
+    "semantic_review": {
+      "path": "",
+      "sha256": ""
+    },
+    "random": {
+      "path": "",
+      "sha256": ""
+    },
+    "teacher_method": {
+      "path": "",
+      "sha256": ""
+    },
+    "m1": {
+      "path": "",
+      "sha256": ""
+    },
+    "m2": {
+      "path": "",
+      "sha256": ""
+    },
+    "m3_1": {
+      "path": "",
+      "sha256": ""
+    },
+    "m3_2": {
+      "path": "",
+      "sha256": ""
+    },
+    "m3_4": {
+      "path": "",
+      "sha256": ""
+    },
+    "m3_8": {
+      "path": "",
+      "sha256": ""
+    }
+  },
+  "records": {
+    "path": "REPLACE_WITH_ACTUAL_RECORDS_PATH.json",
+    "sha256": "REPLACE_WITH_ACTUAL_SHA256"
+  },
+  "vqa_runs": [
+    {
+      "path": "REPLACE_WITH_VQA_RUN_DIR",
+      "np_num": 8
+    }
+  ],
+  "bootstrap": {
+    "seed": 42,
+    "n_resamples": 1000,
+    "confidence": 0.95,
+    "recovery_threshold": 0.0
+  },
+  "export": {
+    "path": "artifacts/mapper_real_export_v1",
+    "manifest_sha256": "a9c18e12aeccb4a072c691391c2051bd70f7c5ef3a7f367b51c22e4267f56dba",
+    "train_sha256": "405782a665d30e1a26bb3604b94cfc15ebf305b535b7a7c68ed4a38fb03bb145",
+    "validation_sha256": "05a27253b0e21a1485dc965d9f196c45c3b8a1df1920aaa47f949d2d99a8e7f6"
+  }
+}

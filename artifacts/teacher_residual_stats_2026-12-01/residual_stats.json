@@ -1,0 +1,95 @@
+{
+  "schema": "teacher-residual-stats-v1",
+  "ts": "2026-12-01T15:32:54.200071+00:00",
+  "export": "artifacts/mapper_export_expscale_partial_v1",
+  "manifest_sha256": "cad3973fe4cbbbf5bf19a5e9f37e367d5b504af2f1c649289a19214f64581c36",
+  "present": {
+    "train": 720,
+    "validation": 151
+  },
+  "splits": {
+    "train": {
+      "n": 720,
+      "mean_delta_l2": 26.1047420501709,
+      "std_delta_l2": 2.5219886302948,
+      "median_delta_l2": 26.355083465576172,
+      "mean_delta_l2_over_z0": 0.204008087515831,
+      "mean_cosine_z0_z_star": 0.9795011878013611,
+      "std_cosine_z0_z_star": 0.0035200107377022505,
+      "mean_cosine_z0_delta": -0.021154090762138367,
+      "mean_pair_mse_z0_vs_z_star": 0.04198114573955536,
+      "identity_mse": 0.04198114573955536,
+      "var_z0": 0.9993565678596497,
+      "var_delta": 0.041980527341365814,
+      "fraction_variance_explained_by_delta": 0.04031405970454216,
+      "delta_over_z0_rms_ratio": 0.2049589604139328,
+      "within_prompt_delta_cosine": {
+        "n_pairs": 1080,
+        "mean": 0.008508292323461286
+      },
+      "by_category": {
+        "color": {
+          "n": 240,
+          "mean_delta_l2": 26.30889129638672,
+          "mean_cos_z0_z1": 0.9791135787963867,
+          "mean_pair_mse": 0.04273006692528725
+        },
+        "shape": {
+          "n": 240,
+          "mean_delta_l2": 26.258724212646484,
+          "mean_cos_z0_z1": 0.9792545437812805,
+          "mean_pair_mse": 0.04244210198521614
+        },
+        "texture": {
+          "n": 240,
+          "mean_delta_l2": 25.746614456176758,
+          "mean_cos_z0_z1": 0.9801353216171265,
+          "mean_pair_mse": 0.040771279484033585
+        }
+      }
+    },
+    "validation": {
+      "n": 151,
+      "mean_delta_l2": 25.6793270111084,
+      "std_delta_l2": 3.746425151824951,
+      "median_delta_l2": 26.324005126953125,
+      "mean_delta_l2_over_z0": 0.20075325667858124,
+      "mean_cosine_z0_z_star": 0.979941189289093,
+      "std_cosine_z0_z_star": 0.004633944947272539,
+      "mean_cosine_z0_delta": -0.016236817464232445,
+      "mean_pair_mse_z0_vs_z_star": 0.04110502079129219,
+      "identity_mse": 0.04110502079129219,
+      "var_z0": 0.9988317489624023,
+      "var_delta": 0.041103068739175797,
+      "fraction_variance_explained_by_delta": 0.03952465578913689,
+      "delta_over_z0_rms_ratio": 0.2028622180223465,
+      "within_prompt_delta_cosine": {
+        "n_pairs": 219,
+        "mean": 0.009592216479438932
+      },
+      "by_category": {
+        "color": {
+          "n": 60,
+          "mean_delta_l2": 25.85421371459961,
+          "mean_cos_z0_z1": 0.9797411561012268,
+          "mean_pair_mse": 0.04154152795672417
+        },
+        "shape": {
+          "n": 60,
+          "mean_delta_l2": 26.140615463256836,
+          "mean_cos_z0_z1": 0.9793331027030945,
+          "mean_pair_mse": 0.04244512319564819
+        },
+        "texture": {
+          "n": 31,
+          "mean_delta_l2": 24.44802474975586,
+          "mean_cos_z0_z1": 0.9815050959587097,
+          "mean_pair_mse": 0.03766641765832901
+        }
+      }
+    }
+  },
+  "diagnosis_hints": [
+    "Within-prompt \u0394 directions are nearly orthogonal across seeds \u2014 multi-modal; mean-\u0394 mapper collapses to identity."
+  ]
+}

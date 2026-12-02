@@ -1,0 +1,28 @@
+{
+  "pair_id": "ca5d9ef42f7273e580190ddd79fd9cf0d2890afda4da18732ee23137df3a1d2f",
+  "path": "artifacts/teacher_test_180_v1/pairs/ca5d9ef42f7273e580190ddd79fd9cf0d2890afda4da18732ee23137df3a1d2f/image.png",
+  "prompt": "a rectangular mirror and a spherical magnifying glass",
+  "prompt_id": "shape_val:67",
+  "seed": "7568587220245195594",
+  "split": "test",
+  "category": "shape",
+  "best_index": 48,
+  "weighted_reward_loss": 54.84375,
+  "losses": {
+    "CLIP": 50.3125,
+    "HPS": 0.7138671875,
+    "ImageReward": 0.6083984375,
+    "PickScore": 6.765625
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 74,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/074_shape_ca5d9ef42f.png"
+}

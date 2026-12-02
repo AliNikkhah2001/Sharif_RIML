@@ -1,0 +1,10 @@
+device=mps dtype=torch.float32
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  3.69it/s]Loading pipeline components...:  80%|████████  | 4/5 [00:08<00:02,  2.60s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:12<00:00,  3.14s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:12<00:00,  2.52s/it]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+pipeline_ready
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/raw/reno-staging/image_reward/ImageReward.pt
+checkpoint loaded
+
+=== [1/3] texture_val:72: a rubber tire and a plastic bottle ===
+    step 0/9 IR=1.4255 loss=0.5745 (480.9s)
+    step 1/9 IR=1.8338 loss=0.1662 (986.8s)

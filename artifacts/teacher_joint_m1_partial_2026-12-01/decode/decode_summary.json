@@ -1,0 +1,48 @@
+{
+  "schema": "teacher-joint-m1-decode-v1",
+  "ts": "2026-12-01T15:20:57.510936+00:00",
+  "checkpoint": "artifacts/teacher_joint_m1_partial_2026-12-01/m1_w16_last.pt",
+  "not_equal_cat_blip": true,
+  "pairs": [
+    {
+      "prompt_id": "color_val:205",
+      "seed": "12459352130028923403",
+      "prompt": "a blue bird and a yellow canary",
+      "category": "",
+      "grid": "artifacts/teacher_joint_m1_partial_2026-12-01/decode/color_val_205_12459352_grid.png",
+      "latent_mse_identity_vs_teacher": 0.05276915431022644,
+      "latent_mse_m1_vs_teacher": 0.052759043872356415,
+      "m1_beats_identity_latent": true
+    },
+    {
+      "prompt_id": "color_val:21",
+      "seed": "10275075457993967045",
+      "prompt": "a brown elephant and a red suitcase",
+      "category": "",
+      "grid": "artifacts/teacher_joint_m1_partial_2026-12-01/decode/color_val_21_10275075_grid.png",
+      "latent_mse_identity_vs_teacher": 0.046655185520648956,
+      "latent_mse_m1_vs_teacher": 0.047674842178821564,
+      "m1_beats_identity_latent": false
+    },
+    {
+      "prompt_id": "color_val:146",
+      "seed": "1926624137757875890",
+      "prompt": "a green bus and a yellow tree",
+      "category": "",
+      "grid": "artifacts/teacher_joint_m1_partial_2026-12-01/decode/color_val_146_19266241_grid.png",
+      "latent_mse_identity_vs_teacher": 0.03762686625123024,
+      "latent_mse_m1_vs_teacher": 0.036710891872644424,
+      "m1_beats_identity_latent": true
+    },
+    {
+      "prompt_id": "color_val:149",
+      "seed": "12808142308670420774",
+      "prompt": "a white dove and a black feather",
+      "category": "",
+      "grid": "artifacts/teacher_joint_m1_partial_2026-12-01/decode/color_val_149_12808142_grid.png",
+      "latent_mse_identity_vs_teacher": 0.004226102493703365,
+      "latent_mse_m1_vs_teacher": 0.005829950328916311,
+      "m1_beats_identity_latent": false
+    }
+  ]
+}

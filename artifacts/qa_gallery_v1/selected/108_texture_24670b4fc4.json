@@ -1,0 +1,28 @@
+{
+  "pair_id": "24670b4fc47117073056be9acaaaa4b47efb87129061ace6144836b5df572cce",
+  "path": "artifacts/teacher_test_180_v1/pairs/24670b4fc47117073056be9acaaaa4b47efb87129061ace6144836b5df572cce/image.png",
+  "prompt": "a fabric dress and a fluffy towel",
+  "prompt_id": "texture_val:176",
+  "seed": "7578376643998861275",
+  "split": "test",
+  "category": "texture",
+  "best_index": 32,
+  "weighted_reward_loss": 51.3125,
+  "losses": {
+    "CLIP": 47.5,
+    "HPS": 0.66650390625,
+    "ImageReward": 0.1826171875,
+    "PickScore": 6.28125
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 108,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/108_texture_24670b4fc4.png"
+}

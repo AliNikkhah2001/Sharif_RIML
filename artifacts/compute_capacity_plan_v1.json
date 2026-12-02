@@ -1,0 +1,55 @@
+{
+  "schema": "compute-capacity-plan-v1",
+  "updated": "2026-11-29",
+  "budgets": {
+    "openrouter_usd": 5.0,
+    "openrouter_spent_approx": 0.012,
+    "vertex_usd": 15.0,
+    "kaggle_gpu": "dual-account primary+secondary"
+  },
+  "observed_local": {
+    "this_machine": "Apple M1 Pro (MPS), disk ~2.2Gi free (blocker for local SD/teacher)",
+    "separate_laptop": "user-reported ~6Gi NVIDIA-class GPU (not attached to this session)"
+  },
+  "verdict": {
+    "vertex_ai": {
+      "use_for": [
+        "Gemini text: hard-negative / attribute-coverage prompt expansion and audit",
+        "Optional cheap VLM audit of decoded teacher images AFTER Kaggle/local decode"
+      ],
+      "do_not_use_for": [
+        "Imagen / Vertex image gen as mapper training data (wrong stack; no SD-Turbo latents)",
+        "Full ReNO teacher on Vertex custom GPUs ($15 buys too little wall-clock vs Kaggle quota)"
+      ],
+      "priority": "medium_after_kaggle_teacher",
+      "setup_needed": [
+        "GCP project id",
+        "gcloud auth application-default login OR service account JSON via GOOGLE_APPLICATION_CREDENTIALS",
+        "Vertex Generative AI API enabled"
+      ]
+    },
+    "laptop_6gb": {
+      "use_for": [
+        "Short TTO ablations (n_points=5..10), NOT protocol-equivalent full teacher",
+        "Mapper training/eval (MLP fits easily)",
+        "Single-prompt memorize / transfer diagnostics",
+        "Decode + visual QA on small batches"
+      ],
+      "do_not_use_for": [
+        "Full ReNO 50-point teacher with HPS+ImageReward+Aesthetic+CLIP (likely OOM / too slow)",
+        "Replacing Kaggle exploratory-scale teacher campaign"
+      ],
+      "profile": "artifacts/laptop_short_tto_profile_v1.json",
+      "disk_note": "Need >=20Gi free before pulling SD-Turbo + reward models locally"
+    },
+    "kaggle": {
+      "role": "primary source of protocol teacher pairs (z0, text_emb, z*)",
+      "live": "reno-teacher-expscale-0-of-2 RUNNING as of plan write"
+    }
+  },
+  "recommended_spend_split": {
+    "openrouter_remaining": "keep for cheap text inventory only; hard-cap each run",
+    "vertex_15": "Gemini prompt hardening / coverage audit once teacher data exists; leave most unused until needed",
+    "laptop_6gb": "short-TTO method pivot experiments if scale still collapses after expscale export"
+  }
+}

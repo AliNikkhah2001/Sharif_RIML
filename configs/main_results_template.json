@@ -1,0 +1,39 @@
+{
+  "schema": "main-results-config-v1",
+  "status": "Template - fill actual artifact paths and hashes after runs complete",
+  "analysis_kind": "research",
+  "records_kind": "research",
+  "manifest": {
+    "path": "REPLACE_WITH_ACTUAL_MANIFEST_PATH.json",
+    "sha256": "REPLACE_WITH_ACTUAL_SHA256"
+  },
+  "evidence": {
+    "protocol": {"path": "", "sha256": ""},
+    "generator": {"path": "", "sha256": ""},
+    "teacher": {"path": "", "sha256": ""},
+    "evaluator": {"path": "", "sha256": ""},
+    "timing": {"path": "", "sha256": ""},
+    "semantic_review": {"path": "", "sha256": ""},
+    "random": {"path": "", "sha256": ""},
+    "teacher_method": {"path": "", "sha256": ""},
+    "m1": {"path": "", "sha256": ""},
+    "m2": {"path": "", "sha256": ""},
+    "m3_1": {"path": "", "sha256": ""},
+    "m3_2": {"path": "", "sha256": ""},
+    "m3_4": {"path": "", "sha256": ""},
+    "m3_8": {"path": "", "sha256": ""}
+  },
+  "records": {
+    "path": "REPLACE_WITH_ACTUAL_RECORDS_PATH.json",
+    "sha256": "REPLACE_WITH_ACTUAL_SHA256"
+  },
+  "vqa_runs": [
+    {"path": "REPLACE_WITH_VQA_RUN_DIR", "np_num": 8}
+  ],
+  "bootstrap": {
+    "seed": 42,
+    "n_resamples": 1000,
+    "confidence": 0.95,
+    "recovery_threshold": 0.0
+  }
+}

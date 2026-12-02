@@ -1,0 +1,24 @@
+{
+  "schema": "teacher-403-recovery-v1",
+  "ts": "2026-11-30T15:36:54.912438+00:00",
+  "root_cause": "kaggle kernels output / CDN file URLs return HTML 403; DownloadKernelOutputZip with Bearer + HTTP/1.1 works",
+  "helper": "src/kaggle_kernel_output_zip.py",
+  "recovered": [
+    {
+      "slug": "alinikkhah2001/reno-teacher-expscale-1-of-2",
+      "pairs": 445,
+      "bytes": 726932404
+    },
+    {
+      "slug": "alinikkhahiyan/reno-teacher-expscale-1-of-2",
+      "pairs": 434,
+      "bytes": 711381804,
+      "overlap_with_primary": 434
+    }
+  ],
+  "unique_new_pairs": 445,
+  "merged_dedup_n": 2067,
+  "hypernoise_best_val_mse": 0.04142099618911743,
+  "promote_gate": false,
+  "expscale0_status": "RUNNING"
+}

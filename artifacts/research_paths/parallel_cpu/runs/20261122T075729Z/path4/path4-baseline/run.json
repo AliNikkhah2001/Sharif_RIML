@@ -1,0 +1,86 @@
+{
+  "applied_radius": null,
+  "config": {
+    "branch": "baseline",
+    "epochs": 1,
+    "inference_quantiles": [
+      0.5,
+      0.9
+    ],
+    "model": {
+      "channels": 2,
+      "kind": "m1",
+      "text_dim": 3,
+      "width": 4
+    },
+    "projection_training": false,
+    "radial_weight": 0.1,
+    "scales": [
+      0.0,
+      0.5,
+      1.0,
+      1.5
+    ],
+    "schema": "path4-v1",
+    "training": {
+      "batch_size": 2,
+      "learning_rate": 0.001,
+      "seed": 42,
+      "weight_decay": 0.0
+    },
+    "trust_quantile": 0.9,
+    "wall_seconds_cap": 120
+  },
+  "config_sha256": "37a5b99784d8f7e25d1fe99d009bc2610133623eec73bfee786a8ae9d1102bb2",
+  "cublas_workspace_config": ":4096:8",
+  "deterministic_algorithms": true,
+  "effective_radial_weight": 0.0,
+  "hardware": {
+    "cpu_threads": 1,
+    "cuda_runtime": null,
+    "cudnn": null,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "device": "cpu",
+    "float32_matmul_precision": "highest",
+    "gpu_name": null,
+    "gpu_total_bytes": null,
+    "interop_threads": 10,
+    "numpy": "2.4.6",
+    "platform": "macOS-26.6.1-arm64-arm-64bit",
+    "python": "3.11.4",
+    "torch": "2.11.0"
+  },
+  "inference_radii": {
+    "0.5": 1.131370941028723,
+    "0.9": 1.1313709585295326
+  },
+  "limitations": "no image metrics; no test access; semantic leakage and custody require independent review; cooperative wall cap",
+  "normalization": {
+    "mean": 0.10000000805484888,
+    "std": 1e-06
+  },
+  "provenance": {
+    "file_sha256": {
+      "train": "a1c1d47b9389ea03e176103d4f72e28ff2c04ea5505ee369c06df4b73e8a2f44",
+      "validation": "b79a79bab9fa9a40225776adb20a12abd2bd54557ec00535e7c21c88c3a25e72"
+    },
+    "kind": "synthetic_fixture_not_research",
+    "manifest_sha256": "0330295c3d9ffa2a09f1900bf272bdb906a8d9fce252301c46e38c6ea32a036d"
+  },
+  "revision": "7676def8b3ec3af6657786e781fc6febda3d86cc",
+  "selection": "minimum validation record MSE at scale 1; first epoch wins ties; scale comparisons descriptive only",
+  "source_sha256": {
+    "mapper_sweep.py": "2546dbe73c0cb6d88880ac46d0053d91942b3bf09b43ead9b2e268514144ad48",
+    "mapper_training.py": "baa905b1367b0f56a1f4479022bb2f2e269b29badceec5fbe91092fb213f2de4",
+    "path4_geometry.py": "e024d7402cae785374456f2e1a0d402ccd32b607b968c3abed319db9f5c91f5c",
+    "production_mappers.py": "5f5745b1741cb3f0d69341f0a5fa4d4c6e81a40e4eddd30908eb7ecd2b0686f3",
+    "t2i_prompt_manifest.py": "cd5346d1fba539099d6a7e092a7a3c8e7647d0b8f6f009f79204f71490017798",
+    "teacher_dataset.py": "9928e83d8094060c904842a37db54035c9dee623c1815465410066d6f7f0d550"
+  },
+  "train_only_radius": 1.1313709585295326,
+  "train_tensor_sha256": "50c9d2a6dfac47b2a7875d6327120cd96e632957cb3ec94de1d8c3acebe0b645",
+  "training_radius": null,
+  "validation_prompt_ids_sha256": "764c1e20c87b31aef63ad6e6272a11500eee3ede91358d0b00a3c1523a7c9f51",
+  "validation_tensor_sha256": "a51b3aa03602953076d0e037e39cea049e1da62b12770015ba131bb87bb00fe8"
+}

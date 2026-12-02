@@ -1,0 +1,23 @@
+{
+  "schema": "mapper-export-expscale1_secondary-v1",
+  "ts": "2026-11-30T15:28:11.636253+00:00",
+  "source": "expscale1_secondary",
+  "n_total": 434,
+  "n_train": 341,
+  "n_val": 93,
+  "n_prompts": 204,
+  "n_val_prompts": 41,
+  "identity_val_mse": 0.042137425392866135,
+  "shapes": {
+    "z": [
+      341,
+      4,
+      64,
+      64
+    ],
+    "e": [
+      341,
+      1024
+    ]
+  }
+}

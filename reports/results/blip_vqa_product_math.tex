@@ -1,0 +1,19 @@
+% Protocol math for CompBench Disentangled BLIP-VQA product aggregation (not a result).
+\paragraph{Disentangled BLIP-VQA product (protocol).}
+For image $i$ with extracted attribute phrases and nonempty questions
+$q_{i,1},\ldots,q_{i,k_i}$, CompBench forms a float32 running product of
+per-question answer probabilities and writes the four-decimal string of that
+product as the official per-image answer. Empty extractions contribute factor
+$1$. The reported category mean is the arithmetic mean of those audited
+per-image values. Adapter checks: (i)~per-image official answer equals
+\texttt{f"{product:.4f}"} under float32 accumulation; (ii)~file mean matches
+the row mean within absolute tolerance $10^{-9}$. Equivalence of the BLIP
+forward pass to an unmodified CompBench environment is not established by
+these checks alone.
+\begin{equation}
+  s_i=\prod_{j=1}^{k_i} p_{i,j},\qquad
+  \bar s=\frac{1}{n}\sum_{i=1}^{n}s_i,
+  \label{eq:blip-product}
+\end{equation}
+with $p_{i,j}$ the model answer probability for question $q_{i,j}$ (and
+$s_i=1$ when $k_i=0$).

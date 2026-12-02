@@ -1,0 +1,88 @@
+{
+  "schema": "noun-min-bon-select-v2",
+  "ts": "2026-12-02T12:35:37.248208+00:00",
+  "n": 8,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.0424221009016037,
+  "frac_noun_min_improves": 1.0,
+  "mean_delta_noun_product": 0.012722262865425993,
+  "frac_noun_product_improves": 1.0,
+  "results": [
+    {
+      "prompt_id": "shape_val:297",
+      "text": "The big elephant and the small mouse made an unlikely pair.",
+      "nouns": [
+        "big elephant",
+        "small mouse"
+      ],
+      "required": [
+        "big elephant"
+      ],
+      "n": 8,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3052622675895691,
+        "noun_min": 0.20709875226020813,
+        "noun_product": 0.05796457368282226,
+        "noun_sims": [
+          0.2798885703086853,
+          0.20709875226020813
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3052622675895691,
+        "noun_min": 0.20709875226020813,
+        "noun_product": 0.05796457368282226,
+        "noun_sims": [
+          0.2798885703086853,
+          0.20709875226020813
+        ]
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3335416913032532,
+        "noun_min": 0.24952085316181183,
+        "noun_product": 0.07068683654824826,
+        "noun_sims": [
+          0.283290296792984,
+          0.24952085316181183
+        ]
+      },
+      "pick_noun_product": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3335416913032532,
+        "noun_min": 0.24952085316181183,
+        "noun_product": 0.07068683654824826,
+        "noun_sims": [
+          0.283290296792984,
+          0.24952085316181183
+        ]
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3335416913032532,
+        "noun_min": 0.24952085316181183,
+        "noun_product": 0.07068683654824826,
+        "noun_sims": [
+          0.283290296792984,
+          0.24952085316181183
+        ]
+      },
+      "delta_noun_min": 0.0424221009016037,
+      "delta_noun_product": 0.012722262865425993,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_product_bon_hard_2026-12-02_297/samples/shape_val_297_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02_297/samples/shape_val_297_nounmin_best.png",
+      "nounprod_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02_297/samples/shape_val_297_nounprod_best.png"
+    }
+  ],
+  "wall_sec": 17.49564790725708
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "path5-sweep-v1",
+  "status": "Exploratory proposal; not results. Shape inferred from train data. Select using validation only.",
+  "trials": [
+    {"kind":"path5","seed":42,"batch_size":8,"learning_rate":0.001,"width":16,"epochs":20,"components":1,"noise_std":0.25,"gate_balance":0.0,"rank_weight":0.0,"eval_seed":1234,"min_diversity":0.0,"calibration":[{"count":1,"noise_scale":1.0,"policy":"first"}]},
+    {"kind":"path5","seed":42,"batch_size":8,"learning_rate":0.001,"width":16,"epochs":20,"components":2,"noise_std":0.25,"gate_balance":0.0,"rank_weight":0.0,"eval_seed":1234,"min_diversity":0.0,"calibration":[{"count":1,"noise_scale":1.0,"policy":"first"}]},
+    {"kind":"path5","seed":42,"batch_size":8,"learning_rate":0.001,"width":16,"epochs":20,"components":4,"noise_std":0.25,"gate_balance":0.0,"rank_weight":0.0,"eval_seed":1234,"min_diversity":0.0,"calibration":[{"count":1,"noise_scale":1.0,"policy":"first"}]},
+    {"kind":"m2","seed":42,"batch_size":8,"learning_rate":0.001,"width":16,"epochs":20,"latent_dim":16,"diffusion_steps":100,"eval_seed":1234,"comparison_count":1,"sample_steps":4},
+    {"kind":"m3","seed":42,"batch_size":8,"learning_rate":0.001,"width":16,"epochs":20,"latent_dim":16,"diffusion_steps":100,"eval_seed":1234,"comparison_count":1,"sample_steps":4}
+  ]
+}

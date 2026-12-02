@@ -1,0 +1,88 @@
+{
+  "schema": "noun-min-bon-select-v2",
+  "ts": "2026-12-02T12:38:57.219726+00:00",
+  "n": 16,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.005308061838150024,
+  "frac_noun_min_improves": 1.0,
+  "mean_delta_noun_product": 0.0027817043008298015,
+  "frac_noun_product_improves": 1.0,
+  "results": [
+    {
+      "prompt_id": "color_val:12",
+      "text": "a red bear and a brown book",
+      "nouns": [
+        "red bear",
+        "brown book"
+      ],
+      "required": [
+        "red bear"
+      ],
+      "n": 16,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.35445383191108704,
+        "noun_min": 0.26787659525871277,
+        "noun_product": 0.07852405026373788,
+        "noun_sims": [
+          0.2931351661682129,
+          0.26787659525871277
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.35445383191108704,
+        "noun_min": 0.26787659525871277,
+        "noun_product": 0.07852405026373788,
+        "noun_sims": [
+          0.2931351661682129,
+          0.26787659525871277
+        ]
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3403642475605011,
+        "noun_min": 0.2731846570968628,
+        "noun_product": 0.08130575456456768,
+        "noun_sims": [
+          0.2976219654083252,
+          0.2731846570968628
+        ]
+      },
+      "pick_noun_product": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3403642475605011,
+        "noun_min": 0.2731846570968628,
+        "noun_product": 0.08130575456456768,
+        "noun_sims": [
+          0.2976219654083252,
+          0.2731846570968628
+        ]
+      },
+      "pick_clip": {
+        "k": 3,
+        "ir": null,
+        "clip_full": 0.35871052742004395,
+        "noun_min": 0.2547418475151062,
+        "noun_product": 0.07308717049117952,
+        "noun_sims": [
+          0.28690680861473083,
+          0.2547418475151062
+        ]
+      },
+      "delta_noun_min": 0.005308061838150024,
+      "delta_noun_product": 0.0027817043008298015,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_12/samples/color_val_12_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_12/samples/color_val_12_nounmin_best.png",
+      "nounprod_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_12/samples/color_val_12_nounprod_best.png"
+    }
+  ],
+  "wall_sec": 21.362018823623657
+}

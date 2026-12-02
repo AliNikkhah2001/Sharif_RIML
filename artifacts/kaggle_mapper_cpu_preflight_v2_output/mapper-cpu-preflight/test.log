@@ -1,0 +1,45 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /kaggle/working/mapper-cpu-preflight/code
+collecting ... collected 37 items
+
+tests/test_production_mappers.py::test_contract_gradients_and_seeded_inference[m1] PASSED
+tests/test_production_mappers.py::test_contract_gradients_and_seeded_inference[m2] PASSED
+tests/test_production_mappers.py::test_contract_gradients_and_seeded_inference[m3] PASSED
+tests/test_production_mappers.py::test_vae_prior_has_no_target_and_deterministic_mean PASSED
+tests/test_production_mappers.py::test_diffusion_schedule_and_ddim_equations PASSED
+tests/test_production_mappers.py::test_checkpoint_exact_resume_and_inference[m1] PASSED
+tests/test_production_mappers.py::test_checkpoint_exact_resume_and_inference[m2] PASSED
+tests/test_production_mappers.py::test_checkpoint_exact_resume_and_inference[m3] PASSED
+tests/test_production_mappers.py::test_tiny_fixed_synthetic_objective_can_decrease[m1] PASSED
+tests/test_production_mappers.py::test_tiny_fixed_synthetic_objective_can_decrease[m2] PASSED
+tests/test_production_mappers.py::test_tiny_fixed_synthetic_objective_can_decrease[m3] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs0] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs1] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs2] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs3] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs4] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs5] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs6] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs7] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs8] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs9] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs10] PASSED
+tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs11] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs0] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs1] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs2] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs3] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs4] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs5] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs6] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs7] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs8] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs9] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs10] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs11] PASSED
+tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs12] PASSED
+tests/test_production_mappers.py::test_training_only_normalization_and_validation_mse PASSED
+
+============================= 37 passed in 12.06s ==============================

@@ -1,0 +1,95 @@
+[{"stream_name":"stderr","time":8.721174232,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.721222085,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.721228531,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.72123282,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.393481751,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.393520523,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.393526337,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.393530432,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.746586297,"data":"[1/32] sd_turbo/model_index.json (616 bytes)\n"}
+,{"stream_name":"stdout","time":11.001429389,"data":"[2/32] sd_turbo/scheduler/scheduler_config.json (553 bytes)\n"}
+,{"stream_name":"stdout","time":11.193200906,"data":"[3/32] sd_turbo/text_encoder/config.json (618 bytes)\n"}
+,{"stream_name":"stdout","time":11.359078878,"data":"[4/32] sd_turbo/text_encoder/model.fp16.safetensors (680820392 bytes)\n"}
+,{"stream_name":"stdout","time":29.738801719,"data":"[5/32] sd_turbo/tokenizer/merges.txt (524619 bytes)\n"}
+,{"stream_name":"stdout","time":29.927691688,"data":"[6/32] sd_turbo/tokenizer/vocab.json (1059962 bytes)\n"}
+,{"stream_name":"stdout","time":30.107484954,"data":"[7/32] sd_turbo/tokenizer/special_tokens_map.json (574 bytes)\n"}
+,{"stream_name":"stdout","time":30.237739955,"data":"[8/32] sd_turbo/tokenizer/tokenizer_config.json (855 bytes)\n"}
+,{"stream_name":"stdout","time":30.372391049,"data":"[9/32] sd_turbo/unet/config.json (1867 bytes)\n"}
+,{"stream_name":"stdout","time":30.510002057,"data":"[10/32] sd_turbo/unet/diffusion_pytorch_model.fp16.safetensors (1731904736 bytes)\n"}
+,{"stream_name":"stdout","time":55.909987924,"data":"[11/32] sd_turbo/vae/config.json (655 bytes)\n"}
+,{"stream_name":"stdout","time":56.050790806,"data":"[12/32] sd_turbo/vae/diffusion_pytorch_model.fp16.safetensors (167335342 bytes)\n"}
+,{"stream_name":"stdout","time":59.291619632,"data":"[13/32] laion_clip/config.json (4725 bytes)\n"}
+,{"stream_name":"stdout","time":59.431666282,"data":"[14/32] laion_clip/open_clip_pytorch_model.bin (3944692325 bytes)\n"}
+,{"stream_name":"stdout","time":129.560944481,"data":"[15/32] laion_clip/model.safetensors (3944552236 bytes)\n"}
+,{"stream_name":"stdout","time":188.519114378,"data":"[16/32] laion_clip/preprocessor_config.json (316 bytes)\n"}
+,{"stream_name":"stdout","time":188.679588517,"data":"[17/32] laion_clip/tokenizer_config.json (904 bytes)\n"}
+,{"stream_name":"stdout","time":188.829756535,"data":"[18/32] laion_clip/special_tokens_map.json (389 bytes)\n"}
+,{"stream_name":"stdout","time":188.994880083,"data":"[19/32] laion_clip/tokenizer.json (2224041 bytes)\n"}
+,{"stream_name":"stdout","time":189.189444509,"data":"[20/32] laion_clip/vocab.json (862328 bytes)\n"}
+,{"stream_name":"stdout","time":189.369697697,"data":"[21/32] laion_clip/merges.txt (524618 bytes)\n"}
+,{"stream_name":"stdout","time":189.526620727,"data":"[22/32] hps/HPS_v2.1_compressed.pt (1972490005 bytes)\n"}
+,{"stream_name":"stdout","time":218.04167139,"data":"[23/32] image_reward/ImageReward.pt (1786880927 bytes)\n"}
+,{"stream_name":"stdout","time":247.264497633,"data":"[24/32] image_reward/med_config.json (485 bytes)\n"}
+,{"stream_name":"stdout","time":247.510409207,"data":"[25/32] pickscore/config.json (4514 bytes)\n"}
+,{"stream_name":"stdout","time":247.667009525,"data":"[26/32] pickscore/model.safetensors (3944552236 bytes)\n"}
+,{"stream_name":"stdout","time":305.707648799,"data":"[27/32] bert_tokenizer/vocab.txt (231508 bytes)\n"}
+,{"stream_name":"stdout","time":305.89947879,"data":"[28/32] bert_tokenizer/tokenizer_config.json (48 bytes)\n"}
+,{"stream_name":"stdout","time":306.062393167,"data":"[29/32] bert_tokenizer/config.json (570 bytes)\n"}
+,{"stream_name":"stdout","time":306.202898941,"data":"[30/32] hps_tokenizer/bpe_simple_vocab_16e6.txt.gz (1356917 bytes)\n"}
+,{"stream_name":"stdout","time":306.484992294,"data":"[31/32] environment/hpsv2-1.2.0-py3-none-any.whl (7659784 bytes)\n"}
+,{"stream_name":"stdout","time":306.628891672,"data":"[32/32] environment/image_reward-1.5-py3-none-any.whl (42320 bytes)\n"}
+,{"stream_name":"stderr","time":306.70495809,"data":"Cloning into '/tmp/reno-control-inputs-1bg09v_y/reno'...\n"}
+,{"stream_name":"stderr","time":306.907701272,"data":"Cloning into '/tmp/reno-control-inputs-1bg09v_y/reno'...\n"}
+,{"stream_name":"stderr","time":306.907731428,"data":"\n"}
+,{"stream_name":"stderr","time":306.907743656,"data":"Cloning into '/tmp/reno-control-inputs-1bg09v_y/reno'...\n"}
+,{"stream_name":"stderr","time":307.671544464,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":307.743131088,"data":"Cloning into '/tmp/reno-control-inputs-1bg09v_y/memsave_source'...\n"}
+,{"stream_name":"stderr","time":307.873910548,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":307.873959078,"data":"Cloning into '/tmp/reno-control-inputs-1bg09v_y/memsave_source'...\n"}
+,{"stream_name":"stderr","time":307.87396602,"data":"\n"}
+,{"stream_name":"stderr","time":307.873971777,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":307.873984361,"data":"Cloning into '/tmp/reno-control-inputs-1bg09v_y/memsave_source'...\n"}
+,{"stream_name":"stderr","time":308.641756624,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stderr","time":308.844412118,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stderr","time":308.844444367,"data":"\n"}
+,{"stream_name":"stderr","time":308.844449301,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stderr","time":537.058674197,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":537.058746975,"data":"  from pkg_resources import packaging\n"}
+,{"stream_name":"stderr","time":537.058754733,"data":"\n"}
+,{"stream_name":"stderr","time":537.058760817,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":537.058768205,"data":"  from pkg_resources import packaging\n"}
+,{"stream_name":"stderr","time":539.233941252,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n"}
+,{"stream_name":"stderr","time":539.233971667,"data":"  strip = re.compile(\"([^-_a-zA-Z0-9!@#%\u0026=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\\u003c\\\u003e\\\\]+|[^\\s]+)\")\n"}
+,{"stream_name":"stderr","time":539.23400284,"data":"/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n"}
+,{"stream_name":"stderr","time":539.234008695,"data":"  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n"}
+,{"stream_name":"stderr","time":539.234013573,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n"}
+,{"stream_name":"stderr","time":539.234017712,"data":"  if prompt[-1] is not ' ':\n"}
+,{"stream_name":"stderr","time":539.234021552,"data":"\n"}
+,{"stream_name":"stderr","time":539.234025328,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n"}
+,{"stream_name":"stderr","time":539.234029677,"data":"  strip = re.compile(\"([^-_a-zA-Z0-9!@#%\u0026=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\\u003c\\\u003e\\\\]+|[^\\s]+)\")\n"}
+,{"stream_name":"stderr","time":539.234035343,"data":"/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n"}
+,{"stream_name":"stderr","time":539.234039359,"data":"  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n"}
+,{"stream_name":"stderr","time":539.2340431,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n"}
+,{"stream_name":"stderr","time":539.234046924,"data":"  if prompt[-1] is not ' ':\n"}
+,{"stream_name":"stderr","time":543.875444534,"data":"You have disabled the safety checker for \u003cclass 'models.RewardStableDiffusion.RewardStableDiffusion'\u003e by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"}
+,{"stream_name":"stderr","time":543.87549699,"data":"\n"}
+,{"stream_name":"stderr","time":543.875503401,"data":"You have disabled the safety checker for \u003cclass 'models.RewardStableDiffusion.RewardStableDiffusion'\u003e by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"}
+,{"stream_name":"stderr","time":549.780026588,"data":"INFO:root:Loaded ViT-H-14 model config.\n"}
+,{"stream_name":"stderr","time":549.780082837,"data":"\n"}
+,{"stream_name":"stderr","time":549.780091323,"data":"INFO:root:Loaded ViT-H-14 model config.\n"}
+,{"stream_name":"stderr","time":559.005951363,"data":"INFO:root:Loading pretrained ViT-H-14 weights (/tmp/reno-control-inputs-1bg09v_y/laion_clip/open_clip_pytorch_model.bin).\n"}
+,{"stream_name":"stderr","time":559.005982932,"data":"\n"}
+,{"stream_name":"stderr","time":559.005987462,"data":"INFO:root:Loading pretrained ViT-H-14 weights (/tmp/reno-control-inputs-1bg09v_y/laion_clip/open_clip_pytorch_model.bin).\n"}
+,{"stream_name":"stderr","time":622.249740064,"data":"INFO:root:Optimizing latents for prompt 'A red cube beside a blue sphere.'.\n"}
+,{"stream_name":"stderr","time":622.250329795,"data":"\n"}
+,{"stream_name":"stderr","time":622.250343431,"data":"INFO:root:Optimizing latents for prompt 'A red cube beside a blue sphere.'.\n"}
+,{"stream_name":"stdout","time":638.309313275,"data":"Preserved output: /kaggle/working/reno-upstream-control.zip\n"}
+,{"stream_name":"stderr","time":646.206626736,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":646.206658739,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":646.510589225,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":646.51062275,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":647.65384264,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":647.748581672,"data":"[NbConvertApp] Writing 129386 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":650.63475046,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":651.629882588,"data":"[NbConvertApp] Writing 441889 bytes to __results__.html\n"}
+]

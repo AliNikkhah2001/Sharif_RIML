@@ -1,0 +1,171 @@
+\subsection*{Bottleneck-MLP train vs.\ validation (2026-12-01)}
+\label{sec:bottleneck-mlp-train-val}
+\noindent\textit{Diagnostic only --- \textbf{not} sealed Equal-cat BLIP-VQA and
+\textbf{not} a promotion.
+Primary gate remains official T2I-CompBench Disentangled BLIP-VQA
+(random $0.6135$, teacher ${\sim}0.7427$; \texttt{vqav9}).
+No new held-out BLIP score was produced.
+Authoritative source:
+\path{artifacts/reports/bottleneck\_mlp\_train\_val\_2026-12-01/REPORT.md}.}
+
+\paragraph{Setup.}
+\begin{center}\footnotesize
+\begin{tabular}{@{}lp{0.62\linewidth}@{}}
+\toprule
+Item & Value \\
+\midrule
+Export & \texttt{mapper\_export\_expscale\_partial\_v1} (joint ReNO teacher) \\
+Train / ``eval'' & $720$ / $151$ --- \textbf{no sealed test} in this partial export;
+  ``Eval'' $=$ validation holdout \\
+Model & Bottleneck residual MLP ($512$-d; zero-init last layer $\to$ starts at identity) \\
+Loss & Latent MSE predicting teacher $z^*$ from $(z_0,\mathrm{prompt\_emb})$ \\
+Device & CPU train + CPU SD-Turbo $1$-step decode \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{MSE summary (do not read train fit as a win).}
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Split & Identity MSE & Best ckpt & Last (ep\,8) & Best vs identity \\
+\midrule
+Train & $0.0420$ & ep\,1 train $0.0397$ & $\mathbf{0.0152}$ & last: $\mathbf{+64\%}$ \\
+Validation & $0.0411$ & $0.04115$ (ep\,1) & $0.0416$ & best: $-0.10\%$ \\
+\bottomrule
+\end{tabular}
+\par\vspace{0.25em}
+\parbox{0.95\linewidth}{\footnotesize
+Pinned from \path{artifacts/reports/bottleneck\_mlp\_train\_val\_2026-12-01/metrics.json}:
+identity train $0.04198$, last train $0.01517$ ($\mathrm{rel}+63.9\%$);
+identity val $0.04111$, best val $0.04115$ (ep\,1), last val $0.04161$ ($\mathrm{rel}-1.22\%$).
+\textbf{Headline:} train MSE falls hard (${\sim}{+}64\%$ vs identity by ep\,8);
+validation \textbf{never beats identity} in a useful way and \textbf{worsens} with epochs
+--- classic memorization.}
+\end{center}
+
+\paragraph{Epoch table.}
+\begin{center}\footnotesize
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Epoch & Train MSE & Val MSE & Train $\Delta\%$ vs id & Val $\Delta\%$ vs id \\
+\midrule
+1 & $0.03969$ & $0.04115$ & $+5.45$ & $-0.10$ \\
+2 & $0.03324$ & $0.04142$ & $+20.83$ & $-0.77$ \\
+3 & $0.02832$ & $0.04140$ & $+32.53$ & $-0.73$ \\
+4 & $0.02414$ & $0.04150$ & $+42.51$ & $-0.95$ \\
+5 & $0.02078$ & $0.04154$ & $+50.50$ & $-1.06$ \\
+6 & $0.01841$ & $0.04156$ & $+56.14$ & $-1.12$ \\
+7 & $0.01654$ & $0.04159$ & $+60.59$ & $-1.18$ \\
+8 & $0.01517$ & $0.04161$ & $+63.86$ & $-1.22$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering
+\includegraphics[width=0.92\linewidth]{figures/bottleneck_mlp_train_val/training_curves.png}
+\caption*{Bottleneck residual MLP on \texttt{mapper\_export\_expscale\_partial\_v1}
+($720$ train / $151$ val). Train MSE falls; val stays at/above identity.
+Longer training alone does \textbf{not} help holdout.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{Why train and validation disagree.}
+\begin{itemize}\setlength{\itemsep}{0.1em}\footnotesize
+\item \textbf{Seed-specific residuals.} Within-prompt $\Delta=z^*-z_0$ directions across seeds
+  are nearly orthogonal (mean cos ${\approx}0.01$;
+  \path{artifacts/teacher\_residual\_stats\_2026-12-01/}).
+  A deterministic map that memorizes train $(z_0,p)\to z^*$ does not transfer a shared
+  ``binding direction'' to new seeds/prompts.
+\item \textbf{High-dimensional weak signal.} $z^*$ stays ${\sim}0.98$ cosine to $z_0$;
+  $\Delta$ explains only ${\sim}4\%$ of latent variance --- easy to overfit idiosyncratic
+  corrections on $720$ pairs.
+\item \textbf{Capacity asymmetry.} Bottleneck MLP \textbf{can} memorize (train MSE$\downarrow$);
+  FiLM M1 underfits even a single pair. Both fail holdout latent-MSE gains for different
+  reasons --- outcome ${\approx}$ identity.
+\item \textbf{Wrong proxy.} Latent MSE $\neq$ attribute/noun binding. Prior IR-only TTO raised
+  ImageReward while binding failed (\S\ref{sec:ir-vs-binding}); train latent fit here likewise
+  fails to move eval toward teacher binding.
+\end{itemize}
+
+\paragraph{Qualitative grids (identity $|$ MLP@best-val $|$ MLP@last $|$ teacher $z^*$).}
+\noindent\textit{Real CPU SD-Turbo decodes. Latent MSE is vs teacher $z^*$, not BLIP-VQA.
+On train, MLP@last can approach teacher; on eval, MLP stays ${\approx}$ identity while teacher
+binds/styles differently.}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\includegraphics[width=0.98\linewidth]{figures/bottleneck_mlp_train_val/samples/train_color_train_365_90000520_grid.png}\\[0.15em]
+\parbox{0.95\linewidth}{\texttt{color\_train:365} (train) --- ``a gray elephant and a pink flamingo''.
+vs~$z^*$: id $0.050$, best $0.049$, last $0.014$.
+MLP@last approaches teacher composition (train memorization); best-val ${\approx}$ identity.}
+\caption*{Train sample grid --- overfit can chase teacher on seen pairs.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\includegraphics[width=0.98\linewidth]{figures/bottleneck_mlp_train_val/samples/train_color_train_370_10642310_grid.png}\\[0.15em]
+\parbox{0.95\linewidth}{\texttt{color\_train:370} (train) --- ``a red bird and a blue cardinal''.
+vs~$z^*$: id $0.050$, best $0.046$, last $0.011$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\includegraphics[width=0.98\linewidth]{figures/bottleneck_mlp_train_val/samples/train_color_train_490_16298450_grid.png}\\[0.15em]
+\parbox{0.95\linewidth}{\texttt{color\_train:490} (train) --- ``a black bear and a brown nose''.
+vs~$z^*$: id $0.059$, best $0.055$, last $0.017$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\includegraphics[width=0.98\linewidth]{figures/bottleneck_mlp_train_val/samples/eval_color_val_146_42389493_grid.png}\\[0.15em]
+\parbox{0.95\linewidth}{\texttt{color\_val:146} (eval/validation) --- ``a green bus and a yellow tree''.
+vs~$z^*$: id $0.0415$, best $0.0416$, last $0.0418$ --- MLP ${\approx}$ identity; teacher differs.}
+\caption*{Eval sample --- holdout map does not recover teacher binding.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\includegraphics[width=0.98\linewidth]{figures/bottleneck_mlp_train_val/samples/eval_color_val_205_20665009_grid.png}\\[0.15em]
+\parbox{0.95\linewidth}{\texttt{color\_val:205} (eval) --- ``a blue bird and a yellow canary''.
+vs~$z^*$: id $0.0420$, best $0.0421$, last $0.0429$.
+$z_0$ / MLP@best / MLP@last stay near-identity; teacher jumps style with clearer blue/yellow split.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\includegraphics[width=0.98\linewidth]{figures/bottleneck_mlp_train_val/samples/eval_color_val_21_57945343_grid.png}\\[0.15em]
+\parbox{0.95\linewidth}{\texttt{color\_val:21} (eval) --- ``a brown elephant and a red suitcase''.
+vs~$z^*$: id $0.0339$, best $0.0342$, last $0.0345$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{What would help (ranked; not claimed as done).}
+\begin{center}\footnotesize
+\begin{tabular}{@{}p{0.28\linewidth}p{0.34\linewidth}p{0.30\linewidth}@{}}
+\toprule
+Lever & Why it might help & Caveat \\
+\midrule
+More/diverse teacher pairs & Reduces idiosyncratic $\Delta$ memorization & Still fails if $\Delta$ stays multi-modal / near-orthogonal \\
+Multi-sample (CVAE/diffusion) + reward/BLIP select & Matches multi-modal residual geometry & Needs selection signal; latent MSE alone insufficient \\
+Do not promote on latent MSE & Train/val already falsifies MSE gate & Use decode + official Equal-cat BLIP-VQA \\
+Longer training alone & --- & \textbf{Does not help} --- val worsens as train improves \\
+Dec~5 joint ReNO + Equal-cat BLIP & Measures real binding objective & Primary path; goal still open vs $0.6135$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Honest bottom line.}
+\begin{itemize}\setlength{\itemsep}{0.1em}\footnotesize
+\item Large \textbf{train} MSE gain (${\sim}{+}64\%$ vs identity by ep\,8); \textbf{no} useful
+  validation gain (slightly negative; last $-1.2\%$).
+\item Longer training alone does \textbf{not} help eval --- it widens the train/val gap.
+\item Samples: best-val MLP ${\approx}$ identity; last-epoch can match teacher on \textbf{train}
+  pairs only.
+\item Equal-cat unchanged; this diagnostic does \textbf{not} clear $0.6135$.
+\item No sealed test split in this export (eval $=$ validation $151$).
+  Phase A--D post-run slots remain empty (\S\ref{sec:phases-a-d}).
+\end{itemize}

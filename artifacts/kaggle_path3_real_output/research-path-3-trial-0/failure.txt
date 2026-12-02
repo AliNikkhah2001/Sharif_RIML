@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/kaggle/working/research-code-3-0/src/research_kaggle_runtime.py", line 156, in run
+    args = command(settings, code, root)
+  File "/kaggle/working/research-code-3-0/src/research_kaggle_runtime.py", line 101, in command
+    if path == 3 and mode == 'real' and trial == 0: raise ValueError('Path 3 trial 0 is synthetic only')
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Path 3 trial 0 is synthetic only

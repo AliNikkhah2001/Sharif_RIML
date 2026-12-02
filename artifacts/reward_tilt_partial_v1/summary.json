@@ -1,0 +1,348 @@
+{
+  "schema": "reward-tilt-partial-v1",
+  "ts": "2026-12-01T00:11:49.468837+00:00",
+  "export": "artifacts/mapper_export_expscale_partial_v1",
+  "held_out_vqa": false,
+  "not_a_promotion": true,
+  "device": "cpu",
+  "epochs": 12,
+  "elapsed_sec": 280.97428584098816,
+  "lift_stats": {
+    "train_mean_lift": 16.282812118530273,
+    "train_frac_positive": 1.0,
+    "val_mean_lift": 16.135347366333008,
+    "val_frac_positive": 1.0,
+    "train_lift_vs_latent_mse_corr": 0.15736955404281616,
+    "train_median_lift": 15.75,
+    "train_identity_mse_high_lift": 0.04320140928030014,
+    "train_identity_mse_low_lift": 0.040754083544015884,
+    "val_identity_mse_high_lift": 0.04244859144091606,
+    "val_identity_mse_low_lift": 0.039743538945913315
+  },
+  "runs": [
+    {
+      "name": "uniform_film",
+      "n_train": 720,
+      "init_val_mse": 0.04110502079129219,
+      "identity_val_mse": 0.04110502079129219,
+      "best_val_mse": 0.0409867987036705,
+      "best_epoch": 6,
+      "beats_identity": true,
+      "relative_improvement": 0.0028760984752191966,
+      "elapsed_sec": 108.4159197807312,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.04195092154873742,
+          "val_mse": 0.040997568517923355
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.0417861079176267,
+          "val_mse": 0.04101657122373581
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.04171979775031408,
+          "val_mse": 0.04101482406258583
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.04167368569307857,
+          "val_mse": 0.041046660393476486
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.04163850429985258,
+          "val_mse": 0.04104235768318176
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.04164615099628766,
+          "val_mse": 0.0409867987036705
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.04164329551988178,
+          "val_mse": 0.04099922627210617
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.04161354319916831,
+          "val_mse": 0.041006263345479965
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.04161838798059358,
+          "val_mse": 0.04103313386440277
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.04160095552603404,
+          "val_mse": 0.04099716246128082
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.04157744745413462,
+          "val_mse": 0.04102153331041336
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.04160527371697956,
+          "val_mse": 0.041010912507772446
+        }
+      ],
+      "promote_gate_mse_lt_0_03": false
+    },
+    {
+      "name": "reward_weighted_film",
+      "n_train": 720,
+      "init_val_mse": 0.04110502079129219,
+      "identity_val_mse": 0.04110502079129219,
+      "best_val_mse": 0.04098624363541603,
+      "best_epoch": 6,
+      "beats_identity": true,
+      "relative_improvement": 0.0028896021359347364,
+      "elapsed_sec": 106.8882098197937,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.042366463359859254,
+          "val_mse": 0.04105715453624725
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.04221899542543623,
+          "val_mse": 0.04103657603263855
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.042136393239100775,
+          "val_mse": 0.04106203466653824
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.04209628485971027,
+          "val_mse": 0.041034117341041565
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.04205097398824162,
+          "val_mse": 0.040992967784404755
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.04204144544071621,
+          "val_mse": 0.04098624363541603
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.04204373690817091,
+          "val_mse": 0.0409991480410099
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.042034518470366794,
+          "val_mse": 0.04102127626538277
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.04203930182589425,
+          "val_mse": 0.041021399199962616
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.04203274937139617,
+          "val_mse": 0.0410098135471344
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.04201222335298856,
+          "val_mse": 0.041031550616025925
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.04202725556161668,
+          "val_mse": 0.04099296033382416
+        }
+      ],
+      "promote_gate_mse_lt_0_03": false
+    },
+    {
+      "name": "high_lift_film",
+      "n_train": 361,
+      "init_val_mse": 0.04110502079129219,
+      "identity_val_mse": 0.04110502079129219,
+      "best_val_mse": 0.04106045514345169,
+      "best_epoch": 7,
+      "beats_identity": true,
+      "relative_improvement": 0.0010841898868456672,
+      "elapsed_sec": 56.530941009521484,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.04326232845722143,
+          "val_mse": 0.04108664393424988
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.042945775133751106,
+          "val_mse": 0.041100528091192245
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.042853861665378974,
+          "val_mse": 0.04114112630486488
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.04282040164452511,
+          "val_mse": 0.04110172763466835
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.04277341685920871,
+          "val_mse": 0.04110093042254448
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.042765408382851665,
+          "val_mse": 0.041088685393333435
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.04272339701487417,
+          "val_mse": 0.04106045514345169
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.04268942486463821,
+          "val_mse": 0.04107372835278511
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.042659271818036186,
+          "val_mse": 0.04113774001598358
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.04264566883279676,
+          "val_mse": 0.04109582677483559
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.04267861655915873,
+          "val_mse": 0.04112503305077553
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.04267319402247254,
+          "val_mse": 0.0411517396569252
+        }
+      ],
+      "promote_gate_mse_lt_0_03": false
+    },
+    {
+      "name": "reward_weighted_kernel",
+      "n_train": 720,
+      "init_val_mse": 0.04110502079129219,
+      "identity_val_mse": 0.04110502079129219,
+      "best_val_mse": 0.051028113812208176,
+      "best_epoch": 6,
+      "beats_identity": false,
+      "relative_improvement": -0.2414082958697377,
+      "elapsed_sec": 5.455964088439941,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.42554994738764235,
+          "val_mse": 0.15725407004356384
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.14258775214354197,
+          "val_mse": 0.07760082930326462
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.07521738724576102,
+          "val_mse": 0.0681903138756752
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.06224253442552355,
+          "val_mse": 0.05831489711999893
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.05628925868206554,
+          "val_mse": 0.05269243195652962
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.052108760178089145,
+          "val_mse": 0.051028113812208176
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.05230303489499622,
+          "val_mse": 0.05489660054445267
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.057401082499159706,
+          "val_mse": 0.052571576088666916
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.056718511548307204,
+          "val_mse": 0.05360575392842293
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.05730806721581353,
+          "val_mse": 0.06508656591176987
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.05990297198295593,
+          "val_mse": 0.05590952932834625
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.05851144740978877,
+          "val_mse": 0.05340203642845154
+        }
+      ],
+      "promote_gate_mse_lt_0_03": false,
+      "init_grad_l1": 87.0118881650269,
+      "init_fix": "identity depthwise and 1x1 plus zero text deltas; first run was a product of two zero matrices and is discarded"
+    }
+  ],
+  "high_lift_val_slices": {
+    "high_lift_film_on_high_val": {
+      "n": 76,
+      "identity_mse": 0.04244859144091606,
+      "model_mse": 0.04233081266283989,
+      "relative_improvement": 0.0027746215852676157
+    },
+    "reward_weighted_film_on_high_val": {
+      "n": 76,
+      "identity_mse": 0.04244859144091606,
+      "model_mse": 0.042352307587862015,
+      "relative_improvement": 0.0022682461251526697
+    },
+    "reward_weighted_kernel_on_high_val": {
+      "n": 76,
+      "identity_mse": 0.04244859144091606,
+      "model_mse": 0.05310506746172905,
+      "relative_improvement": -0.2510442787164251
+    }
+  },
+  "best_run": "reward_weighted_film",
+  "best_val_mse": 0.04098624363541603,
+  "identity_val_mse": 0.04110502079129219,
+  "promote_gate_mse_lt_0_03": false,
+  "note": "Exploratory validation latents only. Uniform FiLM is the control. Reward weight is relu(trace loss start - best) normalized to mean 1. Kernel residual adds text-predicted deltas to an identity 3x3 depthwise kernel and an identity 1x1 mix. An earlier kernel run that multiplied two zero-initialized maps was discarded because its gradient was identically zero.",
+  "kernel_init_fix": "identity depthwise and 1x1 plus zero text deltas; first run was a product of two zero matrices and is discarded"
+}

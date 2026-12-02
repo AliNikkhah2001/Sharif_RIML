@@ -1,0 +1,51 @@
+\section{Research path: semantic token routing}
+\label{sec:path}
+\textbf{Proposed only; no results.} Every statement below is a hypothesis. Held-out scores for this path are \textbf{TBD/BLOCKED}.
+
+\textbf{Hypothesis.} Contextual token access at spatial mapper features improves attribute binding over a pooled text vector. Attend-and-Excite changes \emph{generator} attention at inference \cite{attend}. The proposal is mapper-side attention. Neither source establishes a benefit on this teacher.
+
+\begin{center}
+\resizebox{0.58\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\tiny\mdseries, node distance=3mm and 4mm,
+  box/.style={draw,rounded corners=1.5pt,align=center,inner sep=2pt,minimum height=6.5mm,font=\sffamily\tiny\mdseries},
+  arr/.style={-{Latex[length=1.3mm]},semithick}]
+\node[box,fill=black!4] (z) {latent $z$\\spatial feat.\ $h$};
+\node[box,right=of z,fill=black!4] (tok) {frozen tokens\\$e_1,\ldots,e_L$};
+\node[box,below=5.5mm of $(z)!0.5!(tok)$,fill=accent!12] (attn) {masked cross-attn\\$\mathrm{softmax}(QK^\top/\sqrt{d})V$};
+\node[box,below=of attn] (delta) {$\widehat\Delta$ (M1 residual)};
+\node[box,right=8mm of delta] (gen) {frozen $G$\\(no attn edit)};
+\node[box,left=8mm of delta,draw=black!40] (ae) {Attend-and-Excite\\(contrast: edits $G$ attn)};
+\draw[arr] (z) -- (attn);
+\draw[arr] (tok) -- (attn);
+\draw[arr] (attn) -- (delta);
+\draw[arr] (delta) -- (gen);
+\draw[arr,dashed] (ae) -- node[above,font=\sffamily\tiny\mdseries]{not used} (gen);
+\end{tikzpicture}}
+\par\smallskip
+\parbox{0.92\linewidth}{\footnotesize Figure~P1. Path~1 places token routing \emph{inside} the mapper. Attend-and-Excite and related binding methods edit the generator at sampling time \cite{attend,syngen,structured,dividebind}; they are not this residual.}
+\end{center}
+
+\textbf{Related work (why these baselines).}
+Generator-side binding---Attend-and-Excite \cite{attend}, SynGen \cite{syngen}, Structured Diffusion Guidance \cite{structured}, Divide-and-Bind \cite{dividebind}, and InitNO's attention scores \cite{initno}---intervene on UNet cross-attention during multi-step sampling. They do not train a residual onto a stored ReNO latent, and they are not drop-in controls for one-step SD-Turbo at guidance~$0$ \cite{sdturbo,litpath1}.
+The nearest \emph{trained} neighbor with text-token attention inside a noise predictor is LENS \cite{lens}: PCA-coefficient queries attend prompt tokens, with an SD-Turbo training script, but the loss is a reward tilt rather than MSE onto ReNO pairs.
+Noise Projection describes cross-attention in a projector trained with VLM preferences on SDXL \cite{noiseproj}; Golden Noise regresses paired noises with AdaGroupNorm text injection, not token attention \cite{golden}; HyperNoise reuses UNet LoRA under a reward objective without stored $(z,z^*)$ \cite{hypernoise}.
+A 2026-11-22 literature pass found no paper that jointly freezes SD-Turbo, imitates ReNO $z^*$, and uses masked spatial-to-token attention inside a small mapper \cite{litpath1}.
+
+\textbf{Method change.} Keep the M1 FiLM backbone and correction MSE. \path{src/production_mappers.py} stacks one or two masked cross-attention blocks on the stride-two feature only, then upsamples. Queries come from that feature; keys and values from frozen token states, with padding masked. \path{src/token_routing.py} builds three matched trials from \pathconfig: pooled FiLM, one block, and two blocks (checked-in \path{configs/path1_semantic_routing.json} now sets token dimension~$1024$ to match SD-Turbo text width; earlier drafts used~$768$ and are obsolete \cite{litpath1}). \path{src/path1_routing.py} adds a no-prompt control. Checkpoints are selected by validation latent MSE; official VQA selection remains a separate gate.
+
+\textbf{Parameter sweep.} Stage~A: the three architectures at the checked-in budget (batch~$2$, lr~$10^{-3}$, $20$~epochs, wall~$1800$\,s, eval seed~$1234$). Stage~B: inference scales $a\in\{0,0.5,1,1.5\}$ for $z+a\widehat\Delta$ without reading targets. Record tokenization, padding, truncation, parameter count and wall time.
+
+\textbf{Acceptance evidence needed.} Freeze block count and $a$ before test. Require matched held-out official T2I-CompBench Disentangled BLIP-VQA \cite{compbench}, original-unit latent MSE, correction cosine (with undefined-norm count), latency and peak memory, against identity, the teacher, pooled-FiLM M1, and M2--M3. Dominated score--latency frontiers, or matching the no-prompt control, challenge practical benefit. No path-1 validation artifact is accepted evidence.
+
+\textbf{Risks.} Token attention maps are not object masks. Small groups, evaluator artifacts and attention cost can make the comparison inconclusive. Shared teacher, split, evaluator and budget gates apply.
+
+\newcommand{\pathbibliography}{%
+\bibitem{attend} Chefer et al. \emph{Attend-and-Excite}. 2023. \href{https://arxiv.org/abs/2301.13826}{arXiv:2301.13826}.
+\bibitem{syngen} Rassin et al. \emph{Linguistic Binding in Diffusion Models}. 2023. \href{https://arxiv.org/abs/2306.08877}{arXiv:2306.08877}.
+\bibitem{structured} Feng et al. \emph{Training-Free Structured Diffusion Guidance}. ICLR, 2023. \href{https://arxiv.org/abs/2212.05032}{arXiv:2212.05032}.
+\bibitem{dividebind} Li et al. \emph{Divide \& Bind Your Attention}. BMVC, 2023. \href{https://arxiv.org/abs/2307.10864}{arXiv:2307.10864}.
+\bibitem{initno} Guo et al. \emph{InitNO}. CVPR, 2024. \href{https://arxiv.org/abs/2404.04650}{arXiv:2404.04650}.
+\bibitem{lens} Jeon and Lee. \emph{LENS: Low-Frequency Eigen Noise Shaping}. 2026. \href{https://arxiv.org/abs/2605.07253}{arXiv:2605.07253}.
+\bibitem{noiseproj} Tong et al. \emph{Noise Projection}. 2025. \href{https://arxiv.org/abs/2510.14526}{arXiv:2510.14526}.
+\bibitem{litpath1} Path~1 literature depth note, 2026-11-22; \path{research/notes/lit_depth_path1_attend_binding.md}.
+}

@@ -1,0 +1,87 @@
+[{"stream_name":"stderr","time":11.236241193,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":11.236299512,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":12.768522493,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.768555322,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.768564373,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.768567043000001,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.578486748,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.578532711,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.578537761,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.578542295,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":81.375483988,"data":"  error: subprocess-exited-with-error\n"}
+,{"stream_name":"stderr","time":81.375535171,"data":"  \n"}
+,{"stream_name":"stderr","time":81.375543476,"data":"  × Building wheel for tokenizers (pyproject.toml) did not run successfully.\n"}
+,{"stream_name":"stderr","time":81.375550536,"data":"  │ exit code: 1\n"}
+,{"stream_name":"stderr","time":81.375555545,"data":"  ╰─\u003e No available output.\n"}
+,{"stream_name":"stderr","time":81.375560773,"data":"  \n"}
+,{"stream_name":"stderr","time":81.37556547,"data":"  note: This error originates from a subprocess, and is likely not a problem with pip.\n"}
+,{"stream_name":"stderr","time":81.37625662,"data":"  ERROR: Failed building wheel for tokenizers\n"}
+,{"stream_name":"stderr","time":81.3779082,"data":"error: failed-wheel-build-for-install\n"}
+,{"stream_name":"stderr","time":81.377948109,"data":"\n"}
+,{"stream_name":"stderr","time":81.377955091,"data":"× Failed to build installable wheels for some pyproject.toml based projects\n"}
+,{"stream_name":"stderr","time":81.377961252,"data":"╰─\u003e tokenizers\n"}
+,{"stream_name":"stderr","time":81.57983967,"data":"  error: subprocess-exited-with-error\n"}
+,{"stream_name":"stderr","time":81.579882966,"data":"  \n"}
+,{"stream_name":"stderr","time":81.579903466,"data":"  × Building wheel for tokenizers (pyproject.toml) did not run successfully.\n"}
+,{"stream_name":"stderr","time":81.579910629,"data":"  │ exit code: 1\n"}
+,{"stream_name":"stderr","time":81.579915605,"data":"  ╰─\u003e No available output.\n"}
+,{"stream_name":"stderr","time":81.579921667,"data":"  \n"}
+,{"stream_name":"stderr","time":81.579926414,"data":"  note: This error originates from a subprocess, and is likely not a problem with pip.\n"}
+,{"stream_name":"stderr","time":81.579931793,"data":"  ERROR: Failed building wheel for tokenizers\n"}
+,{"stream_name":"stderr","time":81.579936514,"data":"error: failed-wheel-build-for-install\n"}
+,{"stream_name":"stderr","time":81.579941271,"data":"\n"}
+,{"stream_name":"stderr","time":81.579961766,"data":"× Failed to build installable wheels for some pyproject.toml based projects\n"}
+,{"stream_name":"stderr","time":81.579964959,"data":"╰─\u003e tokenizers\n"}
+,{"stream_name":"stderr","time":81.579967659,"data":"\n"}
+,{"stream_name":"stderr","time":81.579970166,"data":"  error: subprocess-exited-with-error\n"}
+,{"stream_name":"stderr","time":81.57997274,"data":"  \n"}
+,{"stream_name":"stderr","time":81.579975201,"data":"  × Building wheel for tokenizers (pyproject.toml) did not run successfully.\n"}
+,{"stream_name":"stderr","time":81.579977856,"data":"  │ exit code: 1\n"}
+,{"stream_name":"stderr","time":81.579980369,"data":"  ╰─\u003e No available output.\n"}
+,{"stream_name":"stderr","time":81.579982864,"data":"  \n"}
+,{"stream_name":"stderr","time":81.579985799,"data":"  note: This error originates from a subprocess, and is likely not a problem with pip.\n"}
+,{"stream_name":"stderr","time":81.580013903,"data":"  ERROR: Failed building wheel for tokenizers\n"}
+,{"stream_name":"stderr","time":81.580018817,"data":"error: failed-wheel-build-for-install\n"}
+,{"stream_name":"stderr","time":81.580023246,"data":"\n"}
+,{"stream_name":"stderr","time":81.580027404,"data":"× Failed to build installable wheels for some pyproject.toml based projects\n"}
+,{"stream_name":"stderr","time":81.580031347,"data":"╰─\u003e tokenizers\n"}
+,{"stream_name":"stdout","time":81.630256179,"data":"Experiment status: failed output: /kaggle/working/sd_turbo_smoke\n"}
+,{"stream_name":"stderr","time":85.122475183,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":85.123402328,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":85.123432746,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=900)\n"}
+,{"stream_name":"stderr","time":85.123441483,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":85.123447628,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":85.123452209,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":85.123455664,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":85.123459298,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":85.123463736,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":85.123467956,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":85.123471624,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":85.123475711,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":85.123479584,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":85.123483645,"data":"CalledProcessError                        Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":85.123487395,"data":"/tmp/ipykernel_23/967990518.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":85.123491553,"data":"     14     setup_start = time.monotonic()\n"}
+,{"stream_name":"stderr","time":85.123508578,"data":"     15     cmd = [sys.executable, '-m', 'pip', 'install', '--quiet', 'diffusers==0.30.3', 'transformers==4.44.2', 'accelerate==0.34.2', 'huggingface-hub==0.25.2', 'safetensors==0.4.5']\n"}
+,{"stream_name":"stderr","time":85.123513638,"data":"---\u003e 16     subprocess.run(cmd, check=True, timeout=300)\n"}
+,{"stream_name":"stderr","time":85.123517671,"data":"     17     report['setup_seconds'] = time.monotonic()-setup_start\n"}
+,{"stream_name":"stderr","time":85.123521727,"data":"     18     import diffusers, transformers, huggingface_hub, safetensors\n"}
+,{"stream_name":"stderr","time":85.123525998,"data":"\n"}
+,{"stream_name":"stderr","time":85.123529777,"data":"/usr/lib/python3.13/subprocess.py in run(input, capture_output, timeout, check, *popenargs, **kwargs)\n"}
+,{"stream_name":"stderr","time":85.123536068,"data":"    576         retcode = process.poll()\n"}
+,{"stream_name":"stderr","time":85.123539852,"data":"    577         if check and retcode:\n"}
+,{"stream_name":"stderr","time":85.123543942,"data":"--\u003e 578             raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":85.123548041,"data":"    579                                      output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":85.123552023,"data":"    580     return CompletedProcess(process.args, retcode, stdout, stderr)\n"}
+,{"stream_name":"stderr","time":85.123555943,"data":"\n"}
+,{"stream_name":"stderr","time":85.123560403,"data":"CalledProcessError: Command '['/usr/bin/python3', '-m', 'pip', 'install', '--quiet', 'diffusers==0.30.3', 'transformers==4.44.2', 'accelerate==0.34.2', 'huggingface-hub==0.25.2', 'safetensors==0.4.5']' returned non-zero exit status 1.\n"}
+,{"stream_name":"stderr","time":85.123565335,"data":"\n"}
+,{"stream_name":"stderr","time":87.9611067,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":87.961153571,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":88.188742732,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":88.188779315,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":89.13539652,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":89.220923939,"data":"[NbConvertApp] Writing 11692 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":92.299881794,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":92.930895196,"data":"[NbConvertApp] Writing 299290 bytes to __results__.html\n"}
+]

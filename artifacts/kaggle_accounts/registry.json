@@ -1,0 +1,100 @@
+{
+  "updated_at": "2026-11-22T21:44:24.679878+00:00",
+  "accounts": {
+    "primary": {
+      "username": "alinikkhah2001",
+      "label": "primary",
+      "token_file": "/Users/alinikkhah/.kaggle/accounts/primary/mcp_access_token",
+      "fallback_token_file": "/Users/alinikkhah/.kaggle/mcp_access_token",
+      "role": "main teacher GPU + CPU inventory"
+    },
+    "secondary": {
+      "username": "alinikkhahiyan",
+      "label": "secondary",
+      "token_file": "/Users/alinikkhah/.kaggle/accounts/secondary/access_token",
+      "role": "parallel GPU capacity"
+    }
+  },
+  "kernels": [
+    {
+      "account": "primary",
+      "username": "alinikkhah2001",
+      "slug": "reno-teacher-fresh15-1-of-2",
+      "url": "https://www.kaggle.com/code/alinikkhah2001/reno-teacher-fresh15-1-of-2",
+      "kind": "teacher-gpu",
+      "shard": "1-of-2",
+      "status_note": "RUNNING; silent logs until zip"
+    },
+    {
+      "account": "primary",
+      "username": "alinikkhah2001",
+      "slug": "pipeline-inventory-cpu",
+      "url": "https://www.kaggle.com/code/alinikkhah2001/pipeline-inventory-cpu",
+      "kind": "cpu-inventory"
+    },
+    {
+      "account": "primary",
+      "username": "alinikkhah2001",
+      "slug": "reno-teacher-fresh12-0-of-2",
+      "url": "https://www.kaggle.com/code/alinikkhah2001/reno-teacher-fresh12-0-of-2",
+      "kind": "teacher-gpu",
+      "shard": "0-of-2",
+      "status_note": "COMPLETE 633/633"
+    },
+    {
+      "account": "secondary",
+      "username": "alinikkhahiyan",
+      "slug": "reno-teacher-secfresh1-1-of-2",
+      "url": "https://www.kaggle.com/code/alinikkhahiyan/reno-teacher-secfresh1-1-of-2",
+      "kind": "teacher-gpu",
+      "shard": "1-of-2",
+      "status_note": "NEW tqdm resume from uploaded partial; parallel with fresh15"
+    },
+    {
+      "account": "secondary",
+      "username": "alinikkhahiyan",
+      "slug": "teacher-shard1-fresh7-partial",
+      "url": "https://www.kaggle.com/datasets/alinikkhahiyan/teacher-shard1-fresh7-partial",
+      "kind": "dataset",
+      "status_note": "435-record resume mount"
+    },
+    {
+      "account": "secondary",
+      "username": "alinikkhahiyan",
+      "slug": "mapper-export-trial-trial0-m1w16",
+      "url": "https://www.kaggle.com/code/alinikkhahiyan/mapper-export-trial-trial0-m1w16",
+      "kind": "mapper-gpu",
+      "status_note": "ERROR missing export (race); superseded by trial0r2"
+    },
+    {
+      "account": "secondary",
+      "username": "alinikkhahiyan",
+      "slug": "mapper-export-trial-trial0r2-m1w16",
+      "url": "https://www.kaggle.com/code/alinikkhahiyan/mapper-export-trial-trial0r2-m1w16",
+      "kind": "mapper-gpu",
+      "trial": 0,
+      "status_note": "retry after dataset ready"
+    },
+    {
+      "account": "primary",
+      "username": "alinikkhah2001",
+      "slug": "mapper-export-trial-trial1-m1w32",
+      "url": "https://www.kaggle.com/code/alinikkhah2001/mapper-export-trial-trial1-m1w32",
+      "kind": "mapper-gpu",
+      "trial": 1,
+      "status_note": "parallel with secondary trial0r2"
+    },
+    {
+      "account": "primary",
+      "username": "alinikkhah2001",
+      "slug": "mapper-real-export-v1",
+      "url": "https://www.kaggle.com/datasets/alinikkhah2001/mapper-real-export-v1",
+      "kind": "dataset"
+    }
+  ],
+  "token_locations": {
+    "primary": "~/.kaggle/accounts/primary/mcp_access_token (default CLI also uses ~/.kaggle/mcp_access_token)",
+    "secondary": "~/.kaggle/accounts/secondary/access_token",
+    "helper": "artifacts/kaggle_accounts/kaggle_as.sh primary|secondary ..."
+  }
+}

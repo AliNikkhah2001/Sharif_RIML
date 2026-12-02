@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-tto/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local secrets / credentials (never commit)
+**/*credentials*.json
+**/.kaggle/
+**/mcp_access_token
+**/*access_token*
+**/kaggle.json
+*.pem
+*.key
+
+# Upstream model weight caches (re-download from HF / BLIP; too large for GitHub free)
+data/raw/**
+!data/raw/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+data/external/blip/**/*.pth
+data/external/blip/**/*.bin
+data/external/blip/**/*.safetensors
+
+# Nested clone metadata (vendor source without embedding another .git)
+data/external/T2I-CompBench/.git/
+
+# Duplicate / oversized teacher zip mirrors (extracted trees + Kaggle remain)
+artifacts/kaggle_teacher_downloads/
+teacher-expscale-shard-0-of-2.zip
+teacher-fresh5-shard-1-of-2.zip
+**/teacher-expscale-shard-*-of-2.zip
+**/results.zip
+artifacts/heldout_complete_v9/heldout-images.zip
+
+# GitHub hard limit is 100MB/file — these tensors exceed it (see artifacts/LARGE_FILES_NOT_IN_GIT.md)
+artifacts/mapper_export_merged_v1/train.safetensors
+artifacts/mapper_export_merged_v2/train.safetensors
+artifacts/mapper_export_merged_v2_dedup/train.safetensors
+artifacts/mapper_export_merged_v3/train.safetensors
+artifacts/mapper_real_export_v1/train.safetensors
+
+# LaTeX build intermediates (retain report PDFs and source)
+reports/*.aux
+reports/*.log
+reports/*.out
+reports/*.fls
+reports/*.fdb_latexmk
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.incomplete
+
+# Multi-GB extracted teacher pair trees (npy/png per pair) — stay on disk / Kaggle kernels
+artifacts/kaggle_teacher_expscale0_primary_dl/
+artifacts/kaggle_teacher_expscale1_primary_dl/
+artifacts/kaggle_teacher_expscale_resume_r1/
+teacher-expscale-shard-0-of-2/
+teacher-fresh5-shard-1-of-2/
+# Heavy literature PDF corpus (arxiv links in research notes); keep notes/markdown
+research/literature/papers/
+# Nested CompBench clone (use upstream; see data/external/README.md)
+data/external/T2I-CompBench/

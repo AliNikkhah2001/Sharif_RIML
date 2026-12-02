@@ -1,0 +1,19 @@
+% AUTO from artifacts/heldout_complete_v9/generation.json (heldoutv9).
+% Mapper-to-image generation seconds only; excludes teacher optimization and PNG encode claims beyond recorded field.
+\begin{center}\footnotesize
+\begin{tabular}{lrr}
+\toprule
+Method & $n$ & Mean generation seconds \\
+\midrule
+random & 180 & 0.361 \\
+teacher & 180 & 0.342 \\
+M1 & 180 & 0.345 \\
+M2 & 180 & 0.345 \\
+\bottomrule
+\end{tabular}
+\par\vspace{0.3em}\parbox{0.95\linewidth}{\footnotesize
+Held-out generation latency from \path{artifacts/heldout_complete_v9/generation.json}
+(\texttt{generation\_seconds} per image on Tesla T4). Peak allocated
+$3{,}278{,}142{,}464$ bytes. M3 soft-failed at generation (see \path{m3\_failures.json});
+no M3 latency row. These are not end-to-end teacher optimization times.}
+\end{center}

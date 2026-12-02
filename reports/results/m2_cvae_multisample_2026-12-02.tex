@@ -1,0 +1,59 @@
+\subsection*{M2 CVAE + multi-sample falsification (2026-12-02)}
+\label{sec:m2-cvae-multisample}
+\noindent\textit{Honesty fence --- \textbf{not} Equal-cat BLIP-VQA and \textbf{not} a promotion.
+Bar unchanged: random Equal-cat $0.6135$ / teacher ${\sim}0.7427$ (\texttt{vqav9}).
+Sources:
+\path{artifacts/reports/m2\_cvae\_multisample\_2026-12-02.md},
+\path{artifacts/teacher\_joint\_m2\_full\_2026-12-02/summary.json},
+\path{artifacts/m2\_multisample\_val\_probe\_2026-12-02/summary.json}.}
+
+\paragraph{Setup.}
+Joint partial export \texttt{mapper\_export\_expscale\_partial\_v1}
+($720$ train / $151$ val; no sealed test); production prompt-conditioned M2 CVAE
+(zero-init output); MPS; $15$ epochs; batch $16$.
+Three trials: \texttt{m2\_w128\_ld16\_zinit}, \texttt{m2\_w32\_ld16\_beta01},
+\texttt{m2\_w128\_ld32\_zinit}.
+Multi-sample probe uses best prior-mean checkpoint with $K{=}8$ and
+oracle selector $=$ latent MSE to teacher $z^*$
+(\textbf{not} reward / \textbf{not} BLIP).
+
+\paragraph{Prior-mean val MSE vs identity ($0.041105$).}
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Trial & Best val MSE & Best ep & Rel vs id \\
+\midrule
+\texttt{m2\_w128\_ld16\_zinit} & $0.041065$ & $7$ & $+0.10\%$ \\
+\textbf{\texttt{m2\_w32\_ld16\_beta01}} & $\mathbf{0.041012}$ & $5$ & $\mathbf{+0.23\%}$ \\
+\texttt{m2\_w128\_ld32\_zinit} & $0.041068$ & $10$ & $+0.09\%$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\footnotesize First trial ep\,15 briefly exploded ($\mathrm{val\_mse}{\approx}43$);
+best checkpoint retained at ep\,7.}
+
+\paragraph{Multi-sample oracle ($K{=}8$) on best ckpt.}
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Selector & MSE & Rel vs id \\
+\midrule
+Identity & $0.041105$ & --- \\
+Prior mean & $0.041012$ & $+0.23\%$ \\
+Mean-of-$K$ & $0.041012$ & $+0.23\%$ \\
+Best-of-$K$ oracle & $0.041008$ & $+0.23\%$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Honest bottom line.}
+\begin{itemize}\setlength{\itemsep}{0.1em}\footnotesize
+\item CVAE prior-mean and oracle multi-sample stay ${\approx}$ identity on this joint
+  partial export (best lift $+0.23\%$).
+\item Reinforces the bottleneck-MLP lesson (\S\ref{sec:bottleneck-mlp-train-val}):
+  seed-specific near-orthogonal residuals; amortized latent MSE / multi-sample
+  \textbf{without} reward or BLIP selection does not buy CompBench binding.
+\item Longer or wider M2 alone is \textbf{not} the path.
+\item Next remains Phase~A joint four-reward ReNO (Dec~5; \S\ref{sec:phases-a-d});
+  Phase A--D post-run slots stay empty.
+\end{itemize}

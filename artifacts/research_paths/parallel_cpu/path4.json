@@ -1,0 +1,103 @@
+{
+  "assignment_metrics": null,
+  "branches": [
+    {
+      "branch": "baseline",
+      "completed_epochs": 1,
+      "effective_radial_weight": 0.0,
+      "epochs_requested": 1,
+      "label": "synthetic_fixture_not_research",
+      "radial_weight": 0.1,
+      "software_check_diagnostics": {
+        "label": "synthetic_fixture_not_research",
+        "scales": {
+          "0.0": {
+            "correction_cosine_mean": null,
+            "mse_record_mean": 0.010000001107838155,
+            "radial_absolute_error_mean": 0.07422861706254835
+          },
+          "0.5": {
+            "correction_cosine_mean": 0.9999999999993934,
+            "mse_record_mean": 0.002499997497850863,
+            "radial_absolute_error_mean": 0.04205071578537497
+          },
+          "1.0": {
+            "correction_cosine_mean": 0.9999999999995262,
+            "mse_record_mean": 1.2668540984768958e-14,
+            "radial_absolute_error_mean": 2.3223315655703422e-07
+          },
+          "1.5": {
+            "correction_cosine_mean": 0.9999999999995411,
+            "mse_record_mean": 0.0025000085059125455,
+            "radial_absolute_error_mean": 0.051771938823875985
+          }
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "branch": "radial",
+      "completed_epochs": 1,
+      "effective_radial_weight": 0.1,
+      "epochs_requested": 1,
+      "label": "synthetic_fixture_not_research",
+      "radial_weight": 0.1,
+      "software_check_diagnostics": {
+        "label": "synthetic_fixture_not_research",
+        "scales": {
+          "0.0": {
+            "correction_cosine_mean": null,
+            "mse_record_mean": 0.010000001107838155,
+            "radial_absolute_error_mean": 0.07422861706254835
+          },
+          "0.5": {
+            "correction_cosine_mean": 0.9999999999993934,
+            "mse_record_mean": 0.002499997497850863,
+            "radial_absolute_error_mean": 0.04205071578537497
+          },
+          "1.0": {
+            "correction_cosine_mean": 0.9999999999995262,
+            "mse_record_mean": 1.2668540984768958e-14,
+            "radial_absolute_error_mean": 2.3223315655703422e-07
+          },
+          "1.5": {
+            "correction_cosine_mean": 0.9999999999995411,
+            "mse_record_mean": 0.0025000085059125455,
+            "radial_absolute_error_mean": 0.051771938823875985
+          }
+        }
+      },
+      "status": "complete"
+    }
+  ],
+  "config": "configs/path4_geometry.json",
+  "device": "cpu",
+  "evidence_status": "NOT_EVIDENCE",
+  "hypothesis": "Relative to uncapped pooled M1, a radial penalty and train-only correction-norm projection change latent correction geometry (norm error and cosine). Those latent diagnostics are not image-quality or safety findings. The trust radius is a training heuristic.",
+  "main_results_claimed": false,
+  "module": "src/path4_geometry.py",
+  "name": "geometric trust region",
+  "outcome": "SYNTHETIC / NOT_EVIDENCE. Projection of a length-3 correction onto radius 1 produced norm 1.000000. Baseline and radial one-epoch synthetic runs returned status complete. The shared fixture target is a constant 0.1 shift of the input, so a small scale-1 error is a property of that toy target. Scale-grid MSE values are fixture diagnostics. The registered 20-epoch study was not run.",
+  "path": 4,
+  "projection_norm_at_radius_1": 1.0,
+  "provenance_kind": "synthetic_fixture_not_research",
+  "pytest": {
+    "errors": 0,
+    "failures": 0,
+    "file": "tests/path4_test_geometry.py",
+    "ok": true,
+    "passed": 21,
+    "returncode": 0,
+    "seconds": 8.723,
+    "skipped": 0,
+    "stdout_tail": ".....................                                                    [100%]\n21 passed in 8.09s\n",
+    "tests": 21
+  },
+  "real_export_used": false,
+  "recorded_at": "2026-11-22T07:59:36.897031+00:00",
+  "registered_epochs_not_run": 20,
+  "run_label": "SYNTHETIC",
+  "status": "smoke_pass",
+  "still_needs_gpu_or_real_teacher": "Real export with group_id on every prompt, then approved GPU runs of baseline and radial weights 0.1 and 1.0 for the registered 20 epochs. Scale and radius grids stay descriptive until a selection rule is frozen. Official VQA and image generation are separate.",
+  "what_tested": "validate_config on configs/path4_geometry.json; project() clips a hand-built correction onto an L2 ball; one-epoch CPU runs of baseline and radial (weight 0.1) on the synthetic fixture. Registered 20-epoch real runs and radial weight 1.0 were not executed."
+}

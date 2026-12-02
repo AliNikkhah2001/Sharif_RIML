@@ -1,0 +1,196 @@
+{
+  "schema": "riml-live-status-v1",
+  "ts_local": "2026-12-02T16:23:02+03:30",
+  "goal": "Equal-cat BLIP-VQA beat 0.6135 (teacher 0.7427)",
+  "goal_complete": false,
+  "clears_random_0_6135": false,
+  "equal_cat_random": 0.6135,
+  "equal_cat_teacher": 0.7427,
+  "new_equal_cat_score": false,
+  "auth": "primary OAuth still valid from 2026-12-01T14:11:30+0330; secondary KGAT from 2026-11-22 accepted without refresh",
+  "gpu_remaining": "0.00h",
+  "gpu_refresh": "2026-12-05T00:00:00",
+  "tpu_remaining": "20.00h",
+  "do_not_push_while_gpu_remaining_is_0": true,
+  "active_path": "ReNO-gate-first",
+  "not_the_path": [
+    "ImageReward amortize of v2+v3 (control only)",
+    "alinikkhah2001/reno-short-tto-priority-v1"
+  ],
+  "push_ready": {
+    "kernel_id": "alinikkhah2001/reno-short-multireward-gate-v1",
+    "path": "notebooks/kaggle_short_reno_gate",
+    "cpu_dry_run": "artifacts/kaggle_short_reno_gate_dryrun/plan.json",
+    "gpu_path_executed": false,
+    "pushed": false
+  },
+  "follow_on": {
+    "stub": "src/equal_cat_blip_vqa_followon.py",
+    "plan": "artifacts/equal_cat_blip_vqa_followon/plan.json",
+    "dry_run": "artifacts/equal_cat_blip_vqa_followon/dry_run.json",
+    "dry_run_ok": true,
+    "ran_vqa": false,
+    "n_images_scored": 0,
+    "weights": "data/external/blip/model_base_vqa_capfilt_large.pth size_ok header_ok torch_load_not_called",
+    "spacy": "en_core_web_sm 3.8.0 in .venv-tto (spaCy 3.8.18)",
+    "post_gate_command": ".venv-tto/bin/python src/equal_cat_blip_vqa_followon.py --print-score-command",
+    "torch_default_device_during_spacy_import": "cpu"
+  },
+  "short_tto_mps_v3": {
+    "pid": 3931,
+    "alive": true,
+    "finished_latent_pairs": 1,
+    "partial_files": 1,
+    "decoded": false,
+    "log_tail": "prompt 2/12 color_val:281 step 1/7 IR 1.0722 -> 0.9334",
+    "restarted_this_turn": false,
+    "summary": false,
+    "mps_held": true
+  },
+  "watchers_left_running": [
+    4029,
+    34340,
+    60764,
+    86470
+  ],
+  "reno_gate_autopush": {
+    "script": "src/push_reno_gate_when_quota.py",
+    "status_path": "artifacts/push_reno_gate_when_quota/status.json",
+    "events_path": "artifacts/push_reno_gate_when_quota/events.jsonl",
+    "kernel_id": "alinikkhah2001/reno-short-multireward-gate-v1",
+    "kernel_path": "notebooks/kaggle_short_reno_gate",
+    "account": "primary",
+    "last_poll_local": "2026-12-02T16:23:02+03:30",
+    "gpu_remaining": "0.00h",
+    "gpu_used": "32.95h",
+    "gpu_total": "30.00h",
+    "gpu_refresh": "2026-12-05T00:00:00",
+    "tpu_remaining": "20.00h",
+    "push_allowed": false,
+    "pushed": false,
+    "reason": "gpu_remaining_is_0",
+    "goal_complete": false,
+    "watcher_pid": 60898
+  },
+  "secondary_quota": {
+    "account": "secondary",
+    "username": "alinikkhahiyan",
+    "command": "artifacts/kaggle_accounts/kaggle_as.sh secondary quota",
+    "gpu_used": "35.48h",
+    "gpu_remaining": "0.00h",
+    "gpu_total": "30.00h",
+    "gpu_refresh": "2026-12-05T00:00:00",
+    "tpu_remaining": "20.00h",
+    "auth_refresh_needed": false,
+    "pushed": false,
+    "why_not_a_copy": "GPU remaining is 0.00h. The staged kernel id is alinikkhah2001/reno-short-multireward-gate-v1. Secondary username is alinikkhahiyan.",
+    "last_poll_local": "2026-12-01T14:52:42+03:30"
+  },
+  "texture_resume": {
+    "checklist": "artifacts/dec5_kernel_push_ready_2026-12-01.json",
+    "mounts_match_checklist": true,
+    "shard0": "/kaggle/input/notebooks/alinikkhah2001/reno-teacher-expscale-0-of-2/teacher-expscale-shard-0-of-2/dataset",
+    "shard1": "/kaggle/input/notebooks/alinikkhah2001/reno-teacher-expscale-1-of-2/teacher-expscale-shard-1-of-2/dataset",
+    "pushed": false,
+    "autopush_pid": 86470
+  },
+  "pushed_this_turn": false,
+  "texture_resume_autopush": {
+    "script": "src/push_texture_resume_after_gate.py",
+    "status_path": "artifacts/push_texture_resume_after_gate/status.json",
+    "account": "primary",
+    "does_not_push_gate": true,
+    "kernel_ids": [
+      "alinikkhah2001/reno-teacher-expscale-r1-0-of-2",
+      "alinikkhah2001/reno-teacher-expscale-r1-1-of-2"
+    ],
+    "pushed_ids": [],
+    "pending_id": null,
+    "gave_up": [],
+    "reason": "wait_for_gate",
+    "goal_complete": false,
+    "watcher_pid": 86470,
+    "deadline": "2026-12-08T00:00:00+00:00"
+  },
+  "quota_repolled_this_turn": true,
+  "status_script": "src/riml_goal_status.py",
+  "dec5_runbook": "notebooks/kaggle_short_reno_gate/README.md",
+  "watchers_restarted_this_turn": [],
+  "gate_metadata_check": {
+    "checked_local": "2026-12-01T14:53:21+03:30",
+    "enable_gpu": true,
+    "enable_tpu": false,
+    "machine_shape": "NvidiaTeslaT4",
+    "dataset_sources_empty": true,
+    "texture_mounts_match": true
+  },
+  "noun_gate": {
+    "color_val:136": "bird, distinct from the blue bear",
+    "shape_val:83": "square tin, distinct from the round cookie",
+    "shape_val:181": "separate conical volcano",
+    "pass_requires": "all_three",
+    "reward_delta_is_not_a_pass": true
+  },
+  "blip_command": ".venv-tto/bin/python src/equal_cat_blip_vqa_followon.py --print-score-command",
+  "gpu_quota_this_turn": {
+    "polled_local": "2026-12-01T14:55:04+03:30",
+    "primary": {
+      "gpu_used": "32.95h",
+      "gpu_remaining": "0.00h",
+      "gpu_total": "30.00h",
+      "gpu_refresh": "2026-12-05T00:00:00",
+      "tpu_remaining": "20.00h",
+      "push_allowed": false
+    },
+    "secondary": {
+      "gpu_used": "35.48h",
+      "gpu_remaining": "0.00h",
+      "gpu_total": "30.00h",
+      "gpu_refresh": "2026-12-05T00:00:00",
+      "tpu_remaining": "20.00h",
+      "push_allowed": false
+    }
+  },
+  "samples_read_this_turn": [
+    {
+      "path": "artifacts/short_tto_mps_v3/images/00_identity.png",
+      "prompt_id": "color_val:193",
+      "prompt": "a yellow leaf and a green butterfly",
+      "verdict": "Yellow is on the upper wing. Leaves are green and brown. No yellow leaf."
+    },
+    {
+      "path": "artifacts/short_tto_mps_v3/images/00_best.png",
+      "prompt_id": "color_val:193",
+      "prompt": "a yellow leaf and a green butterfly",
+      "verdict": "Same binding miss after ImageReward 0.5446 -> 1.3754. No separate yellow leaf."
+    }
+  ],
+  "scores_schema": {
+    "file": "artifacts/kaggle_short_reno_gate_dryrun/scores_schema.json",
+    "scores_file_schema": "short-reno-gate-scores-v2",
+    "measured_run": false,
+    "phase_a_passed": null
+  },
+  "seed_grid": {
+    "file": "artifacts/equal_cat_blip_vqa_followon/seed_grid.json",
+    "n_images": 180,
+    "per_category": {
+      "color": 60,
+      "shape": 60,
+      "texture": 60
+    },
+    "phase_a_seed_overlaps": 0,
+    "generate_now": false,
+    "ran_vqa": false
+  },
+  "hard_binding_prompts": {
+    "file": "artifacts/gate_hard_binding_prompts_2026-12-01/prompts.json",
+    "feed": "artifacts/gate_hard_binding_prompts_2026-12-01/feed_prompts.json",
+    "n_accepted": 15,
+    "n_rejected": 0,
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "spend_usd": 0.0,
+    "replaces_gate_prompts": false,
+    "equal_cat_scored": false
+  }
+}

@@ -1,0 +1,55 @@
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  6.23it/s]Loading pipeline components...:  40%|████      | 2/5 [00:00<00:01,  2.20it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  1.72it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  1.84it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+pipeline_ready 2.7s
+wrote color_val_205_12459352_grid.png
+wrote color_val_205_13069641_grid.png
+wrote color_val_205_16822756_grid.png
+wrote color_val_205_20665009_grid.png
+{
+  "schema": "teacher-joint-m1-decode-v1",
+  "ts": "2026-12-01T15:18:12.177004+00:00",
+  "checkpoint": "artifacts/teacher_joint_m1_partial_2026-12-01/m1_w16_last.pt",
+  "not_equal_cat_blip": true,
+  "pairs": [
+    {
+      "prompt_id": "color_val:205",
+      "seed": "12459352130028923403",
+      "prompt": "a blue bird and a yellow canary",
+      "category": "",
+      "grid": "artifacts/teacher_joint_m1_partial_2026-12-01/decode/color_val_205_12459352_grid.png",
+      "latent_mse_identity_vs_teacher": 0.05276915431022644,
+      "latent_mse_m1_vs_teacher": 0.052759043872356415,
+      "m1_beats_identity_latent": true
+    },
+    {
+      "prompt_id": "color_val:205",
+      "seed": "13069641073917817650",
+      "prompt": "a blue bird and a yellow canary",
+      "category": "",
+      "grid": "artifacts/teacher_joint_m1_partial_2026-12-01/decode/color_val_205_13069641_grid.png",
+      "latent_mse_identity_vs_teacher": 0.044600069522857666,
+      "latent_mse_m1_vs_teacher": 0.04511567950248718,
+      "m1_beats_identity_latent": false
+    },
+    {
+      "prompt_id": "color_val:205",
+      "seed": "16822756305352420534",
+      "prompt": "a blue bird and a yellow canary",
+      "category": "",
+      "grid": "artifacts/teacher_joint_m1_partial_2026-12-01/decode/color_val_205_16822756_grid.png",
+      "latent_mse_identity_vs_teacher": 0.04947447404265404,
+      "latent_mse_m1_vs_teacher": 0.049538932740688324,
+      "m1_beats_identity_latent": false
+    },
+    {
+      "prompt_id": "color_val:205",
+      "seed": "2066500903604319327",
+      "prompt": "a blue bird and a yellow canary",
+      "category": "",
+      "grid": "artifacts/teacher_joint_m1_partial_2026-12-01/decode/color_val_205_20665009_grid.png",
+      "latent_mse_identity_vs_teacher": 0.04199273884296417,
+      "latent_mse_m1_vs_teacher": 0.042305827140808105,
+      "m1_beats_identity_latent": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+% Conceptual three-mapper family schematic (no empirical numbers).
+\begin{center}
+\resizebox{0.95\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+  box/.style={draw,rounded corners=1.2pt,align=center,inner sep=3.5pt,minimum width=28mm,minimum height=8mm},
+  srcbox/.style={box,fill=black!5},
+  m1/.style={box,fill=blue!8},
+  m2/.style={box,fill=teal!10},
+  m3/.style={box,fill=orange!12},
+  outbox/.style={box,fill=green!10},
+  arr/.style={-{Latex[length=1.4mm]},semithick}]
+\node[srcbox] (z) {$z$};
+\node[srcbox,below=6mm of z] (e) {$e(p)$};
+\node[m1,right=14mm of z] (m1) {M1 residual\\$f_\theta(z,e)\to\widehat\Delta$};
+\node[m2,right=14mm of m1] (m2) {M2 CVAE\\$u\sim\mathcal N(0,I)$, decode};
+\node[m3,right=14mm of m2] (m3) {M3 diffusion\\$\epsilon_\theta$, DDIM $S$};
+\node[outbox,below=14mm of m2] (hat) {$\hat z^*=z+\widehat\Delta$};
+\node[outbox,right=10mm of hat] (img) {$G(\hat z^*,p)$};
+\draw[arr] (z) -- (m1);
+\draw[arr] (e) -| (m1);
+\draw[arr] (m1) -- (m2);
+\draw[arr] (m2) -- (m3);
+\draw[arr] (m1.south) |- (hat);
+\draw[arr] (m2) -- (hat);
+\draw[arr] (m3.south) |- (hat);
+\draw[arr] (hat) -- (img);
+\end{tikzpicture}}
+\par\vspace{0.3em}
+\parbox{0.95\linewidth}{\footnotesize Three supervised mapper families share text conditioning $e(p)$ and correction target $\Delta=z^*-z$.
+Inference adds the predicted correction to $z$ before the frozen generator $G$. Schematic only; not a ranking.}
+\end{center}

@@ -1,0 +1,164 @@
+{
+  "role": "post_hoc_critique_metadata",
+  "replaces_gate_prompts": false,
+  "used_as_generation_prompt": false,
+  "equal_cat_scored": false,
+  "official_gate_digest_sha256": "1baef4609b6c51f05305304f4d4c1e7453500ac7e3171d510f3ca9d447a4910a",
+  "attached": true,
+  "source": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/gate_binding_failure_labels_2026-12-01/labels.json",
+  "model": "particle-ai/particle-1:free",
+  "spend_usd": 0.0,
+  "n": 15,
+  "items": [
+    {
+      "prompt_id": "color_val:12",
+      "failure_modes": [
+        "color_bleed",
+        "object_confusion",
+        "missing_object"
+      ],
+      "binding_critique": "red pigment from the bear can wash onto the book cover making it appear reddish-brown instead of pure brown",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:134",
+      "failure_modes": [
+        "color_swap",
+        "hue_shift",
+        "missing_object"
+      ],
+      "binding_critique": "yellow from the book can reflect onto the vase surface causing a false orange tint on the red ceramic",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:136",
+      "failure_modes": [
+        "missing_bird",
+        "bear_only_render",
+        "color_bleed"
+      ],
+      "binding_critique": "blue fur dye can bleed onto the bird feathers if the model fuses the two animals into one chimeric creature",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:193",
+      "failure_modes": [
+        "color_swap",
+        "missing_object",
+        "fusion"
+      ],
+      "binding_critique": "green pigment from butterfly wings can transfer onto the leaf veins making the yellow leaf appear chartreuse",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:281",
+      "failure_modes": [
+        "count_error",
+        "color_shift",
+        "scene_incoherence"
+      ],
+      "binding_critique": "yellow glow from each stoplight can bloom together into a single amber haze obscuring individual light units",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "failure_modes": [
+        "missing_separate_peak",
+        "fused_single_peak",
+        "shape_confusion"
+      ],
+      "binding_critique": "The pyramidal geometry can bleed onto the volcano making it angular instead of smoothly conical.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "failure_modes": [
+        "size_inversion",
+        "missing_elephant",
+        "missing_mouse"
+      ],
+      "binding_critique": "The big attribute can leak onto the mouse making it huge while the small attribute shrinks the elephant.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "failure_modes": [
+        "missing_square_tin",
+        "round_only_tin",
+        "shape_binding_error"
+      ],
+      "binding_critique": "The round descriptor from the cookie can transfer onto the tin making it circular instead of square.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "failure_modes": [
+        "size_inversion",
+        "missing_tiger",
+        "missing_kitten"
+      ],
+      "binding_critique": "The big label meant for the tiger can attach to the kitten making it oversized while the tiger shrinks.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "failure_modes": [
+        "size_inversion",
+        "missing_elephant",
+        "missing_cricket"
+      ],
+      "binding_critique": "The big attribute can leak onto the cricket inflating it while the small attribute shrinks the elephant.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "failure_modes": [
+        "texture_leak",
+        "material_swap",
+        "missing_object"
+      ],
+      "binding_critique": "The fluffy attribute can drift onto the tire, making it furry, while the rug loses its pile and reads as smooth rubber.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "failure_modes": [
+        "texture_leak",
+        "transparency_confusion",
+        "material_swap"
+      ],
+      "binding_critique": "Glass transparency can leak onto the wallet, making it see-through, while leather grain migrates to the window pane.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:207",
+      "failure_modes": [
+        "texture_leak",
+        "material_swap",
+        "sheen_misplacement"
+      ],
+      "binding_critique": "Metallic reflectivity can bleed onto the jacket, giving it a hard shine, while the bracelet picks up fabric weave.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "failure_modes": [
+        "texture_leak",
+        "transparency_confusion",
+        "material_swap"
+      ],
+      "binding_critique": "Glass clarity can leak onto the plastic container, making it transparent, while the jar turns cloudy and plastic-like.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "failure_modes": [
+        "texture_leak",
+        "material_swap",
+        "missing_object"
+      ],
+      "binding_critique": "Plastic smoothness can migrate onto the tire, making it glossy, while the bottle picks up rubbery matte texture.",
+      "replaces_official_prompt": false
+    }
+  ]
+}

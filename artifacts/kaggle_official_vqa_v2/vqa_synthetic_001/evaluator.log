@@ -1,0 +1,103 @@
+  0%|          | 0/8 [00:00<?, ?it/s]BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+start VQA1/8!
+Number of Processed Images: 1
+Creating vqa datasets
+Creating model
+load checkpoint from /tmp/riml_vqa_cache_kki9ckzv/model_base_vqa_capfilt_large.pth
+CHECKPOINT_MISSING_KEYS: [] UNEXPECTED_KEYS: []
+Start training
+ 12%|█▎        | 1/8 [00:16<01:58, 16.86s/it]Generate VQA test result:  [0/1]  eta: 0:00:04    time: 4.8426  data: 0.1390  max mem: 1482
+Generate VQA test result: Total time: 0:00:04 (4.8910 s / it)
+result file saved to /kaggle/working/vqa_synthetic_001/official_run/annotation1_blip/VQA/result/vqa_result.json
+Training time 0:00:04
+end VQA1/8!
+start VQA2/8!
+Number of Processed Images: 1
+Creating vqa datasets
+Creating model
+load checkpoint from /tmp/riml_vqa_cache_kki9ckzv/model_base_vqa_capfilt_large.pth
+CHECKPOINT_MISSING_KEYS: [] UNEXPECTED_KEYS: []
+Start training
+ 25%|██▌       | 2/8 [00:26<01:17, 12.88s/it]Generate VQA test result:  [0/1]  eta: 0:00:00    time: 0.2246  data: 0.0903  max mem: 1482
+Generate VQA test result: Total time: 0:00:00 (0.2586 s / it)
+result file saved to /kaggle/working/vqa_synthetic_001/official_run/annotation2_blip/VQA/result/vqa_result.json
+Training time 0:00:00
+end VQA2/8!
+start VQA3/8!
+Number of Processed Images: 1
+Creating vqa datasets
+Creating model
+load checkpoint from /tmp/riml_vqa_cache_kki9ckzv/model_base_vqa_capfilt_large.pth
+CHECKPOINT_MISSING_KEYS: [] UNEXPECTED_KEYS: []
+Start training
+ 38%|███▊      | 3/8 [00:37<00:58, 11.63s/it]Generate VQA test result:  [0/1]  eta: 0:00:00    time: 0.2214  data: 0.0866  max mem: 1482
+Generate VQA test result: Total time: 0:00:00 (0.2558 s / it)
+result file saved to /kaggle/working/vqa_synthetic_001/official_run/annotation3_blip/VQA/result/vqa_result.json
+Training time 0:00:00
+end VQA3/8!
+start VQA4/8!
+Number of Processed Images: 1
+Creating vqa datasets
+Creating model
+load checkpoint from /tmp/riml_vqa_cache_kki9ckzv/model_base_vqa_capfilt_large.pth
+CHECKPOINT_MISSING_KEYS: [] UNEXPECTED_KEYS: []
+Start training
+ 50%|█████     | 4/8 [00:47<00:44, 11.12s/it]Generate VQA test result:  [0/1]  eta: 0:00:00    time: 0.2282  data: 0.0924  max mem: 1482
+Generate VQA test result: Total time: 0:00:00 (0.2647 s / it)
+result file saved to /kaggle/working/vqa_synthetic_001/official_run/annotation4_blip/VQA/result/vqa_result.json
+Training time 0:00:00
+end VQA4/8!
+start VQA5/8!
+Number of Processed Images: 1
+Creating vqa datasets
+Creating model
+load checkpoint from /tmp/riml_vqa_cache_kki9ckzv/model_base_vqa_capfilt_large.pth
+CHECKPOINT_MISSING_KEYS: [] UNEXPECTED_KEYS: []
+Start training
+ 62%|██████▎   | 5/8 [00:57<00:32, 10.75s/it]Generate VQA test result:  [0/1]  eta: 0:00:00    time: 0.2195  data: 0.0836  max mem: 1482
+Generate VQA test result: Total time: 0:00:00 (0.2555 s / it)
+result file saved to /kaggle/working/vqa_synthetic_001/official_run/annotation5_blip/VQA/result/vqa_result.json
+Training time 0:00:00
+end VQA5/8!
+start VQA6/8!
+Number of Processed Images: 1
+Creating vqa datasets
+Creating model
+load checkpoint from /tmp/riml_vqa_cache_kki9ckzv/model_base_vqa_capfilt_large.pth
+CHECKPOINT_MISSING_KEYS: [] UNEXPECTED_KEYS: []
+Start training
+ 75%|███████▌  | 6/8 [01:07<00:21, 10.53s/it]Generate VQA test result:  [0/1]  eta: 0:00:00    time: 0.2203  data: 0.0858  max mem: 1482
+Generate VQA test result: Total time: 0:00:00 (0.2551 s / it)
+result file saved to /kaggle/working/vqa_synthetic_001/official_run/annotation6_blip/VQA/result/vqa_result.json
+Training time 0:00:00
+end VQA6/8!
+start VQA7/8!
+Number of Processed Images: 1
+Creating vqa datasets
+Creating model
+load checkpoint from /tmp/riml_vqa_cache_kki9ckzv/model_base_vqa_capfilt_large.pth
+CHECKPOINT_MISSING_KEYS: [] UNEXPECTED_KEYS: []
+Start training
+ 88%|████████▊ | 7/8 [01:17<00:10, 10.36s/it]Generate VQA test result:  [0/1]  eta: 0:00:00    time: 0.2247  data: 0.0902  max mem: 1482
+Generate VQA test result: Total time: 0:00:00 (0.2595 s / it)
+result file saved to /kaggle/working/vqa_synthetic_001/official_run/annotation7_blip/VQA/result/vqa_result.json
+Training time 0:00:00
+end VQA7/8!
+start VQA8/8!
+Number of Processed Images: 1
+Creating vqa datasets
+Creating model
+load checkpoint from /tmp/riml_vqa_cache_kki9ckzv/model_base_vqa_capfilt_large.pth
+CHECKPOINT_MISSING_KEYS: [] UNEXPECTED_KEYS: []
+Start training
+100%|██████████| 8/8 [01:27<00:00, 10.26s/it]100%|██████████| 8/8 [01:27<00:00, 10.96s/it]
+Generate VQA test result:  [0/1]  eta: 0:00:00    time: 0.2341  data: 0.0952  max mem: 1482
+Generate VQA test result: Total time: 0:00:00 (0.2693 s / it)
+result file saved to /kaggle/working/vqa_synthetic_001/official_run/annotation8_blip/VQA/result/vqa_result.json
+Training time 0:00:00
+end VQA8/8!
+BLIP-VQA score: 0.3077 !
+

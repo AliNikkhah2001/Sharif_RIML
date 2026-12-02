@@ -1,0 +1,28 @@
+{
+  "pair_id": "529f7e0a6bd55f6b7dbd11624bcd6937911283fdbe4f8e7f1a92ac61511b6d03",
+  "path": "artifacts/teacher_test_180_v1/pairs/529f7e0a6bd55f6b7dbd11624bcd6937911283fdbe4f8e7f1a92ac61511b6d03/image.png",
+  "prompt": "an oblong eggplant and a teardrop fig.",
+  "prompt_id": "shape_val:192",
+  "seed": "6378972185675827701",
+  "split": "test",
+  "category": "shape",
+  "best_index": 48,
+  "weighted_reward_loss": 55.1875,
+  "losses": {
+    "CLIP": 48.34375,
+    "HPS": 0.75244140625,
+    "ImageReward": 2.69921875,
+    "PickScore": 7.6875
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 77,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/077_shape_529f7e0a6b.png"
+}

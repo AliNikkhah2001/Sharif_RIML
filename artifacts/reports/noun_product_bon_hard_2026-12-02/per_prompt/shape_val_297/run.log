@@ -1,0 +1,33 @@
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:01<00:05,  1.33s/it]Loading pipeline components...:  40%|████      | 2/5 [00:01<00:01,  1.56it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:02<00:01,  1.02it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  1.71it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+models_ready
+=== shape_val:297 nouns=['big elephant', 'small mouse'] ===
+  k0: ir=None clip=0.305 noun_min=0.207 noun_prod=0.0580 [0.2798885703086853, 0.20709875226020813]
+  k1: ir=None clip=0.334 noun_min=0.250 noun_prod=0.0707 [0.283290296792984, 0.24952085316181183]
+  k2: ir=None clip=0.320 noun_min=0.202 noun_prod=0.0565 [0.27887555956840515, 0.202463299036026]
+  k3: ir=None clip=0.283 noun_min=0.190 noun_prod=0.0522 [0.275296151638031, 0.18954312801361084]
+  k4: ir=None clip=0.315 noun_min=0.210 noun_prod=0.0589 [0.2802664041519165, 0.21006514132022858]
+  k5: ir=None clip=0.308 noun_min=0.204 noun_prod=0.0568 [0.27790361642837524, 0.20425546169281006]
+  k6: ir=None clip=0.302 noun_min=0.188 noun_prod=0.0497 [0.264479398727417, 0.18788966536521912]
+  k7: ir=None clip=0.308 noun_min=0.203 noun_prod=0.0546 [0.26898813247680664, 0.20299872756004333]
+  k8: ir=None clip=0.300 noun_min=0.196 noun_prod=0.0543 [0.2774341404438019, 0.1957886517047882]
+  k9: ir=None clip=0.286 noun_min=0.186 noun_prod=0.0511 [0.2752479910850525, 0.18552634119987488]
+  k10: ir=None clip=0.289 noun_min=0.203 noun_prod=0.0572 [0.28185194730758667, 0.20309770107269287]
+  k11: ir=None clip=0.300 noun_min=0.196 noun_prod=0.0535 [0.2724863886833191, 0.19630718231201172]
+  k12: ir=None clip=0.308 noun_min=0.200 noun_prod=0.0535 [0.26665738224983215, 0.20044991374015808]
+  k13: ir=None clip=0.322 noun_min=0.219 noun_prod=0.0602 [0.27499136328697205, 0.21898937225341797]
+  k14: ir=None clip=0.323 noun_min=0.238 noun_prod=0.0649 [0.27264922857284546, 0.23791491985321045]
+  k15: ir=None clip=0.311 noun_min=0.211 noun_prod=0.0581 [0.27597108483314514, 0.21067750453948975]
+{
+  "schema": "noun-min-bon-select-v2",
+  "ts": "2026-12-02T12:39:31.295423+00:00",
+  "n": 16,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.0424221009016037,
+  "frac_noun_min_improves": 1.0,
+  "mean_delta_noun_product": 0.012722262865425993,
+  "frac_noun_product_improves": 1.0,
+  "wall_sec": 19.703962802886963
+}

@@ -1,0 +1,28 @@
+{
+  "pair_id": "c4afe7e06a5c1e2e8d7afb0dee485ebe4d0f17f8f5d18ca1f6b35d04002e7b37",
+  "path": "artifacts/teacher_test_180_v1/pairs/c4afe7e06a5c1e2e8d7afb0dee485ebe4d0f17f8f5d18ca1f6b35d04002e7b37/image.png",
+  "prompt": "a tall skyscraper and a short lamppost",
+  "prompt_id": "shape_val:23",
+  "seed": "2140409898425586504",
+  "split": "test",
+  "category": "shape",
+  "best_index": 49,
+  "weighted_reward_loss": 55.46875,
+  "losses": {
+    "CLIP": 50.6875,
+    "HPS": 0.71826171875,
+    "ImageReward": 0.8583984375,
+    "PickScore": 6.953125
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 80,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/080_shape_c4afe7e06a.png"
+}

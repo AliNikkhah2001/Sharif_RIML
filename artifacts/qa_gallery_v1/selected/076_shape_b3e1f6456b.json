@@ -1,0 +1,28 @@
+{
+  "pair_id": "b3e1f6456b96d843b843f1e813df0e8bcc6fd3aba79611c8a376151cad1eec7a",
+  "path": "artifacts/teacher_test_180_v1/pairs/b3e1f6456b96d843b843f1e813df0e8bcc6fd3aba79611c8a376151cad1eec7a/image.png",
+  "prompt": "a big mountain and a small tree",
+  "prompt_id": "shape_val:209",
+  "seed": "15656971780203742713",
+  "split": "test",
+  "category": "shape",
+  "best_index": 49,
+  "weighted_reward_loss": 55.15625,
+  "losses": {
+    "CLIP": 50.9375,
+    "HPS": 0.71240234375,
+    "ImageReward": 0.32421875,
+    "PickScore": 6.96875
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 76,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/076_shape_b3e1f6456b.png"
+}

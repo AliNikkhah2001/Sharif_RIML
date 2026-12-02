@@ -1,0 +1,65 @@
+{
+  "export": "mapper_export_merged_v2_dedup",
+  "identity_val_mse": 0.04162290692329407,
+  "identity_train_mse": 0.04144919663667679,
+  "memorization_val_to_val": {
+    "epochs": 20,
+    "best_mse": 0.0410662442445755,
+    "gap": 0.0005566626787185669,
+    "elapsed_sec": 76.6992712020874,
+    "beats_identity": true,
+    "hits_promote_0_03": false
+  },
+  "train_self_fit_subset": {
+    "n": 400,
+    "epochs": 15,
+    "identity_mse": 0.04149649664759636,
+    "best_mse": 0.0407809354364872,
+    "gap": 0.0007155612111091614,
+    "elapsed_sec": 72.4671311378479,
+    "hits_promote_0_03": false
+  },
+  "prompt_stats": {
+    "n_train_prompts": 404,
+    "n_val_prompts": 176,
+    "n_overlap_prompts": 127,
+    "n_val_only_prompts": 49,
+    "frac_val_prompts_seen_in_train": 0.7215909090909091
+  },
+  "cross_vs_overlap_with_dedup_ckpt": {
+    "overlap_prompts": {
+      "n": 271,
+      "n_prompts": 127,
+      "pred_mse": 0.04131306707859039,
+      "identity_mse": 0.04152732342481613,
+      "gap": 0.00021425621525850147
+    },
+    "heldout_prompts": {
+      "n": 82,
+      "n_prompts": 49,
+      "pred_mse": 0.04177769646048546,
+      "identity_mse": 0.04193880036473274,
+      "gap": 0.00016110263823065907
+    }
+  },
+  "in_prompt_vs_cross_mean_delta": {
+    "n_multi_prompt_train": 283,
+    "n_leave_one_out_evals": 1593,
+    "in_prompt_sibling_mean_delta_mse": 0.05217198775239331,
+    "cross_global_mean_delta_mse": 0.04138641021266787,
+    "identity_on_multi_prompt_rows": 0.04144439473748207,
+    "in_prompt_gap": -0.01072759301491124,
+    "cross_gap": 5.798452481420302e-05
+  },
+  "ridge_pca_oracle": {
+    "n_pca": 64,
+    "ridge_alpha": 1.0,
+    "pca_delta_mse": 0.06297639012336731,
+    "pca_delta_var": 0.040662381798028946,
+    "pca_r2": -0.548762943503226,
+    "recon_val_mse": 0.041709817945957184,
+    "identity_val_mse": 0.04162290692329407,
+    "recon_gap": -8.691102266311646e-05
+  },
+  "interpretation": "If val\u2192val memorization cannot approach 0.03, capacity/target is the issue. If in-prompt sibling \u0394 helps but cross-prompt mean \u0394 does not, transfer is the issue."
+}

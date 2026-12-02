@@ -1,0 +1,376 @@
+{
+  "schema": "noun-product-bon-hard-merged-v1",
+  "ts": "2026-12-02T12:39:32.624245+00:00",
+  "n_prompts": 5,
+  "mean_delta_noun_min": 0.04997337758541107,
+  "frac_noun_min_improves": 1.0,
+  "mean_delta_noun_product": 0.014572928432889664,
+  "not_equal_cat_blip": true,
+  "results": [
+    {
+      "prompt_id": "color_val:12",
+      "text": "a red bear and a brown book",
+      "nouns": [
+        "red bear",
+        "brown book"
+      ],
+      "required": [
+        "red bear"
+      ],
+      "n": 16,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.35445383191108704,
+        "noun_min": 0.26787659525871277,
+        "noun_product": 0.07852405026373788,
+        "noun_sims": [
+          0.2931351661682129,
+          0.26787659525871277
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.35445383191108704,
+        "noun_min": 0.26787659525871277,
+        "noun_product": 0.07852405026373788,
+        "noun_sims": [
+          0.2931351661682129,
+          0.26787659525871277
+        ]
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3403642475605011,
+        "noun_min": 0.2731846570968628,
+        "noun_product": 0.08130575456456768,
+        "noun_sims": [
+          0.2976219654083252,
+          0.2731846570968628
+        ]
+      },
+      "pick_noun_product": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3403642475605011,
+        "noun_min": 0.2731846570968628,
+        "noun_product": 0.08130575456456768,
+        "noun_sims": [
+          0.2976219654083252,
+          0.2731846570968628
+        ]
+      },
+      "pick_clip": {
+        "k": 3,
+        "ir": null,
+        "clip_full": 0.35871052742004395,
+        "noun_min": 0.2547418475151062,
+        "noun_product": 0.07308717049117952,
+        "noun_sims": [
+          0.28690680861473083,
+          0.2547418475151062
+        ]
+      },
+      "delta_noun_min": 0.005308061838150024,
+      "delta_noun_product": 0.0027817043008298015,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_12/samples/color_val_12_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_12/samples/color_val_12_nounmin_best.png",
+      "nounprod_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_12/samples/color_val_12_nounprod_best.png"
+    },
+    {
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "nouns": [
+        "brown bird",
+        "blue bear"
+      ],
+      "required": [
+        "bird"
+      ],
+      "n": 16,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.27479174733161926,
+        "noun_min": 0.17114102840423584,
+        "noun_product": 0.04201916170449849,
+        "noun_sims": [
+          0.17114102840423584,
+          0.245523601770401
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.27479174733161926,
+        "noun_min": 0.17114102840423584,
+        "noun_product": 0.04201916170449849,
+        "noun_sims": [
+          0.17114102840423584,
+          0.245523601770401
+        ]
+      },
+      "pick_noun_min": {
+        "k": 11,
+        "ir": null,
+        "clip_full": 0.3361205756664276,
+        "noun_min": 0.252463698387146,
+        "noun_product": 0.06478808945966819,
+        "noun_sims": [
+          0.25662338733673096,
+          0.252463698387146
+        ]
+      },
+      "pick_noun_product": {
+        "k": 12,
+        "ir": null,
+        "clip_full": 0.3602266311645508,
+        "noun_min": 0.23322007060050964,
+        "noun_product": 0.06959955886201907,
+        "noun_sims": [
+          0.23322007060050964,
+          0.2984286844730377
+        ]
+      },
+      "pick_clip": {
+        "k": 12,
+        "ir": null,
+        "clip_full": 0.3602266311645508,
+        "noun_min": 0.23322007060050964,
+        "noun_product": 0.06959955886201907,
+        "noun_sims": [
+          0.23322007060050964,
+          0.2984286844730377
+        ]
+      },
+      "delta_noun_min": 0.08132266998291016,
+      "delta_noun_product": 0.027580397157520586,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_136/samples/color_val_136_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_136/samples/color_val_136_nounmin_best.png",
+      "nounprod_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_136/samples/color_val_136_nounprod_best.png"
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "text": "The big elephant and the small mouse made an unlikely pair.",
+      "nouns": [
+        "big elephant",
+        "small mouse"
+      ],
+      "required": [
+        "big elephant"
+      ],
+      "n": 16,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3052622675895691,
+        "noun_min": 0.20709875226020813,
+        "noun_product": 0.05796457368282226,
+        "noun_sims": [
+          0.2798885703086853,
+          0.20709875226020813
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3052622675895691,
+        "noun_min": 0.20709875226020813,
+        "noun_product": 0.05796457368282226,
+        "noun_sims": [
+          0.2798885703086853,
+          0.20709875226020813
+        ]
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3335416913032532,
+        "noun_min": 0.24952085316181183,
+        "noun_product": 0.07068683654824826,
+        "noun_sims": [
+          0.283290296792984,
+          0.24952085316181183
+        ]
+      },
+      "pick_noun_product": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3335416913032532,
+        "noun_min": 0.24952085316181183,
+        "noun_product": 0.07068683654824826,
+        "noun_sims": [
+          0.283290296792984,
+          0.24952085316181183
+        ]
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3335416913032532,
+        "noun_min": 0.24952085316181183,
+        "noun_product": 0.07068683654824826,
+        "noun_sims": [
+          0.283290296792984,
+          0.24952085316181183
+        ]
+      },
+      "delta_noun_min": 0.0424221009016037,
+      "delta_noun_product": 0.012722262865425993,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/shape_val_297/samples/shape_val_297_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/shape_val_297/samples/shape_val_297_nounmin_best.png",
+      "nounprod_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/shape_val_297/samples/shape_val_297_nounprod_best.png"
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "text": "a big elephant and a small cricket",
+      "nouns": [
+        "big elephant",
+        "small cricket"
+      ],
+      "required": [
+        "big elephant"
+      ],
+      "n": 16,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31269291043281555,
+        "noun_min": 0.1532212346792221,
+        "noun_product": 0.043132368411183286,
+        "noun_sims": [
+          0.2815038561820984,
+          0.1532212346792221
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31269291043281555,
+        "noun_min": 0.1532212346792221,
+        "noun_product": 0.043132368411183286,
+        "noun_sims": [
+          0.2815038561820984,
+          0.1532212346792221
+        ]
+      },
+      "pick_noun_min": {
+        "k": 11,
+        "ir": null,
+        "clip_full": 0.3281150460243225,
+        "noun_min": 0.17846901714801788,
+        "noun_product": 0.049653989975710466,
+        "noun_sims": [
+          0.27822190523147583,
+          0.17846901714801788
+        ]
+      },
+      "pick_noun_product": {
+        "k": 11,
+        "ir": null,
+        "clip_full": 0.3281150460243225,
+        "noun_min": 0.17846901714801788,
+        "noun_product": 0.049653989975710466,
+        "noun_sims": [
+          0.27822190523147583,
+          0.17846901714801788
+        ]
+      },
+      "pick_clip": {
+        "k": 11,
+        "ir": null,
+        "clip_full": 0.3281150460243225,
+        "noun_min": 0.17846901714801788,
+        "noun_product": 0.049653989975710466,
+        "noun_sims": [
+          0.27822190523147583,
+          0.17846901714801788
+        ]
+      },
+      "delta_noun_min": 0.025247782468795776,
+      "delta_noun_product": 0.00652162156452718,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/shape_val_96/samples/shape_val_96_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/shape_val_96/samples/shape_val_96_nounmin_best.png",
+      "nounprod_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/shape_val_96/samples/shape_val_96_nounprod_best.png"
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "text": "a leather wallet and a glass window",
+      "nouns": [
+        "leather wallet",
+        "glass window"
+      ],
+      "required": [
+        "leather wallet"
+      ],
+      "n": 16,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31033679842948914,
+        "noun_min": 0.1643964946269989,
+        "noun_product": 0.05096669606106197,
+        "noun_sims": [
+          0.3100230097770691,
+          0.1643964946269989
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31033679842948914,
+        "noun_min": 0.1643964946269989,
+        "noun_product": 0.05096669606106197,
+        "noun_sims": [
+          0.3100230097770691,
+          0.1643964946269989
+        ]
+      },
+      "pick_noun_min": {
+        "k": 8,
+        "ir": null,
+        "clip_full": 0.32231083512306213,
+        "noun_min": 0.2599627673625946,
+        "noun_product": 0.07026434916381774,
+        "noun_sims": [
+          0.2702862024307251,
+          0.2599627673625946
+        ]
+      },
+      "pick_noun_product": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.34203797578811646,
+        "noun_min": 0.23834428191184998,
+        "noun_product": 0.07422535233720673,
+        "noun_sims": [
+          0.311420738697052,
+          0.23834428191184998
+        ]
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.34203797578811646,
+        "noun_min": 0.23834428191184998,
+        "noun_product": 0.07422535233720673,
+        "noun_sims": [
+          0.311420738697052,
+          0.23834428191184998
+        ]
+      },
+      "delta_noun_min": 0.0955662727355957,
+      "delta_noun_product": 0.023258656276144762,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/texture_val_15/samples/texture_val_15_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/texture_val_15/samples/texture_val_15_nounmin_best.png",
+      "nounprod_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/texture_val_15/samples/texture_val_15_nounprod_best.png"
+    }
+  ]
+}

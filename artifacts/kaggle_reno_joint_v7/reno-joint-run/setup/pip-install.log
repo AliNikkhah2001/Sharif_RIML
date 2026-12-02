@@ -1,0 +1,260 @@
+Processing /tmp/reno-inputs-nirwbf3m/environment/hpsv2-1.2.0-py3-none-any.whl
+Processing /tmp/reno-inputs-nirwbf3m/environment/image_reward-1.5-py3-none-any.whl
+Processing /tmp/reno-inputs-nirwbf3m/memsave_source
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting diffusers==0.32.2
+  Downloading diffusers-0.32.2-py3-none-any.whl.metadata (18 kB)
+Collecting transformers==4.49.0
+  Downloading transformers-4.49.0-py3-none-any.whl.metadata (44 kB)
+Collecting tokenizers==0.21.1
+  Downloading tokenizers-0.21.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)
+Collecting accelerate==1.3.0
+  Downloading accelerate-1.3.0-py3-none-any.whl.metadata (19 kB)
+Collecting huggingface-hub==0.29.3
+  Downloading huggingface_hub-0.29.3-py3-none-any.whl.metadata (13 kB)
+Collecting safetensors==0.5.3
+  Downloading safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (3.8 kB)
+Collecting openai-clip==1.0.1
+  Downloading openai-clip-1.0.1.tar.gz (1.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 8.1 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting wandb==0.19.11
+  Downloading wandb-0.19.11-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (10 kB)
+Requirement already satisfied: torch>=1.9.0 in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (2.11.0+cu130)
+Requirement already satisfied: torchvision in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (0.26.0+cu130)
+Requirement already satisfied: regex in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (2025.11.3)
+Collecting ftfy (from hpsv2==1.2.0)
+  Downloading ftfy-6.3.1-py3-none-any.whl.metadata (7.3 kB)
+Requirement already satisfied: einops in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (0.8.2)
+Requirement already satisfied: pandas in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (2.3.3)
+Collecting braceexpand (from hpsv2==1.2.0)
+  Downloading braceexpand-0.1.7-py2.py3-none-any.whl.metadata (3.0 kB)
+Requirement already satisfied: fsspec in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (2025.12.0)
+Requirement already satisfied: tqdm in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (4.67.3)
+Requirement already satisfied: sentencepiece in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (0.2.2)
+Collecting protobuf<4 (from hpsv2==1.2.0)
+  Downloading protobuf-3.20.3-py2.py3-none-any.whl.metadata (720 bytes)
+Requirement already satisfied: timm in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (1.0.30)
+Collecting webdataset (from hpsv2==1.2.0)
+  Downloading webdataset-1.0.2-py3-none-any.whl.metadata (12 kB)
+Requirement already satisfied: pyarrow in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (23.0.1)
+Collecting pytest-split==0.8.0 (from hpsv2==1.2.0)
+  Downloading pytest_split-0.8.0-py3-none-any.whl.metadata (9.4 kB)
+Collecting pytest==7.2.0 (from hpsv2==1.2.0)
+  Downloading pytest-7.2.0-py3-none-any.whl.metadata (7.8 kB)
+Requirement already satisfied: requests in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (2.34.2)
+Requirement already satisfied: clint in /usr/local/lib/python3.13/dist-packages (from hpsv2==1.2.0) (0.5.1)
+Collecting timm (from hpsv2==1.2.0)
+  Downloading timm-0.6.13-py3-none-any.whl.metadata (38 kB)
+Collecting fairscale==0.4.13 (from image-reward==1.5)
+  Downloading fairscale-0.4.13.tar.gz (266 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: datasets>=2.11.0 in /usr/local/lib/python3.13/dist-packages (from image-reward==1.5) (4.8.5)
+Requirement already satisfied: importlib-metadata in /usr/local/lib/python3.13/dist-packages (from diffusers==0.32.2) (8.9.0)
+Requirement already satisfied: filelock in /usr/local/lib/python3.13/dist-packages (from diffusers==0.32.2) (4.2.4)
+Requirement already satisfied: numpy in /usr/local/lib/python3.13/dist-packages (from diffusers==0.32.2) (2.1.3)
+Requirement already satisfied: Pillow in /usr/local/lib/python3.13/dist-packages (from diffusers==0.32.2) (13.0.0)
+Requirement already satisfied: packaging>=20.0 in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0) (26.3)
+Requirement already satisfied: pyyaml>=5.1 in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0) (6.0.3)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub==0.29.3) (4.16.0)
+Requirement already satisfied: psutil in /usr/local/lib/python3.13/dist-packages (from accelerate==1.3.0) (5.9.5)
+Requirement already satisfied: click!=8.0.0,>=7.1 in /usr/local/lib/python3.13/dist-packages (from wandb==0.19.11) (8.5.0)
+Collecting docker-pycreds>=0.4.0 (from wandb==0.19.11)
+  Downloading docker_pycreds-0.4.0-py2.py3-none-any.whl.metadata (1.8 kB)
+Collecting gitpython!=3.1.29,>=1.0.0 (from wandb==0.19.11)
+  Downloading gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: platformdirs in /usr/local/lib/python3.13/dist-packages (from wandb==0.19.11) (4.13.5)
+Requirement already satisfied: pydantic<3 in /usr/local/lib/python3.13/dist-packages (from wandb==0.19.11) (2.14.1)
+Requirement already satisfied: sentry-sdk>=2.0.0 in /usr/local/lib/python3.13/dist-packages (from wandb==0.19.11) (2.73.0)
+Collecting setproctitle (from wandb==0.19.11)
+  Downloading setproctitle-1.3.8-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (10 kB)
+Requirement already satisfied: setuptools in /usr/local/lib/python3.13/dist-packages (from wandb==0.19.11) (81.0.0)
+Requirement already satisfied: attrs>=19.2.0 in /usr/local/lib/python3.13/dist-packages (from pytest==7.2.0->hpsv2==1.2.0) (26.1.0)
+Requirement already satisfied: iniconfig in /usr/local/lib/python3.13/dist-packages (from pytest==7.2.0->hpsv2==1.2.0) (2.3.1)
+Requirement already satisfied: pluggy<2.0,>=0.12 in /usr/local/lib/python3.13/dist-packages (from pytest==7.2.0->hpsv2==1.2.0) (1.7.0)
+Requirement already satisfied: annotated-types>=0.6.0 in /usr/local/lib/python3.13/dist-packages (from pydantic<3->wandb==0.19.11) (0.8.0)
+Requirement already satisfied: pydantic-core==2.50.1 in /usr/local/lib/python3.13/dist-packages (from pydantic<3->wandb==0.19.11) (2.50.1)
+Requirement already satisfied: typing-inspection>=0.4.4 in /usr/local/lib/python3.13/dist-packages (from pydantic<3->wandb==0.19.11) (0.4.4)
+Requirement already satisfied: charset_normalizer<4,>=2 in /usr/local/lib/python3.13/dist-packages (from requests->hpsv2==1.2.0) (3.4.9)
+Requirement already satisfied: idna<4,>=2.5 in /usr/local/lib/python3.13/dist-packages (from requests->hpsv2==1.2.0) (3.20)
+Requirement already satisfied: urllib3<3,>=1.26 in /usr/local/lib/python3.13/dist-packages (from requests->hpsv2==1.2.0) (2.8.0)
+Requirement already satisfied: certifi>=2023.5.7 in /usr/local/lib/python3.13/dist-packages (from requests->hpsv2==1.2.0) (2026.10.23)
+Requirement already satisfied: dill<0.4.2,>=0.3.0 in /usr/local/lib/python3.13/dist-packages (from datasets>=2.11.0->image-reward==1.5) (0.4.1)
+Requirement already satisfied: httpx<1.0.0 in /usr/local/lib/python3.13/dist-packages (from datasets>=2.11.0->image-reward==1.5) (0.28.1)
+Requirement already satisfied: xxhash in /usr/local/lib/python3.13/dist-packages (from datasets>=2.11.0->image-reward==1.5) (4.0.2)
+Requirement already satisfied: multiprocess<0.70.20 in /usr/local/lib/python3.13/dist-packages (from datasets>=2.11.0->image-reward==1.5) (0.70.19)
+Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in /usr/local/lib/python3.13/dist-packages (from fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.11.0->image-reward==1.5) (3.14.5)
+Requirement already satisfied: anyio in /usr/local/lib/python3.13/dist-packages (from httpx<1.0.0->datasets>=2.11.0->image-reward==1.5) (4.15.1)
+Requirement already satisfied: httpcore==1.* in /usr/local/lib/python3.13/dist-packages (from httpx<1.0.0->datasets>=2.11.0->image-reward==1.5) (1.0.9)
+Requirement already satisfied: h11>=0.16 in /usr/local/lib/python3.13/dist-packages (from httpcore==1.*->httpx<1.0.0->datasets>=2.11.0->image-reward==1.5) (0.16.0)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.11.0->image-reward==1.5) (2.7.1)
+Requirement already satisfied: aiosignal>=1.4.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.11.0->image-reward==1.5) (1.4.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.11.0->image-reward==1.5) (1.8.0)
+Requirement already satisfied: multidict<8.0,>=4.5 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.11.0->image-reward==1.5) (7.2.0)
+Requirement already satisfied: propcache>=0.2.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.11.0->image-reward==1.5) (0.5.4)
+Requirement already satisfied: yarl<2.0,>=1.25.1 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.11.0->image-reward==1.5) (1.25.1)
+Requirement already satisfied: six>=1.4.0 in /usr/local/lib/python3.13/dist-packages (from docker-pycreds>=0.4.0->wandb==0.19.11) (1.17.0)
+Collecting gitdb<5,>=4.0.1 (from gitpython!=3.1.29,>=1.0.0->wandb==0.19.11)
+  Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython!=3.1.29,>=1.0.0->wandb==0.19.11)
+  Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: sympy>=1.13.3 in /usr/local/lib/python3.13/dist-packages (from torch>=1.9.0->hpsv2==1.2.0) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in /usr/local/lib/python3.13/dist-packages (from torch>=1.9.0->hpsv2==1.2.0) (3.7)
+Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/dist-packages (from torch>=1.9.0->hpsv2==1.2.0) (3.1.6)
+Requirement already satisfied: cuda-toolkit==13.0.2 in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (13.0.2)
+Requirement already satisfied: cuda-bindings<14,>=13.0.3 in /usr/local/lib/python3.13/dist-packages (from torch>=1.9.0->hpsv2==1.2.0) (13.0.3)
+Requirement already satisfied: nvidia-cudnn-cu13==9.19.0.56 in /usr/local/lib/python3.13/dist-packages (from torch>=1.9.0->hpsv2==1.2.0) (9.19.0.56)
+Requirement already satisfied: nvidia-cusparselt-cu13==0.8.0 in /usr/local/lib/python3.13/dist-packages (from torch>=1.9.0->hpsv2==1.2.0) (0.8.0)
+Requirement already satisfied: nvidia-nccl-cu13==2.28.9 in /usr/local/lib/python3.13/dist-packages (from torch>=1.9.0->hpsv2==1.2.0) (2.28.9)
+Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /usr/local/lib/python3.13/dist-packages (from torch>=1.9.0->hpsv2==1.2.0) (3.4.5)
+Requirement already satisfied: triton==3.6.0 in /usr/local/lib/python3.13/dist-packages (from torch>=1.9.0->hpsv2==1.2.0) (3.6.0)
+Requirement already satisfied: nvidia-cublas==13.1.0.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (13.1.0.3)
+Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (13.0.96)
+Requirement already satisfied: nvidia-cufft==12.0.0.61.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (12.0.0.61)
+Requirement already satisfied: nvidia-cufile==1.15.1.6.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (1.15.1.6)
+Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (13.0.85)
+Requirement already satisfied: nvidia-curand==10.4.0.35.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (10.4.0.35)
+Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (12.0.4.66)
+Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (12.6.3.3)
+Requirement already satisfied: nvidia-nvjitlink==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (13.0.88)
+Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (13.0.88)
+Requirement already satisfied: nvidia-nvtx==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=1.9.0->hpsv2==1.2.0) (13.0.85)
+Requirement already satisfied: cuda-pathfinder~=1.1 in /usr/local/lib/python3.13/dist-packages (from cuda-bindings<14,>=13.0.3->torch>=1.9.0->hpsv2==1.2.0) (1.8.4)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.13/dist-packages (from sympy>=1.13.3->torch>=1.9.0->hpsv2==1.2.0) (1.3.0)
+Requirement already satisfied: args in /usr/local/lib/python3.13/dist-packages (from clint->hpsv2==1.2.0) (0.1.0)
+Requirement already satisfied: wcwidth in /usr/local/lib/python3.13/dist-packages (from ftfy->hpsv2==1.2.0) (0.9.3)
+Requirement already satisfied: zipp>=3.20 in /usr/local/lib/python3.13/dist-packages (from importlib-metadata->diffusers==0.32.2) (4.1.2)
+Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.13/dist-packages (from jinja2->torch>=1.9.0->hpsv2==1.2.0) (3.0.4)
+Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.13/dist-packages (from pandas->hpsv2==1.2.0) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /usr/local/lib/python3.13/dist-packages (from pandas->hpsv2==1.2.0) (2025.2)
+Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas->hpsv2==1.2.0) (2026.5)
+Downloading diffusers-0.32.2-py3-none-any.whl (3.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 8.9 MB/s  0:00:00
+Downloading transformers-4.49.0-py3-none-any.whl (10.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.0/10.0 MB 8.6 MB/s  0:00:01
+Downloading tokenizers-0.21.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 11.0 MB/s  0:00:00
+Downloading huggingface_hub-0.29.3-py3-none-any.whl (468 kB)
+Downloading accelerate-1.3.0-py3-none-any.whl (336 kB)
+Downloading safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (471 kB)
+Downloading wandb-0.19.11-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (21.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 21.4/21.4 MB 11.2 MB/s  0:00:01
+Downloading pytest-7.2.0-py3-none-any.whl (316 kB)
+Downloading pytest_split-0.8.0-py3-none-any.whl (11 kB)
+Downloading timm-0.6.13-py3-none-any.whl (549 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 549.1/549.1 kB 6.8 MB/s  0:00:00
+Downloading protobuf-3.20.3-py2.py3-none-any.whl (162 kB)
+Downloading docker_pycreds-0.4.0-py2.py3-none-any.whl (9.0 kB)
+Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+Downloading braceexpand-0.1.7-py2.py3-none-any.whl (5.9 kB)
+Downloading ftfy-6.3.1-py3-none-any.whl (44 kB)
+Downloading setproctitle-1.3.8-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (33 kB)
+Downloading webdataset-1.0.2-py3-none-any.whl (74 kB)
+Building wheels for collected packages: memsave_torch, openai-clip, fairscale
+  Building wheel for memsave_torch (pyproject.toml): started
+  Building wheel for memsave_torch (pyproject.toml): finished with status 'done'
+  Created wheel for memsave_torch: filename=memsave_torch-1.0.0-py3-none-any.whl size=19394 sha256=3034c4d463becc151519e2549f20f491b326cd5da31593c81578a4b428497a3f
+  Stored in directory: /tmp/pip-ephem-wheel-cache-nyqasy_8/wheels/00/4b/50/329e7c5d219055ffc07aef3f267097ba628584ce2e7ecf1499
+  Building wheel for openai-clip (pyproject.toml): started
+  Building wheel for openai-clip (pyproject.toml): finished with status 'done'
+  Created wheel for openai-clip: filename=openai_clip-1.0.1-py3-none-any.whl size=1368629 sha256=130dcf7e724b849c09a1facb0f7b63216442c4e781a85ef0a2f8b7417599e2cc
+  Stored in directory: /root/.cache/pip/wheels/bd/9c/b7/616dc2b70d8ad5a27f22c92eaa29146ee51748b5f0843a430b
+  Building wheel for fairscale (pyproject.toml): started
+  Building wheel for fairscale (pyproject.toml): finished with status 'done'
+  Created wheel for fairscale: filename=fairscale-0.4.13-py3-none-any.whl size=332208 sha256=e9a1b3566d10b460772e8b85b84660b931f25f2f7c25a4558543a2e74b7d6ff2
+  Stored in directory: /root/.cache/pip/wheels/ae/be/cc/0ed7e0acb6d554a56e2847526af906a8333bf4bb4da98a1d0e
+Successfully built memsave_torch openai-clip fairscale
+Installing collected packages: braceexpand, webdataset, smmap, setproctitle, safetensors, pytest, protobuf, ftfy, docker-pycreds, pytest-split, openai-clip, huggingface-hub, gitdb, tokenizers, gitpython, diffusers, wandb, transformers, fairscale, accelerate, timm, memsave_torch, image-reward, hpsv2
+  Attempting uninstall: safetensors
+    Found existing installation: safetensors 0.8.0
+    Uninstalling safetensors-0.8.0:
+      Successfully uninstalled safetensors-0.8.0
+  Attempting uninstall: pytest
+    Found existing installation: pytest 8.4.2
+    Uninstalling pytest-8.4.2:
+      Successfully uninstalled pytest-8.4.2
+  Attempting uninstall: protobuf
+    Found existing installation: protobuf 7.36.2
+    Uninstalling protobuf-7.36.2:
+      Successfully uninstalled protobuf-7.36.2
+  Attempting uninstall: huggingface-hub
+    Found existing installation: huggingface_hub 1.33.0
+    Uninstalling huggingface_hub-1.33.0:
+      Successfully uninstalled huggingface_hub-1.33.0
+  Attempting uninstall: tokenizers
+    Found existing installation: tokenizers 0.23.3
+    Uninstalling tokenizers-0.23.3:
+      Successfully uninstalled tokenizers-0.23.3
+  Attempting uninstall: diffusers
+    Found existing installation: diffusers 0.42.0
+    Uninstalling diffusers-0.42.0:
+      Successfully uninstalled diffusers-0.42.0
+  Attempting uninstall: wandb
+    Found existing installation: wandb 0.28.1
+    Uninstalling wandb-0.28.1:
+      Successfully uninstalled wandb-0.28.1
+  Attempting uninstall: transformers
+    Found existing installation: transformers 5.20.2
+    Uninstalling transformers-5.20.2:
+      Successfully uninstalled transformers-5.20.2
+  Attempting uninstall: accelerate
+    Found existing installation: accelerate 1.15.0
+    Uninstalling accelerate-1.15.0:
+      Successfully uninstalled accelerate-1.15.0
+  Attempting uninstall: timm
+    Found existing installation: timm 1.0.30
+    Uninstalling timm-1.0.30:
+      Successfully uninstalled timm-1.0.30
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+grpcio-tools 1.85.1 requires protobuf<8.0.0,>=7.35.1, but you have protobuf 3.20.3 which is incompatible.
+a2a-sdk 1.3.1 requires protobuf>=5.29.5, but you have protobuf 3.20.3 which is incompatible.
+onnx 1.23.2 requires protobuf>=6.31.1, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-texttospeech 2.38.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-vision 3.16.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+litellm 1.109.1 requires huggingface-hub<2.0,>=0.34.0, but you have huggingface-hub 0.29.3 which is incompatible.
+google-cloud-videointelligence 2.21.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+grpc-google-iam-v1 0.14.6 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-functions 1.25.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-bigquery-connection 1.23.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+grpcio-status 1.84.1 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+tensorflow 2.21.0 requires protobuf<8.0.0,>=6.31.1, but you have protobuf 3.20.3 which is incompatible.
+grain 0.2.18 requires protobuf>=5.28.3, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-dataproc 5.32.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-language 2.22.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+googleapis-common-protos 1.76.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 3.20.3 which is incompatible.
+tensorboard 2.21.0 requires protobuf<8.0.0,>=6.31.1, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-firestore 2.34.1 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-monitoring 2.32.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+proto-plus 1.29.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.29.3 which is incompatible.
+google-cloud-datastore 2.27.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.29.3 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+google-cloud-storage-control 1.17.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-translate 3.28.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-spanner 3.71.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+google-api-core 2.30.3 requires protobuf<8.0.0,>=4.25.8, but you have protobuf 3.20.3 which is incompatible.
+google-cloud-resource-manager 1.19.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+tensorflow-metadata 1.21.0 requires protobuf>=4.25.2; python_version >= "3.11", but you have protobuf 3.20.3 which is incompatible.
+Successfully installed accelerate-1.3.0 braceexpand-0.1.7 diffusers-0.32.2 docker-pycreds-0.4.0 fairscale-0.4.13 ftfy-6.3.1 gitdb-4.0.12 gitpython-3.2.1 hpsv2-1.2.0 huggingface-hub-0.29.3 image-reward-1.5 memsave_torch-1.0.0 openai-clip-1.0.1 protobuf-3.20.3 pytest-7.2.0 pytest-split-0.8.0 safetensors-0.5.3 setproctitle-1.3.8 smmap-5.0.3 timm-0.6.13 tokenizers-0.21.1 transformers-4.49.0 wandb-0.19.11 webdataset-1.0.2

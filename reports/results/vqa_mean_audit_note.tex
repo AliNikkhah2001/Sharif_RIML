@@ -1,0 +1,11 @@
+% Protocol note: official mean audit (compatibility adapter; not a measured score).
+\paragraph{Official BLIP-VQA mean audit.}
+After CompBench writes \path{annotation\_blip/blip\_vqa\_score.txt}, the adapter
+recomputes the mean of per-image audited values and requires
+$\lvert \bar s_{\mathrm{file}}-\bar s_{\mathrm{rows}}\rvert\le 10^{-9}$ via
+\texttt{math.isclose} (absolute tolerance; relative zero). Exact float equality
+failed on CUDA float32 product means in \texttt{vqav8} (color-m1 file mean
+$0.6946716666666665$) even when per-image official answers matched the
+float32 product audit. The tolerance does not relax per-image answer checks.
+This is an output-consistency gate, not evidence of model or environment
+equivalence.

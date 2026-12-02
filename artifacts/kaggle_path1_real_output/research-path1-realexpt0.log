@@ -1,0 +1,117 @@
+[{"stream_name":"stderr","time":6.855444654,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.855514573,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.8555191749999995,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.85552184,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.435603895,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.435637679,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.435642585,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.435646413,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":23.697922073,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":23.698346375,"data":"Output archive: /kaggle/working/research-path-1-trial-0.zip sha256: d8349b18c7ac1a527daa8ef1feef756cb85bfa5ab7c1ded3171ea5e4c0ee4ee6\n"}
+,{"stream_name":"stderr","time":23.698660467,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":23.698673667,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":23.698677587,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":23.69868166,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":23.698684859,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":23.698688401,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":23.698692053,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":23.698695397,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.698698757,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 156, in run\n"}
+,{"stream_name":"stderr","time":23.698702343,"data":"    args = command(settings, code, root)\n"}
+,{"stream_name":"stderr","time":23.698705703,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 107, in command\n"}
+,{"stream_name":"stderr","time":23.698709418,"data":"    data, provenance = token_routing.load_sidecar(export, side, mode='synthetic-fixture' if mode == 'synthetic' else 'real')\n"}
+,{"stream_name":"stderr","time":23.698713254,"data":"                       ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.698717113,"data":"  File \"/kaggle/working/research-code-1-0/src/token_routing.py\", line 107, in load_sidecar\n"}
+,{"stream_name":"stderr","time":23.698720949,"data":"    info = mapper_sweep.read_json(root / 'manifest.json')\n"}
+,{"stream_name":"stderr","time":23.698724725,"data":"  File \"/kaggle/working/research-code-1-0/src/mapper_sweep.py\", line 48, in read_json\n"}
+,{"stream_name":"stderr","time":23.698728595,"data":"    with Path(path).open(encoding='utf-8') as stream:\n"}
+,{"stream_name":"stderr","time":23.698732421,"data":"         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.698747974,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 537, in open\n"}
+,{"stream_name":"stderr","time":23.698760582,"data":"    return io.open(self, mode, buffering, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":23.698763862,"data":"           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.698766837,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/SIDECAR/manifest.json'\n"}
+,{"stream_name":"stdout","time":23.901298719,"data":"Output archive: /kaggle/working/research-path-1-trial-0.zip sha256: d8349b18c7ac1a527daa8ef1feef756cb85bfa5ab7c1ded3171ea5e4c0ee4ee6\n"}
+,{"stream_name":"stderr","time":23.902530761,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":23.902552349,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":23.902556376,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":23.902559083,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":23.902561986,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":23.902564613,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":23.902567035,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":23.902569523,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":23.902572793,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.902589792,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 156, in run\n"}
+,{"stream_name":"stderr","time":23.902594211,"data":"    args = command(settings, code, root)\n"}
+,{"stream_name":"stderr","time":23.902598065,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 107, in command\n"}
+,{"stream_name":"stderr","time":23.902602633,"data":"    data, provenance = token_routing.load_sidecar(export, side, mode='synthetic-fixture' if mode == 'synthetic' else 'real')\n"}
+,{"stream_name":"stderr","time":23.902607174,"data":"                       ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.902611737,"data":"  File \"/kaggle/working/research-code-1-0/src/token_routing.py\", line 107, in load_sidecar\n"}
+,{"stream_name":"stderr","time":23.902616058,"data":"    info = mapper_sweep.read_json(root / 'manifest.json')\n"}
+,{"stream_name":"stderr","time":23.902619905,"data":"  File \"/kaggle/working/research-code-1-0/src/mapper_sweep.py\", line 48, in read_json\n"}
+,{"stream_name":"stderr","time":23.902623685000002,"data":"    with Path(path).open(encoding='utf-8') as stream:\n"}
+,{"stream_name":"stderr","time":23.902627256,"data":"         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.902630662,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 537, in open\n"}
+,{"stream_name":"stderr","time":23.902634212,"data":"    return io.open(self, mode, buffering, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":23.902637779,"data":"           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.902643191,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/SIDECAR/manifest.json'\n"}
+,{"stream_name":"stderr","time":23.902662567,"data":"\n"}
+,{"stream_name":"stderr","time":23.90266516,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":23.902667479,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":23.902669973,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":23.902672337,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":23.902674894,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":23.902677182,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":23.902680804,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":23.902697183,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":23.902701713,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.902712167,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 156, in run\n"}
+,{"stream_name":"stderr","time":23.902716801,"data":"    args = command(settings, code, root)\n"}
+,{"stream_name":"stderr","time":23.902720295,"data":"  File \"/kaggle/working/research-code-1-0/src/research_kaggle_runtime.py\", line 107, in command\n"}
+,{"stream_name":"stderr","time":23.902724017,"data":"    data, provenance = token_routing.load_sidecar(export, side, mode='synthetic-fixture' if mode == 'synthetic' else 'real')\n"}
+,{"stream_name":"stderr","time":23.902727437,"data":"                       ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.90273111,"data":"  File \"/kaggle/working/research-code-1-0/src/token_routing.py\", line 107, in load_sidecar\n"}
+,{"stream_name":"stderr","time":23.902734793,"data":"    info = mapper_sweep.read_json(root / 'manifest.json')\n"}
+,{"stream_name":"stderr","time":23.9027382,"data":"  File \"/kaggle/working/research-code-1-0/src/mapper_sweep.py\", line 48, in read_json\n"}
+,{"stream_name":"stderr","time":23.902741912,"data":"    with Path(path).open(encoding='utf-8') as stream:\n"}
+,{"stream_name":"stderr","time":23.902745415,"data":"         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.902748719999998,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 537, in open\n"}
+,{"stream_name":"stderr","time":23.902752322,"data":"    return io.open(self, mode, buffering, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":23.902755863,"data":"           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.902759388,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/SIDECAR/manifest.json'\n"}
+,{"stream_name":"stderr","time":26.005875881,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":26.006557943,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":26.006575751,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":26.006625174,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":26.006641571,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":26.006647127,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":26.006651193,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":26.006655039,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":26.00665933,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":26.006663107,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":26.006666891,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":26.006670946,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":26.00667478,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":26.006678793,"data":"CalledProcessError                        Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":26.006696025,"data":"/tmp/ipykernel_22/769178790.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":26.006708838,"data":"     17 output = work / ('research-path-' + str(SETTINGS['path']) + '-' + SETTINGS['action'] + '-' + str(SETTINGS['trial']))\n"}
+,{"stream_name":"stderr","time":26.006712802,"data":"     18 env = dict(os.environ, PYTHONPATH=str(code), PYTHONDONTWRITEBYTECODE='1', CUBLAS_WORKSPACE_CONFIG=':4096:8')\n"}
+,{"stream_name":"stderr","time":26.006729284,"data":"---\u003e 19 subprocess.run([sys.executable, '-m', 'src.research_kaggle_runtime', '--settings', str(settings_file), '--code', str(code), '--output', str(output)], cwd=code, env=env, check=True)\n"}
+,{"stream_name":"stderr","time":26.006734475,"data":"\n"}
+,{"stream_name":"stderr","time":26.006739282,"data":"/usr/lib/python3.13/subprocess.py in run(input, capture_output, timeout, check, *popenargs, **kwargs)\n"}
+,{"stream_name":"stderr","time":26.006744112,"data":"    576         retcode = process.poll()\n"}
+,{"stream_name":"stderr","time":26.00674877,"data":"    577         if check and retcode:\n"}
+,{"stream_name":"stderr","time":26.006752627,"data":"--\u003e 578             raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":26.006756653,"data":"    579                                      output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":26.006760588,"data":"    580     return CompletedProcess(process.args, retcode, stdout, stderr)\n"}
+,{"stream_name":"stderr","time":26.006764445,"data":"\n"}
+,{"stream_name":"stderr","time":26.006769243,"data":"CalledProcessError: Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/research-code-1-0/settings.json', '--code', '/kaggle/working/research-code-1-0', '--output', '/kaggle/working/research-path-1-trial-0']' returned non-zero exit status 1.\n"}
+,{"stream_name":"stderr","time":26.006774038,"data":"\n"}
+,{"stream_name":"stderr","time":28.372232689,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":28.372265024,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":28.514105911,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":28.514146912,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":29.289661655,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":29.371107123,"data":"[NbConvertApp] Writing 398815 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":32.11098583,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":32.648853169,"data":"[NbConvertApp] Writing 684084 bytes to __results__.html\n"}
+]

@@ -1,0 +1,55 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{layout-common}[2026/11/19 Independent prototype layouts]
+\RequirePackage{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern}
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{graphicx}
+\RequirePackage{booktabs}
+\RequirePackage{xcolor}
+\RequirePackage{tikz}
+\RequirePackage{microtype}
+\RequirePackage{fancyhdr}
+\RequirePackage{hyperref}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!45!black,pdftitle={Noise optimization report --- update 2026-12-02},pdfauthor={}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.18em}
+\setlength{\parindent}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textsc{Layout \variantnumber{} --- update 2026-12-02}}
+\fancyhead[R]{\small\textsc{Equal-cat gate open}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\statusbox}{\par\noindent\fcolorbox{black}{black!4}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\small\textbf{REPORT UPDATE 2026-12-02.} Shared body adds bottleneck-MLP train/val diagnostic (memorization; not sealed BLIP). Equal-cat bar $0.6135$ still open; Phase A--D post-run slots empty. Do not treat train MSE as a win.}}\par\medskip}
+\newcommand{\reporttitle}{%
+  {\color{accent}\large\bfseries \variantlabel\par}\vspace{0.35em}
+  {\LARGE\bfseries Learning Fast Initial Noise Optimization for Text-to-Image Diffusion Models\par}
+  \vspace{0.55em}{\small Layout \variantnumber{} \quad | \quad Report update 2026-12-02 \quad | \quad Working draft, not final submission\par}\vspace{0.6em}\statusbox}
+\makeatletter
+\newcommand{\reportdiagram}{%
+\if@twocolumn\begin{figure*}[t]\fi
+\begin{center}
+\resizebox{0.58\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\scriptsize\mdseries, node distance=3.5mm and 4.5mm,
+  box/.style={draw,rounded corners=1.5pt,align=center,minimum height=7mm,inner sep=2pt,font=\sffamily\scriptsize\mdseries},
+  arr/.style={-{Latex[length=1.4mm]},semithick}]
+\node[box] (input) {Prompt $p$\\initial noise $z$};
+\node[box,right=of input] (teacher) {Fixed ReNO\\teacher $T$};
+\node[box,right=of teacher] (pairs) {Paired targets\\$(p,z,z^*)$};
+\node[box,below=of pairs] (mapper) {M1 / M2 / M3\\learned mapper};
+\node[box,left=of mapper] (generator) {Frozen generator\\$G$};
+\node[box,left=of generator] (evaluation) {Matched evaluation\\held-out prompts};
+\draw[arr] (input) -- (teacher);
+\draw[arr] (teacher) -- (pairs);
+\draw[arr] (pairs) -- node[right,font=\sffamily\tiny\mdseries] {train} (mapper);
+\draw[arr] (mapper) -- node[above,font=\sffamily\tiny\mdseries] {$\hat z^*$} (generator);
+\draw[arr] (generator) -- (evaluation);
+\end{tikzpicture}}\par\smallskip
+\parbox{0.92\linewidth}{\footnotesize Figure 1. Planned pipeline. Training and held-out evaluation use disjoint prompts; evaluation inputs also provide the prompt and noise to each mapper and generator. The teacher is a separate baseline. This conceptual schematic is not evidence of implementation or results.}
+\end{center}\if@twocolumn\end{figure*}\fi}
+\makeatother
+\newcommand{\pending}{\textit{not run}}
+\newcommand{\tightsection}{\vspace{-0.2em}}
+\endinput

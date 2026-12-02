@@ -1,0 +1,62 @@
+{
+  "schema": "multiagent-local-backoff-v1",
+  "ts": "2026-11-30T15:54:22.965940+00:00",
+  "export_root": "artifacts/mapper_export_merged_v2_dedup",
+  "n_train": 1714,
+  "n_val": 353,
+  "identity_mse_train": 0.04144919291138649,
+  "identity_mse_val": 0.04162290692329407,
+  "residual_mse_equals_identity": true,
+  "energy_ratio_residual_over_z_val": 0.04160914197564125,
+  "mse_z_to_shuffled_y_val": 2.022545576095581,
+  "ridge_pooled_residual_mse_from_e": 0.017073173000675058,
+  "ridge_pooled_residual_mse_from_e_z": 0.01820569031054281,
+  "pooled_residual_variance": 0.01322844540525176,
+  "r2_pooled_residual_e": -0.29064092398165875,
+  "r2_pooled_residual_e_z": -0.3762531992848577,
+  "mean_cosine_pred_vs_true_pooled_residual": 0.04953235884918147,
+  "history_points": [
+    {
+      "name": "hypernoise_local_v1",
+      "n": 1080,
+      "best": 0.04137551039457321,
+      "identity": 0.041520990431308746,
+      "gap": 0.00014548003673553467
+    },
+    {
+      "name": "hypernoise_merged_v1",
+      "n": 1352,
+      "best": 0.04127943143248558,
+      "identity": 0.04147818312048912,
+      "gap": 0.00019875168800354004
+    },
+    {
+      "name": "hypernoise_merged_v2_dedup",
+      "n": 1714,
+      "best": 0.04142099618911743,
+      "identity": 0.04162290692329407,
+      "gap": 0.00020191073417663574
+    }
+  ],
+  "scale_law": {
+    "fit": "log(gap)=a+b*log(n)",
+    "a": -13.698227890571026,
+    "b": 0.7036793564091325,
+    "pred_gap_at_2x": 0.0003455178269193196,
+    "pred_gap_at_10x": 0.0010723121390447258,
+    "pred_gap_at_100x": 0.005420016127837378,
+    "target_gap_for_mse_0_03": 0.011622906923294068,
+    "n_for_gate_extrapolated": null,
+    "gate_reachable_under_powerlaw": false
+  },
+  "verdicts": {
+    "supervised_path_sufficient_for_gate_0_03": false,
+    "more_data_alone_plausible": false,
+    "reason": "Identity floor ~0.0416; historical gaps ~1e-4; power-law extrapolation typically needs astronomical n or is unreachable if slope>=0."
+  },
+  "distinguishable_gain_criteria": {
+    "mse_absolute_drop_vs_identity": 0.005,
+    "mse_promote_gate": 0.03,
+    "vqa_absolute_lift": 0.03
+  }
+}

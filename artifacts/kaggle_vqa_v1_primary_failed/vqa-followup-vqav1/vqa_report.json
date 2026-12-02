@@ -1,0 +1,23 @@
+{
+  "schema": "vqa-followup-report-v1",
+  "tag": "vqav1",
+  "steps": [
+    {
+      "step": "mounts",
+      "elapsed": 3.0512525400000072,
+      "heldout": "None",
+      "compbench": "/kaggle/input/datasets/alinikkhah2001/t2i-compbench-blipvqa-4aa4042",
+      "ckpt": "/kaggle/input/datasets/alinikkhah2001/blip-vqa-capfilt-large-official",
+      "input_children": [
+        "notebooks",
+        "datasets"
+      ]
+    }
+  ],
+  "errors": [
+    "heldout images mount not found"
+  ],
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_23/3659558545.py\", line 48, in <cell line: 0>\n    raise FileNotFoundError('heldout images mount not found')\nFileNotFoundError: heldout images mount not found\n",
+  "elapsed_seconds": 3.0536935119999953
+}

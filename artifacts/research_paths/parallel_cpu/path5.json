@@ -1,0 +1,175 @@
+{
+  "assignment_metrics": null,
+  "config": "configs/path5_sweep.json",
+  "device": "cpu",
+  "evidence_status": "NOT_EVIDENCE",
+  "hypothesis": "A conditional diagonal-Gaussian mixture over the correction (K=1, 2, 4), compared with M2 and M3, is an exploratory stochastic mapper. One teacher target per input cannot identify conditional multimodality. A single unranked draw has pairwise latent diversity zero by construction. Diversity is not image diversity, and the error proxy is not quality.",
+  "main_results_claimed": false,
+  "module": "src/path5_experiment.py",
+  "name": "diversity-aware mixture",
+  "outcome": "SYNTHETIC / NOT_EVIDENCE. All five smoked one-epoch trials completed on the fixture. Latent diversity group means were [0.0, 0.0, 0.0, 0.0, 0.0]. The registered calibration uses one draw, so diversity is zero by construction and is not a multimodality result. Grouped MSE values are fixture diagnostics. The 20-epoch real study was not run.",
+  "path": 5,
+  "provenance_kind": "synthetic_fixture_not_research",
+  "pytest": {
+    "errors": 0,
+    "failures": 0,
+    "file": "tests/path5_test.py",
+    "ok": true,
+    "passed": 18,
+    "returncode": 0,
+    "seconds": 3.486,
+    "skipped": 0,
+    "stdout_tail": "..................                                                       [100%]\n18 passed in 2.90s\n",
+    "tests": 18
+  },
+  "real_export_used": false,
+  "recorded_at": "2026-11-22T07:59:37.037422+00:00",
+  "registered_trials": [
+    {
+      "components": 1,
+      "epochs": 20,
+      "kind": "path5"
+    },
+    {
+      "components": 2,
+      "epochs": 20,
+      "kind": "path5"
+    },
+    {
+      "components": 4,
+      "epochs": 20,
+      "kind": "path5"
+    },
+    {
+      "components": null,
+      "epochs": 20,
+      "kind": "m2"
+    },
+    {
+      "components": null,
+      "epochs": 20,
+      "kind": "m3"
+    }
+  ],
+  "run_label": "SYNTHETIC",
+  "status": "smoke_pass",
+  "still_needs_gpu_or_real_teacher": "Real export with group_id on every prompt, then approved GPU training of the registered K=1/2/4 and M2/M3 trials for 20 epochs. A predeclared selection metric must be frozen before any held-out test. Official VQA, image diversity, and end-to-end latency are not implemented here.",
+  "trials": [
+    {
+      "components": 1,
+      "epochs_requested": 1,
+      "kind": "path5",
+      "label": "synthetic_fixture_not_research",
+      "software_check_diagnostics": {
+        "groups": 2,
+        "identity_mse_group_mean": 0.010000000707805157,
+        "latent_diversity_group_mean": 0.0,
+        "mse_bootstrap_95": [
+          7.025942327931745e-13,
+          7.063282792853232e-13
+        ],
+        "mse_group_mean": 7.044612560392488e-13,
+        "setting": {
+          "count": 1,
+          "noise_scale": 1.0,
+          "policy": "first"
+        }
+      },
+      "status": "complete",
+      "trial": 0
+    },
+    {
+      "components": 2,
+      "epochs_requested": 1,
+      "kind": "path5",
+      "label": "synthetic_fixture_not_research",
+      "software_check_diagnostics": {
+        "groups": 2,
+        "identity_mse_group_mean": 0.010000000707805157,
+        "latent_diversity_group_mean": 0.0,
+        "mse_bootstrap_95": [
+          7.240714104683743e-13,
+          7.484456305585641e-13
+        ],
+        "mse_group_mean": 7.362585205134692e-13,
+        "setting": {
+          "count": 1,
+          "noise_scale": 1.0,
+          "policy": "first"
+        }
+      },
+      "status": "complete",
+      "trial": 1
+    },
+    {
+      "components": 4,
+      "epochs_requested": 1,
+      "kind": "path5",
+      "label": "synthetic_fixture_not_research",
+      "software_check_diagnostics": {
+        "groups": 2,
+        "identity_mse_group_mean": 0.010000000707805157,
+        "latent_diversity_group_mean": 0.0,
+        "mse_bootstrap_95": [
+          7.508360252983515e-13,
+          8.10659644880779e-13
+        ],
+        "mse_group_mean": 7.807478350895652e-13,
+        "setting": {
+          "count": 1,
+          "noise_scale": 1.0,
+          "policy": "first"
+        }
+      },
+      "status": "complete",
+      "trial": 2
+    },
+    {
+      "components": null,
+      "epochs_requested": 1,
+      "kind": "m2",
+      "label": "synthetic_fixture_not_research",
+      "software_check_diagnostics": {
+        "groups": 2,
+        "identity_mse_group_mean": 0.010000000707805157,
+        "latent_diversity_group_mean": 0.0,
+        "mse_bootstrap_95": [
+          1.785073824867034e-14,
+          2.1370058500558287e-14
+        ],
+        "mse_group_mean": 1.9610398374614313e-14,
+        "setting": {
+          "count": 1,
+          "policy": "first",
+          "sample_steps": 2
+        }
+      },
+      "status": "complete",
+      "trial": 3
+    },
+    {
+      "components": null,
+      "epochs_requested": 1,
+      "kind": "m3",
+      "label": "synthetic_fixture_not_research",
+      "software_check_diagnostics": {
+        "groups": 2,
+        "identity_mse_group_mean": 0.010000000707805157,
+        "latent_diversity_group_mean": 0.0,
+        "mse_bootstrap_95": [
+          6.8247625328865524e-09,
+          7.132150425803729e-09
+        ],
+        "mse_group_mean": 6.978456479345141e-09,
+        "setting": {
+          "count": 1,
+          "policy": "first",
+          "sample_steps": 2
+        }
+      },
+      "status": "complete",
+      "trial": 4
+    }
+  ],
+  "what_tested": "Schema check of configs/path5_sweep.json (5 trials). One-epoch CPU path5_experiment.run for smoked K=1, K=2, K=4, M2, and M3 on the synthetic fixture. Calibration count stays 1, so pairwise diversity is expected to be zero."
+}

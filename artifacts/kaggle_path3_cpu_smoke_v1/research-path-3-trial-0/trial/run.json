@@ -1,0 +1,53 @@
+{
+  "config": {
+    "batch_size": 2,
+    "channels": 2,
+    "epochs": 1,
+    "learning_rate": 0.001,
+    "max_mean_steps": 3.0,
+    "random_seed": 314,
+    "risk_weight": 0.1,
+    "seed": 42,
+    "text_dim": 3,
+    "thresholds": [
+      0.0,
+      0.1,
+      0.3,
+      1.0,
+      100.0
+    ],
+    "wall_seconds_cap": 120,
+    "width": 4
+  },
+  "cublas_workspace_config": ":4096:8",
+  "deterministic_algorithms": true,
+  "hardware": {
+    "cuda": null,
+    "device": "cpu",
+    "gpu": null,
+    "python": "3.13.18",
+    "torch": "2.11.0+cpu"
+  },
+  "limitations": "teacher MSE is not VQA; validation tuning is optimistic; cooperative cap is not a hard stop",
+  "provenance": {
+    "file_sha256": {
+      "train": "3ca1110f5a0ac2fb43a829deb5a2d9e026adac3cb0892412415141b39b512a07",
+      "validation": "4cc7586fc22f16c281fb0cc0040eea6a4a539bb6bc8e9fab8f50a03229124222"
+    },
+    "kind": "synthetic_fixture_not_research",
+    "manifest_sha256": "9853cf91c2bb5287d1c3ff288c3c96af2e52e5c12bbabdb4912137e94b96d864"
+  },
+  "revision": "unknown",
+  "selection": "minimum validation four-step original-unit MSE; earliest epoch on ties",
+  "source_sha256": {
+    "mapper_sweep.py": "51c65fbf1547391d02a2d0667b70fd0d45cabc4a58677bab35c7c941c9a3e90d",
+    "mapper_training.py": "baa905b1367b0f56a1f4479022bb2f2e269b29badceec5fbe91092fb213f2de4",
+    "path3_refinement.py": "4fa446c1eb56957bd9fee858011cea343d1bf1976880c68146faa76bc939bee3",
+    "production_mappers.py": "5f5745b1741cb3f0d69341f0a5fa4d4c6e81a40e4eddd30908eb7ecd2b0686f3",
+    "t2i_prompt_manifest.py": "cd5346d1fba539099d6a7e092a7a3c8e7647d0b8f6f009f79204f71490017798",
+    "teacher_dataset.py": "9928e83d8094060c904842a37db54035c9dee623c1815465410066d6f7f0d550"
+  },
+  "train_hash": "e83b636ba9be2efc6300320aaf5804a0ab24a1329769144611147295e9bc2479",
+  "train_scale": 1e-06,
+  "validation_hash": "063315ed6363269442e031f4e9708369629bde4bdcdb20e91813e8e3896b2d7e"
+}

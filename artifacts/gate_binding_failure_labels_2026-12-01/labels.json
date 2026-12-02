@@ -1,0 +1,341 @@
+{
+  "schema": "gate-binding-failure-labels-v1",
+  "ts": "2026-12-01T11:43:20.810678+00:00",
+  "source": "openrouter",
+  "model": "particle-ai/particle-1:free",
+  "spend_usd": 0.0,
+  "paid_models_called": false,
+  "official_gate_digest_sha256": "1baef4609b6c51f05305304f4d4c1e7453500ac7e3171d510f3ca9d447a4910a",
+  "not_a_substitute_for_the_15_gate_prompts": true,
+  "replaces_gate_prompts": false,
+  "do_not_edit_kaggle_notebook": true,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "feed": "Failure labels and negative prompts for the Dec 5 Read. Do not put this text in notebooks/kaggle_short_reno_gate.",
+  "n_requested": 15,
+  "n_accepted": 15,
+  "n_rejected": 0,
+  "hard_prompt_ids": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181"
+  ],
+  "hard_prompts_accepted": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181"
+  ],
+  "items": [
+    {
+      "prompt_id": "color_val:12",
+      "category": "color",
+      "official_text": "a red bear and a brown book",
+      "failure_modes": [
+        "color_bleed",
+        "object_confusion",
+        "missing_object"
+      ],
+      "read_checklist": [
+        "bear is red",
+        "book is brown",
+        "two distinct objects"
+      ],
+      "negative_prompt": "no pink bear, no red book, no merged bear-book hybrid",
+      "alternate_negative_prompts": [
+        "no brown bear, no red pages, no single blended entity"
+      ],
+      "binding_critique": "red pigment from the bear can wash onto the book cover making it appear reddish-brown instead of pure brown",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:134",
+      "category": "color",
+      "official_text": "a yellow book and a red vase",
+      "failure_modes": [
+        "color_swap",
+        "hue_shift",
+        "missing_object"
+      ],
+      "read_checklist": [
+        "book is yellow",
+        "vase is red",
+        "both objects present"
+      ],
+      "negative_prompt": "no red book, no yellow vase, no missing book or vase",
+      "alternate_negative_prompts": [
+        "no orange book, no pink vase, no single object only"
+      ],
+      "binding_critique": "yellow from the book can reflect onto the vase surface causing a false orange tint on the red ceramic",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:136",
+      "category": "color",
+      "official_text": "a brown bird and a blue bear",
+      "failure_modes": [
+        "missing_bird",
+        "bear_only_render",
+        "color_bleed"
+      ],
+      "read_checklist": [
+        "brown bird present",
+        "blue bear present",
+        "two separate animals"
+      ],
+      "negative_prompt": "no absent bird, no solo bear, no blue bird or brown bear",
+      "alternate_negative_prompts": [
+        "no missing avian, no bear-only scene, no swapped colors on either animal"
+      ],
+      "binding_critique": "blue fur dye can bleed onto the bird feathers if the model fuses the two animals into one chimeric creature",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:193",
+      "category": "color",
+      "official_text": "a yellow leaf and a green butterfly",
+      "failure_modes": [
+        "color_swap",
+        "missing_object",
+        "fusion"
+      ],
+      "read_checklist": [
+        "leaf is yellow",
+        "butterfly is green",
+        "two distinct items"
+      ],
+      "negative_prompt": "no green leaf, no yellow butterfly, no leaf-butterfly hybrid",
+      "alternate_negative_prompts": [
+        "no missing leaf, no missing butterfly, no blended wing-leaf texture"
+      ],
+      "binding_critique": "green pigment from butterfly wings can transfer onto the leaf veins making the yellow leaf appear chartreuse",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:281",
+      "category": "color",
+      "official_text": "Many stoplights flash yellow on a snow covered street.",
+      "failure_modes": [
+        "count_error",
+        "color_shift",
+        "scene_incoherence"
+      ],
+      "read_checklist": [
+        "multiple stoplights",
+        "yellow flashing lights",
+        "snow covered street"
+      ],
+      "negative_prompt": "no red or green lights, no bare asphalt, no single stoplight",
+      "alternate_negative_prompts": [
+        "no orange lights, no summer street, no missing snow"
+      ],
+      "binding_critique": "yellow glow from each stoplight can bloom together into a single amber haze obscuring individual light units",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "category": "shape",
+      "official_text": "a pyramidal mountain and a conical volcano",
+      "failure_modes": [
+        "missing_separate_peak",
+        "fused_single_peak",
+        "shape_confusion"
+      ],
+      "read_checklist": [
+        "Two distinct peaks visible",
+        "Pyramid shape on one",
+        "Cone shape on other"
+      ],
+      "negative_prompt": "Do not merge the mountain and volcano into one peak or blend their shapes.",
+      "alternate_negative_prompts": [
+        "Avoid a single fused summit where both shapes collapse together."
+      ],
+      "binding_critique": "The pyramidal geometry can bleed onto the volcano making it angular instead of smoothly conical.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "category": "shape",
+      "official_text": "The big elephant and the small mouse made an unlikely pair.",
+      "failure_modes": [
+        "size_inversion",
+        "missing_elephant",
+        "missing_mouse"
+      ],
+      "read_checklist": [
+        "Elephant clearly larger",
+        "Mouse clearly smaller",
+        "Both animals present"
+      ],
+      "negative_prompt": "Do not swap sizes or omit either the elephant or the mouse.",
+      "alternate_negative_prompts": [],
+      "binding_critique": "The big attribute can leak onto the mouse making it huge while the small attribute shrinks the elephant.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "category": "shape",
+      "official_text": "a round cookie and a square tin",
+      "failure_modes": [
+        "missing_square_tin",
+        "round_only_tin",
+        "shape_binding_error"
+      ],
+      "read_checklist": [
+        "Round cookie visible",
+        "Square tin visible",
+        "Tin has sharp corners"
+      ],
+      "negative_prompt": "Do not make the tin round or omit the square tin entirely.",
+      "alternate_negative_prompts": [
+        "Avoid a circular tin replacing the required square container."
+      ],
+      "binding_critique": "The round descriptor from the cookie can transfer onto the tin making it circular instead of square.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "category": "shape",
+      "official_text": "a big tiger and a small kitten",
+      "failure_modes": [
+        "size_inversion",
+        "missing_tiger",
+        "missing_kitten"
+      ],
+      "read_checklist": [
+        "Tiger clearly larger",
+        "Kitten clearly smaller",
+        "Both felines present"
+      ],
+      "negative_prompt": "Do not reverse the size relationship or leave out either feline.",
+      "alternate_negative_prompts": [],
+      "binding_critique": "The big label meant for the tiger can attach to the kitten making it oversized while the tiger shrinks.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "category": "shape",
+      "official_text": "a big elephant and a small cricket",
+      "failure_modes": [
+        "size_inversion",
+        "missing_elephant",
+        "missing_cricket"
+      ],
+      "read_checklist": [
+        "Elephant clearly larger",
+        "Cricket clearly smaller",
+        "Both animals present"
+      ],
+      "negative_prompt": "Do not make the cricket larger than the elephant or omit either creature.",
+      "alternate_negative_prompts": [
+        "Avoid a giant cricket dwarfing a tiny elephant or either animal missing."
+      ],
+      "binding_critique": "The big attribute can leak onto the cricket inflating it while the small attribute shrinks the elephant.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "category": "texture",
+      "official_text": "a rubber tire and a fluffy rug",
+      "failure_modes": [
+        "texture_leak",
+        "material_swap",
+        "missing_object"
+      ],
+      "read_checklist": [
+        "Tire looks matte rubber, not fuzzy",
+        "Rug reads fluffy, not smooth rubber",
+        "Both objects present and distinct"
+      ],
+      "negative_prompt": "Do not make the tire fluffy or the rug rubbery, and do not omit either object.",
+      "alternate_negative_prompts": [
+        "Avoid blending the two textures so the rug looks like tire tread or the tire looks like shag pile."
+      ],
+      "binding_critique": "The fluffy attribute can drift onto the tire, making it furry, while the rug loses its pile and reads as smooth rubber.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "category": "texture",
+      "official_text": "a leather wallet and a glass window",
+      "failure_modes": [
+        "texture_leak",
+        "transparency_confusion",
+        "material_swap"
+      ],
+      "read_checklist": [
+        "Wallet shows leather grain, not glassy",
+        "Window is clear glass, not leathery",
+        "No texture shared between the two"
+      ],
+      "negative_prompt": "Do not render the wallet as transparent glass or give the window a leather surface.",
+      "alternate_negative_prompts": [
+        "Avoid making the window opaque and leather-textured while the wallet turns shiny and see-through."
+      ],
+      "binding_critique": "Glass transparency can leak onto the wallet, making it see-through, while leather grain migrates to the window pane.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:207",
+      "category": "texture",
+      "official_text": "a metallic bracelet and a fabric jacket",
+      "failure_modes": [
+        "texture_leak",
+        "material_swap",
+        "sheen_misplacement"
+      ],
+      "read_checklist": [
+        "Bracelet has metallic sheen",
+        "Jacket reads woven fabric, not metal",
+        "No metallic look on the jacket"
+      ],
+      "negative_prompt": "Do not make the jacket metallic or give the bracelet a soft woven fabric surface.",
+      "alternate_negative_prompts": [
+        "Avoid a chrome-like jacket and a cloth-textured bracelet in the same image."
+      ],
+      "binding_critique": "Metallic reflectivity can bleed onto the jacket, giving it a hard shine, while the bracelet picks up fabric weave.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "category": "texture",
+      "official_text": "a plastic container and a glass jar",
+      "failure_modes": [
+        "texture_leak",
+        "transparency_confusion",
+        "material_swap"
+      ],
+      "read_checklist": [
+        "Container looks opaque plastic",
+        "Jar is clear glass",
+        "Neither object swaps surface"
+      ],
+      "negative_prompt": "Do not make the plastic container transparent or give the glass jar a dull plastic finish.",
+      "alternate_negative_prompts": [
+        "Avoid a see-through plastic tub and an opaque, matte jar that reads as plastic."
+      ],
+      "binding_critique": "Glass clarity can leak onto the plastic container, making it transparent, while the jar turns cloudy and plastic-like.",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "category": "texture",
+      "official_text": "a rubber tire and a plastic bottle",
+      "failure_modes": [
+        "texture_leak",
+        "material_swap",
+        "missing_object"
+      ],
+      "read_checklist": [
+        "Tire reads matte rubber",
+        "Bottle reads smooth plastic",
+        "Both objects clearly present"
+      ],
+      "negative_prompt": "Do not give the tire a glossy plastic look or make the bottle rubbery and matte.",
+      "alternate_negative_prompts": [
+        "Avoid a shiny plastic tire and a dull rubber bottle, and keep both items visible."
+      ],
+      "binding_critique": "Plastic smoothness can migrate onto the tire, making it glossy, while the bottle picks up rubbery matte texture.",
+      "replaces_official_prompt": false
+    }
+  ]
+}

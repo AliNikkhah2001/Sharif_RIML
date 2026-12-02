@@ -1,0 +1,10 @@
+{
+  "schema": "path3-sweep-v1",
+  "status": "Candidate configurations only; profile and approve before GPU use. Trial 0 is synthetic-only.",
+  "trials": [
+    {"channels": 2, "text_dim": 3, "width": 4, "batch_size": 4, "learning_rate": 0.001, "risk_weight": 0.1, "epochs": 2, "seed": 42, "random_seed": 314, "thresholds": [0.0, 0.1, 0.3, 1.0, 100.0], "max_mean_steps": 3.0, "wall_seconds_cap": 180},
+    {"channels": 4, "text_dim": 768, "width": 16, "batch_size": 8, "learning_rate": 0.001, "risk_weight": 0.1, "epochs": 20, "seed": 42, "random_seed": 314, "thresholds": [0.0, 0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 100.0], "max_mean_steps": 2.0, "wall_seconds_cap": 1800},
+    {"channels": 4, "text_dim": 768, "width": 16, "batch_size": 8, "learning_rate": 0.001, "risk_weight": 0.1, "epochs": 20, "seed": 43, "random_seed": 315, "thresholds": [0.0, 0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 100.0], "max_mean_steps": 2.0, "wall_seconds_cap": 1800},
+    {"channels": 4, "text_dim": 768, "width": 16, "batch_size": 8, "learning_rate": 0.001, "risk_weight": 0.1, "epochs": 20, "seed": 44, "random_seed": 316, "thresholds": [0.0, 0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 100.0], "max_mean_steps": 2.0, "wall_seconds_cap": 1800}
+  ]
+}

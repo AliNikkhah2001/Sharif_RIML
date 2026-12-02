@@ -1,0 +1,17 @@
+{
+  "schema": "kaggle-dataset-upload-status-v1",
+  "ts": "2026-12-01T16:20:05.239914+00:00",
+  "dataset_ref": "alinikkhah2001/mapper-expscale-partial-v1",
+  "stage_dir": "artifacts/kaggle_mapper_partial_dataset_stage",
+  "uploaded": false,
+  "upload_in_flight": false,
+  "auth_ok": true,
+  "message": "kaggle datasets version pid ended; mapper-expscale-partial-v1 not yet visible in datasets list \u2014 needs retry",
+  "cli_used": "bash artifacts/kaggle_accounts/kaggle_as.sh primary datasets create -p artifacts/kaggle_mapper_partial_dataset_stage -r zip",
+  "manual_commands": [
+    "bash artifacts/kaggle_accounts/kaggle_as.sh primary datasets create -p artifacts/kaggle_mapper_partial_dataset_stage -r zip",
+    "bash artifacts/kaggle_accounts/kaggle_as.sh primary datasets version -p artifacts/kaggle_mapper_partial_dataset_stage -m 'optional update' -r zip"
+  ],
+  "goal_complete": false,
+  "clears_random_0_6135": false
+}

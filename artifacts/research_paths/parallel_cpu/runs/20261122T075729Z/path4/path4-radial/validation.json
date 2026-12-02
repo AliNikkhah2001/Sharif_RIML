@@ -1,0 +1,349 @@
+{
+  "best_checkpoint_sha256": "0a29dc5b978c689567cd5573e89395fa4607e32c9d720fbc79322318277bd5c1",
+  "identity": {
+    "channel_correlation": [
+      [
+        1.0,
+        0.06717112856967129
+      ],
+      [
+        0.06717112856967129,
+        1.0
+      ]
+    ],
+    "channel_mean": [
+      -0.06168623517805827,
+      -0.0037965350384183694
+    ],
+    "channel_std": [
+      0.9973126227987806,
+      1.0334815270164803
+    ],
+    "correction_cosine_mean": null,
+    "correction_cosine_undefined": 3,
+    "correction_norm_max": 0.0,
+    "correction_norm_mean": 0.0,
+    "input_mapped_norm_pearson": 1.0,
+    "input_target_norm_pearson": 0.9895188655951144,
+    "mapped_target_norm_pearson": 0.9895188655951144,
+    "mse_prompt_mean": 0.010000001027075043,
+    "mse_record_mean": 0.010000001107838155,
+    "prompt_mse": {
+      "b": 0.01000000126936438,
+      "c": 0.010000000784785707
+    },
+    "prompts": 2,
+    "radial_absolute_error_mean": 0.07422861706254835,
+    "records": 3,
+    "teacher_correction_norm_mean": 1.1313709125672637
+  },
+  "inference_no_projection": {
+    "channel_correlation": [
+      [
+        1.0,
+        0.06717113798165793
+      ],
+      [
+        0.06717113798165793,
+        1.0
+      ]
+    ],
+    "channel_mean": [
+      0.03831385295294846,
+      0.09620350056017439
+    ],
+    "channel_std": [
+      0.9973126318704617,
+      1.0334815536930655
+    ],
+    "correction_cosine_mean": 0.9999999999995262,
+    "correction_cosine_undefined": 0,
+    "correction_norm_max": 1.1313715864233935,
+    "correction_norm_mean": 1.1313715498192805,
+    "input_mapped_norm_pearson": 0.989518848682403,
+    "input_target_norm_pearson": 0.9895188655951144,
+    "mapped_target_norm_pearson": 0.9999999999999932,
+    "mse_prompt_mean": 1.2758891165809416e-14,
+    "mse_record_mean": 1.2668540984768958e-14,
+    "prompt_mse": {
+      "b": 1.248784062268804e-14,
+      "c": 1.3029941708930792e-14
+    },
+    "prompts": 2,
+    "radial_absolute_error_mean": 2.3223315655703422e-07,
+    "records": 3,
+    "teacher_correction_norm_mean": 1.1313709125672637
+  },
+  "inference_radius_sweep": {
+    "0.5": {
+      "metrics": {
+        "channel_correlation": [
+          [
+            0.9999999999999999,
+            0.06717113879008967
+          ],
+          [
+            0.06717113879008967,
+            1.0
+          ]
+        ],
+        "channel_mean": [
+          0.03831379637510205,
+          0.0962034398301815
+        ],
+        "channel_std": [
+          0.9973126332006546,
+          1.0334815422248431
+        ],
+        "correction_cosine_mean": 0.9999999999995035,
+        "correction_cosine_undefined": 0,
+        "correction_norm_max": 1.131370992539686,
+        "correction_norm_mean": 1.1313708862259377,
+        "input_mapped_norm_pearson": 0.9895188591104942,
+        "input_target_norm_pearson": 0.9895188655951144,
+        "mapped_target_norm_pearson": 0.9999999999999989,
+        "mse_prompt_mean": 9.945278107992284e-15,
+        "mse_record_mean": 1.0015425988552096e-14,
+        "prompt_mse": {
+          "b": 1.015572174967172e-14,
+          "c": 9.734834466312847e-15
+        },
+        "prompts": 2,
+        "radial_absolute_error_mean": 1.4689728367045518e-07,
+        "records": 3,
+        "teacher_correction_norm_mean": 1.1313709125672637
+      },
+      "radius": 1.131370941028723
+    },
+    "0.9": {
+      "metrics": {
+        "channel_correlation": [
+          [
+            0.9999999999999999,
+            0.06717113879008967
+          ],
+          [
+            0.06717113879008967,
+            1.0
+          ]
+        ],
+        "channel_mean": [
+          0.03831379637510205,
+          0.0962034398301815
+        ],
+        "channel_std": [
+          0.9973126332006546,
+          1.0334815422248431
+        ],
+        "correction_cosine_mean": 0.9999999999995035,
+        "correction_cosine_undefined": 0,
+        "correction_norm_max": 1.131370992539686,
+        "correction_norm_mean": 1.1313708862259377,
+        "input_mapped_norm_pearson": 0.9895188591104942,
+        "input_target_norm_pearson": 0.9895188655951144,
+        "mapped_target_norm_pearson": 0.9999999999999989,
+        "mse_prompt_mean": 9.945278107992284e-15,
+        "mse_record_mean": 1.0015425988552096e-14,
+        "prompt_mse": {
+          "b": 1.015572174967172e-14,
+          "c": 9.734834466312847e-15
+        },
+        "prompts": 2,
+        "radial_absolute_error_mean": 1.4689728367045518e-07,
+        "records": 3,
+        "teacher_correction_norm_mean": 1.1313709125672637
+      },
+      "radius": 1.1313709585295326
+    }
+  },
+  "label": "synthetic_fixture_not_research",
+  "note": "validation only; no automatic scale or branch promotion",
+  "scales": {
+    "0.0": {
+      "channel_correlation": [
+        [
+          1.0,
+          0.06717112856967129
+        ],
+        [
+          0.06717112856967129,
+          1.0
+        ]
+      ],
+      "channel_mean": [
+        -0.06168623517805827,
+        -0.0037965350384183694
+      ],
+      "channel_std": [
+        0.9973126227987806,
+        1.0334815270164803
+      ],
+      "correction_cosine_mean": null,
+      "correction_cosine_undefined": 3,
+      "correction_norm_max": 0.0,
+      "correction_norm_mean": 0.0,
+      "input_mapped_norm_pearson": 1.0,
+      "input_target_norm_pearson": 0.9895188655951144,
+      "mapped_target_norm_pearson": 0.9895188655951144,
+      "mse_prompt_mean": 0.010000001027075043,
+      "mse_record_mean": 0.010000001107838155,
+      "prompt_mse": {
+        "b": 0.01000000126936438,
+        "c": 0.010000000784785707
+      },
+      "prompts": 2,
+      "radial_absolute_error_mean": 0.07422861706254835,
+      "records": 3,
+      "teacher_correction_norm_mean": 1.1313709125672637
+    },
+    "0.5": {
+      "channel_correlation": [
+        [
+          1.0,
+          0.06717113565306958
+        ],
+        [
+          0.06717113565306958,
+          1.0
+        ]
+      ],
+      "channel_mean": [
+        -0.011686191535166776,
+        0.04620348244012954
+      ],
+      "channel_std": [
+        0.9973126284854816,
+        1.0334815383862117
+      ],
+      "correction_cosine_mean": 0.9999999999993934,
+      "correction_cosine_undefined": 0,
+      "correction_norm_max": 0.565685816528359,
+      "correction_norm_mean": 0.5656857707046444,
+      "input_mapped_norm_pearson": 0.9976311666432146,
+      "input_target_norm_pearson": 0.9895188655951144,
+      "mapped_target_norm_pearson": 0.997108378308972,
+      "mse_prompt_mean": 0.0024999973562122866,
+      "mse_record_mean": 0.002499997497850863,
+      "prompt_mse": {
+        "b": 0.002499997781128016,
+        "c": 0.0024999969312965572
+      },
+      "prompts": 2,
+      "radial_absolute_error_mean": 0.04205071578537497,
+      "records": 3,
+      "teacher_correction_norm_mean": 1.1313709125672637
+    },
+    "1.0": {
+      "channel_correlation": [
+        [
+          1.0,
+          0.06717113798165793
+        ],
+        [
+          0.06717113798165793,
+          1.0
+        ]
+      ],
+      "channel_mean": [
+        0.03831385295294846,
+        0.09620350056017439
+      ],
+      "channel_std": [
+        0.9973126318704617,
+        1.0334815536930655
+      ],
+      "correction_cosine_mean": 0.9999999999995262,
+      "correction_cosine_undefined": 0,
+      "correction_norm_max": 1.1313715864233935,
+      "correction_norm_mean": 1.1313715498192805,
+      "input_mapped_norm_pearson": 0.989518848682403,
+      "input_target_norm_pearson": 0.9895188655951144,
+      "mapped_target_norm_pearson": 0.9999999999999932,
+      "mse_prompt_mean": 1.2758891165809416e-14,
+      "mse_record_mean": 1.2668540984768958e-14,
+      "prompt_mse": {
+        "b": 1.248784062268804e-14,
+        "c": 1.3029941708930792e-14
+      },
+      "prompts": 2,
+      "radial_absolute_error_mean": 2.3223315655703422e-07,
+      "records": 3,
+      "teacher_correction_norm_mean": 1.1313709125672637
+    },
+    "1.5": {
+      "channel_correlation": [
+        [
+          1.0,
+          0.06717114213362471
+        ],
+        [
+          0.06717114213362471,
+          1.0
+        ]
+      ],
+      "channel_mean": [
+        0.08831389780001093,
+        0.14620351317959526
+      ],
+      "channel_std": [
+        0.9973126409574489,
+        1.033481568115441
+      ],
+      "correction_cosine_mean": 0.9999999999995411,
+      "correction_cosine_undefined": 0,
+      "correction_norm_max": 1.6970574300754186,
+      "correction_norm_mean": 1.697057299848266,
+      "input_mapped_norm_pearson": 0.974019759315667,
+      "input_target_norm_pearson": 0.9895188655951144,
+      "mapped_target_norm_pearson": 0.9965130172544289,
+      "mse_prompt_mean": 0.00250000883405849,
+      "mse_record_mean": 0.0025000085059125455,
+      "prompt_mse": {
+        "b": 0.002500007849620657,
+        "c": 0.002500009818496323
+      },
+      "prompts": 2,
+      "radial_absolute_error_mean": 0.051771938823875985,
+      "records": 3,
+      "teacher_correction_norm_mean": 1.1313709125672637
+    }
+  },
+  "selection": "minimum validation record MSE at scale 1; first epoch wins ties; scale comparisons descriptive only",
+  "teacher_oracle_reference": {
+    "channel_correlation": [
+      [
+        1.0,
+        0.06717112841445932
+      ],
+      [
+        0.06717112841445932,
+        1.0
+      ]
+    ],
+    "channel_mean": [
+      0.03831377188907936,
+      0.09620346897281706
+    ],
+    "channel_std": [
+      0.9973126193929707,
+      1.0334815322718591
+    ],
+    "correction_cosine_mean": 1.0000000000000002,
+    "correction_cosine_undefined": 0,
+    "correction_norm_max": 1.1313709450417233,
+    "correction_norm_mean": 1.1313709125672637,
+    "input_mapped_norm_pearson": 0.9895188655951144,
+    "input_target_norm_pearson": 0.9895188655951144,
+    "mapped_target_norm_pearson": 1.0,
+    "mse_prompt_mean": 0.0,
+    "mse_record_mean": 0.0,
+    "prompt_mse": {
+      "b": 0.0,
+      "c": 0.0
+    },
+    "prompts": 2,
+    "radial_absolute_error_mean": 0.0,
+    "records": 3,
+    "teacher_correction_norm_mean": 1.1313709125672637
+  }
+}

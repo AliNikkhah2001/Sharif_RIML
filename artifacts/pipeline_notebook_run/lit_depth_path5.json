@@ -1,0 +1,165 @@
+{
+  "checked_date": "2026-11-22",
+  "question": "At one unranked draw, can a conditional mixture over correction modes keep prompt alignment while representing useful variation in a ReNO correction?",
+  "hypothesis_status": "Teacher multimodality is not established. One selected z* per (prompt, initial noise) cannot identify same-input modes.",
+  "verdict": {
+    "conditional_mdn_imitating_one_reno_target_found": false,
+    "same_input_reno_multimodality_found": false,
+    "routing_plus_frequency_plus_geometry_plus_mixture_found": false,
+    "nearest_stochastic_mappers": "LeNO and Noise Projection. Both are a single conditional Gaussian correction, trained with rewards, not a K-component likelihood on stored ReNO pairs."
+  },
+  "reno_multimodality": {
+    "source": "Eyring et al., ReNO, arXiv:2406.04312v2, local reno-arxiv-2406.04312v2.pdf",
+    "algorithm": "Algorithm 1 draws one epsilon_0 ~ N(0,I), runs one Nesterov trajectory, and returns the highest-reward image along that trajectory.",
+    "diversity_experiment": "Across 50 different seeds, not restarts of one (prompt, epsilon_0). Table caption says 100 PartiPrompts; section 4.5 and appendix E.6 say 110.",
+    "table_4_sd_turbo": {
+      "convention": "Authors call LPIPS and DINO similarity scores and say higher means less diverse. This is not the Zhang et al. LPIPS distance convention.",
+      "sd_turbo_lpips": "0.382 ± 0.043",
+      "sd_turbo_dino": "0.770 ± 0.101",
+      "sd_turbo_reno_lpips": "0.246 ± 0.046",
+      "sd_turbo_reno_dino": "0.712 ± 0.132"
+    },
+    "author_hypothesis": "ReNO moves noise away from the Gaussian mean and increases diversity across seeds.",
+    "carinox_nonconvexity": "CARINOX arXiv:2509.17458v4 says the reward landscape is highly non-convex and therefore optimizes N different initial noises (main setting N=5). That is multi-start search, not multiple endpoints of one start."
+  },
+  "nearest_neighbors": [
+    {
+      "id": "leno",
+      "citation": "Hongeun Kim, Jeongsol Kim, Jong Chul Ye. Learning Noise Optimization for Reward Alignment in Few-Step Generative Models. arXiv:2611.06255v1, 4 Nov 2026.",
+      "claim": "Anchor-conditioned residual. Training samples Gaussian actions around one predicted mean with a fixed scale and compares rewards. Inference uses one correction. Norm-preserving projection and a KL bound.",
+      "not_path5": "One Gaussian, not K components. Reward training, not paired ReNO likelihood. No token routing or Fourier split in the pages read.",
+      "local_file": "research/literature/papers/leno-arxiv-2611.06255v1.pdf",
+      "sha256": "68024bb41b027ee992e09853dbb83938de4ed3aa89bad0588ea713f89b3cdbaa"
+    },
+    {
+      "id": "noise_projection",
+      "citation": "Yunze Tong, Didi Zhu, Zijing Hu, Jinluan Yang, Ziyu Zhao. Noise Projection. arXiv:2510.14526v1, 16 Oct 2025.",
+      "claim": "SDXL projector with cross-attention and MoE. Predicts one mu and sigma and reparameterizes. Penalty toward standard Gaussian. Authors report a narrower output distribution via FID and Inception Score.",
+      "not_path5": "Single component. MoE routes features, not correction modes. Diversity moves the wrong way for a diversity rationale.",
+      "local_file": "research/literature/papers/noise-projection-arxiv-2510.14526v1.pdf",
+      "sha256": "75fa28ba8305243d1fbc34fe631c579fedfccf8df4d1d92574ac118a5872e121"
+    },
+    {
+      "id": "hypernoise",
+      "citation": "Eyring et al. Noise Hypernetworks. NeurIPS 2025. arXiv:2508.09968.",
+      "claim": "Deterministic residual of Gaussian noise, prompt-conditioned LoRA, reward tilting, SD-Turbo included.",
+      "not_path5": "One function of one noise. Not paired ReNO imitation.",
+      "local_file": "research/literature/papers/noise-hypernetworks-arxiv-2508.09968.pdf",
+      "sha256": "b14d6875a1511455848f912d438e8e79577194432e3d783e4914929fb8c69497"
+    },
+    {
+      "id": "golden_noise",
+      "citation": "Zikai Zhou et al. Golden Noise for Diffusion Models. arXiv:2411.09502v5, 17 Jul 2025.",
+      "claim": "MSE from one source noise and prompt to one inversion target. DreamShaper turbo, not stabilityai/sd-turbo.",
+      "not_path5": "Deterministic one-target regression.",
+      "local_file": "research/literature/papers/golden-noise-arxiv-2411.09502v5.pdf",
+      "sha256": "e005f2648779531f7d70b4344d8969f9644e42f5d47ca9c3b599bfeac2dbddc1"
+    },
+    {
+      "id": "find",
+      "citation": "Changgu Chen et al. FIND. arXiv:2407.19453v1, 28 Jul 2024.",
+      "claim": "Policy optimization of the initial-noise distribution.",
+      "not_path5": "Does not model K corrections of a fixed noise and does not imitate ReNO pairs.",
+      "local_file": "research/literature/papers/find-arxiv-2407.19453v1.pdf",
+      "sha256": "9aa374f17b5ba193e7a012576eae3b60b707cb92cae9c8767b4db8bd31b5c3a5"
+    },
+    {
+      "id": "bishop_mdn",
+      "citation": "Christopher M. Bishop. Mixture Density Networks. Aston University NCRG/94/004, 1994.",
+      "claim": "Conditional averages are the wrong target when the inverse is multi-valued.",
+      "not_path5": "Justifies a test only if repeated teacher targets disagree.",
+      "local_file": "research/literature/papers/bishop-mixture-density-networks-1994.pdf",
+      "sha256": "5fa1d28df27de919287f063a76cf7674339a82f29c25a36d048e4ae90c29b7a3"
+    }
+  ],
+  "diversity_metrics": [
+    {
+      "metric": "LPIPS",
+      "definition_source": "Zhang et al., arXiv:1801.03924v2. Distance: higher means more different.",
+      "used_by": ["MoNO arXiv:2607.23937v1", "Harrington et al. arXiv:2601.00090v2"],
+      "warning": "ReNO Table 4 treats LPIPS as a similarity and points the arrow the other way.",
+      "sha256": "c43575003d83757725739ad87acfc4026d0d3129b27bee69fd1a4c362dc0db33",
+      "local_file": "research/literature/papers/lpips-arxiv-1801.03924v2.pdf"
+    },
+    {
+      "metric": "DreamSim",
+      "definition_source": "Fu et al., arXiv:2306.09344v3",
+      "used_by": ["MoNO", "Harrington et al."],
+      "sha256": "9d609c8c3430421e1e62478d36f29deed6a83d04356b0c015cee2ef2057c60d4",
+      "local_file": "research/literature/papers/dreamsim-arxiv-2306.09344v3.pdf"
+    },
+    {
+      "metric": "Vendi score",
+      "definition_source": "Friedman and Dieng, arXiv:2210.02410v2",
+      "used_by": ["CNO arXiv:2510.03813v3", "MoNO", "Couple to Control arXiv:2605.11311v1", "Harrington et al."],
+      "needs_a_gallery": true,
+      "sha256": "6882e9fd9c43326b9e4772c432f280a56af68c639cc1d169b238d6e03aee61fb",
+      "local_file": "research/literature/papers/vendi-arxiv-2210.02410v2.pdf"
+    },
+    {
+      "metric": "MSS, pixel L2, CLIP, PickScore",
+      "used_by": ["Couple to Control. MSS is mean off-diagonal SSCD cosine."],
+      "local_file": "research/literature/papers/couple-to-control-arxiv-2605.11311.pdf",
+      "sha256": "3693ace7bebcc52666ec57ea2fdfbd152a59654017691af3278474616b26a5c4"
+    },
+    {
+      "metric": "Precision, recall, density, coverage, MSS, Vendi",
+      "used_by": ["CNO"],
+      "local_file": "research/literature/papers/cno-arxiv-2510.03813v3.pdf",
+      "sha256": "59a4cbf4ff8c245a35eea020aa40272649134cead50fe45f8d7ba07391e3359f"
+    },
+    {
+      "metric": "FID, density, coverage",
+      "used_by": ["CARINOX on MS-COCO, compared with ReNO"],
+      "local_file": "research/literature/papers/carinox-arxiv-2509.17458v4.pdf",
+      "sha256": "6da29d3881794c9257ad65ac0c4aa12b56e35191253145af249fa5c50a116a56"
+    },
+    {
+      "metric": "DIV, std of DINOv2 embeddings over 20 images",
+      "used_by": ["Silent Assistant / NoiseQuery, arXiv:2412.05101v3. Figure 6 legend: NoiseQuery 1.0996, random noise 1.1069."],
+      "local_file": "research/literature/papers/silent-assistant-arxiv-2412.05101v3.pdf",
+      "sha256": "a5f36331b6650258ec2c117e82802f33c5592310e2785da7f5997fb198f08408"
+    },
+    {
+      "metric": "Recall, FID, spectral distance versus the base model",
+      "used_by": ["Jena et al. reward-diversity fine-tuning, arXiv:2409.06493v1. Not a noise mapper."],
+      "local_file": "research/literature/papers/reward-diversity-aig-arxiv-2409.06493v1.pdf",
+      "sha256": "95fdb24fcadaa0ae42e817afa1ac8203e237fd704bb8b9ab6532b293f435be24"
+    }
+  ],
+  "cross_path_combo": {
+    "found_full_combo": false,
+    "full_combo_means": "Mapper-side token routing, frequency split of the correction, radial or norm constraint, and a stochastic mixture, trained on paired ReNO targets.",
+    "partial_stacks": [
+      {"paper": "LeNO", "has": ["residual correction", "single Gaussian action", "norm projection"], "lacks": ["token routing", "Fourier split", "K modes", "ReNO-pair likelihood"]},
+      {"paper": "Noise Projection", "has": ["cross-attention", "MoE feature router", "single diagonal Gaussian", "soft N(0,I) anchor"], "lacks": ["Fourier split", "radial ball", "K modes"]},
+      {"paper": "InitNO arXiv:2404.04650v1", "has": ["cross-attention and self-attention scores", "KL to N(0,I)"], "lacks": ["learned mapper", "frequency split", "mixture"], "sha256": "6de8cbc3d8adb7de87cb8bada46e22459f3c53ff0945041660a14855d646fca5"},
+      {"paper": "MoNO arXiv:2607.23937v1", "has": ["low-frequency subspace", "fixed-norm sphere"], "lacks": ["token routing", "learned mapper"], "sha256": "a717ad46e9a59e0d9c09b7024d62cb557a858c01983241c62a4325845cbc0417"},
+      {"paper": "FreSca arXiv:2504.02154v3", "has": ["frequency scaling of the CFG residual"], "lacks": ["noise mapper", "guidance-0 SD-Turbo residual"], "sha256": "300f54d9c411b7a4e7d1731f0988ccf0e713f789b90433acaadddc6a41ba71ac"},
+      {"paper": "FreeInit arXiv:2312.07537v2", "has": ["low-frequency noise refinement for video"], "lacks": ["routing", "radial penalty", "image correction mapper"], "sha256": "50d192a8bb2c4bc78f99098189c8404e37642945d9aa9c0cd98d827996be0c4a"}
+    ]
+  },
+  "negative_neighbors": [
+    {"id": "ediff-i", "why": "Ensemble of expert denoisers, not a mixture over initial corrections.", "local_file": "research/literature/papers/ediff-i-arxiv-2211.01324v5.pdf", "sha256": "748c54992b1265e694d447026513d89baa7bf4ba902b7e5b8e84c93459fce8f4"},
+    {"id": "gmp_prior", "why": "Gaussian mixture prior for sampling unnormalized densities, not text-to-image correction.", "local_file": "research/literature/papers/gmp-prior-arxiv-2503.00524v1.pdf", "sha256": "0ce10130da2bc0decbccddbbb5390d289c47baec9a861086804b6e37834b5e35"},
+    {"id": "mix_ddpm", "why": "Forward-process Gaussian mixture noise. Abstract only.", "doi": "10.1145/3672080", "pdf_stored": false},
+    {"id": "retail_init_pca", "why": "PCA mixture as an initialization for retail images. Abstract only.", "arxiv": "2401.02097v1", "pdf_stored": false},
+    {"id": "noise_diffusion", "why": "Training-free LVLM noise optimization.", "local_file": "research/literature/papers/noisediffusion-arxiv-2411.16503v2.pdf", "sha256": "137648c79d0a6279fcb13e72117a80ff81c2101c60019bd0d8577ab8814eb30e"},
+    {"id": "dno", "why": "Direct noise optimization at inference, not an amortized mixture.", "local_file": "research/literature/papers/dno-arxiv-2405.18881v3.pdf", "sha256": "f2b44997117a16377dc77036d840820cf083aa71a646d5cc4c71fa4e726e01cf"},
+    {"id": "freq_forward_noise", "why": "Frequency-shaped forward noise, not an inference correction mapper.", "local_file": "research/literature/papers/freq-noise-control-arxiv-2502.10236v2.pdf", "sha256": "f3d66064a319bd90159e109915d482d363f8aef83c5b23f10dff419221661e1e"},
+    {"id": "fourier_analysis", "why": "Fourier analysis of diffusion, cited by MoNO, not a combined controller.", "local_file": "research/literature/papers/fourier-space-diffusion-arxiv-2505.11278.pdf", "sha256": "5d4c54e69e214b46eacafa600fb6b22bb3a61f0499f03cd176219ceeab377759", "version_stamp": "arXiv:2505.11278v1 16 May 2025"}
+  ],
+  "proposed_experiments": [
+    "Repeat the pinned teacher on identical (prompt, z, config). Agreement up to numerical noise falsifies same-input multimodality.",
+    "Only if repeats disagree, compare held-out target likelihood at K=1 versus K=2 and K=4.",
+    "At a frozen one-draw policy, compare prompt-paired VQA and latent error with identity, the teacher, and a trained M1. Best-of-K is a different budget.",
+    "Do not treat ReNO Table 4 as evidence of several optima for one start."
+  ],
+  "search_limits": [
+    "Targeted scan, not a full citation graph of ReNO.",
+    "arXiv API query failed. Version stamps were read from stored PDF first pages.",
+    "Mix-DDPM and the retail PCA-initialization paper were read as abstracts only.",
+    "Hashes identify local bytes. They are not a copyright or publisher check."
+  ],
+  "note_path": "research/notes/lit_depth_path5_mixture.md"
+}

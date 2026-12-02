@@ -1,0 +1,63 @@
+{
+  "schema": "stoplight-lantern-preflag-calibration-v1",
+  "ts": "2026-12-01T12:16:12.744821+00:00",
+  "prompt_id": "color_val:281",
+  "official_text": "Many stoplights flash yellow on a snow covered street.",
+  "source": "Read of artifacts/short_tto_mps_v3/images/01_identity.png and 01_best.png on 2026-12-01",
+  "not_a_gate_score": true,
+  "not_blip": true,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "visual_pass": null,
+  "pixels_cannot_confirm_stoplight": true,
+  "frames": {
+    "01_identity.png": {
+      "auto_flag": "likely_fail",
+      "reasons": [
+        "yellow_string_lanterns_not_stoplights"
+      ],
+      "visual_pass": null,
+      "equal_cat_scored": false,
+      "stoplight_snow": {
+        "fractions": {
+          "yellow": 0.053131103515625,
+          "snow": 0.2977294921875
+        },
+        "yellow_snow_overlap": 0.0,
+        "lantern_components": 13,
+        "lantern_xspan": 0.765625,
+        "median_dark_ring": 0.08620689655172414,
+        "pixels_cannot_confirm_stoplight": true,
+        "reasons": [
+          "yellow_string_lanterns_not_stoplights"
+        ],
+        "likely_fail": true
+      },
+      "noun_limit": "Pixels can flag a string of yellow boxes with no dark signal housing. They cannot confirm a stoplight. needs_read is not a pass."
+    },
+    "01_best.png": {
+      "auto_flag": "likely_fail",
+      "reasons": [
+        "yellow_string_lanterns_not_stoplights"
+      ],
+      "visual_pass": null,
+      "equal_cat_scored": false,
+      "stoplight_snow": {
+        "fractions": {
+          "yellow": 0.05682373046875,
+          "snow": 0.2818756103515625
+        },
+        "yellow_snow_overlap": 0.0,
+        "lantern_components": 13,
+        "lantern_xspan": 0.7734375,
+        "median_dark_ring": 0.03333333333333333,
+        "pixels_cannot_confirm_stoplight": true,
+        "reasons": [
+          "yellow_string_lanterns_not_stoplights"
+        ],
+        "likely_fail": true
+      },
+      "noun_limit": "Pixels can flag a string of yellow boxes with no dark signal housing. They cannot confirm a stoplight. needs_read is not a pass."
+    }
+  }
+}

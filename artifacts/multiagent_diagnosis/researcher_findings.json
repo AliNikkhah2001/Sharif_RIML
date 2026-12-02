@@ -1,0 +1,423 @@
+{
+  "schema": "multiagent-researcher-findings-v1",
+  "ts": "2026-11-30T19:30:00+03:30",
+  "project_root": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro",
+  "brief_path": "artifacts/multiagent_diagnosis/researcher_brief.md",
+  "promote_gate": {
+    "val_mse_much_less_than": 0.03,
+    "or_vqa_win_vs_random": true,
+    "status": "unmet",
+    "sources": [
+      "artifacts/teacher_403_recovery_note.json",
+      "artifacts/hypernoise_merged_v2_dedup/summary.json",
+      "artifacts/research_method_pivot_hypernoise_v1.md"
+    ]
+  },
+  "measured_snapshot": {
+    "note": "All numbers quoted from artifacts; not invented.",
+    "best_val_mse_range": [0.04127943143248558, 0.04142099618911743],
+    "identity_approx": 0.0415,
+    "runs": [
+      {
+        "name": "imp-m1-w128-d2",
+        "best_val_mse": 0.041412,
+        "identity_val_mse": 0.041521,
+        "source": "artifacts/IMPROVEMENT_LOG.md"
+      },
+      {
+        "name": "hypernoise_local_v1",
+        "train_n": 1080,
+        "val_n": 180,
+        "best_val_mse": 0.04137551039457321,
+        "identity_val_mse": 0.041520990431308746,
+        "promote_gate_mse_lt_0_03": false,
+        "source": "artifacts/hypernoise_local_v1/summary.json"
+      },
+      {
+        "name": "hypernoise_merged_v1",
+        "train_n": 1352,
+        "val_n": 270,
+        "best_val_mse": 0.04127943143248558,
+        "identity_val_mse": 0.04147818312048912,
+        "promote_gate_mse_lt_0_03": false,
+        "source": "artifacts/hypernoise_merged_v1/summary.json"
+      },
+      {
+        "name": "hypernoise_merged_v2_dedup",
+        "train_n": 1714,
+        "val_n": 353,
+        "n_total_pairs": 2067,
+        "best_val_mse": 0.04142099618911743,
+        "identity_val_mse": 0.04162290692329407,
+        "beats_prior_merged": false,
+        "promote_gate_mse_lt_0_03": false,
+        "source": "artifacts/hypernoise_merged_v2_dedup/summary.json"
+      }
+    ],
+    "heldout_vqa_equal_cat": {
+      "random": 0.6135,
+      "teacher": 0.7427,
+      "m1": 0.5890,
+      "m2": 0.5881,
+      "source": "reports/results/auto/heldout_vqa_overall.tex"
+    },
+    "heldout_latent": {
+      "random_mse": 0.0407729,
+      "m1_mse": 0.0407083,
+      "m2_mse": 0.0406744,
+      "m1_correction_cosine": 0.0490073,
+      "m2_correction_cosine": 0.0536625,
+      "source": "reports/results/auto/heldout_latent_mse_cosine.tex"
+    },
+    "collapse_probes": {
+      "single_prompt_memorize_mse": "0.043 -> 0.011",
+      "within_prompt_seed_split_rel_improve": "0.06%",
+      "per_category_val_improve_le": "0.1%",
+      "nn_prompt_adapters_val_mse": 0.054,
+      "source": "artifacts/IMPROVEMENT_LOG.md"
+    },
+    "infra": {
+      "expscale0_status": "RUNNING",
+      "secondary_gpu_exhausted_until": "2026-12-05",
+      "unique_new_pairs_recovered_expscale1": 445,
+      "merged_dedup_n": 2067,
+      "source": "artifacts/teacher_403_recovery_note.json"
+    },
+    "method_naming_caveat": {
+      "claim": "src/hypernoise_residual.py trains supervised MSE to stored z*, not HyperNoise paper reward-tilt loss",
+      "sources": [
+        "src/train_hypernoise_local.py",
+        "research/notes/lit_depth_hypernoise_amortization.md"
+      ]
+    }
+  },
+  "failure_mode_hypotheses": [
+    {
+      "rank": 1,
+      "id": "cross_prompt_delta_nontransfer",
+      "name": "Cross-prompt non-identifiability of Delta under pooled text conditioning",
+      "prior_odds": 0.32,
+      "evidence_type": "measured",
+      "support": [
+        "Single-prompt 12-seed memorize MSE 0.043->0.011",
+        "Within-prompt seed split rel improve 0.06%",
+        "Per-category slices <=0.1% improve",
+        "Held-out correction cosine ~0.05"
+      ],
+      "sources": [
+        "artifacts/IMPROVEMENT_LOG.md",
+        "reports/results/auto/heldout_latent_mse_cosine.tex"
+      ],
+      "falsify_if": "Token-level or UNet text pathways achieve large held-out cosine and VQA with same pair count"
+    },
+    {
+      "rank": 2,
+      "id": "objective_mismatch_mse_vs_reward_tilt",
+      "name": "Wrong amortization objective: MSE to trajectory z* vs reward-tilted p0*",
+      "prior_odds": 0.28,
+      "evidence_type": "mixed_theory_and_measured_proxy",
+      "support": [
+        "HyperNoise trains 1/2||f||^2 - r(g(z+f)), no stored pairs",
+        "Amos amortized-opt tutorial: regression fails when solutions multimodal / objective access needed",
+        "Local scale-up 1k->2k pairs leaves val MSE ~0.041"
+      ],
+      "sources": [
+        "arxiv:2508.09968",
+        "arxiv:2202.00665",
+        "artifacts/hypernoise_merged_v2_dedup/summary.json",
+        "research/notes/lit_depth_hypernoise_amortization.md"
+      ],
+      "falsify_if": "Same backbone with reward loss fails to beat MSE student on sealed VQA at matched latency"
+    },
+    {
+      "rank": 3,
+      "id": "architecture_text_interface",
+      "name": "Architecture confound: tiny FiLM CNN vs generator LoRA text pathways",
+      "prior_odds": 0.15,
+      "evidence_type": "literature_hypothesis",
+      "support": [
+        "HyperNoise appendix: text conditioning hard without reusing generator pathways under limited data"
+      ],
+      "sources": [
+        "arxiv:2508.09968",
+        "research/notes/lit_depth_hypernoise_amortization.md"
+      ],
+      "falsify_if": "UNet-LoRA with identical MSE-to-z* still collapses near identity"
+    },
+    {
+      "rank": 4,
+      "id": "mse_utility_mismatch",
+      "name": "Latent MSE is a poor surrogate for binding VQA",
+      "prior_odds": 0.12,
+      "evidence_type": "measured",
+      "support": [
+        "M1/M2 VQA equal-cat 0.5890/0.5881 < random 0.6135",
+        "Teacher VQA 0.7427 with definitional MSE 0 to z*"
+      ],
+      "sources": [
+        "reports/results/auto/heldout_vqa_overall.tex",
+        "reports/report-body.tex"
+      ],
+      "falsify_if": "Across methods, lower val MSE systematically predicts higher sealed VQA"
+    },
+    {
+      "rank": 5,
+      "id": "mse_gate_miscalibrated",
+      "name": "Absolute MSE<<0.03 gate unrealistic given identity floor ~0.0415",
+      "prior_odds": 0.08,
+      "evidence_type": "measured_interpretation",
+      "support": [
+        "Identity val MSE consistently ~0.0415 across exports",
+        "Gate requires ~28% residual reduction never approached"
+      ],
+      "sources": [
+        "artifacts/hypernoise_*/summary.json",
+        "artifacts/research_method_pivot_hypernoise_v1.md"
+      ],
+      "falsify_if": "Any amortized method reaches MSE<<0.03 on this teacher distribution"
+    },
+    {
+      "rank": 6,
+      "id": "insufficient_prompts_alone",
+      "name": "Insufficient unique prompts alone (without objective/architecture change)",
+      "prior_odds": 0.05,
+      "evidence_type": "measured_against_strong_scale_claim",
+      "support": [
+        "Merged scale-up did not beat prior best materially",
+        "Author HyperNoise ~70k prompts; Golden Noise ~100k pairs"
+      ],
+      "sources": [
+        "artifacts/hypernoise_merged_v2_dedup/summary.json",
+        "arxiv:2508.09968",
+        "arxiv:2411.09502"
+      ],
+      "falsify_if": "Same FiLM MSE family clears 0.03 after >=10k unique ReNO prompts"
+    }
+  ],
+  "why_more_data_likely_or_not": {
+    "verdict": "no",
+    "claim": "More ReNO (z,e,z*) pairs alone, retraining the same supervised MLP/FiLM/ConvResidualHyperNoise MSE family, are unlikely to clear val MSE << 0.03.",
+    "confidence": "high_for_same_family_near_term",
+    "evidence_for_no": [
+      "Measured best val MSE stayed 0.04128-0.04142 as pairs grew from ~1.1k to ~2.1k",
+      "Deduped merge best_val_mse 0.041421 failed to beat prior merged 0.041279",
+      "Cross-prompt probes show transfer failure not fixed by capacity/epoch sweeps",
+      "Literature successes use reward objectives and/or 70k-100k scale, not a small increment past 2k",
+      "OpenRouter text/images cannot supply SD-Turbo ReNO latents"
+    ],
+    "evidence_sources": [
+      "artifacts/hypernoise_merged_v1/summary.json",
+      "artifacts/hypernoise_merged_v2_dedup/summary.json",
+      "artifacts/IMPROVEMENT_LOG.md",
+      "artifacts/synthetic_generation_decision_v1.json",
+      "research/notes/lit_depth_hypernoise_amortization.md"
+    ],
+    "what_would_change_verdict": "Extreme unique-prompt scale (>=10k) combined with UNet-scale conditioner and/or switching to reward-tilt loss — not more data alone."
+  },
+  "alternative_methods": [
+    {
+      "name": "True HyperNoise reward-tilt LoRA",
+      "mechanism": "Frozen generator; residual noise network (often LoRA) trained with 1/2||f||^2 - r(g(z+f)); online noise resampling; no stored z*",
+      "why_distinguishable": "Author-reported GenEval recovery of most ReNO gains; directly optimizes reward utility our MSE ignores",
+      "code_repos_papers": [
+        "arxiv:2508.09968",
+        "https://github.com/ExplainableML/HyperNoise",
+        "https://noisehypernetworks.github.io/"
+      ],
+      "proposed_experiment": "Train SD-Turbo HyperNoise on CompBench-compatible train prompts; evaluate sealed Disentangled BLIP-VQA and latency vs identity/ReNO/MSE-HyperNoise",
+      "expected_metric_delta": "VQA move toward teacher (distinguishable if equal-cat >= random+0.03); MSE to stored z* may remain mediocre",
+      "distinguishable_means": "VQA absolute gain >=0.03 over random 0.6135 OR clear Pareto win vs short-TTO at lower latency"
+    },
+    {
+      "name": "Short ReNO test-time optimization",
+      "mechanism": "5-20 gradient-ascent steps on z under multi-reward criterion (ImageReward/HPS/PickScore/CLIP)",
+      "why_distinguishable": "Full teacher already achieves VQA 0.7427; partial steps may retain partial gain without mapper",
+      "code_repos_papers": [
+        "arxiv:2406.04312",
+        "https://github.com/ExplainableML/ReNO",
+        "src/short_tto_runner.py",
+        "artifacts/short_tto_design_v1.json"
+      ],
+      "proposed_experiment": "GPU ladder steps in {5,10,20,50} on sealed prompts/seeds; report VQA, reward components, synchronized latency",
+      "expected_metric_delta": "VQA monotonic in steps; 10-step may already beat random by >=0.03",
+      "distinguishable_means": "Paired VQA vs identity exceeds predeclared margin; MSE<<0.03 not required"
+    },
+    {
+      "name": "LeNO Local GRPO residual transport",
+      "mechanism": "Learn anchor-conditioned residual mean from scalar rewards via group-relative policy optimization; one correction at inference",
+      "why_distinguishable": "Amortizes black-box rewards without requiring differentiable path or stored z*",
+      "code_repos_papers": [
+        "arxiv:2611.06255",
+        "ZeNO related: arxiv:2605.11347"
+      ],
+      "proposed_experiment": "Local GRPO on SD-Turbo with ImageReward or CompBench-facing proxy; compare to HyperNoise reward-tilt and MSE mapper",
+      "expected_metric_delta": "Reward and/or VQA up at single forward; diversity preserved vs TTO",
+      "distinguishable_means": "Held-out reward or VQA beats MSE mapper and identity by predeclared margin at matched latency"
+    },
+    {
+      "name": "UNet-LoRA supervised MSE ablation",
+      "mechanism": "Same MSE-to-z* as current mappers but HyperNoise-sized text-conditioned LoRA residual",
+      "why_distinguishable": "Isolates architecture confound from objective mismatch",
+      "code_repos_papers": [
+        "https://github.com/ExplainableML/HyperNoise",
+        "artifacts/mapper_export_merged_v2_dedup/"
+      ],
+      "proposed_experiment": "Matched-update training on merged_v2_dedup vs ConvResidualHyperNoise; report val MSE, cosine, sealed VQA",
+      "expected_metric_delta": "If still ~0.041 => objective/data; if MSE drops sharply => architecture was bottleneck",
+      "distinguishable_means": "Val MSE relative improve >=5% vs identity OR cosine >=0.2"
+    },
+    {
+      "name": "Golden Noise / NPNet-scale supervised pairs",
+      "mechanism": "Large curated source/target noise pairs with SVD+residual NPNet MSE training",
+      "why_distinguishable": "Author success at ~100k pairs shows supervised noise maps can work at scale with different teacher",
+      "code_repos_papers": [
+        "arxiv:2411.09502",
+        "https://github.com/xie-lab-ml/Golden-Noise-for-Diffusion-Models"
+      ],
+      "proposed_experiment": "Either NPNet on ReNO pairs or build >>10k unique ReNO pairs then NPNet",
+      "expected_metric_delta": "Only distinguishable if unique prompt count <<2k is abandoned; else expect another identity plateau",
+      "distinguishable_means": "Val MSE <<0.03 or VQA > random+0.03 after large-N training"
+    },
+    {
+      "name": "Image/reward feature distillation",
+      "mechanism": "Train mapper with r(G(z_hat)) or feature distance to teacher image through frozen generator",
+      "why_distinguishable": "Targets image utility; NoiseRefine argues noise-space fit alone can be limited",
+      "code_repos_papers": [
+        "arxiv:2412.03895",
+        "research/notes/hypotheses.md (feature distillation candidate)"
+      ],
+      "proposed_experiment": "VRAM-gated lambda sweep of feature/reward loss vs pure MSE on same pairs",
+      "expected_metric_delta": "VQA up even if latent MSE worsens",
+      "distinguishable_means": "Sealed VQA beats MSE-only mapper by >=0.03 while MSE may degrade"
+    }
+  ],
+  "suggested_falsification_tests": [
+    {
+      "id": "F1_scale_without_objective",
+      "for": "Evaluator",
+      "procedure": "After expscale-0 merge, retrain identical ConvResidualHyperNoise; compare best val MSE to 0.04128-0.04142 band",
+      "fail_more_data_alone_if": "best_val_mse >= 0.039 and relative gain vs identity < 2%"
+    },
+    {
+      "id": "F2_objective_swap",
+      "for": "Evaluator",
+      "procedure": "Same LoRA backbone; MSE-to-z* vs HyperNoise reward loss; matched wall time; sealed VQA",
+      "fail_objective_mismatch_if": "MSE student matches or beats reward student on sealed VQA"
+    },
+    {
+      "id": "F3_architecture_swap",
+      "for": "Evaluator",
+      "procedure": "Tiny FiLM vs UNet-LoRA under identical MSE-to-z*",
+      "fail_architecture_confound_if": "LoRA cosine < 0.1 and VQA <= random"
+    },
+    {
+      "id": "F4_single_prompt_ceiling",
+      "for": "Evaluator",
+      "procedure": "Memorize one prompt's 12 seeds; evaluate on held-out seeds of other prompts vs same prompt",
+      "expected_pattern": "same-prompt succeeds; cross-prompt fails"
+    },
+    {
+      "id": "F5_surrogate_audit",
+      "for": "Evaluator",
+      "procedure": "Spearman of method ranking by val MSE vs sealed VQA",
+      "support_mse_utility_mismatch_if": "correlation near 0 or negative"
+    },
+    {
+      "id": "F6_short_tto_ladder",
+      "for": "Evaluator",
+      "procedure": "ReNO steps {5,10,20,50} vs identity/MSE mapper on sealed set",
+      "shift_promote_path_if": "10-step VQA >= random+0.03 while MSE mappers remain <= random"
+    }
+  ],
+  "recommended_paths": [
+    {
+      "priority": 1,
+      "path": "GPU short-TTO / partial ReNO ladder",
+      "targets": ["VQA"],
+      "rationale": "Highest chance of distinguishable VQA under current GPU constraints; teacher already proven"
+    },
+    {
+      "priority": 2,
+      "path": "True HyperNoise reward-tilt LoRA (not supervised residual MSE)",
+      "targets": ["VQA", "latency"],
+      "rationale": "Closest published amortization of ReNO-family rewards"
+    },
+    {
+      "priority": 3,
+      "path": "Objective ablation: UNet-LoRA+MSE vs UNet-LoRA+reward",
+      "targets": ["hypothesis_ranking"],
+      "rationale": "Decides architecture vs objective failure modes"
+    },
+    {
+      "priority": 4,
+      "path": "Elevate VQA-vs-random promote gate; demote MSE<<0.03 as stretch diagnostic",
+      "targets": ["governance"],
+      "rationale": "Identity floor ~0.0415 makes 0.03 miscalibrated; VQA already shows teacher value"
+    },
+    {
+      "priority": 5,
+      "path": "Scale unique prompts into reward trainers after GPU refresh; do not spend on OpenRouter images for mapper targets",
+      "targets": ["data_strategy"],
+      "rationale": "synthetic_generation_decision_v1.json; measured MSE scale-up flat"
+    },
+    {
+      "priority": 6,
+      "path": "Optional image/feature distillation after VRAM gate",
+      "targets": ["VQA"],
+      "rationale": "Tests MSE-utility mismatch with utility-aligned loss"
+    }
+  ],
+  "literature_citations": [
+    {
+      "title": "ReNO: Enhancing One-step Text-to-Image Models through Reward-based Noise Optimization",
+      "arxiv": "2406.04312",
+      "url": "https://arxiv.org/abs/2406.04312",
+      "code": "https://github.com/ExplainableML/ReNO"
+    },
+    {
+      "title": "Noise Hypernetworks: Amortizing Test-Time Compute in Diffusion Models",
+      "arxiv": "2508.09968",
+      "url": "https://arxiv.org/abs/2508.09968",
+      "code": "https://github.com/ExplainableML/HyperNoise"
+    },
+    {
+      "title": "Golden Noise for Diffusion Models: A Learning Framework",
+      "arxiv": "2411.09502",
+      "url": "https://arxiv.org/abs/2411.09502",
+      "code": "https://github.com/xie-lab-ml/Golden-Noise-for-Diffusion-Models"
+    },
+    {
+      "title": "A Noise is Worth Diffusion Guidance (NoiseRefine)",
+      "arxiv": "2412.03895",
+      "url": "https://arxiv.org/abs/2412.03895"
+    },
+    {
+      "title": "Learning Noise Optimization for Reward Alignment in Few-Step Generative Models (LeNO)",
+      "arxiv": "2611.06255",
+      "url": "https://arxiv.org/abs/2611.06255"
+    },
+    {
+      "title": "Gradient-Free Noise Optimization for Reward Alignment in Generative Models (ZeNO)",
+      "arxiv": "2605.11347",
+      "url": "https://arxiv.org/abs/2605.11347"
+    },
+    {
+      "title": "InitNO: Boosting Text-to-Image Diffusion Models via Initial Noise Optimization",
+      "arxiv": "2404.04650",
+      "url": "https://arxiv.org/abs/2404.04650",
+      "code": "https://github.com/xiefan-guo/initno"
+    },
+    {
+      "title": "Tutorial on Amortized Optimization",
+      "arxiv": "2202.00665",
+      "url": "https://arxiv.org/abs/2202.00665"
+    }
+  ],
+  "uncertainty_flags": [
+    "No local measured run of true HyperNoise reward-tilt or LeNO yet",
+    "vqav9 is compatibility-adapted CompBench pathway",
+    "expscale-0 still RUNNING; secondary GPU blocked until 2026-12-05",
+    "Prior odds are researcher judgment, not calibrated posteriors",
+    "Author GenEval/CompBench numbers must not be pasted into project result tables"
+  ]
+}

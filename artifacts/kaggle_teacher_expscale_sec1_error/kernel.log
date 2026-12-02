@@ -1,0 +1,107 @@
+[kaggle_as] account=secondary
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+[{"stream_name":"stderr","time":7.307662836,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.307723657,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.307728011,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.307730521,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.890349824,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.890385624,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.89039034,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.890393029,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":19.729457723,"data":"Staging inputs / model prep...\n"}
+,{"stream_name":"stdout","time":19.854041768,"data":"[1/32] sd_turbo/model_index.json (616 bytes)\n"}
+,{"stream_name":"stdout","time":19.992095298,"data":"[2/32] sd_turbo/scheduler/scheduler_config.json (553 bytes)\n"}
+,{"stream_name":"stdout","time":20.080024693,"data":"[3/32] sd_turbo/text_encoder/config.json (618 bytes)\n"}
+,{"stream_name":"stdout","time":20.190153318,"data":"[4/32] sd_turbo/text_encoder/model.fp16.safetensors (680820392 bytes)\n"}
+,{"stream_name":"stdout","time":27.326590823,"data":"[5/32] sd_turbo/tokenizer/merges.txt (524619 bytes)\n"}
+,{"stream_name":"stdout","time":27.434781345,"data":"[6/32] sd_turbo/tokenizer/vocab.json (1059962 bytes)\n"}
+,{"stream_name":"stdout","time":27.528443761,"data":"[7/32] sd_turbo/tokenizer/special_tokens_map.json (574 bytes)\n"}
+,{"stream_name":"stdout","time":27.617905952,"data":"[8/32] sd_turbo/tokenizer/tokenizer_config.json (855 bytes)\n"}
+,{"stream_name":"stdout","time":27.704801368,"data":"[9/32] sd_turbo/unet/config.json (1867 bytes)\n"}
+,{"stream_name":"stdout","time":27.90273471,"data":"[10/32] sd_turbo/unet/diffusion_pytorch_model.fp16.safetensors (1731904736 bytes)\n"}
+,{"stream_name":"stdout","time":48.45557445,"data":"[11/32] sd_turbo/vae/config.json (655 bytes)\n"}
+,{"stream_name":"stdout","time":48.538352931,"data":"[12/32] sd_turbo/vae/diffusion_pytorch_model.fp16.safetensors (167335342 bytes)\n"}
+,{"stream_name":"stdout","time":50.72948047,"data":"[13/32] laion_clip/config.json (4725 bytes)\n"}
+,{"stream_name":"stdout","time":50.810432771,"data":"[14/32] laion_clip/open_clip_pytorch_model.bin (3944692325 bytes)\n"}
+,{"stream_name":"stdout","time":93.840274204,"data":"[15/32] laion_clip/model.safetensors (3944552236 bytes)\n"}
+,{"stream_name":"stdout","time":135.714033801,"data":"[16/32] laion_clip/preprocessor_config.json (316 bytes)\n"}
+,{"stream_name":"stdout","time":135.81452307,"data":"[17/32] laion_clip/tokenizer_config.json (904 bytes)\n"}
+,{"stream_name":"stdout","time":135.923546811,"data":"[18/32] laion_clip/special_tokens_map.json (389 bytes)\n"}
+,{"stream_name":"stdout","time":136.038823495,"data":"[19/32] laion_clip/tokenizer.json (2224041 bytes)\n"}
+,{"stream_name":"stdout","time":136.145615468,"data":"[20/32] laion_clip/vocab.json (862328 bytes)\n"}
+,{"stream_name":"stdout","time":136.23026909,"data":"[21/32] laion_clip/merges.txt (524618 bytes)\n"}
+,{"stream_name":"stdout","time":136.336688597,"data":"[22/32] hps/HPS_v2.1_compressed.pt (1972490005 bytes)\n"}
+,{"stream_name":"stdout","time":158.529190398,"data":"[23/32] image_reward/ImageReward.pt (1786880927 bytes)\n"}
+,{"stream_name":"stdout","time":179.359213785,"data":"[24/32] image_reward/med_config.json (485 bytes)\n"}
+,{"stream_name":"stdout","time":179.495706668,"data":"[25/32] pickscore/config.json (4514 bytes)\n"}
+,{"stream_name":"stdout","time":179.580046843,"data":"[26/32] pickscore/model.safetensors (3944552236 bytes)\n"}
+,{"stream_name":"stdout","time":220.230070076,"data":"[27/32] bert_tokenizer/vocab.txt (231508 bytes)\n"}
+,{"stream_name":"stdout","time":220.329492569,"data":"[28/32] bert_tokenizer/tokenizer_config.json (48 bytes)\n"}
+,{"stream_name":"stdout","time":220.417361343,"data":"[29/32] bert_tokenizer/config.json (570 bytes)\n"}
+,{"stream_name":"stdout","time":220.52954414,"data":"[30/32] hps_tokenizer/bpe_simple_vocab_16e6.txt.gz (1356917 bytes)\n"}
+,{"stream_name":"stdout","time":220.587131085,"data":"[31/32] environment/hpsv2-1.2.0-py3-none-any.whl (7659784 bytes)\n"}
+,{"stream_name":"stdout","time":220.839173719,"data":"[32/32] environment/image_reward-1.5-py3-none-any.whl (42320 bytes)\n"}
+,{"stream_name":"stdout","time":220.983906761,"data":"Cloning into '/tmp/teacher-inputs-tmiqo38x/reno'...\n"}
+,{"stream_name":"stdout","time":221.657711374,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stdout","time":221.729303923,"data":"Cloning into '/tmp/teacher-inputs-tmiqo38x/memsave_source'...\n"}
+,{"stream_name":"stdout","time":222.374705659,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stdout","time":362.798459876,"data":"Cloning into '/tmp/teacher-inputs-tmiqo38x/t2i-compbench'...\n"}
+,{"stream_name":"stdout","time":365.581910051,"data":"HEAD is now at 4aa4042 Merge pull request #43 from octo-patch/feature/upgrade-minimax-m3\n"}
+,{"stream_name":"stdout","time":369.981659583,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":369.981701132,"data":"  File \"/kaggle/working/teacher-expscale-shard-1-of-2/code/real_teacher_dataset.py\", line 764, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":369.982328075,"data":"    main()\n"}
+,{"stream_name":"stdout","time":369.983111569,"data":"    ~~~~^^\n"}
+,{"stream_name":"stdout","time":369.984035914,"data":"  File \"/kaggle/working/teacher-expscale-shard-1-of-2/code/real_teacher_dataset.py\", line 758, in main\n"}
+,{"stream_name":"stdout","time":369.984983616,"data":"    run(args.manifest, args.source, args.inputs, args.output, splits=tuple(args.splits), mode=args.mode,\n"}
+,{"stream_name":"stdout","time":369.985952152,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":369.9867675,"data":"        wall_seconds=args.wall_seconds, shard_index=args.shard_index, shard_count=args.shard_count,\n"}
+,{"stream_name":"stdout","time":369.987647446,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":369.988596365,"data":"        split_design=args.split_design, capture_timing=args.capture_timing)\n"}
+,{"stream_name":"stdout","time":369.98950944,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":369.990288039,"data":"  File \"/kaggle/working/teacher-expscale-shard-1-of-2/code/real_teacher_dataset.py\", line 597, in run\n"}
+,{"stream_name":"stdout","time":369.991031071,"data":"    validate_teacher_manifest(manifest_raw, manifest, source_root, split_design=split_design)\n"}
+,{"stream_name":"stdout","time":369.99187472,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":369.992594864,"data":"  File \"/kaggle/working/teacher-expscale-shard-1-of-2/code/real_teacher_dataset.py\", line 73, in validate_teacher_manifest\n"}
+,{"stream_name":"stdout","time":369.993340016,"data":"    from .t2i_approved_bounded import validate_exploratory_scale_manifest\n"}
+,{"stream_name":"stdout","time":369.99417788,"data":"ImportError: attempted relative import with no known parent package\n"}
+,{"stream_name":"stdout","time":371.018392074,"data":"[progress] phase=None present=None missing=None point=None elapsed=0.012101400999995349\n"}
+,{"stream_name":"stdout","time":372.823357553,"data":"Preserved output: /kaggle/working/teacher-expscale-shard-1-of-2.zip\n"}
+,{"stream_name":"stderr","time":374.072454672,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":374.073174302,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":374.073207971,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":374.073215052,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":374.073219445,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":374.073223428,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":374.073227112,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":374.07323052,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":374.0732345,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":374.073238161,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":374.073241621,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":374.073245452,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":374.073249106,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":374.073252329,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":374.073255841,"data":"/tmp/ipykernel_23/1747557399.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":374.07325935,"data":"    138     # Allow teardown after the cooperative deadline; the watchdog is still\n"}
+,{"stream_name":"stderr","time":374.073262809,"data":"    139     # needed for blocked CUDA calls and can forcibly kill the subprocess.\n"}
+,{"stream_name":"stderr","time":374.0732663,"data":"--\u003e 140     watched(cmd, timeout=remaining + 60, env=env, log_path=str(root / 'generation.log'),\n"}
+,{"stream_name":"stderr","time":374.073270588,"data":"    141             status_path=str(status_file), progress_total=progress_total)\n"}
+,{"stream_name":"stderr","time":374.07327469,"data":"    142 except BaseException:\n"}
+,{"stream_name":"stderr","time":374.073278213,"data":"\n"}
+,{"stream_name":"stderr","time":374.073281607,"data":"/tmp/ipykernel_23/1747557399.py in watched(cmd, timeout, log_path, status_path, progress_total, **kwargs)\n"}
+,{"stream_name":"stderr","time":374.073285674,"data":"     81             log_fh.close()\n"}
+,{"stream_name":"stderr","time":374.073299238,"data":"     82     if status:\n"}
+,{"stream_name":"stderr","time":374.073303425,"data":"---\u003e 83         raise RuntimeError(f'process failed with status {status}')\n"}
+,{"stream_name":"stderr","time":374.073308806,"data":"     84 \n"}
+,{"stream_name":"stderr","time":374.073312582,"data":"     85 try:\n"}
+,{"stream_name":"stderr","time":374.073316288,"data":"\n"}
+,{"stream_name":"stderr","time":374.073319592,"data":"RuntimeError: process failed with status 1\n"}
+,{"stream_name":"stderr","time":374.073322872,"data":"\n"}
+,{"stream_name":"stderr","time":376.98224669,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":376.982274717,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":377.320462659,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":377.320488551,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":378.562482202,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":378.653652991,"data":"[NbConvertApp] Writing 521166 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":381.345786816,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":381.908689597,"data":"[NbConvertApp] Writing 821294 bytes to __results__.html\n"}
+]

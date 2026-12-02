@@ -1,0 +1,210 @@
+{
+  "schema": "mapper-sweep-v1",
+  "status": "Prepared for real teacher export; update paths after export_teacher_mapper completes.",
+  "scope": "Independent M1/M2/M3 width and optimizer candidate trials; one trial per process/GPU. Shapes are placeholders: confirm from genuine frozen embeddings and teacher latents before use.",
+  "data": "90/15/15 prompt-disjoint design; train/validation only for tuning; test excluded from this runner. Train-only correction normalization. Real export provenance is supplier-declared; real teacher data must actually exist.",
+  "metrics": "Select each checkpoint by minimum validation original-unit latent MSE, first tie wins; compare identity baseline and trials only on validation. M2 fixed-seed standard-normal prior sample; M3 fixed-seed four-step DDIM. Official image evaluation and test release are separate, not implemented here.",
+  "resources": "Unknown until batch profiling: measure GPU allocated/reserved and external memory, host RAM, step and validation time, and output sizes. For 1080+180 pairs with 4x64x64 float32 latent pairs plus 768-dimensional float32 text vectors, raw tensor storage is approximately 161 MiB; training clones data, model/optimizer/workspaces and serialization add overhead. No defensible runtime or VRAM range yet. Cooperative time caps do not guarantee provider hard stops; verify quota and retention before execution.",
+  "reproducibility": "Record prompt/seed and bounded split design, genuine teacher/checkpoint/config provenance, frozen text encoder and pooling, input hashes, code hashes/revision, software/hardware, deterministic flags and all seeds. Hashes cannot prove source authenticity, semantic disjointness or test custody.",
+  "go_no_go": "No meaningful real run without genuine teacher pairs, documented bounded split and matching shapes/preprocessing. Profile a representative batch and confirm available time, quota and retention; validation selection must precede separate test evaluation.",
+  "trials": [
+    {
+      "model": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 16,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "epochs": 20,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 1800
+    },
+    {
+      "model": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 32,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "epochs": 20,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 1800
+    },
+    {
+      "model": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 32,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "epochs": 20,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 1800
+    },
+    {
+      "model": {
+        "kind": "m2",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 16,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "epochs": 20,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 1800
+    },
+    {
+      "model": {
+        "kind": "m2",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 32,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "epochs": 20,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 1800
+    },
+    {
+      "model": {
+        "kind": "m2",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 32,
+        "latent_dim": 32,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "epochs": 20,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 1800
+    },
+    {
+      "model": {
+        "kind": "m3",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 16,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "epochs": 20,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 1800
+    },
+    {
+      "model": {
+        "kind": "m3",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 32,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "epochs": 20,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 1800
+    },
+    {
+      "model": {
+        "kind": "m3",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 32,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "epochs": 20,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 1800
+    }
+  ]
+}

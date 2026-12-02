@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/kaggle/working/vqa-followup-vqav5/BLIPvqa_eval/BLIP/train_vqa_func.py", line 12, in <module>
+    import ruamel_yaml as yaml
+ModuleNotFoundError: No module named 'ruamel_yaml'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/kaggle/working/vqa-followup-vqav5/BLIPvqa_eval/BLIP_vqa.py", line 14, in <module>
+    from BLIP.train_vqa_func import VQA_main
+  File "/kaggle/working/vqa-followup-vqav5/BLIPvqa_eval/BLIP/train_vqa_func.py", line 14, in <module>
+    import ruamel.yaml as yaml
+ModuleNotFoundError: No module named 'ruamel.yaml'

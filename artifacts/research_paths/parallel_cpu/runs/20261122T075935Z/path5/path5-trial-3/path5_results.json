@@ -1,0 +1,179 @@
+{
+  "checkpoint_sha256": "aa88f955dd7d1cc7812ddab2978871ca6badf5468f2dba0258078e30a9db607d",
+  "history": [
+    {
+      "epoch": 1,
+      "last_batch": {
+        "kl": 0.05099871754646301,
+        "loss": 0.018885646015405655,
+        "reconstruction": 0.018885135650634766
+      }
+    }
+  ],
+  "label": "synthetic_fixture_not_research",
+  "peak_cuda_allocated_bytes": null,
+  "peak_cuda_reserved_bytes": null,
+  "selected": {
+    "metrics": {
+      "group_ids": [
+        "b",
+        "b",
+        "c"
+      ],
+      "identity_mse": {
+        "bootstrap_95": [
+          0.010000000707805157,
+          0.010000000707805157
+        ],
+        "draws": 1000,
+        "group_mean": 0.010000000707805157,
+        "groups": 2,
+        "seed": 999
+      },
+      "latent_diversity": {
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "draws": 1000,
+        "group_mean": 0.0,
+        "groups": 2,
+        "seed": 999
+      },
+      "mse": {
+        "bootstrap_95": [
+          1.785073824867034e-14,
+          2.1370058500558287e-14
+        ],
+        "draws": 1000,
+        "group_mean": 1.9610398374614313e-14,
+        "groups": 2,
+        "seed": 999
+      },
+      "normalized_correction_log_likelihood_per_coordinate": null,
+      "paired_mse_difference_vs_identity": {
+        "bootstrap_95": [
+          -0.010000000707787306,
+          -0.010000000707783787
+        ],
+        "draws": 1000,
+        "group_mean": -0.010000000707785547,
+        "groups": 2,
+        "seed": 999
+      },
+      "per_example_mse": [
+        1.7402312230130335e-14,
+        2.533780477098624e-14,
+        1.785073824867034e-14
+      ],
+      "records": [
+        {
+          "seeds": [
+            2312585159932734468
+          ],
+          "selected": 0
+        },
+        {
+          "seeds": [
+            5240090387218019657
+          ],
+          "selected": 0
+        },
+        {
+          "seeds": [
+            5507559449229669540
+          ],
+          "selected": 0
+        }
+      ]
+    },
+    "setting": {
+      "count": 1,
+      "policy": "first",
+      "sample_steps": 2
+    }
+  },
+  "training_seconds": 0.011796792001405265,
+  "validation": [
+    {
+      "metrics": {
+        "group_ids": [
+          "b",
+          "b",
+          "c"
+        ],
+        "identity_mse": {
+          "bootstrap_95": [
+            0.010000000707805157,
+            0.010000000707805157
+          ],
+          "draws": 1000,
+          "group_mean": 0.010000000707805157,
+          "groups": 2,
+          "seed": 999
+        },
+        "latent_diversity": {
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "draws": 1000,
+          "group_mean": 0.0,
+          "groups": 2,
+          "seed": 999
+        },
+        "mse": {
+          "bootstrap_95": [
+            1.785073824867034e-14,
+            2.1370058500558287e-14
+          ],
+          "draws": 1000,
+          "group_mean": 1.9610398374614313e-14,
+          "groups": 2,
+          "seed": 999
+        },
+        "normalized_correction_log_likelihood_per_coordinate": null,
+        "paired_mse_difference_vs_identity": {
+          "bootstrap_95": [
+            -0.010000000707787306,
+            -0.010000000707783787
+          ],
+          "draws": 1000,
+          "group_mean": -0.010000000707785547,
+          "groups": 2,
+          "seed": 999
+        },
+        "per_example_mse": [
+          1.7402312230130335e-14,
+          2.533780477098624e-14,
+          1.785073824867034e-14
+        ],
+        "records": [
+          {
+            "seeds": [
+              2312585159932734468
+            ],
+            "selected": 0
+          },
+          {
+            "seeds": [
+              5240090387218019657
+            ],
+            "selected": 0
+          },
+          {
+            "seeds": [
+              5507559449229669540
+            ],
+            "selected": 0
+          }
+        ]
+      },
+      "setting": {
+        "count": 1,
+        "policy": "first",
+        "sample_steps": 2
+      }
+    }
+  ]
+}

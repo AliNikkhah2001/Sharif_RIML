@@ -1,0 +1,26 @@
+device=mps dtype=torch.float32
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  6.03it/s]Loading pipeline components...:  40%|████      | 2/5 [00:01<00:02,  1.01it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:03<00:02,  1.28s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.47it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/raw/reno-staging/image_reward/ImageReward.pt
+checkpoint loaded
+
+=== [1/1] texture_val:72: a rubber tire and a plastic bottle ===
+  IR score 1.4255 -> 1.8518 (Δ=0.4264) best_step=2
+{
+  "schema": "short-tto-mps-v1",
+  "ts": "2026-11-30T20:25:01.728001+00:00",
+  "device": "mps",
+  "dtype": "torch.float32",
+  "n_prompts": 1,
+  "n_ok": 1,
+  "steps": 3,
+  "lr": 0.05,
+  "reward": "ImageReward-only (ablation)",
+  "elapsed_sec": 740.171895980835,
+  "mean_identity_score": 1.425472378730774,
+  "mean_best_score": 1.851845622062683,
+  "mean_delta_score": 0.4263732433319092,
+  "frac_improved": 1.0,
+  "distinguishable_reward_lift_ge_0_05": true,
+  "note": "Not full ReNO; MPS ImageReward ablation. Success signal is mean ImageReward score lift vs step0."
+}

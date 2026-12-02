@@ -1,0 +1,71 @@
+{
+  "schema": "ir-only-vs-reno-protocol-v1",
+  "ts": "2026-12-01T01:00:52.525230+00:00",
+  "held_out_vqa": false,
+  "clears_random_0_6135": false,
+  "equal_cat_random": 0.6135,
+  "equal_cat_teacher": 0.7427,
+  "question": "Is ImageReward-ascent short TTO on the gate prompts enough to claim the equal-cat gate, or does the protocol need multi-reward ReNO?",
+  "verdict": "ImageReward-only 10-step TTO is a local probe. It is not the protocol behind teacher 0.7427, and it cannot be scored as Equal-cat BLIP-VQA.",
+  "short_tto": {
+    "reward": "ImageReward",
+    "weight": 1.0,
+    "optimizer": "Adam",
+    "lr": 0.05,
+    "grad_clip": 0.1,
+    "steps": 10,
+    "regularizer_weight": 0.01,
+    "source": "src/short_tto_mps_experiment.py"
+  },
+  "reno_teacher": {
+    "rewards": {
+      "HPS": 5.0,
+      "ImageReward": 1.0,
+      "CLIP": 1.0,
+      "PickScore": 0.05
+    },
+    "optimizer": "SGD",
+    "lr": 5,
+    "momentum": 0.9,
+    "nesterov": true,
+    "n_points": 50,
+    "updates": 49,
+    "grad_clip": null,
+    "regularizer_weight": 0.01,
+    "source": "src/reno_teacher.py"
+  },
+  "measured_latent_step": {
+    "teacher_validation_identity_mse": 0.04110501706600189,
+    "teacher_source": "artifacts/mapper_export_expscale_partial_v1/summary.json",
+    "pairs": [
+      {
+        "prompt_id": "texture_val:132",
+        "tto_latent_mse": 0.00019618631631601602,
+        "teacher_val_identity_mse": 0.04110501706600189,
+        "teacher_mse_over_tto_mse": 209.520306196025
+      },
+      {
+        "prompt_id": "color_val:281",
+        "tto_latent_mse": 0.00028910988476127386,
+        "teacher_val_identity_mse": 0.04110501706600189,
+        "teacher_mse_over_tto_mse": 142.17783352493623
+      }
+    ],
+    "note": "Short-TTO latent MSE is the distance from z0 to the ImageReward best latent. Teacher identity MSE is initial.npy versus teacher.npy on the landed exploratory validation pairs."
+  },
+  "visual_already_read": {
+    "color_val_281": "Prior read: identity has snow and street lamps and no traffic signal. ImageReward best adds one yellow traffic signal. That is a real object change from ImageReward alone.",
+    "texture_val_132": "Prior read: both frames already show a tire on a fluffy rug. The score moved and the scene was reframed.",
+    "this_turn_decoded_amortized": false
+  },
+  "why_not_enough_for_0_6135": [
+    "Equal-cat is the mean of three category means, each over 60 official BLIP-VQA images.",
+    "The running job and the unpushed kernel each optimize one seed of a prompt with ImageReward only.",
+    "The teacher number 0.7427 uses the four-reward SGD schedule above.",
+    "Official BLIP-VQA was not run."
+  ],
+  "dec5_split": {
+    "reno-short-tto-priority-v1": "Keep as the ImageReward probe on the 15 gate prompts. It does not emit the equal-cat score.",
+    "reno-teacher-expscale-r1": "Full ReNO resume for the 29 missing texture validation pairs. That completes the teacher export; it is not a new held-out VQA."
+  }
+}

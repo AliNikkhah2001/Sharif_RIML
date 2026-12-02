@@ -1,0 +1,32 @@
+  0%|          | 0/8 [00:00<?, ?it/s]start VQA1/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /kaggle/input/datasets/alinikkhah2001/blip-vqa-capfilt-large-official/model_base_vqa_capfilt_large.pth
+CHECKPOINT_MISSING_KEYS: [] UNEXPECTED_KEYS: []
+  0%|          | 0/8 [03:04<?, ?it/s]
+Traceback (most recent call last):
+  File "/kaggle/working/vqa-followup-vqav6/BLIPvqa_eval/BLIP_vqa.py", line 131, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/working/vqa-followup-vqav6/BLIPvqa_eval/BLIP_vqa.py", line 94, in main
+    answer_tmp = VQA_main(f"{out_dir}/annotation{i + 1}{order}/",
+                          f"{out_dir}/annotation{i + 1}{order}/VQA/")
+  File "/kaggle/working/vqa-followup-vqav6/BLIPvqa_eval/BLIP/train_vqa_func.py", line 209, in VQA_main
+    result = VQA(evaluate, device, seed, distributed, config, result_dir, output_dir)
+  File "/kaggle/working/vqa-followup-vqav6/BLIPvqa_eval/BLIP/train_vqa_func.py", line 145, in VQA
+    optimizer = torch.optim.AdamW(params=model.parameters(), lr=config['init_lr'], weight_decay=config['weight_decay'])
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/adamw.py", line 36, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        params,
+        ^^^^^^^
+    ...<10 lines>...
+        decoupled_weight_decay=True,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/adam.py", line 58, in __init__
+    if not 0.0 <= lr:
+           ^^^^^^^^^
+TypeError: '<=' not supported between instances of 'float' and 'str'

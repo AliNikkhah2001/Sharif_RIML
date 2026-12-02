@@ -1,0 +1,117 @@
+{
+  "checked_date": "2026-11-22",
+  "question": "Does teacher latent correction Delta have radial frequency structure that a fixed-band coarse-plus-detail CNN can exploit, and what does FreSca actually show about that question?",
+  "path2": {
+    "code": "src/path2_experiment.py",
+    "operator": "orthonormal rfft-style fft2 on the latent grid; low band is the disk fy^2+fx^2 <= cutoff^2 in cycles per latent pixel; high band is the spatial complement",
+    "heads": {
+      "single": "one conditional CNN, no mask",
+      "coarse": "pooled CNN, bilinear upsample, low band only",
+      "multiscale": "coarse low band plus high band of a full-resolution CNN"
+    },
+    "high_weight": "training-loss weight on high-band error, not a forward gain on Delta",
+    "claim_limit": "Latent-grid diagnostic. Not an image-frequency claim and not a Fourier neural operator."
+  },
+  "fresca": {
+    "title": "FreSca: Scaling in Frequency Space Enhances Diffusion Models",
+    "authors": ["Chao Huang", "Susan Liang", "Yunlong Tang", "Jing Bi", "Li Ma", "Yapeng Tian", "Chenliang Xu"],
+    "arxiv": "2504.02154v3",
+    "abs_url": "https://arxiv.org/abs/2504.02154",
+    "pdf_url": "https://arxiv.org/pdf/2504.02154v3",
+    "submitted": "2025-04-02",
+    "versions": {"v1": "2025-04-02", "v2": "2025-05-23", "v3": "2025-05-29"},
+    "arxiv_license_field": "https://creativecommons.org/licenses/by/4.0/",
+    "venue_on_abs_or_pdf": null,
+    "project_page": "https://wikichao.github.io/FreSca/",
+    "project_page_differences": [
+      "Page uses the extra phrase Unveiling the Scaling Space in Diffusion Models.",
+      "Page author list omits Jing Bi, who is on arXiv v3."
+    ],
+    "code": {
+      "repo": "https://github.com/WikiChao/FreSca",
+      "commit": "02e1939d8d697e66fa7ae3d9e7461aefef0bbd86",
+      "blob": "c6358fcee9e80a6e438a0b342481ea96d3d21ba2",
+      "path": "core/fresca.py",
+      "paper_operator": "radial disk or radial L1-magnitude energy cutoff on Delta epsilon_t",
+      "code_operator": "fftshifted square of integer half-width freq_cutoff (default 20); energy helper cumsums a 1D central row and column from the edge of the shifted spectrum (default threshold 0.2)",
+      "github_license_this_session": "not re-read; local catalog on 2026-11-22 recorded MIT, which is unresolved against the arXiv CC BY 4.0 field"
+    },
+    "equation": "hat{Delta epsilon_t} = ifft(l * M_low * U_t + h * M_high * U_t), U_t = fft(epsilon_cond - epsilon_uncond)",
+    "targets": [
+      {"task": "text-to-image", "models": ["SDXL", "SD3"], "setting": "h=1.5, energy r0=0.9", "evidence": "Figures 7-8, qualitative; no main-text metric table"},
+      {"task": "depth", "models": ["Marigold (Stable Diffusion U-Net fine-tune)"], "setting": "scales epsilon_t because omega=1; h>1, l=1", "evidence": "Table 2, ensemble row only"},
+      {"task": "editing", "models": ["Edited-Friendly DDPM Inversion", "LEdits++"], "setting": "omega=15, l=1, h=1.2 and h=2.0, spatial radius 20", "evidence": "Table 3"},
+      {"task": "video", "models": ["VideoCrafter2"], "setting": "high-frequency gain on predicted noise", "evidence": "Figures 1 and 12, qualitative"}
+    ],
+    "sd_turbo": "Not mentioned in v3. Local card audit (2026-11-19) says the SD-Turbo example uses guidance 0, so CFG Delta epsilon is absent. That card was not re-fetched in this pass.",
+    "table2_absrel_delta1": {
+      "marigold_no_ensemble": {"diode": [31.0, 77.2], "kitti": [10.5, 90.4], "eth3d": [7.1, 95.1]},
+      "marigold_ensemble": {"diode": [30.8, 77.3], "kitti": [9.9, 91.6], "eth3d": [6.5, 96.0]},
+      "marigold_fresca_ensemble": {"diode": [30.2, 77.8], "kitti": [9.8, 91.7], "eth3d": [6.4, 95.9]}
+    },
+    "table2_conflict": "Caption and prose say consistent improvement, including with or without ensemble. The printed FreSca row is ensemble-only, and ETH3D delta1 goes from 96.0 to 95.9.",
+    "table3": [
+      {"method": "Edited-Friendly DDPM", "fid30k": 255.5, "clip_text_pct": 31.35, "success_pct": 75.0, "quality": 4.23},
+      {"method": "Edited-Friendly DDPM + FreSca", "fid30k": 253.4, "clip_text_pct": 31.54, "success_pct": 80.0, "quality": 4.18},
+      {"method": "LEdits++", "fid30k": 255.3, "clip_text_pct": 31.08, "success_pct": 72.5, "quality": 4.08},
+      {"method": "LEdits++ + FreSca", "fid30k": 255.0, "clip_text_pct": 31.34, "success_pct": 72.5, "quality": 4.18}
+    ],
+    "learned_control": "Conclusion lists learned control strategies as future work."
+  },
+  "nearest_neighbors": [
+    {"rank": 1, "id": "FreSca", "why": "FFT split and separate gains on a residual-like diffusion tensor. Inference plugin on CFG Delta epsilon, not a trained coarse/detail head."},
+    {"rank": 2, "id": "NoiseRefine", "why": "Learned one-step noise mapper on SD 2.1. Radial FFT bands are a post-training analysis; the useful change is described as small and low-frequency. Architecture is not a band-split CNN."},
+    {"rank": 3, "id": "FreeU", "why": "Inference FFT mask on U-Net skip features, plus backbone scaling."},
+    {"rank": 4, "id": "FreeInit", "why": "Inference 3D FFT remix of video initial noise. Low frequencies of the initial latent are the claimed lever."},
+    {"rank": 5, "id": "FlexiEdit", "why": "Gaussian frequency attenuation of a DDIM latent inside an edit mask."},
+    {"rank": 6, "id": "FreeDiff", "why": "Training-free progressive frequency truncation of editing guidance. Project page says ECCV 2024."},
+    {"rank": 7, "id": "ResolutionChromatography", "why": "Learned residual noise predictor on pooling bands, plus a resolution split of the CFG term. No FFT."},
+    {"rank": 8, "id": "GoldenNoise", "why": "Paired SVD-plus-residual noise mapper. v5 text search: no Fourier, no FFT. ICCV 2025."},
+    {"rank": 9, "id": "NoiseHypernetworks", "why": "Amortized noise module. Local v1 text search: no Fourier, FFT, or frequency."}
+  ],
+  "fft_inside_learned_mapper": {
+    "found": false,
+    "scope": "FreSca follow-ups, 2022-2026 frequency-domain diffusion search, and full-text search of NoiseRefine, Golden Noise v5, and Noise Hypernetworks.",
+    "closest": "NoiseRefine applies radial FFT band replacement and low-pass tests to a noise map that a one-step network already predicted.",
+    "not_a_proof_of_absence": true
+  },
+  "why_fresca_baseline": {
+    "use_it_for": "The published claim that frequency structure in a diffusion residual can be separately scaled, and as a non-learned gain control if reimplemented on the mapper Delta.",
+    "do_not_use_it_for": "Evidence that the SD-Turbo teacher Delta is band-limited, or as a drop-in CFG hook when guidance is 0.",
+    "fair_controls": [
+      "Apply the paper disk or, separately, the GitHub square filter to the unconstrained single-head Delta.",
+      "Compare single, coarse, and multiscale at matched seeds with parameter count and measured updates.",
+      "On training pairs only, measure radial energy of teacher Delta and transplant one band, following the NoiseRefine diagnostic."
+    ],
+    "failure": [
+      "Diffuse teacher spectrum, or large validation error after low-band-only reconstruction.",
+      "Multiscale does not beat single at matched measured cost.",
+      "A scalar plugin matches the hard-mask model, so the extra head is unnecessary."
+    ]
+  },
+  "citation_errors_in_repo": [
+    {"where": "notebooks/research_complete/09_full_pipeline_human_readable.ipynb", "written_as": "FreSca https://arxiv.org/abs/2504.00467", "actual": "2504.00467 is Torrijos et al., Bayesian Network Structural Consensus via Greedy Min-Cut Analysis. FreSca is 2504.02154."},
+    {"where": "notebooks/research_complete/09_full_pipeline_human_readable.ipynb", "written_as": "FlexiEdit https://arxiv.org/abs/2407.17808", "actual": "2407.17808 is Dissipative Quintessential Cosmic Inflation. FlexiEdit is 2407.17850."}
+  ],
+  "papers": [
+    {"id": "FreSca", "file": "research/literature/papers/fresca-arxiv-2504.02154v3.pdf", "sha256": "300f54d9c411b7a4e7d1731f0988ccf0e713f789b90433acaadddc6a41ba71ac", "pages": 22, "stamp": "arXiv:2504.02154v3 [cs.CV] 29 May 2025"},
+    {"id": "FreeU", "file": "research/literature/papers/freeu-arxiv-2309.11497v2.pdf", "sha256": "4a6362303b3d52498522a6a6ec96e7884ee104541202e85caee58c6c49aa5462", "pages": 12, "stamp": "arXiv:2309.11497v2 [cs.CV] 18 Oct 2023"},
+    {"id": "FreeInit", "file": "research/literature/papers/freeinit-arxiv-2312.07537.pdf", "sha256": "50d192a8bb2c4bc78f99098189c8404e37642945d9aa9c0cd98d827996be0c4a", "pages": 32, "stamp": "arXiv:2312.07537v2 [cs.CV] 25 Jul 2024"},
+    {"id": "FlexiEdit", "file": "research/literature/papers/flexiedit-arxiv-2407.17850.pdf", "sha256": "00069efcdfc7917cb1d109ebf278483cea65e14d3864c5bbd8e18dde39f5149f", "pages": 24, "stamp": "arXiv:2407.17850v1 [cs.CV] 25 Jul 2024"},
+    {"id": "FreeDiff", "file": "research/literature/papers/freediff-arxiv-2404.11895v2.pdf", "sha256": "0b82ff2633024300a6f133687c6ef79c7540ddf77f2b9b4eeeaed898339ea273", "pages": 28, "stamp": "arXiv:2404.11895v2 [cs.CV] 13 Aug 2024"},
+    {"id": "FouriScale", "file": "research/literature/papers/fouriscale-arxiv-2403.12963.pdf", "sha256": "05bc8b1ff8eada33a41fb12c62d1340056d3761df1193c4b8b3c9a2339371a2c", "pages": 26, "stamp": "arXiv:2403.12963v1 [cs.CV] 19 Mar 2024"},
+    {"id": "FreqNoiseControl", "file": "research/literature/papers/freq-noise-control-arxiv-2502.10236v2.pdf", "sha256": "f3d66064a319bd90159e109915d482d363f8aef83c5b23f10dff419221661e1e", "pages": 11, "stamp": "arXiv:2502.10236v2 [cs.LG] 12 Mar 2025; PDF header: DeLTA and FPI workshops, ICLR 2025"},
+    {"id": "EqualSNR", "file": "research/literature/papers/fourier-space-diffusion-arxiv-2505.11278.pdf", "sha256": "5d4c54e69e214b46eacafa600fb6b22bb3a61f0499f03cd176219ceeab377759", "pages": 41, "stamp": "arXiv:2505.11278v1 [stat.ML] 16 May 2025"},
+    {"id": "GoldenNoise", "file": "research/literature/papers/golden-noise-arxiv-2411.09502v5.pdf", "sha256": "e005f2648779531f7d70b4344d8969f9644e42f5d47ca9c3b599bfeac2dbddc1", "pages": 34, "stamp": "arXiv:2411.09502v5 [cs.LG] 17 Jul 2025"},
+    {"id": "ResolutionChromatography", "file": "research/literature/papers/resolution-chromatography-arxiv-2401.10247.pdf", "sha256": "29da33d33a9dc6da974af8b3ed358b9847d7fc0ab7d25fb157236a9ed5270a9e", "pages": 24, "stamp": "arXiv:2401.10247v1 [cs.CV] 7 Dec 2023"},
+    {"id": "DiffuseHigh", "file": "research/literature/papers/diffusehigh-arxiv-2406.18459.pdf", "sha256": "5b5978619a6f21ca0cb569b89cc6b4b7b9e63bed5d2af518638aa0f3a007b963", "pages": 17, "stamp": "arXiv:2406.18459v5 [cs.CV] 27 Aug 2024"},
+    {"id": "ScaleCrafter", "file": "research/literature/papers/scalecrafter-arxiv-2310.07702.pdf", "sha256": "18c9ca62e34b8a8568bfd4b7e3de960074c932f01094c4d4a23fde6cd9146b7e", "pages": 18, "stamp": "arXiv:2310.07702v1 [cs.CV] 11 Oct 2023"},
+    {"id": "WaveDiff", "file": "research/literature/papers/wavediff-arxiv-2211.16152.pdf", "sha256": "2e34b9995a56cac0e76c1e4b75624526d0eace367fa12defb3ce0a9b04a8176d", "pages": 19, "stamp": "arXiv:2211.16152v2 [cs.CV] 22 Mar 2023"},
+    {"id": "f-DM", "file": "research/literature/papers/fdm-arxiv-2210.04955.pdf", "sha256": "14a7cd974ca903e405eeb0f37fd95497ef4daf832ab41bf2279d6da0e60fbb20", "pages": 28, "stamp": "arXiv:2210.04955v1 [cs.CV] 10 Oct 2022"},
+    {"id": "NoiseRefine", "file": "research/literature/papers/noise-refine-arxiv-2412.03895v1.pdf", "sha256": "5a189ee1e19b51fe16ee05bdf7f0960c7292a89f8f07b06e5f33c3cbfdc108ef", "pages": 31, "stamp": "arXiv:2412.03895v1 [cs.CV] 5 Dec 2024", "note": "File was already on disk; hashed this session. First-page stamp matches v1."}
+  ],
+  "notes": [
+    "research/notes/lit_depth_fresca_path2.md",
+    "research/literature/fresca-path2-matrix.md"
+  ]
+}

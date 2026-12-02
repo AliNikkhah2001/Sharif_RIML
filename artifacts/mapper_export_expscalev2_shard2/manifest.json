@@ -1,0 +1,24 @@
+{
+  "schema": "mapper-export-expscalev2-shard2-v1",
+  "ts": "2026-11-30T06:52:39.596116+00:00",
+  "source": "alinikkhahiyan/reno-teacher-expscalev2-2-of-4",
+  "n_total": 362,
+  "n_train": 292,
+  "n_val": 70,
+  "n_decode_errors": 0,
+  "n_prompts": 246,
+  "n_val_prompts": 51,
+  "identity_val_mse": 0.04232881963253021,
+  "shapes": {
+    "z": [
+      362,
+      4,
+      64,
+      64
+    ],
+    "e": [
+      362,
+      1024
+    ]
+  }
+}

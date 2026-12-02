@@ -1,0 +1,29 @@
+{
+  "schema": "path2-sweep-v1",
+  "status": "Candidate protocol; not results. Validate shapes and obtain approval before GPU execution.",
+  "selection": "Select minimum full validation latent MSE per seed, first epoch on ties. Compare per-seed validation scores; freeze selection before any separately authorized held-out evaluation.",
+  "controls": "Identity evaluated for every run; single uses existing M1 architecture; coarse and multiscale use the same FiLM CNN branch architecture. Multiscale has roughly twice the parameters, so report parameter count and compute, not a matched-parameter claim.",
+  "trials": [
+    {"kind":"single","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":42,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"coarse","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":42,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":42,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":2.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":42,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"single","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":43,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"coarse","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":43,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":43,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":2.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":43,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"single","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":44,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"coarse","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":44,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":44,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":4,"high_weight":2.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":44,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"coarse","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":2,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":42,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":2,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":42,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":2,"high_weight":2.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":42,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"coarse","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":2,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":43,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":2,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":43,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":2,"high_weight":2.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":43,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"coarse","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":2,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":44,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":2,"high_weight":1.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":44,"epochs":20,"wall_seconds_cap":1800},
+    {"kind":"multiscale","channels":4,"text_dim":1024,"width":16,"cutoff":0.125,"pool":2,"high_weight":2.0,"batch_size":8,"learning_rate":0.001,"weight_decay":0.0,"seed":44,"epochs":20,"wall_seconds_cap":1800}
+  ]
+}

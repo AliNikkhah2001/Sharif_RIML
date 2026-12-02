@@ -1,0 +1,28 @@
+{
+  "pair_id": "847cec123ccbcf069b217b2a80112ec3b6a92d69caa7257e889fd80342b7abfd",
+  "path": "artifacts/teacher_test_180_v1/pairs/847cec123ccbcf069b217b2a80112ec3b6a92d69caa7257e889fd80342b7abfd/image.png",
+  "prompt": "a black dove and a white feather",
+  "prompt_id": "color_val:150",
+  "seed": "17292417334868768047",
+  "split": "test",
+  "category": "color",
+  "best_index": 49,
+  "weighted_reward_loss": 53.90625,
+  "losses": {
+    "CLIP": 49.65625,
+    "HPS": 0.70263671875,
+    "ImageReward": 0.3046875,
+    "PickScore": 8.78125
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 37,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/037_color_847cec123c.png"
+}

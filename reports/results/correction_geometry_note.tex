@@ -1,0 +1,11 @@
+% Geometric identities for latent correction evaluation (no empirical numbers).
+\paragraph{Correction geometry.}
+Write $\Delta=z^*-z$ and $\widehat\Delta=\hat z^*-z$. Elementwise latent MSE in original units is
+\begin{equation}
+\operatorname{MSE}(\hat z^*,z^*)=\frac{1}{d}\|\hat z^*-z^*\|_2^2=\frac{1}{d}\|\widehat\Delta-\Delta\|_2^2.
+\end{equation}
+When $\|\Delta\|_2>0$ and $\|\widehat\Delta\|_2>0$, the correction cosine is
+\begin{equation}
+\cos(\widehat\Delta,\Delta)=\frac{\langle\widehat\Delta,\Delta\rangle}{\|\widehat\Delta\|_2\,\|\Delta\|_2}.
+\end{equation}
+If either norm is zero, withhold the cosine and report the count of undefined pairs rather than substituting a sentinel. Latent MSE and cosine are auxiliary diagnostics; they do not establish image--prompt alignment on T2I-CompBench.

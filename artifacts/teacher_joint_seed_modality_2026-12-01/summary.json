@@ -1,0 +1,85 @@
+{
+  "schema": "teacher-joint-seed-modality-probe-v1",
+  "ts": "2026-12-01T16:08:46.811830+00:00",
+  "export": "artifacts/mapper_export_expscale_partial_v1",
+  "device": "cpu",
+  "n_train_rows": 720,
+  "n_prompts_with_ge3_seeds": 180,
+  "diagnosis_ref": "artifacts/teacher_residual_stats_2026-12-01/residual_stats.json",
+  "overfit_single_pair": {
+    "index": 0,
+    "prompt_key": "texture_train:461",
+    "identity_mse": 0.04452652856707573,
+    "final_train_mse": 0.0428648479282856,
+    "pred_mse": 0.042858365923166275,
+    "epochs": 200,
+    "wall_sec": 9.492041110992432
+  },
+  "leave_one_seed_out": [
+    {
+      "prompt_key": "texture_train:461",
+      "n_train_seeds": 3,
+      "holdout_index": 3,
+      "identity_hold_mse": 0.04713651165366173,
+      "train_fit_mse": 0.041475292295217514,
+      "holdout_mse": 0.0458851158618927,
+      "mean_delta_hold_mse": 0.06190675124526024,
+      "hold_vs_identity_rel": 0.026548332659059103,
+      "wall_sec": 7.390774965286255,
+      "final_train_loss": 0.041486307978630066
+    },
+    {
+      "prompt_key": "color_train:504",
+      "n_train_seeds": 3,
+      "holdout_index": 7,
+      "identity_hold_mse": 0.04034183919429779,
+      "train_fit_mse": 0.039435118436813354,
+      "holdout_mse": 0.040394071489572525,
+      "mean_delta_hold_mse": 0.0537390373647213,
+      "hold_vs_identity_rel": -0.00129474253821619,
+      "wall_sec": 7.119687795639038,
+      "final_train_loss": 0.03943696990609169
+    },
+    {
+      "prompt_key": "texture_train:264",
+      "n_train_seeds": 3,
+      "holdout_index": 11,
+      "identity_hold_mse": 0.03972892463207245,
+      "train_fit_mse": 0.03602854162454605,
+      "holdout_mse": 0.03979550302028656,
+      "mean_delta_hold_mse": 0.04903460294008255,
+      "hold_vs_identity_rel": -0.0016758165198451857,
+      "wall_sec": 7.660520076751709,
+      "final_train_loss": 0.03602972999215126
+    },
+    {
+      "prompt_key": "texture_train:275",
+      "n_train_seeds": 3,
+      "holdout_index": 15,
+      "identity_hold_mse": 0.047939978539943695,
+      "train_fit_mse": 0.037663087248802185,
+      "holdout_mse": 0.047871410846710205,
+      "mean_delta_hold_mse": 0.05754176154732704,
+      "hold_vs_identity_rel": 0.0014302821011144015,
+      "wall_sec": 7.467751979827881,
+      "final_train_loss": 0.037667471915483475
+    },
+    {
+      "prompt_key": "texture_train:52",
+      "n_train_seeds": 3,
+      "holdout_index": 19,
+      "identity_hold_mse": 0.05020677670836449,
+      "train_fit_mse": 0.034525658935308456,
+      "holdout_mse": 0.051322091370821,
+      "mean_delta_hold_mse": 0.0640854462981224,
+      "hold_vs_identity_rel": -0.02221442473662525,
+      "wall_sec": 7.7047271728515625,
+      "final_train_loss": 0.03459964320063591
+    }
+  ],
+  "not_equal_cat_blip": true,
+  "interpretation_hints": [
+    "If overfit pred_mse << identity: capacity OK; failure is generalization/multi-modality.",
+    "If LOO holdout_mse \u2248 identity and mean_delta worse/equal: seed \u0394s do not transfer."
+  ]
+}

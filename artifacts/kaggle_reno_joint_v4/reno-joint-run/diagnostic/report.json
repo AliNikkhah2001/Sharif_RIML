@@ -1,0 +1,71 @@
+{
+  "device": {
+    "assignment_14_gib_exceeded": true,
+    "name": "Tesla T4",
+    "physical_vram_bytes": 15636037632,
+    "uuid": "dc4ffa25-da75-7026-9a4b-81ce4d9c4f74",
+    "visible_gpu_count": 2
+  },
+  "elapsed_seconds": 70.92152226799999,
+  "environment": {
+    "packages": {
+      "accelerate": "1.3.0",
+      "diffusers": "0.32.2",
+      "hpsv2": "1.2.0",
+      "huggingface-hub": "0.29.3",
+      "image-reward": "1.5",
+      "memsave-torch": "1.0.0",
+      "safetensors": "0.5.3",
+      "tokenizers": "0.21.1",
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "transformers": "4.49.0"
+    },
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "torch_cuda": "13.0"
+  },
+  "error_type": "AttributeError",
+  "input_manifest_sha256": "86c1b94eba827208aa3c8748ba2aa2222d564cc35a2d050b4fde1f2ce13ab5af",
+  "latent_seed_cpu": 1729,
+  "limitations": [
+    "User declarations and hashes do not establish legal rights or provenance.",
+    "Offline flags are not a network sandbox.",
+    "No measured teacher equivalence.",
+    "No provider quota, watchdog or retention guarantee."
+  ],
+  "mode": "joint",
+  "nvidia_smi_before_load": "GPU-dc4ffa25-da75-7026-9a4b-81ce4d9c4f74, Tesla T4, 15360, 3, 580.178.04\nGPU-84437445-2c47-8a63-9955-c55539850e8f, Tesla T4, 15360, 3, 580.178.04",
+  "peak_allocated_bytes": 0,
+  "peak_reserved_bytes": 0,
+  "phase": "input_verification_and_model_loading",
+  "pipeline_seed_cuda": 2718,
+  "project_source_sha256": {
+    "reno_kaggle_bundle.py": "4441eee69cb83b4282ae54f5990807f5b2a065db3836e3c63ed5cab323cb6a04",
+    "reno_kaggle_diagnostic.py": "460f4a688ee9bd11defc5ac2cb0bf3df853d629883a068720418ecb3860aefa8",
+    "reno_loader_preflight.py": "b7d1ccb8e2ec75064d46ec821656377d55dcf92459cabffcfdd3fac8f610797e",
+    "reno_local_constructors.py": "559c457e1646ce26abf5f68e2ba381477c32dee956228701991e935095cb82b3",
+    "reno_pilot.py": "93aa7e95f9b8298a04c5cd0431b7a2f3ac5d44bbf8c535802282f43acdc8e3c6",
+    "reno_teacher.py": "8dcd3c41ab41cd5777ea716b0b941be71cdbb0838e7c798ef894c1cbb7c3f7a1",
+    "reno_upstream_adapter.py": "ea46160826d3ff0ce915a15c65438c95fab081d7fd9b9832eac3ca02c4d24810",
+    "sequential_reward_grad.py": "0292f89e4ac7df3844d8eae720a4798ae9dfa992e5b6420ec4f5b3b28da803c7",
+    "stage_reno_inputs.py": "b5a15cfa348c1056bfae7fcf71ac2a60fa269b5cbc90ef627d9279a448b1cbb9"
+  },
+  "prompt": "A red cube beside a blue sphere.",
+  "revisions_expected": {
+    "bert_tokenizer": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "hps": "697403c78157020a1ae59d23f111aa58ced35b0a",
+    "image_reward": "5736be03b2652728fb87788c9797b0570450ab72",
+    "laion_clip": "1c2b8495b28150b8a4922ee1c8edee224c284c0c",
+    "pickscore": "a4e4367c6dfa7288a00c550414478f865b875800",
+    "sd_turbo": "b261bac6fd2cf515557d5d0707481eafa0485ec2"
+  },
+  "reward_weights": {
+    "CLIP": 1.0,
+    "HPS": 5.0,
+    "ImageReward": 1.0,
+    "PickScore": 0.05
+  },
+  "scope": "exploratory_one_point_not_validated_teacher",
+  "status": "failed"
+}

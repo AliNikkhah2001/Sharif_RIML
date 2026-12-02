@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/BLIP_vqa.py", line 14, in <module>
+    from BLIP.train_vqa_func import VQA_main
+  File "/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/BLIP/train_vqa_func.py", line 30, in <module>
+    from models.blip_vqa import blip_vqa
+  File "/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/models/blip_vqa.py", line 2, in <module>
+    from models.med import BertConfig, BertModel, BertLMHeadModel
+  File "/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/models/med.py", line 39, in <module>
+    from transformers.modeling_utils import (
+    ...<3 lines>...
+    )
+ImportError: cannot import name 'find_pruneable_heads_and_indices' from 'transformers.modeling_utils' (/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py)

@@ -1,0 +1,30 @@
+{"pushed": false, "reason": "gpu_remaining_is_0", "gpu_remaining": "0.00h", "gpu_refresh": "2026-12-05T00:00:00", "goal_complete": false}
+{"sleep_sec": 21600, "reason": "gpu_remaining_is_0", "gpu_remaining": "0.00h"}
+{"pushed": false, "reason": "gpu_remaining_is_0", "gpu_remaining": "0.00h", "gpu_refresh": "2026-12-05T00:00:00", "goal_complete": false}
+{"sleep_sec": 21600, "reason": "gpu_remaining_is_0", "gpu_remaining": "0.00h"}
+Traceback (most recent call last):
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/push_reno_gate_when_quota.py", line 457, in <module>
+    return 0
+         ^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/push_reno_gate_when_quota.py", line 422, in main
+    "gpu_remaining": payload.get("gpu_remaining"),
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/push_reno_gate_when_quota.py", line 377, in run_once
+    except ValueError:
+        ^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/push_reno_gate_when_quota.py", line 213, in poll_primary
+    
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/push_reno_gate_when_quota.py", line 150, in kaggle_quota
+    except (OSError, ValueError, json.JSONDecodeError):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 2109, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['bash', '/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_accounts/kaggle_as.sh', 'primary', 'quota']' timed out after 90 seconds

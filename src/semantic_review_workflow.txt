@@ -1,0 +1,133 @@
+Semantic review and split freeze workflow (CPU, local only)
+==========================================================
+This workflow does not create human judgments. It is separate from and does not
+modify the candidate manifest or upstream manifest generator. The manifest is
+still an unrestricted file containing ALL splits; neither the packet, the
+candidate, nor local directory separation is access control. They expose test
+prompts to reviewers. Preventing tuning access requires external permissions,
+separate identities/storage, and an independently enforced test custody process.
+
+Install dependencies in a local isolated Python environment:
+    python -m pip install 'cryptography>=42,<47' 'pytest>=7,<10'
+    python -m pytest -q tests/test_t2i_semantic_review.py
+No GPU, remote jobs, or benchmark results are used. Set source, manifest, packet,
+registry, review, and output paths locally; do not share private keys or paths.
+
+Packet generation (use paths appropriate to your environment):
+    python src/t2i_semantic_review.py packet --manifest CANDIDATE.json --source PINNED_SOURCE --output PACKET.json
+    python src/t2i_semantic_review.py packet-hash --packet PACKET.json
+The tool validates the exact candidate against the six independently pinned
+source file hashes, license, and deterministic full-source reconstruction. It
+hashes exact manifest bytes. It derives ALL cross-split selected pairs afresh,
+not just lexical matches. The packet contains corpus text, source IDs and stable
+pair IDs but no split labels, lexical flags, experiment outcomes or scores.
+Source IDs carry upstream train/val names; reviewers can infer some provenance,
+so this is outcome-blind, not perfectly split-blind. Packet hash is SHA-256 of
+UTF-8 JSON with sorted keys, no whitespace, ensure_ascii=False. Each pair ID is
+the same canonical SHA-256 of [schema, manifest_sha256, sorted_id_1, sorted_id_2].
+
+Review policy and scale
+-----------------------
+Two independently recruited, separately keyed human reviewers must each review
+every selected pair without seeing each other's decisions. Classify:
+  equivalent: paraphrase or same semantic scenario, including attribute swaps;
+  related: partial relation or shared objects/templates without equivalence;
+  distinct: no relevant relationship; unsure: cannot decide.
+A relation_kind is paraphrase, attribute_swap, shared_object, template, other,
+or none. A paraphrase or attribute swap blocks freeze regardless of label.
+Distinct requires none; related requires a non-none kind. Shared object/template
+alone is not automatic exclusion and remains a documented limitation. Any
+initial difference in decision OR kind, and any unsure, requires one independent
+third human adjudicator with a signed rationale; unresolved unsure blocks freeze.
+The policy is intentionally conservative and cannot certify semantic truth.
+
+For EACH unselected source ID in bridge_tasks, each independent reviewer must
+compare that source prompt to EVERY other prompt in corpus, including all
+unselected prompts, and list every semantically equivalent, paraphrase, or
+attribute-swap neighbor. This census covers arbitrary chains of unselected
+bridges, not only pairs involving selected rows or lexical candidates. Include
+every direct neighbor for which either direction applies. Reviewers must report
+unsure=true if ANY comparison is unresolved; an adjudicator must resolve it.
+A third reviewer adjudicates any differing neighbor sets or unsure census.
+The resulting equivalent-edge graph is transitively closed and any component
+containing selected prompts from different splits blocks freeze. This is a
+human attestation of exhaustive inspection; software cannot prove attention or
+that missed semantic relations do not exist. A search-assisted review may aid
+humans but filtering/search hits alone do not satisfy exhaustive review.
+
+For the present 3000-row corpus this is 2925 selected pairs and 2880 bridge
+census tasks, two reviews each. Bridge tasks entail 2880*2999 = 8,637,120
+directed comparisons per reviewer (including reciprocal redundant comparisons),
+plus selected-pair reviews and adjudications. This is likely impractical without
+a funded, independently verified staffing plan; no reviews are supplied here.
+The tools deliberately do not relax the standard to make this feasible.
+The known color_val:205 / color_val:206 pair must be reviewed, irrespective
+of lexical signals. If any block is found, create a NEW candidate using an
+explicitly reviewed policy; do not silently drop records, repartition or freeze.
+
+Trust and signing
+-----------------
+A project custodian independently verifies each human's identity, recruits
+independent reviewers, assigns non-shared Ed25519 keys, and securely records the
+mapping outside this tool. No model is claimed to be human. Construct REGISTRY
+as UTF-8 JSON with exactly these keys:
+  {"schema":"t2i-semantic-review-v1","reviewers":[{"id":"REVIEWER_ID","public_key":"BASE64_RAW_ED25519_PUBLIC_KEY","role":"human_reviewer","identity_attestation":"custodian verified identity and independence"},{"id":"AUTHORIZER_ID","public_key":"BASE64_RAW_ED25519_PUBLIC_KEY","role":"release_authorizer","identity_attestation":"custodian verified release authority"}]}
+Each id/key must be unique. Compute sha256 of registry bytes using a trusted
+local tool (e.g. shasum -a 256 REGISTRY.json); distribute that expected digest
+through an independent trusted channel. Always pass it as --registry-sha256.
+The registry hash is an external trust anchor; accepting a digest from the same
+untrusted party who supplies the registry defeats authentication. The registry
+attestation, human identity, independence and a test custodian's authority are
+organizational claims, not verifiable merely from signatures. Keep the manifest
+hash, trusted registry digest, signed review files and receipt in protected,
+append-only/versioned storage. Signatures make changes detectable relative to
+those anchors, but do not prevent deletion, replacement, re-signing, key theft,
+false identities, collusion, or fabricated reviews by a key holder. This is
+cryptographic tamper evidence, not immutable storage or legal nonrepudiation.
+
+Individual humans create their own Ed25519 PEM private keys and safely provide
+only the base64 raw public key to the custodian. Do not send private keys to the
+repository or other reviewers. The sign command expects unencrypted PEM, so run
+it only in a suitably protected local environment; use an appropriate secure
+external signer compatible with canonical payload bytes if encrypted keys or
+hardware protection are required. The tool will never generate a decision.
+
+Assessment records (one JSON payload per line for sign-batch):
+  {"packet_sha256":"PACKET_HASH","task_type":"pair","task_id":"PAIR_ID","reviewer_id":"REVIEWER_ID","stage":"initial","decision":"distinct","relation_kind":"none","rationale":"human-written evidence"}
+  {"packet_sha256":"PACKET_HASH","task_type":"bridge","task_id":"UNSELECTED_ID","reviewer_id":"REVIEWER_ID","stage":"initial","equivalent_ids":[],"unsure":false,"rationale":"human-written evidence of exhaustive comparison"}
+These are schema examples, NOT actual reviews. Replace all values after genuine
+review; bridge IDs must be unique and sorted. Adjudication payloads use the same
+schema and stage="adjudication". Each task requires exactly two different initial
+reviewer IDs and, if disputed, exactly one different adjudicator. Even a
+non-human holding a key could sign, so external identity controls are necessary.
+The tool checks complete IDs, exact payload fields, signatures and coverage,
+but cannot verify blindness, rationale quality, or census truthfulness.
+
+Each reviewer signs their own authored assessments, and a custodian merges them:
+    python src/t2i_semantic_review.py sign-batch --payloads ASSESSMENTS.jsonl --private-key PRIVATE.pem --output SIGNED.jsonl
+    python src/t2i_semantic_review.py merge --inputs SIGNED_A.jsonl SIGNED_B.jsonl ADJUDICATIONS.jsonl --output REVIEWS.jsonl
+Omit ADJUDICATIONS.jsonl if none are needed. The signed rationale, decisions,
+reviewer IDs and packet hash are all inside the signature. Do not alter them;
+material corrections require new signed records and a new frozen receipt.
+
+Freeze and separate test gate
+-----------------------------
+    python src/t2i_semantic_review.py freeze --manifest CANDIDATE.json --source PINNED_SOURCE --packet PACKET.json --reviews REVIEWS.jsonl --registry REGISTRY.json --registry-sha256 TRUSTED_DIGEST --output NEW_DIRECTORY
+Freeze rechecks source and exact packet and review coverage before creating a new
+output directory. It emits train/prompts.json, validation/prompts.json and a
+receipt, no test export. Outputs cannot overwrite prior files. On failure before
+validation no output is created; an I/O error during writing may leave a partial
+directory, which must not be treated as a completed freeze unless the receipt
+exists and matches a freshly verified run. A freeze receipt is not an access
+control mechanism and does not itself establish an experimentally valid protocol.
+
+For test release an independently trusted release_authorizer must sign exactly:
+  {"packet_sha256":"PACKET_HASH","reviewer_id":"AUTHORIZER_ID","freeze_receipt_sha256":"RECEIPT_HASH","action":"release_test","rationale":"human-written reason for release"}
+RECEIPT_HASH is the canonical object hash as above (not the raw JSON file hash);
+compute it with Python by importing t2i_semantic_review.object_hash and loading
+the receipt with read_json. Sign using sign --payload GATE_PAYLOAD.json
+--private-key PRIVATE.pem --output GATE.json. Then run:
+    python src/t2i_semantic_review.py test-export --manifest CANDIDATE.json --source PINNED_SOURCE --packet PACKET.json --reviews REVIEWS.jsonl --registry REGISTRY.json --registry-sha256 TRUSTED_DIGEST --receipt NEW_DIRECTORY/freeze_receipt.json --gate GATE.json --output TEST_EXPORT.json
+This is a separate explicit signed action, not an automated authority check;
+all prior source and reviews are reverified. Manage permission and test blindness
+outside this program, and note the full candidate and packet already reveal test.

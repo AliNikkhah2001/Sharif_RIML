@@ -1,0 +1,89 @@
+{
+  "assignment_metrics": null,
+  "band_reconstruction_max_abs": 2.384185791015625e-07,
+  "config": "configs/path2_sweep.json",
+  "device": "cpu",
+  "evidence_status": "NOT_EVIDENCE",
+  "hypothesis": "A coarse branch restricted to a low radial latent-FFT band plus a local branch restricted to the complementary high band can reduce latent residual MSE versus identity and versus a single-resolution conditional CNN. Bands are latent-grid diagnostics, not image or perceptual frequency.",
+  "main_results_claimed": false,
+  "module": "src/path2_experiment.py",
+  "name": "multiscale frequency residual",
+  "outcome": "SYNTHETIC / NOT_EVIDENCE. All 21 registered trial specs validate. Band reconstruction max abs error on one random tensor is 2.384e-07. Three one-epoch synthetic trainings finished with status complete. Their MSE values are fixture diagnostics, not assignment scores, and the 21-trial real grid was not run.",
+  "path": 2,
+  "provenance_kind": "synthetic_fixture_not_research",
+  "pytest": {
+    "errors": 0,
+    "failures": 0,
+    "file": "tests/path2_test_experiment.py",
+    "ok": true,
+    "passed": 8,
+    "returncode": 0,
+    "seconds": 2.659,
+    "skipped": 0,
+    "stdout_tail": "........                                                                 [100%]\n8 passed in 2.07s\n",
+    "tests": 8
+  },
+  "real_export_used": false,
+  "recorded_at": "2026-11-22T07:59:36.673989+00:00",
+  "registered_trials": 21,
+  "run_label": "SYNTHETIC",
+  "status": "smoke_pass",
+  "still_needs_gpu_or_real_teacher": "The real 4\u00d764\u00d764 / text-768 export and an approved GPU run of the registered 21-trial grid (kinds, seeds 42/43/44, pool 4 and 2, high weights 1 and 2, 20 epochs). Image quality, VQA, and held-out testing are out of scope for this module.",
+  "trials": [
+    {
+      "epochs_completed": 1,
+      "epochs_requested": 1,
+      "high_weight": 1.0,
+      "kind": "single",
+      "label": "synthetic_fixture_not_research",
+      "parameter_count": 1278,
+      "pool": 4,
+      "seed": 42,
+      "software_check_diagnostics": {
+        "best_validation_mse": 0.010143517516553402,
+        "identity_high_mse": 0.009368822909891605,
+        "identity_low_mse": 0.00045620702439919114,
+        "identity_validation_mse": 0.009825030341744423
+      },
+      "status": "complete",
+      "trial": 0
+    },
+    {
+      "epochs_completed": 1,
+      "epochs_requested": 1,
+      "high_weight": 1.0,
+      "kind": "coarse",
+      "label": "synthetic_fixture_not_research",
+      "parameter_count": 1278,
+      "pool": 4,
+      "seed": 42,
+      "software_check_diagnostics": {
+        "best_validation_mse": 0.01001239288598299,
+        "identity_high_mse": 0.009368822909891605,
+        "identity_low_mse": 0.00045620702439919114,
+        "identity_validation_mse": 0.009825030341744423
+      },
+      "status": "complete",
+      "trial": 1
+    },
+    {
+      "epochs_completed": 1,
+      "epochs_requested": 1,
+      "high_weight": 1.0,
+      "kind": "multiscale",
+      "label": "synthetic_fixture_not_research",
+      "parameter_count": 2556,
+      "pool": 4,
+      "seed": 42,
+      "software_check_diagnostics": {
+        "best_validation_mse": 0.010122286155819893,
+        "identity_high_mse": 0.009368822909891605,
+        "identity_low_mse": 0.00045620702439919114,
+        "identity_validation_mse": 0.009825030341744423
+      },
+      "status": "complete",
+      "trial": 2
+    }
+  ],
+  "what_tested": "validate_spec on every registered configs/path2_sweep.json trial; radial FFT band split reconstructs a random tensor; one-epoch CPU run_trial for single, coarse, and multiscale (width 4, pool 4) on a 32x32 synthetic fixture. The shared 8x8 fixture is too small for pool 4. The other 18 registered trials were schema-checked only."
+}

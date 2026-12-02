@@ -1,0 +1,199 @@
+{
+  "schema": "short-tto-kaggle-plan-v1",
+  "ts": "2026-12-01T00:58:00.643727+00:00",
+  "held_out_vqa": false,
+  "not_a_promotion": true,
+  "do_not_push_before": "2026-12-05T00:00:00",
+  "status": "cpu_dry_run",
+  "gpu_path_executed": false,
+  "cuda": false,
+  "steps": 10,
+  "lr": 0.05,
+  "base_seed": 1,
+  "sd_turbo_revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "gate_digest_sha256": "1baef4609b6c51f05305304f4d4c1e7453500ac7e3171d510f3ca9d447a4910a",
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "dataset_mount_policy": "dataset_sources is empty on purpose. The 15 prompts are embedded. 14 of 15 are absent from the landed expscale teacher shards, so those shards are not mounted. SD-Turbo uses a mounted model_index.json when one of the candidate directories exists, otherwise the pinned Hugging Face revision.",
+  "kaggle_input": {
+    "present": false,
+    "children": []
+  },
+  "sd_turbo_mount": "",
+  "reward": "ImageReward-only",
+  "protocol_gap": "This kernel is ImageReward-only Adam (lr 0.05, grad clip 0.1, 10 steps). The 0.7427 teacher is ReNO: HPS 5, ImageReward 1, CLIP 1, PickScore 0.05, SGD lr 5, 50 points. Fifteen images are not the 60-per-category Equal-cat score. Do not compare this kernel's ImageReward deltas to 0.6135.",
+  "prompt_order_reason": "The 15 mapper validation prompts are the vqav9 rows (5 prompts x 12 seeds = 60 images per category). 14 of 15 have no pair in the landed expscale shards, so they cannot be ranked by teacher latent MSE. Color is first because exploratory validation identity ImageReward loss is 2.011 color, 1.714 shape, 1.633 texture.",
+  "gate_prompts": [
+    {
+      "prompt_id": "color_val:12",
+      "category": "color",
+      "text": "a red bear and a brown book"
+    },
+    {
+      "prompt_id": "color_val:134",
+      "category": "color",
+      "text": "a yellow book and a red vase"
+    },
+    {
+      "prompt_id": "color_val:136",
+      "category": "color",
+      "text": "a brown bird and a blue bear"
+    },
+    {
+      "prompt_id": "color_val:193",
+      "category": "color",
+      "text": "a yellow leaf and a green butterfly"
+    },
+    {
+      "prompt_id": "color_val:281",
+      "category": "color",
+      "text": "Many stoplights flash yellow on a snow covered street."
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "category": "shape",
+      "text": "a pyramidal mountain and a conical volcano"
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "category": "shape",
+      "text": "The big elephant and the small mouse made an unlikely pair."
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "category": "shape",
+      "text": "a round cookie and a square tin"
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "category": "shape",
+      "text": "a big tiger and a small kitten"
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "category": "shape",
+      "text": "a big elephant and a small cricket"
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "category": "texture",
+      "text": "a rubber tire and a fluffy rug"
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "category": "texture",
+      "text": "a leather wallet and a glass window"
+    },
+    {
+      "prompt_id": "texture_val:207",
+      "category": "texture",
+      "text": "a metallic bracelet and a fabric jacket"
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "category": "texture",
+      "text": "a plastic container and a glass jar"
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "category": "texture",
+      "text": "a rubber tire and a plastic bottle"
+    }
+  ],
+  "exploratory_second_wave_not_this_kernel": [
+    {
+      "prompt_id": "color_val:158",
+      "category": "color",
+      "text": "a yellow pen and a blue highlighter",
+      "latent_mse": 0.047204278224388815,
+      "ir_loss_start": 3.9365234375,
+      "n_seeds": 4
+    },
+    {
+      "prompt_id": "color_val:210",
+      "category": "color",
+      "text": "a brown snake and a green log",
+      "latent_mse": 0.04612608885377139,
+      "ir_loss_start": 3.54150390625,
+      "n_seeds": 4
+    },
+    {
+      "prompt_id": "color_val:205",
+      "category": "color",
+      "text": "a blue bird and a yellow canary",
+      "latent_mse": 0.04720911147169896,
+      "ir_loss_start": 2.69775390625,
+      "n_seeds": 4
+    },
+    {
+      "prompt_id": "color_val:181",
+      "category": "color",
+      "text": "a yellow frog and a green fly",
+      "latent_mse": 0.04223452691292086,
+      "ir_loss_start": 2.6962890625,
+      "n_seeds": 4
+    },
+    {
+      "prompt_id": "shape_val:215",
+      "category": "shape",
+      "text": "a short book and a long bookmark",
+      "latent_mse": 0.045249834855183996,
+      "ir_loss_start": 2.357421875,
+      "n_seeds": 4
+    },
+    {
+      "prompt_id": "shape_val:12",
+      "category": "shape",
+      "text": "a pentagonal postbox and a pyramidal obelisk",
+      "latent_mse": 0.04665278491044843,
+      "ir_loss_start": 1.779541015625,
+      "n_seeds": 4
+    },
+    {
+      "prompt_id": "shape_val:189",
+      "category": "shape",
+      "text": "a round doughnut and a square napkin.",
+      "latent_mse": 0.047139299686078384,
+      "ir_loss_start": 1.673095703125,
+      "n_seeds": 4
+    },
+    {
+      "prompt_id": "color_val:20",
+      "category": "color",
+      "text": "a red cake and a blue suitcase",
+      "latent_mse": 0.04198341397208349,
+      "ir_loss_start": 2.40380859375,
+      "n_seeds": 4
+    }
+  ],
+  "only_gate_prompt_with_teacher_pair": {
+    "prompt_id": "texture_val:30",
+    "n_seeds_landed": 1,
+    "latent_mse": 0.04017571661415758,
+    "ir_loss_start": 2.0625,
+    "ir_lift": 1.8037109375,
+    "clip_lift": 22.90625,
+    "note": "Latent MSE is typical. CLIP lift is high. Pixel MSE was not decoded."
+  },
+  "pixel_latent_calibration_n3": [
+    {
+      "prompt_id": "color_val:202",
+      "pixel_mse": 0.14236004650592804,
+      "latent_mse": 0.0402182540546923,
+      "ir_loss_start": 1.3505859375
+    },
+    {
+      "prompt_id": "shape_val:184",
+      "pixel_mse": 0.09241916239261627,
+      "latent_mse": 0.040188497529183735,
+      "ir_loss_start": 0.86328125
+    },
+    {
+      "prompt_id": "texture_val:147",
+      "pixel_mse": 0.06356983631849289,
+      "latent_mse": 0.03877998462004077,
+      "ir_loss_start": 0.1689453125
+    }
+  ],
+  "calibration_note": "On these three decoded seeds, pixel MSE and latent MSE have the same order, but latent MSE only moves from 0.04022 to 0.03878 while pixel MSE moves from 0.142 to 0.064. Do not spend TTO budget by latent MSE rank."
+}

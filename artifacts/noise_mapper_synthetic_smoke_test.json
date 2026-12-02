@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "scope": "synthetic CPU software smoke test only; not research evidence",
+  "research_result": false,
+  "seed": 41,
+  "device": "cpu",
+  "synthetic_input_shape": [
+    8,
+    4,
+    64,
+    64
+  ],
+  "text_condition_shape": [
+    8,
+    6
+  ],
+  "models": {
+    "M1_residual_cnn": {
+      "output_shape": [
+        8,
+        4,
+        64,
+        64
+      ],
+      "finite_loss": true,
+      "optimizer_step": true
+    },
+    "M2_conditional_vae": {
+      "output_shape": [
+        8,
+        4,
+        64,
+        64
+      ],
+      "finite_loss": true,
+      "optimizer_step": true,
+      "finite_kl": true
+    },
+    "M3_conditional_diffusion": {
+      "output_shape": [
+        2,
+        4,
+        64,
+        64
+      ],
+      "finite_loss": true,
+      "optimizer_step": true,
+      "sampling_steps": 4
+    }
+  }
+}

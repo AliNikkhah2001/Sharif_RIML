@@ -1,0 +1,16 @@
+\documentclass[11pt,letterpaper,twocolumn]{article}
+\newcommand{\variantnumber}{2}
+\newcommand{\variantlabel}{Compact two-column study}
+\newcommand{\pathconfig}{\texttt{configs/path2\_sweep.json}}
+\newcommand{\pathsource}{\texttt{src/path2\_experiment.py}}
+\usepackage{layout-common}
+\geometry{left=0.25in,right=0.25in,top=0.25in,bottom=0.25in,headheight=14pt,headsep=5pt,includeheadfoot}
+\definecolor{accent}{RGB}{31,64,84}
+\setlength{\columnsep}{0.22in}
+\raggedbottom
+\usepackage{titlesec}
+\titleformat{\section}{\normalsize\bfseries}{\thesection}{0.45em}{}
+\begin{document}
+\twocolumn[\reporttitle\vspace{0.5em}]
+\input{report-body}
+\end{document}

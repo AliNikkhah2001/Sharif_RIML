@@ -1,0 +1,685 @@
+{
+  "schema": "noun-min-bon-select-v1",
+  "ts": "2026-12-02T12:14:20.217112+00:00",
+  "n": 6,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.027902591973543167,
+  "frac_noun_min_improves": 1.0,
+  "results": [
+    {
+      "prompt_id": "color_val:12",
+      "text": "a red bear and a brown book",
+      "nouns": [
+        "red bear",
+        "brown book"
+      ],
+      "required": [
+        "red bear"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.35445383191108704,
+        "noun_min": 0.26787659525871277,
+        "noun_sims": [
+          0.2931351661682129,
+          0.26787659525871277
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.35445383191108704,
+        "noun_min": 0.26787659525871277,
+        "noun_sims": [
+          0.2931351661682129,
+          0.26787659525871277
+        ]
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3403642475605011,
+        "noun_min": 0.2731846570968628,
+        "noun_sims": [
+          0.2976219654083252,
+          0.2731846570968628
+        ]
+      },
+      "pick_clip": {
+        "k": 3,
+        "ir": null,
+        "clip_full": 0.35871052742004395,
+        "noun_min": 0.2547418475151062,
+        "noun_sims": [
+          0.28690680861473083,
+          0.2547418475151062
+        ]
+      },
+      "delta_noun_min": 0.005308061838150024,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/color_val_12_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/color_val_12_nounmin_best.png"
+    },
+    {
+      "prompt_id": "color_val:134",
+      "text": "a yellow book and a red vase",
+      "nouns": [
+        "yellow book",
+        "red vase"
+      ],
+      "required": [
+        "yellow book"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.368719220161438,
+        "noun_min": 0.2865715026855469,
+        "noun_sims": [
+          0.2865715026855469,
+          0.3322364091873169
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.368719220161438,
+        "noun_min": 0.2865715026855469,
+        "noun_sims": [
+          0.2865715026855469,
+          0.3322364091873169
+        ]
+      },
+      "pick_noun_min": {
+        "k": 2,
+        "ir": null,
+        "clip_full": 0.35435599088668823,
+        "noun_min": 0.29134851694107056,
+        "noun_sims": [
+          0.2983248233795166,
+          0.29134851694107056
+        ]
+      },
+      "pick_clip": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.368719220161438,
+        "noun_min": 0.2865715026855469,
+        "noun_sims": [
+          0.2865715026855469,
+          0.3322364091873169
+        ]
+      },
+      "delta_noun_min": 0.004777014255523682,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/color_val_134_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/color_val_134_nounmin_best.png"
+    },
+    {
+      "prompt_id": "color_val:193",
+      "text": "a yellow leaf and a green butterfly",
+      "nouns": [
+        "yellow leaf",
+        "green butterfly"
+      ],
+      "required": [
+        "yellow leaf"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3310650587081909,
+        "noun_min": 0.24373388290405273,
+        "noun_sims": [
+          0.24373388290405273,
+          0.3147324025630951
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3310650587081909,
+        "noun_min": 0.24373388290405273,
+        "noun_sims": [
+          0.24373388290405273,
+          0.3147324025630951
+        ]
+      },
+      "pick_noun_min": {
+        "k": 4,
+        "ir": null,
+        "clip_full": 0.3347940444946289,
+        "noun_min": 0.2551730275154114,
+        "noun_sims": [
+          0.2551730275154114,
+          0.31909629702568054
+        ]
+      },
+      "pick_clip": {
+        "k": 2,
+        "ir": null,
+        "clip_full": 0.3355221748352051,
+        "noun_min": 0.25215309858322144,
+        "noun_sims": [
+          0.25215309858322144,
+          0.2977268695831299
+        ]
+      },
+      "delta_noun_min": 0.011439144611358643,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/color_val_193_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/color_val_193_nounmin_best.png"
+    },
+    {
+      "prompt_id": "color_val:281",
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "nouns": [
+        "yellow stoplights",
+        "snow covered street"
+      ],
+      "required": [
+        "yellow stoplights"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3220587372779846,
+        "noun_min": 0.25668156147003174,
+        "noun_sims": [
+          0.28352200984954834,
+          0.25668156147003174
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3220587372779846,
+        "noun_min": 0.25668156147003174,
+        "noun_sims": [
+          0.28352200984954834,
+          0.25668156147003174
+        ]
+      },
+      "pick_noun_min": {
+        "k": 2,
+        "ir": null,
+        "clip_full": 0.3439202606678009,
+        "noun_min": 0.2774636745452881,
+        "noun_sims": [
+          0.3027985095977783,
+          0.2774636745452881
+        ]
+      },
+      "pick_clip": {
+        "k": 2,
+        "ir": null,
+        "clip_full": 0.3439202606678009,
+        "noun_min": 0.2774636745452881,
+        "noun_sims": [
+          0.3027985095977783,
+          0.2774636745452881
+        ]
+      },
+      "delta_noun_min": 0.020782113075256348,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/color_val_281_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/color_val_281_nounmin_best.png"
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "text": "The big elephant and the small mouse made an unlikely pair.",
+      "nouns": [
+        "big elephant",
+        "small mouse"
+      ],
+      "required": [
+        "big elephant"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3052622675895691,
+        "noun_min": 0.20709875226020813,
+        "noun_sims": [
+          0.2798885703086853,
+          0.20709875226020813
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3052622675895691,
+        "noun_min": 0.20709875226020813,
+        "noun_sims": [
+          0.2798885703086853,
+          0.20709875226020813
+        ]
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3335416913032532,
+        "noun_min": 0.24952085316181183,
+        "noun_sims": [
+          0.283290296792984,
+          0.24952085316181183
+        ]
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3335416913032532,
+        "noun_min": 0.24952085316181183,
+        "noun_sims": [
+          0.283290296792984,
+          0.24952085316181183
+        ]
+      },
+      "delta_noun_min": 0.0424221009016037,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/shape_val_297_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/shape_val_297_nounmin_best.png"
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "text": "a big tiger and a small kitten",
+      "nouns": [
+        "big tiger",
+        "small kitten"
+      ],
+      "required": [
+        "big tiger"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.29077285528182983,
+        "noun_min": 0.21497558057308197,
+        "noun_sims": [
+          0.25824910402297974,
+          0.21497558057308197
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.29077285528182983,
+        "noun_min": 0.21497558057308197,
+        "noun_sims": [
+          0.25824910402297974,
+          0.21497558057308197
+        ]
+      },
+      "pick_noun_min": {
+        "k": 3,
+        "ir": null,
+        "clip_full": 0.3101928234100342,
+        "noun_min": 0.22677063941955566,
+        "noun_sims": [
+          0.2671256363391876,
+          0.22677063941955566
+        ]
+      },
+      "pick_clip": {
+        "k": 3,
+        "ir": null,
+        "clip_full": 0.3101928234100342,
+        "noun_min": 0.22677063941955566,
+        "noun_sims": [
+          0.2671256363391876,
+          0.22677063941955566
+        ]
+      },
+      "delta_noun_min": 0.011795058846473694,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/shape_val_91_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/shape_val_91_nounmin_best.png"
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "text": "a big elephant and a small cricket",
+      "nouns": [
+        "big elephant",
+        "small cricket"
+      ],
+      "required": [
+        "big elephant"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31269291043281555,
+        "noun_min": 0.1532212346792221,
+        "noun_sims": [
+          0.2815038561820984,
+          0.1532212346792221
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31269291043281555,
+        "noun_min": 0.1532212346792221,
+        "noun_sims": [
+          0.2815038561820984,
+          0.1532212346792221
+        ]
+      },
+      "pick_noun_min": {
+        "k": 3,
+        "ir": null,
+        "clip_full": 0.3154676556587219,
+        "noun_min": 0.17034222185611725,
+        "noun_sims": [
+          0.29108476638793945,
+          0.17034222185611725
+        ]
+      },
+      "pick_clip": {
+        "k": 3,
+        "ir": null,
+        "clip_full": 0.3154676556587219,
+        "noun_min": 0.17034222185611725,
+        "noun_sims": [
+          0.29108476638793945,
+          0.17034222185611725
+        ]
+      },
+      "delta_noun_min": 0.01712098717689514,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/shape_val_96_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/shape_val_96_nounmin_best.png"
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "text": "a rubber tire and a fluffy rug",
+      "nouns": [
+        "rubber tire",
+        "fluffy rug"
+      ],
+      "required": [
+        "rubber tire"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.2855960726737976,
+        "noun_min": 0.20704549551010132,
+        "noun_sims": [
+          0.2805081009864807,
+          0.20704549551010132
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.2855960726737976,
+        "noun_min": 0.20704549551010132,
+        "noun_sims": [
+          0.2805081009864807,
+          0.20704549551010132
+        ]
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.30887019634246826,
+        "noun_min": 0.2480487823486328,
+        "noun_sims": [
+          0.2480487823486328,
+          0.2939789891242981
+        ]
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.30887019634246826,
+        "noun_min": 0.2480487823486328,
+        "noun_sims": [
+          0.2480487823486328,
+          0.2939789891242981
+        ]
+      },
+      "delta_noun_min": 0.041003286838531494,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/texture_val_132_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/texture_val_132_nounmin_best.png"
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "text": "a leather wallet and a glass window",
+      "nouns": [
+        "leather wallet",
+        "glass window"
+      ],
+      "required": [
+        "leather wallet"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31033679842948914,
+        "noun_min": 0.1643964946269989,
+        "noun_sims": [
+          0.3100230097770691,
+          0.1643964946269989
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31033679842948914,
+        "noun_min": 0.1643964946269989,
+        "noun_sims": [
+          0.3100230097770691,
+          0.1643964946269989
+        ]
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.34203797578811646,
+        "noun_min": 0.23834428191184998,
+        "noun_sims": [
+          0.311420738697052,
+          0.23834428191184998
+        ]
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.34203797578811646,
+        "noun_min": 0.23834428191184998,
+        "noun_sims": [
+          0.311420738697052,
+          0.23834428191184998
+        ]
+      },
+      "delta_noun_min": 0.07394778728485107,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/texture_val_15_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/texture_val_15_nounmin_best.png"
+    },
+    {
+      "prompt_id": "texture_val:207",
+      "text": "a metallic bracelet and a fabric jacket",
+      "nouns": [
+        "metallic bracelet",
+        "fabric jacket"
+      ],
+      "required": [
+        "metallic bracelet"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3298892378807068,
+        "noun_min": 0.21119889616966248,
+        "noun_sims": [
+          0.30241650342941284,
+          0.21119889616966248
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3298892378807068,
+        "noun_min": 0.21119889616966248,
+        "noun_sims": [
+          0.30241650342941284,
+          0.21119889616966248
+        ]
+      },
+      "pick_noun_min": {
+        "k": 4,
+        "ir": null,
+        "clip_full": 0.33405399322509766,
+        "noun_min": 0.24209509789943695,
+        "noun_sims": [
+          0.2858025133609772,
+          0.24209509789943695
+        ]
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3392420709133148,
+        "noun_min": 0.21725016832351685,
+        "noun_sims": [
+          0.29821133613586426,
+          0.21725016832351685
+        ]
+      },
+      "delta_noun_min": 0.030896201729774475,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/texture_val_207_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/texture_val_207_nounmin_best.png"
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "text": "a plastic container and a glass jar",
+      "nouns": [
+        "plastic container",
+        "glass jar"
+      ],
+      "required": [
+        "plastic container"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3051679730415344,
+        "noun_min": 0.2652992010116577,
+        "noun_sims": [
+          0.2652992010116577,
+          0.2824257016181946
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.3051679730415344,
+        "noun_min": 0.2652992010116577,
+        "noun_sims": [
+          0.2652992010116577,
+          0.2824257016181946
+        ]
+      },
+      "pick_noun_min": {
+        "k": 5,
+        "ir": null,
+        "clip_full": 0.33301740884780884,
+        "noun_min": 0.2926728427410126,
+        "noun_sims": [
+          0.2926728427410126,
+          0.32153868675231934
+        ]
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.3363344669342041,
+        "noun_min": 0.2892565429210663,
+        "noun_sims": [
+          0.2892565429210663,
+          0.3007703721523285
+        ]
+      },
+      "delta_noun_min": 0.02737364172935486,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/texture_val_30_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/texture_val_30_nounmin_best.png"
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "text": "a rubber tire and a plastic bottle",
+      "nouns": [
+        "rubber tire",
+        "plastic bottle"
+      ],
+      "required": [
+        "rubber tire"
+      ],
+      "n": 6,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.32577669620513916,
+        "noun_min": 0.2103620171546936,
+        "noun_sims": [
+          0.30654624104499817,
+          0.2103620171546936
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.32577669620513916,
+        "noun_min": 0.2103620171546936,
+        "noun_sims": [
+          0.30654624104499817,
+          0.2103620171546936
+        ]
+      },
+      "pick_noun_min": {
+        "k": 2,
+        "ir": null,
+        "clip_full": 0.33603984117507935,
+        "noun_min": 0.2583277225494385,
+        "noun_sims": [
+          0.26516127586364746,
+          0.2583277225494385
+        ]
+      },
+      "pick_clip": {
+        "k": 2,
+        "ir": null,
+        "clip_full": 0.33603984117507935,
+        "noun_min": 0.2583277225494385,
+        "noun_sims": [
+          0.26516127586364746,
+          0.2583277225494385
+        ]
+      },
+      "delta_noun_min": 0.04796570539474487,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/texture_val_72_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_min_bon_all_gate_2026-12-02/samples/texture_val_72_nounmin_best.png"
+    }
+  ],
+  "wall_sec": 629.3610849380493
+}

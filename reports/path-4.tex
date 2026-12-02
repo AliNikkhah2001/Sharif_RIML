@@ -1,0 +1,55 @@
+\section{Research path: geometric trust-region}
+\label{sec:path}
+\textbf{Proposed only; no results.} Every statement below is a hypothesis. Whether a bounded correction preserves alignment is \textbf{TBD/BLOCKED}.
+
+\textbf{Hypothesis.} Bounding a learned correction and discouraging radial mismatch can reduce harmful latent excursions while retaining alignment. Classical trust-region methods constrain steps within a local model \cite{trustregion}. This fixed-radius projection has no model-agreement update and is \emph{not} a Conn--Gould--Toint trust region. Trust Sampling uses a trust schedule on intermediate $x_t$ under constraints---again a different object \cite{trustsamp}.
+
+\begin{center}
+\resizebox{0.60\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\tiny\mdseries, node distance=3mm and 4mm,
+  box/.style={draw,rounded corners=1.5pt,align=center,inner sep=2pt,minimum height=6.5mm,font=\sffamily\tiny\mdseries},
+  arr/.style={-{Latex[length=1.3mm]},semithick}]
+\node[box] (m1) {M1 predicts $\widehat\Delta$};
+\node[box,right=of m1,fill=accent!12] (ball) {optional $\ell_2$ ball\\$\min\!\big(1,r/\|\widehat\Delta\|_2\big)$};
+\node[box,right=of ball,fill=accent!12] (rad) {radial penalty\\$\|z+\widehat\Delta\|_2$ vs $\|z^*\|_2$};
+\node[box,below=7mm of $(m1)!0.5!(rad)$] (out) {$\hat z^*=z+\widehat\Delta$};
+\node[box,left=5.5mm of out,draw=black!40] (init) {InitNO: opt $(\mu,\sigma)$\\+ attn + KL to $\mathcal N(0,I)$};
+\node[box,right=5.5mm of out,draw=black!40] (reno) {ReNO $K$: pull $\|z\|$\\toward $\chi$ shell $\sqrt{d-1}$};
+\draw[arr] (m1) -- (ball);
+\draw[arr] (ball) -- (rad);
+\draw[arr] (rad) -- (out);
+\end{tikzpicture}}
+\par\smallskip
+\parbox{0.92\linewidth}{\footnotesize Figure~P4. Path~4 bounds the \emph{learned correction} and may match $\|z+\widehat\Delta\|_2$ to $\|z^*\|_2$. InitNO and ReNO constrain different objects \cite{initno,reno,litgeom}.}
+\end{center}
+
+\textbf{Related work (why these baselines).}
+InitNO optimizes $(\mu,\sigma)$ of the initial Gaussian with attention response/conflict losses and a large KL weight toward $\mathcal N(0,I)$ on multi-step SD~1.4 \cite{initno}---not an additive residual onto ReNO $z^*$.
+ReNO's radial term $K$ pulls every optimized noise toward the same $\chi$ mode $\sqrt{d-1}$ \cite{reno,normguided}; Path~4 compares norms to the \emph{teacher latent} $\|z^*\|_2$, a different target \cite{litgeom}.
+LeNO, ZeNO and MoNO retract updates onto a prior shell ($\sqrt{d}$ or the original sample radius) rather than a quantile ball on $\|\Delta\|_2$ \cite{leno,zeno,mono}.
+HyperNoise uses a soft L2 residual penalty under reward tilting without imitating stored ReNO pairs \cite{hypernoise}.
+A 2026-11-22 search found no paper that amortizes InitNO targets, places a quantile ball on $\|z^*-z\|_2$, or runs a classical trust region on a diffusion initial residual \cite{litgeom}.
+
+\textbf{Method change.} \path{src/path4_geometry.py} trains pooled prompted M1. Branches \texttt{radial}/\texttt{combined} add
+\begin{equation}
+\lambda\,\mathbb E\left[\left(\frac{\|z+\widehat\Delta\|_2-\|z^*\|_2}{s_\Delta}\right)^{\!2}\right]/d
+\label{eq:radial}
+\end{equation}
+to normalized correction MSE. Branches \texttt{trust}/\texttt{combined} may project $\widehat\Delta$ onto an $\ell_2$ ball whose radius is a quantile of training $\|\Delta\|_2$. The checked-in \pathconfig\ is \texttt{baseline} ($\lambda$ unused, no projection). Runner JSON is latent geometry only.
+
+\textbf{Parameter sweep.} Checked-in point: width~$32$, batch~$8$, lr~$10^{-3}$, seed~$42$, $20$~epochs. A real matrix still needs $\lambda\in\{0,0.1,1\}$ and projection quantiles $\{0.5,0.9\}$ registered as separate branches.
+
+\textbf{Acceptance evidence needed.} Freeze penalty and radius on validation. Require \textbf{TBD/BLOCKED} VQA \cite{compbench}, MSE/cosine, radial error, clipping frequency, latency and memory vs identity, teacher and M1--M3. Better radial agreement without better alignment challenges the hypothesis.
+
+\textbf{Risks.} Norm matching is not angular correctness. Clipping can erase useful corrections. ``Trust region'' in the title must not be read as classical TR \cite{trustregion,litgeom}.
+
+\newcommand{\pathbibliography}{%
+\bibitem{trustregion} Conn, Gould and Toint. \emph{Trust Region Methods}. SIAM, 2000. \href{https://doi.org/10.1137/1.9780898719857}{doi:10.1137/1.9780898719857}.
+\bibitem{initno} Guo et al. \emph{InitNO}. CVPR, 2024. \href{https://arxiv.org/abs/2404.04650}{arXiv:2404.04650}.
+\bibitem{normguided} Samuel et al. \emph{Norm-guided latent space exploration}. 2023. \href{https://arxiv.org/abs/2306.08687}{arXiv:2306.08687}.
+\bibitem{trustsamp} Huang et al. \emph{Constrained Diffusion with Trust Sampling}. 2024. \href{https://arxiv.org/abs/2411.10932}{arXiv:2411.10932}.
+\bibitem{leno} Kim, Kim and Ye. \emph{LeNO}. 2026. \href{https://arxiv.org/abs/2611.06255}{arXiv:2611.06255}.
+\bibitem{zeno} Kim et al. \emph{Gradient-Free Noise Optimization (ZeNO)}. 2026. \href{https://arxiv.org/abs/2605.11347}{arXiv:2605.11347}.
+\bibitem{mono} Shi et al. \emph{MoNO}. 2026. \href{https://arxiv.org/abs/2607.23937}{arXiv:2607.23937}.
+\bibitem{litgeom} InitNO / Path~4 geometry literature depth, 2026-11-22; \path{research/notes/lit_depth_initno_path4_geometry.md}.
+}

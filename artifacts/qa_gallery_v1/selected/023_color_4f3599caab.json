@@ -1,0 +1,28 @@
+{
+  "pair_id": "4f3599caab134cb728b9701b89ae82b1a958e86e01a584334d34281dac313d7c",
+  "path": "artifacts/teacher_test_180_v1/pairs/4f3599caab134cb728b9701b89ae82b1a958e86e01a584334d34281dac313d7c/image.png",
+  "prompt": "a brown bear and a blue vase",
+  "prompt_id": "color_val:90",
+  "seed": "10884050083661695284",
+  "split": "test",
+  "category": "color",
+  "best_index": 49,
+  "weighted_reward_loss": 51.40625,
+  "losses": {
+    "CLIP": 47.5625,
+    "HPS": 0.68505859375,
+    "ImageReward": 0.0322265625,
+    "PickScore": 7.375
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 23,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/023_color_4f3599caab.png"
+}

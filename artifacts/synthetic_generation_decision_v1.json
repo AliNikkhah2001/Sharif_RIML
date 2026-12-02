@@ -1,0 +1,29 @@
+{
+  "schema": "synthetic-generation-decision-v1",
+  "budget_usd_key_limit": 5.0,
+  "spend_usd_approx": 0.006,
+  "remaining_usd_approx": 4.99,
+  "current_prompt_inventory": {
+    "openrouter_v2": 900,
+    "merged_unique": 1379
+  },
+  "verdict": {
+    "more_text_prompts": "YES_LOW_PRIORITY_INVENTORY",
+    "openrouter_images": "NO",
+    "openrouter_image_prompt_pairs": "NO",
+    "vlm_caption_pairs": "NO_FOR_MAPPER",
+    "needed_for_mapper": "Kaggle ReNO teacher records: initial_latent + prompt_embedding + optimized_latent"
+  },
+  "rationale": [
+    "Measured failure mode is cross-prompt transfer of feedforward (z,text)->delta; architecture fits single-prompt seeds but collapses across prompts.",
+    "Training targets come only from SD-Turbo ReNO teacher trajectories, not from LLM text or third-party images.",
+    "Prompt text generation is nearly free (~$0.006 for 900 prompts) and is useful as inventory for later teacher waves.",
+    "OpenRouter image generation cannot produce compatible latents/embeddings for the mapper export schema.",
+    "Real CompBench exploratory teacher (expscale) is still QUEUED/RUNNING-blocked; that is the critical path."
+  ],
+  "actions_taken": [
+    "Built artifacts/t2i_synthetic_exploratory_manifest_v1.json (120 train + 30 val / cat, 4 seeds).",
+    "Expand openrouter prompt pool toward 500/cat under $0.25 hard cap as cheap inventory (optional scale).",
+    "Do not spend budget on image generation."
+  ]
+}

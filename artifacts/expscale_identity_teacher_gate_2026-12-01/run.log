@@ -1,0 +1,53 @@
+found color_val:202 07fef78ca7a0477f08cf304e2112991db568b834ead5f089b1ea10e9fc247870
+found shape_val:184 391a5b506aa1372ea78145d13829973281cfd69ac1662ec1a2a073b53138f628
+found texture_val:147 13e0e08612393c19293daea3920bdd06cfa689f4cc034f5f6603eae47deccaa4
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  40%|████      | 2/5 [00:03<00:04,  1.62s/it]Loading pipeline components...:  80%|████████  | 4/5 [00:10<00:02,  2.86s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:11<00:00,  2.27s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:11<00:00,  2.31s/it]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+pipeline_ready 11.6s
+decoded color_val:202 pixel_mse=0.1424 (27.0s)
+decoded shape_val:184 pixel_mse=0.0924 (37.7s)
+decoded texture_val:147 pixel_mse=0.0636 (39.0s)
+{
+  "schema": "identity-teacher-visual-gate-v1",
+  "ts": "2026-12-01T00:21:05.267376+00:00",
+  "held_out_vqa": false,
+  "split": "exploratory validation, not the sealed held-out VQA split",
+  "decode": "SD-Turbo 1 step, guidance 0, pipeline seed 2718, cpu fp32, initial.npy",
+  "teacher": "shard image.png from full ReNO",
+  "elapsed_sec": 115.78775215148926,
+  "rows": [
+    {
+      "category": "color",
+      "prompt_id": "color_val:202",
+      "seed": "9348469521338399747",
+      "prompt": "a red cylinder and a blue cube",
+      "pair_dir": "artifacts/kaggle_teacher_expscale0_primary_dl/teacher-expscale-shard-0-of-2/dataset/pairs/07fef78ca7a0477f08cf304e2112991db568b834ead5f089b1ea10e9fc247870",
+      "identity_png": "color_identity.png",
+      "teacher_png": "color_teacher.png",
+      "pixel_mse_identity_vs_teacher": 0.14236004650592804,
+      "decode_sec": 27.00267481803894
+    },
+    {
+      "category": "shape",
+      "prompt_id": "shape_val:184",
+      "seed": "14091945886449657227",
+      "prompt": "a spherical golf ball and a conical tee.",
+      "pair_dir": "artifacts/kaggle_teacher_expscale0_primary_dl/teacher-expscale-shard-0-of-2/dataset/pairs/391a5b506aa1372ea78145d13829973281cfd69ac1662ec1a2a073b53138f628",
+      "identity_png": "shape_identity.png",
+      "teacher_png": "shape_teacher.png",
+      "pixel_mse_identity_vs_teacher": 0.09241916239261627,
+      "decode_sec": 37.64841866493225
+    },
+    {
+      "category": "texture",
+      "prompt_id": "texture_val:147",
+      "seed": "17575936639882629149",
+      "prompt": "a leather belt and a glass bottle",
+      "pair_dir": "artifacts/kaggle_teacher_expscale0_primary_dl/teacher-expscale-shard-0-of-2/dataset/pairs/13e0e08612393c19293daea3920bdd06cfa689f4cc034f5f6603eae47deccaa4",
+      "identity_png": "texture_identity.png",
+      "teacher_png": "texture_teacher.png",
+      "pixel_mse_identity_vs_teacher": 0.06356983631849289,
+      "decode_sec": 39.023231983184814
+    }
+  ]
+}

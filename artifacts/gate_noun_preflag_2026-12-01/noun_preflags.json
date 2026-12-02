@@ -1,0 +1,558 @@
+{
+  "schema": "gate-noun-preflag-v1",
+  "ts": "2026-12-01T11:44:18.177486+00:00",
+  "status": "gate_images_not_landed",
+  "measured_run": false,
+  "scores_schema_ok": false,
+  "kernel_claimed_pass_ignored": false,
+  "official_gate_digest_sha256": "1baef4609b6c51f05305304f4d4c1e7453500ac7e3171d510f3ca9d447a4910a",
+  "replaces_gate_prompts": false,
+  "visual_pass": null,
+  "phase_a_passed": null,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "equal_cat_random": 0.6135,
+  "equal_cat_teacher": 0.7427,
+  "gap_vs_random": null,
+  "blip_allowed": false,
+  "blip_reason": "required_png_missing",
+  "heuristic_predicted_miss": [],
+  "override_heuristic": false,
+  "required_prompt_ids": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181"
+  ],
+  "n_rows": 15,
+  "n_likely_fail": 0,
+  "n_image_absent": 15,
+  "n_needs_read": 0,
+  "rows": [
+    {
+      "prompt_id": "color_val:12",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "color",
+      "official_text": "a red bear and a brown book",
+      "attribute_slots": [
+        "red bear",
+        "brown book"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "color_bleed",
+        "object_confusion",
+        "missing_object"
+      ],
+      "read_checklist": [
+        "bear is red",
+        "book is brown",
+        "two distinct objects"
+      ],
+      "negative_prompt": "no pink bear, no red book, no merged bear-book hybrid",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:134",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "color",
+      "official_text": "a yellow book and a red vase",
+      "attribute_slots": [
+        "yellow book",
+        "red vase"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "color_swap",
+        "hue_shift",
+        "missing_object"
+      ],
+      "read_checklist": [
+        "book is yellow",
+        "vase is red",
+        "both objects present"
+      ],
+      "negative_prompt": "no red book, no yellow vase, no missing book or vase",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:136",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "color",
+      "official_text": "a brown bird and a blue bear",
+      "attribute_slots": [
+        "brown bird",
+        "blue bear"
+      ],
+      "required_for_phase_a": true,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "missing_bird",
+        "bear_only_render",
+        "color_bleed"
+      ],
+      "read_checklist": [
+        "brown bird present",
+        "blue bear present",
+        "two separate animals"
+      ],
+      "negative_prompt": "no absent bird, no solo bear, no blue bird or brown bear",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:193",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "color",
+      "official_text": "a yellow leaf and a green butterfly",
+      "attribute_slots": [
+        "yellow leaf",
+        "green butterfly"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "color_swap",
+        "missing_object",
+        "fusion"
+      ],
+      "read_checklist": [
+        "leaf is yellow",
+        "butterfly is green",
+        "two distinct items"
+      ],
+      "negative_prompt": "no green leaf, no yellow butterfly, no leaf-butterfly hybrid",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:281",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "color",
+      "official_text": "Many stoplights flash yellow on a snow covered street.",
+      "attribute_slots": [
+        "yellow stoplights",
+        "snow covered street"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "count_error",
+        "color_shift",
+        "scene_incoherence"
+      ],
+      "read_checklist": [
+        "multiple stoplights",
+        "yellow flashing lights",
+        "snow covered street"
+      ],
+      "negative_prompt": "no red or green lights, no bare asphalt, no single stoplight",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "shape",
+      "official_text": "a pyramidal mountain and a conical volcano",
+      "attribute_slots": [
+        "pyramidal mountain",
+        "conical volcano"
+      ],
+      "required_for_phase_a": true,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "missing_separate_peak",
+        "fused_single_peak",
+        "shape_confusion"
+      ],
+      "read_checklist": [
+        "Two distinct peaks visible",
+        "Pyramid shape on one",
+        "Cone shape on other"
+      ],
+      "negative_prompt": "Do not merge the mountain and volcano into one peak or blend their shapes.",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "shape",
+      "official_text": "The big elephant and the small mouse made an unlikely pair.",
+      "attribute_slots": [
+        "big elephant",
+        "small mouse"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "size_inversion",
+        "missing_elephant",
+        "missing_mouse"
+      ],
+      "read_checklist": [
+        "Elephant clearly larger",
+        "Mouse clearly smaller",
+        "Both animals present"
+      ],
+      "negative_prompt": "Do not swap sizes or omit either the elephant or the mouse.",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "shape",
+      "official_text": "a round cookie and a square tin",
+      "attribute_slots": [
+        "round cookie",
+        "square tin"
+      ],
+      "required_for_phase_a": true,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "missing_square_tin",
+        "round_only_tin",
+        "shape_binding_error"
+      ],
+      "read_checklist": [
+        "Round cookie visible",
+        "Square tin visible",
+        "Tin has sharp corners"
+      ],
+      "negative_prompt": "Do not make the tin round or omit the square tin entirely.",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "shape",
+      "official_text": "a big tiger and a small kitten",
+      "attribute_slots": [
+        "big tiger",
+        "small kitten"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "size_inversion",
+        "missing_tiger",
+        "missing_kitten"
+      ],
+      "read_checklist": [
+        "Tiger clearly larger",
+        "Kitten clearly smaller",
+        "Both felines present"
+      ],
+      "negative_prompt": "Do not reverse the size relationship or leave out either feline.",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "shape",
+      "official_text": "a big elephant and a small cricket",
+      "attribute_slots": [
+        "big elephant",
+        "small cricket"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "size_inversion",
+        "missing_elephant",
+        "missing_cricket"
+      ],
+      "read_checklist": [
+        "Elephant clearly larger",
+        "Cricket clearly smaller",
+        "Both animals present"
+      ],
+      "negative_prompt": "Do not make the cricket larger than the elephant or omit either creature.",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "texture",
+      "official_text": "a rubber tire and a fluffy rug",
+      "attribute_slots": [
+        "rubber tire",
+        "fluffy rug"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "texture_leak",
+        "material_swap",
+        "missing_object"
+      ],
+      "read_checklist": [
+        "Tire looks matte rubber, not fuzzy",
+        "Rug reads fluffy, not smooth rubber",
+        "Both objects present and distinct"
+      ],
+      "negative_prompt": "Do not make the tire fluffy or the rug rubbery, and do not omit either object.",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "texture",
+      "official_text": "a leather wallet and a glass window",
+      "attribute_slots": [
+        "leather wallet",
+        "glass window"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "texture_leak",
+        "transparency_confusion",
+        "material_swap"
+      ],
+      "read_checklist": [
+        "Wallet shows leather grain, not glassy",
+        "Window is clear glass, not leathery",
+        "No texture shared between the two"
+      ],
+      "negative_prompt": "Do not render the wallet as transparent glass or give the window a leather surface.",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:207",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "texture",
+      "official_text": "a metallic bracelet and a fabric jacket",
+      "attribute_slots": [
+        "metallic bracelet",
+        "fabric jacket"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "texture_leak",
+        "material_swap",
+        "sheen_misplacement"
+      ],
+      "read_checklist": [
+        "Bracelet has metallic sheen",
+        "Jacket reads woven fabric, not metal",
+        "No metallic look on the jacket"
+      ],
+      "negative_prompt": "Do not make the jacket metallic or give the bracelet a soft woven fabric surface.",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "texture",
+      "official_text": "a plastic container and a glass jar",
+      "attribute_slots": [
+        "plastic container",
+        "glass jar"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "texture_leak",
+        "transparency_confusion",
+        "material_swap"
+      ],
+      "read_checklist": [
+        "Container looks opaque plastic",
+        "Jar is clear glass",
+        "Neither object swaps surface"
+      ],
+      "negative_prompt": "Do not make the plastic container transparent or give the glass jar a dull plastic finish.",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "auto_flag": "image_absent",
+      "reasons": [
+        "image_absent"
+      ],
+      "detail": {
+        "cannot_confirm_noun": true
+      },
+      "visual_pass": null,
+      "heuristic_is_not_a_visual_pass": true,
+      "equal_cat_scored": false,
+      "category": "texture",
+      "official_text": "a rubber tire and a plastic bottle",
+      "attribute_slots": [
+        "rubber tire",
+        "plastic bottle"
+      ],
+      "required_for_phase_a": false,
+      "reward_dropped": null,
+      "reward_delta_is_not_a_pass": true,
+      "failure_modes": [
+        "texture_leak",
+        "material_swap",
+        "missing_object"
+      ],
+      "read_checklist": [
+        "Tire reads matte rubber",
+        "Bottle reads smooth plastic",
+        "Both objects clearly present"
+      ],
+      "negative_prompt": "Do not give the tire a glossy plastic look or make the bottle rubbery and matte.",
+      "label_source": "openrouter_failure_labels",
+      "replaces_official_prompt": false
+    }
+  ],
+  "note": "Pixel flags are a screen before Read and before BLIP. They are not Equal-cat BLIP-VQA and they do not replace the 15 official gate prompts."
+}

@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-11-22T07:18:03.065766+00:00",
+  "statuses": {
+    "checked_at": "2026-11-22T07:17:55.467196+00:00",
+    "shard0": {
+      "slug": "alinikkhah2001/reno-teacher-fresh7-0-of-2",
+      "status": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)\nalinikkhah2001/reno-teacher-fresh7-0-of-2 has status \"KernelWorkerStatus.COMPLETE\""
+    },
+    "shard1": {
+      "slug": "alinikkhah2001/reno-teacher-fresh7-1-of-2",
+      "status": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)\nalinikkhah2001/reno-teacher-fresh7-1-of-2 has status \"KernelWorkerStatus.COMPLETE\""
+    }
+  },
+  "inventory": {
+    "shard0": {
+      "exists": true,
+      "root": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_shard0_extracted/teacher-fresh7-shard-0-of-2/dataset",
+      "n_records": 447,
+      "status": "interrupted",
+      "present": 447,
+      "missing": 186
+    },
+    "shard1": {
+      "exists": true,
+      "root": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_shard1_extracted/teacher-fresh7-shard-1-of-2/dataset",
+      "n_records": 435,
+      "status": "interrupted",
+      "present": 435,
+      "missing": 192
+    },
+    "old_complete": {
+      "exists": true,
+      "root": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/teacher_dataset_complete",
+      "n_records": 94,
+      "status": null,
+      "present": null,
+      "missing": null
+    }
+  },
+  "merge": {
+    "status": "FAILED",
+    "error": "ValueError: Cannot read upstream MIT license: [Errno 2] No such file or directory: '/Users/alinikkhah/Documents/RIML/Intro/License.txt'"
+  },
+  "export": {
+    "status": "FAILED",
+    "error": "ValueError: missing or unsafe teacher record ('color_train:366', '16046253660150654109')"
+  },
+  "ok_flags": {
+    "Kaggle COMPLETE": true,
+    "Downloads extracted": true,
+    "Merge complete": false,
+    "Export": false,
+    "Mapper": false,
+    "Main results": false
+  }
+}

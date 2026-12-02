@@ -1,0 +1,67 @@
+[{"stream_name":"stderr","time":11.332000146,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":11.332140937,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":13.004077018,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.004112081,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.004117724,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.004122141,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.983756861,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.983793371,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.983798568,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.983803111,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":20.538503565,"data":"Starting synthetic M1/M2/M3 checkpoint and resume validation\n"}
+,{"stream_name":"stdout","time":34.658857576,"data":"============================= test session starts ==============================\n"}
+,{"stream_name":"stdout","time":34.658889496,"data":"platform linux -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0 -- /usr/bin/python3\n"}
+,{"stream_name":"stdout","time":34.658895401,"data":"cachedir: .pytest_cache\n"}
+,{"stream_name":"stdout","time":34.658899499,"data":"rootdir: /kaggle/working/mapper-cpu-preflight/code\n"}
+,{"stream_name":"stdout","time":34.658903692,"data":"collecting ... collected 37 items\n"}
+,{"stream_name":"stdout","time":34.658907523,"data":"\n"}
+,{"stream_name":"stdout","time":34.658911319,"data":"tests/test_production_mappers.py::test_contract_gradients_and_seeded_inference[m1] PASSED\n"}
+,{"stream_name":"stdout","time":34.658915492,"data":"tests/test_production_mappers.py::test_contract_gradients_and_seeded_inference[m2] PASSED\n"}
+,{"stream_name":"stdout","time":34.658919416,"data":"tests/test_production_mappers.py::test_contract_gradients_and_seeded_inference[m3] PASSED\n"}
+,{"stream_name":"stdout","time":34.65892438,"data":"tests/test_production_mappers.py::test_vae_prior_has_no_target_and_deterministic_mean PASSED\n"}
+,{"stream_name":"stdout","time":34.658927411,"data":"tests/test_production_mappers.py::test_diffusion_schedule_and_ddim_equations PASSED\n"}
+,{"stream_name":"stdout","time":34.658929981,"data":"tests/test_production_mappers.py::test_checkpoint_exact_resume_and_inference[m1] PASSED\n"}
+,{"stream_name":"stdout","time":34.658932473,"data":"tests/test_production_mappers.py::test_checkpoint_exact_resume_and_inference[m2] PASSED\n"}
+,{"stream_name":"stdout","time":34.658935142,"data":"tests/test_production_mappers.py::test_checkpoint_exact_resume_and_inference[m3] PASSED\n"}
+,{"stream_name":"stdout","time":34.658937605,"data":"tests/test_production_mappers.py::test_tiny_fixed_synthetic_objective_can_decrease[m1] PASSED\n"}
+,{"stream_name":"stdout","time":34.658940389,"data":"tests/test_production_mappers.py::test_tiny_fixed_synthetic_objective_can_decrease[m2] PASSED\n"}
+,{"stream_name":"stdout","time":34.658956187,"data":"tests/test_production_mappers.py::test_tiny_fixed_synthetic_objective_can_decrease[m3] PASSED\n"}
+,{"stream_name":"stdout","time":34.658958972,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs0] PASSED\n"}
+,{"stream_name":"stdout","time":34.658961685,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs1] PASSED\n"}
+,{"stream_name":"stdout","time":34.658964216,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs2] PASSED\n"}
+,{"stream_name":"stdout","time":34.658966749,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs3] PASSED\n"}
+,{"stream_name":"stdout","time":34.658969322,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs4] PASSED\n"}
+,{"stream_name":"stdout","time":34.658971846,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs5] PASSED\n"}
+,{"stream_name":"stdout","time":34.658974338,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs6] PASSED\n"}
+,{"stream_name":"stdout","time":34.658976849,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs7] PASSED\n"}
+,{"stream_name":"stdout","time":34.65898067,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs8] PASSED\n"}
+,{"stream_name":"stdout","time":34.658983452,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs9] PASSED\n"}
+,{"stream_name":"stdout","time":34.658985988,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs10] PASSED\n"}
+,{"stream_name":"stdout","time":34.658993494,"data":"tests/test_production_mappers.py::test_mapper_config_rejects_invalid_parameters[kwargs11] PASSED\n"}
+,{"stream_name":"stdout","time":34.658996189,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs0] PASSED\n"}
+,{"stream_name":"stdout","time":34.658998712,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs1] PASSED\n"}
+,{"stream_name":"stdout","time":34.659001234,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs2] PASSED\n"}
+,{"stream_name":"stdout","time":34.659003735,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs3] PASSED\n"}
+,{"stream_name":"stdout","time":34.659006349,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs4] PASSED\n"}
+,{"stream_name":"stdout","time":34.65900907,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs5] PASSED\n"}
+,{"stream_name":"stdout","time":34.659011609,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs6] PASSED\n"}
+,{"stream_name":"stdout","time":34.659014141,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs7] PASSED\n"}
+,{"stream_name":"stdout","time":34.659016802,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs8] PASSED\n"}
+,{"stream_name":"stdout","time":34.659019332,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs9] PASSED\n"}
+,{"stream_name":"stdout","time":34.659021831,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs10] PASSED\n"}
+,{"stream_name":"stdout","time":34.659024366,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs11] PASSED\n"}
+,{"stream_name":"stdout","time":34.659029875,"data":"tests/test_production_mappers.py::test_training_config_rejects_invalid_parameters[kwargs12] PASSED\n"}
+,{"stream_name":"stdout","time":34.659032794,"data":"tests/test_production_mappers.py::test_training_only_normalization_and_validation_mse PASSED\n"}
+,{"stream_name":"stdout","time":34.659035346,"data":"\n"}
+,{"stream_name":"stdout","time":34.659037666,"data":"============================= 37 passed in 12.06s ==============================\n"}
+,{"stream_name":"stdout","time":34.65904017,"data":"\n"}
+,{"stream_name":"stdout","time":34.670438904,"data":"Saved: /kaggle/working/mapper-cpu-preflight.zip\n"}
+,{"stream_name":"stderr","time":39.405376695,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":39.405418989,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":39.626178426,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":39.626307752,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":40.647369175,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":40.740747502,"data":"[NbConvertApp] Writing 53789 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":44.754385157,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":45.484433351,"data":"[NbConvertApp] Writing 336005 bytes to __results__.html\n"}
+]

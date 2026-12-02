@@ -1,0 +1,84 @@
+{
+  "schema": "hypernoise-local-v1",
+  "ts": "2026-11-30T06:47:38.300627+00:00",
+  "device": "cpu",
+  "train_n": 1080,
+  "val_n": 180,
+  "epochs": 12,
+  "elapsed_sec": 157.53478813171387,
+  "identity_val_mse": 0.041520990431308746,
+  "prior_mlp_best_val_mse": 0.041408,
+  "best_val_mse": 0.04137551039457321,
+  "best_epoch": 1,
+  "beats_identity": true,
+  "beats_prior_mlp": true,
+  "promote_gate_mse_lt_0_03": false,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.041471217545094315,
+      "val_mse": 0.04137551039457321
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.04135669031076961,
+      "val_mse": 0.04140232503414154
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.04134978193927694,
+      "val_mse": 0.04138466715812683
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.04130467204032121,
+      "val_mse": 0.04140476509928703
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.04130549066596561,
+      "val_mse": 0.04141463339328766
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0412974214664212,
+      "val_mse": 0.04141237214207649
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.04127811861258966,
+      "val_mse": 0.041421953588724136
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.041289440901191146,
+      "val_mse": 0.04141726717352867
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.04128509265957055,
+      "val_mse": 0.04143829271197319
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0412580577035745,
+      "val_mse": 0.04140416905283928
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.04125390295629148,
+      "val_mse": 0.041398923844099045
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.041247204967119075,
+      "val_mse": 0.04141286760568619
+    }
+  ],
+  "artifacts": {
+    "best_pt": "artifacts/hypernoise_local_v1/best.pt",
+    "last_pt": "artifacts/hypernoise_local_v1/last.pt",
+    "val_mse_curve": "artifacts/hypernoise_local_v1/val_mse_curve.png",
+    "residual_norm_hist": "artifacts/hypernoise_local_v1/residual_norm_hist.png"
+  }
+}

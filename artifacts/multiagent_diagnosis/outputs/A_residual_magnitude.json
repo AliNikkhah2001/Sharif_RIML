@@ -1,0 +1,20 @@
+{
+  "export": "mapper_export_merged_v2_dedup",
+  "n_val": 353,
+  "latent_dim": 16384,
+  "identity_mse_mean": 0.04162290692329407,
+  "identity_mse_std": 0.007995271123945713,
+  "identity_mse_p10": 0.03273316100239754,
+  "identity_mse_p50": 0.04158938676118851,
+  "identity_mse_p90": 0.050972212105989456,
+  "shuffle_z_mse_mean": 2.032294273376465,
+  "random_z_mse_mean": 2.0318551063537598,
+  "random_matched_delta_mse_mean": 0.08327896893024445,
+  "var_y_elementwise": 1.0323798656463623,
+  "r2_identity_vs_var_y": 0.9596825661674112,
+  "teacher_delta_mse": 0.04162290692329407,
+  "delta_rms_over_z_rms": 0.2039821296930313,
+  "snr_delta_vs_z_power": 0.04160870984196663,
+  "frac_samples_identity_below_0_03": 0.05099150165915489,
+  "note": "Identity already explains most of Var(y) (R^2 high); teacher \u0394 is tiny vs z scale. Promote gate 0.03 is below almost all per-sample identity MSE."
+}

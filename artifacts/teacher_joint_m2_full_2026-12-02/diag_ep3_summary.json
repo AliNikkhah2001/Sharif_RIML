@@ -1,0 +1,26 @@
+{
+  "schema": "teacher-joint-m2-partial-v1",
+  "ts": "2026-12-02T09:40:04.298446+00:00",
+  "smoke": false,
+  "partial_diag": true,
+  "not_equal_cat_blip": true,
+  "not_a_promotion": true,
+  "export": "artifacts/mapper_export_expscale_partial_v1",
+  "n_train": 720,
+  "n_val": 151,
+  "identity_val_mse_full_export": 0.04110501706600189,
+  "identity_val_mse_used": 0.04110501706600189,
+  "note": "3-ep first-trial only; crashed after save on relative_to bug (fixed). val\u2248identity.",
+  "trials": [
+    {
+      "label": "m2_w128_ld16_zinit",
+      "identity_val_mse": 0.04110501706600189,
+      "best_val_mse": 0.041076,
+      "best_epoch": 1,
+      "relative_improvement_vs_identity": 0.000705925166149385,
+      "epochs": 3,
+      "device": "cpu",
+      "checkpoint": "artifacts/teacher_joint_m2_full_2026-12-02/m2_w128_ld16_zinit_last.pt"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema": "mapper-sweep-v1",
+  "status": "v2 after collapse-to-zero diagnosis: zero-init output + cosine delta loss + higher LR.",
+  "scope": "Prevent mean-collapse; residual learning from identity; directional cosine auxiliary.",
+  "data": "mapper-real-export-v1 train/validation only; test excluded.",
+  "metrics": "Min validation original-unit latent MSE; identity baseline 0.04152; promote only if clearly below 0.03.",
+  "baseline_note": "v1 larger FiLM still collapsed to ~identity (best ~0.04141). Single-example overfit works; full-set MSE drives net to ~0 by step 50.",
+  "trials": [
+    {
+      "model": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 128,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100,
+        "depth": 3,
+        "cosine_weight": 0.5,
+        "zero_init_output": true
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "seed": 42
+      },
+      "epochs": 200,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 32000,
+      "snapshot_every_steps": 200
+    },
+    {
+      "model": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 256,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100,
+        "depth": 2,
+        "cosine_weight": 1.0,
+        "zero_init_output": true
+      },
+      "training": {
+        "batch_size": 4,
+        "learning_rate": 0.0005,
+        "weight_decay": 0.001,
+        "seed": 42
+      },
+      "epochs": 150,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 32000,
+      "snapshot_every_steps": 200
+    },
+    {
+      "model": {
+        "kind": "m2",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 128,
+        "latent_dim": 64,
+        "diffusion_steps": 100,
+        "beta_kl": 0.0001,
+        "kl_warmup_steps": 500,
+        "depth": 2,
+        "cosine_weight": 0.5,
+        "zero_init_output": true
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.01,
+        "seed": 7
+      },
+      "epochs": 150,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 32000,
+      "snapshot_every_steps": 200
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "schema": "local-blip-slot-probe-v1",
+  "ts": "2026-12-02T12:39:47.570601+00:00",
+  "device": "mps",
+  "not_equal_cat_full_protocol": true,
+  "random_equal_cat_bar": 0.6135,
+  "pairs": [
+    {
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "slots": [
+        "brown bird",
+        "blue bear"
+      ],
+      "identity": {
+        "slots": [
+          {
+            "slot": "brown bird",
+            "question": "brown bird?",
+            "yes_prob": 0.0126
+          },
+          {
+            "slot": "blue bear",
+            "question": "blue bear?",
+            "yes_prob": 0.0035
+          }
+        ],
+        "product": 4.41e-05
+      },
+      "nounmin": {
+        "slots": [
+          {
+            "slot": "brown bird",
+            "question": "brown bird?",
+            "yes_prob": 0.954
+          },
+          {
+            "slot": "blue bear",
+            "question": "blue bear?",
+            "yes_prob": 0.0533
+          }
+        ],
+        "product": 0.050848199999999996
+      },
+      "delta_product": 0.0508041,
+      "nounmin_wins": true
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "text": "a round cookie and a square tin",
+      "slots": [
+        "round cookie",
+        "square tin"
+      ],
+      "identity": {
+        "slots": [
+          {
+            "slot": "round cookie",
+            "question": "round cookie?",
+            "yes_prob": 0.9721
+          },
+          {
+            "slot": "square tin",
+            "question": "square tin?",
+            "yes_prob": 0.4351
+          }
+        ],
+        "product": 0.42296070999999996
+      },
+      "nounmin": {
+        "slots": [
+          {
+            "slot": "round cookie",
+            "question": "round cookie?",
+            "yes_prob": 0.9603
+          },
+          {
+            "slot": "square tin",
+            "question": "square tin?",
+            "yes_prob": 0.8972
+          }
+        ],
+        "product": 0.8615811600000001
+      },
+      "delta_product": 0.4386204500000001,
+      "nounmin_wins": true
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "text": "a pyramidal mountain and a conical volcano",
+      "slots": [
+        "pyramidal mountain",
+        "conical volcano"
+      ],
+      "identity": {
+        "slots": [
+          {
+            "slot": "pyramidal mountain",
+            "question": "pyramidal mountain?",
+            "yes_prob": 0.9865
+          },
+          {
+            "slot": "conical volcano",
+            "question": "conical volcano?",
+            "yes_prob": 0.3065
+          }
+        ],
+        "product": 0.30236225
+      },
+      "nounmin": {
+        "slots": [
+          {
+            "slot": "pyramidal mountain",
+            "question": "pyramidal mountain?",
+            "yes_prob": 0.8195
+          },
+          {
+            "slot": "conical volcano",
+            "question": "conical volcano?",
+            "yes_prob": 0.7437
+          }
+        ],
+        "product": 0.60946215
+      },
+      "delta_product": 0.30709990000000004,
+      "nounmin_wins": true
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "text": "a leather wallet and a glass window",
+      "slots": [
+        "leather wallet",
+        "glass window"
+      ],
+      "identity": {
+        "slots": [
+          {
+            "slot": "leather wallet",
+            "question": "leather wallet?",
+            "yes_prob": 0.9852
+          },
+          {
+            "slot": "glass window",
+            "question": "glass window?",
+            "yes_prob": 0.3463
+          }
+        ],
+        "product": 0.34117475999999997
+      },
+      "nounmin": {
+        "slots": [
+          {
+            "slot": "leather wallet",
+            "question": "leather wallet?",
+            "yes_prob": 0.9725
+          },
+          {
+            "slot": "glass window",
+            "question": "glass window?",
+            "yes_prob": 0.765
+          }
+        ],
+        "product": 0.7439625000000001
+      },
+      "delta_product": 0.4027877400000001,
+      "nounmin_wins": true
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "text": "a rubber tire and a fluffy rug",
+      "slots": [
+        "rubber tire",
+        "fluffy rug"
+      ],
+      "identity": {
+        "slots": [
+          {
+            "slot": "rubber tire",
+            "question": "rubber tire?",
+            "yes_prob": 0.9911
+          },
+          {
+            "slot": "fluffy rug",
+            "question": "fluffy rug?",
+            "yes_prob": 0.5721
+          }
+        ],
+        "product": 0.5670083100000001
+      },
+      "nounmin": {
+        "slots": [
+          {
+            "slot": "rubber tire",
+            "question": "rubber tire?",
+            "yes_prob": 0.9915
+          },
+          {
+            "slot": "fluffy rug",
+            "question": "fluffy rug?",
+            "yes_prob": 0.9163
+          }
+        ],
+        "product": 0.90851145
+      },
+      "delta_product": 0.3415031399999999,
+      "nounmin_wins": true
+    }
+  ],
+  "blocked": false,
+  "error": null,
+  "mean_delta_product": 0.30816306600000004,
+  "frac_nounmin_wins": 1.0
+}

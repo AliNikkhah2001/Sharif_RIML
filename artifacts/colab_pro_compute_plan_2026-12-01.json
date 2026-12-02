@@ -1,0 +1,70 @@
+{
+  "schema": "colab-pro-compute-plan-v1",
+  "ts": "2026-12-01T15:10:00Z",
+  "goal_complete": false,
+  "recommendation": {
+    "buy_pro_to_prove_path": true,
+    "buy_pro_plus_only_after_phase_a_binding_read": true,
+    "spend_on": "joint 50-pt four-reward ReNO + later sealed Equal-cat BLIP-VQA",
+    "do_not_spend_on": [
+      "supervised MSE / FiLM HyperNoise-to-z*",
+      "ImageReward-only short TTO (binding falsified)",
+      "larger mapper backbones without joint teacher targets"
+    ]
+  },
+  "proven_pipeline": {
+    "phase_a": {
+      "notebook_colab": "notebooks/colab_short_reno_gate/colab_short_reno_gate.ipynb",
+      "notebook_kaggle": "notebooks/kaggle_short_reno_gate",
+      "kernel_id": "alinikkhah2001/reno-short-multireward-gate-v1",
+      "n_points": 50,
+      "n_prompts": 15,
+      "estimated_gpu_h_opt_only": {
+        "p50": 0.301,
+        "p90": 0.31,
+        "max": 0.335
+      },
+      "estimated_gpu_h_with_load_a100": "about 0.5\u20131.0",
+      "pass_rule": "human noun Read; not delta ImageReward"
+    },
+    "phase_b_after_pass": {
+      "equal_cat_blip_vqa": true,
+      "bar": ">= 0.6135 + 0.03",
+      "teacher_ref": 0.7427,
+      "approx_gpu_h_full_teacher_1440": "30\u201340 on T4-class; similar or less wall on A100 for throughput"
+    }
+  },
+  "unit_table_user": {
+    "A100_80GB_pro_hours": "13\u201315",
+    "A100_80GB_pro_plus_hours": "80\u201385",
+    "pro_fits_phase_a_and_vqa": true,
+    "pro_fits_full_1440_teacher": false,
+    "pro_plus_fits_full_1440_teacher": true
+  },
+  "kaggle_alternative": {
+    "gpu_refresh": "2026-12-05T00:00:00",
+    "primary_remaining_now": "0.00h",
+    "secondary_remaining_now": "0.00h",
+    "watcher": "src/push_reno_gate_when_quota.py --watch",
+    "verified_at": "2026-12-01T15:52Z"
+  },
+  "local_falsifications": {
+    "ir_only_binding": "artifacts/reports/ir_vs_binding_findings_2026-12-01.md",
+    "report_pdf": "reports/variant-2-columns.pdf",
+    "mse_identity_asymptote": "~0.0415"
+  },
+  "kaggle_colab_link_bonus": {
+    "source": "https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit",
+    "colab_pro_linked": "+15 GPU-h/week on Kaggle (does not spend Colab CUs)",
+    "colab_pro_plus_linked": "+30 GPU-h/week on Kaggle",
+    "how": "Kaggle notebook editor \u2192 File \u2192 Link to Colab",
+    "note": "Bonus runs on Kaggle hardware; Colab Pro standalone does not auto-share without linking"
+  },
+  "local_joint_mps_smoke": {
+    "status": "blocked",
+    "fp32": "MPS OOM ~20.05 GiB",
+    "fp16": "hung >30min no progress; killed",
+    "not_phase_a": true,
+    "implication": "Do not keep iterating local joint MPS; run Phase A on Colab CUDA or Kaggle."
+  }
+}

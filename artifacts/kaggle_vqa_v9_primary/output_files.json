@@ -1,0 +1,4982 @@
+[
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/BLIP/__init__.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/BLIP/train_vqa_func.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/BLIP/utils.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/BLIP_vqa.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/configs/bert_config.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/configs/med_config.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/configs/vqa.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/data/__init__.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/data/utils.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/data/vqa_dataset.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/models/__init__.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/models/blip.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/models/blip_pretrain.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/models/blip_vqa.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/models/med.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/models/vit.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/test.sh",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/transform/randaugment.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/BLIPvqa_eval/utils.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/code/src/__init__.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/code/src/__pycache__/__init__.cpython-313.pyc",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/code/src/__pycache__/kaggle_vqa_diagnostic.cpython-313.pyc",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/code/src/__pycache__/stage_reno_inputs.cpython-313.pyc",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/code/src/__pycache__/t2i_blip_vqa_adapter.cpython-313.pyc",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/code/src/kaggle_vqa_diagnostic.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/code/src/stage_reno_inputs.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/code/src/t2i_blip_vqa_adapter.py",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/generation.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/.gitignore",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/CACHEDIR.TAG",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/.gitattributes.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/.gitattributes.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/LICENSE.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/LICENSE.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/README.md.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/README.md.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/config.json.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/config.json.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/coreml/fill-mask/float32_model.mlpackage/Data/com.apple.CoreML/model.mlmodel.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/coreml/fill-mask/float32_model.mlpackage/Data/com.apple.CoreML/model.mlmodel.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/coreml/fill-mask/float32_model.mlpackage/Data/com.apple.CoreML/weights/weight.bin.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/coreml/fill-mask/float32_model.mlpackage/Data/com.apple.CoreML/weights/weight.bin.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/coreml/fill-mask/float32_model.mlpackage/Manifest.json.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/coreml/fill-mask/float32_model.mlpackage/Manifest.json.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/flax_model.msgpack.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/flax_model.msgpack.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/model.onnx.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/model.onnx.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/model.safetensors.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/model.safetensors.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/pytorch_model.bin.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/pytorch_model.bin.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/rust_model.ot.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/rust_model.ot.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/tf_model.h5.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/tf_model.h5.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/tokenizer.json.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/tokenizer.json.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/tokenizer_config.json.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/tokenizer_config.json.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/vocab.txt.lock",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/download/vocab.txt.metadata",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.cache/huggingface/trees/86b5e0934494bd15c9632b12f734a8a67f723594.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/.gitattributes",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/LICENSE",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/README.md",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/config.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/coreml/fill-mask/float32_model.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/coreml/fill-mask/float32_model.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/coreml/fill-mask/float32_model.mlpackage/Manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/flax_model.msgpack",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/model.onnx",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/model.safetensors",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/pytorch_model.bin",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/rust_model.ot",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/tf_model.h5",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/tokenizer.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/tokenizer_config.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/staging/bert_tokenizer/vocab.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-color-m1.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-color-m2.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-color-random.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-color-teacher.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-shape-m1.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-shape-m2.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-shape-random.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-shape-teacher.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-texture-m1.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-texture-m2.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-texture-random.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa-texture-teacher.log",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a black dove and a white feather_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a blue jay and a green parrot_23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown bear and a blue vase_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a brown log and a green moss_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m1/samples/a red suitcase and a blue vase_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a black dove and a white feather_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a blue jay and a green parrot_23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown bear and a blue vase_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a brown log and a green moss_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-m2/samples/a red suitcase and a blue vase_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a black dove and a white feather_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a blue jay and a green parrot_23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown bear and a blue vase_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a brown log and a green moss_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-random/samples/a red suitcase and a blue vase_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a black dove and a white feather_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a blue jay and a green parrot_23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown bear and a blue vase_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a brown log and a green moss_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/color-teacher/samples/a red suitcase and a blue vase_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a big mountain and a small tree_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a pentagonal postbox and a pyramidal obelisk_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a rectangular mirror and a spherical magnifying glass_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/a tall skyscraper and a short lamppost_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m1/samples/an oblong eggplant and a teardrop fig._23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a big mountain and a small tree_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a pentagonal postbox and a pyramidal obelisk_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a rectangular mirror and a spherical magnifying glass_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/a tall skyscraper and a short lamppost_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-m2/samples/an oblong eggplant and a teardrop fig._23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a big mountain and a small tree_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a pentagonal postbox and a pyramidal obelisk_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a rectangular mirror and a spherical magnifying glass_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/a tall skyscraper and a short lamppost_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-random/samples/an oblong eggplant and a teardrop fig._23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a big mountain and a small tree_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a pentagonal postbox and a pyramidal obelisk_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a rectangular mirror and a spherical magnifying glass_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/a tall skyscraper and a short lamppost_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/shape-teacher/samples/an oblong eggplant and a teardrop fig._23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a fabric dress and a fluffy towel_23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a plastic container and a metallic jewelry_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber ball and a fabric curtain_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/a rubber band and wooden chopsticks_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m1/samples/rubber mat and a metallic bracelet_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a fabric dress and a fluffy towel_23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a plastic container and a metallic jewelry_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber ball and a fabric curtain_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/a rubber band and wooden chopsticks_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-m2/samples/rubber mat and a metallic bracelet_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a fabric dress and a fluffy towel_23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a plastic container and a metallic jewelry_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber ball and a fabric curtain_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/a rubber band and wooden chopsticks_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-random/samples/rubber mat and a metallic bracelet_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/adapter_manifest.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation1_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation1_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation1_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation1_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation2_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation2_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation2_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation2_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation3_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation3_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation3_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation3_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation4_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation4_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation4_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation4_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation5_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation5_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation5_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation5_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation6_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation6_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation6_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation6_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation7_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation7_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation7_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation7_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation8_blip/VQA/config.yaml",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation8_blip/VQA/result/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation8_blip/VQA/result/vqa_result_rank0.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation8_blip/vqa_test.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation_blip/blip_vqa_score.txt",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/annotation_blip/vqa_result.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/audited_results.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_12.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_13.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_14.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_15.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_16.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_17.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_18.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_19.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_20.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_21.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_22.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a fabric dress and a fluffy towel_23.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_0.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_1.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_10.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_11.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_2.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_3.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_4.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_5.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_6.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_7.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_8.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a plastic container and a metallic jewelry_9.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_36.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_37.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_38.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_39.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_40.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_41.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_42.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_43.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_44.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_45.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_46.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber ball and a fabric curtain_47.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_48.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_49.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_50.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_51.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_52.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_53.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_54.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_55.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_56.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_57.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_58.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/a rubber band and wooden chopsticks_59.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_24.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_25.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_26.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_27.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_28.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_29.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_30.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_31.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_32.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_33.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_34.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa/texture-teacher/samples/rubber mat and a metallic bracelet_35.png",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa_report.json",
+    "size": null
+  },
+  {
+    "name": "vqa-followup-vqav9/vqa_summary.json",
+    "size": null
+  }
+]

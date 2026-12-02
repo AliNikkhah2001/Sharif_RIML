@@ -1,0 +1,142 @@
+device=mps dtype=torch.float32
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:00<00:02,  1.67it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:04<00:02,  1.44s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:10<00:00,  2.47s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:10<00:00,  2.19s/it]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+pipeline_ready
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/raw/reno-staging/image_reward/ImageReward.pt
+checkpoint loaded
+
+=== [1/8] texture_val:132: a rubber tire and a fluffy rug ===
+    step 0/9 IR=1.6674 loss=0.3326 (435.3s)
+    step 1/9 IR=1.7765 loss=0.2235 (361.1s)
+    step 2/9 IR=1.7843 loss=0.2157 (291.2s)
+    step 3/9 IR=1.8118 loss=0.1882 (315.6s)
+    step 4/9 IR=1.8372 loss=0.1628 (237.5s)
+    step 5/9 IR=1.8584 loss=0.1416 (230.8s)
+    step 6/9 IR=1.8752 loss=0.1248 (233.3s)
+    step 7/9 IR=1.8838 loss=0.1162 (245.0s)
+    step 8/9 IR=1.8851 loss=0.1149 (234.7s)
+    step 9/9 IR=1.8857 loss=0.1143 (122.5s)
+  IR score 1.6674 -> 1.8857 (Δ=0.2183) best_step=9
+
+=== [2/8] color_val:281: Many stoplights flash yellow on a snow covered street. ===
+    step 0/9 IR=-0.5235 loss=2.5235 (198.7s)
+    step 1/9 IR=-0.0480 loss=2.0480 (261.9s)
+    step 2/9 IR=-0.0825 loss=2.0825 (230.6s)
+    step 3/9 IR=0.3525 loss=1.6475 (224.0s)
+    step 4/9 IR=0.5534 loss=1.4466 (341.3s)
+    step 5/9 IR=1.1164 loss=0.8836 (213.8s)
+    step 6/9 IR=1.2673 loss=0.7327 (222.6s)
+    step 7/9 IR=1.3182 loss=0.6818 (185.0s)
+    step 8/9 IR=1.3828 loss=0.6172 (201.4s)
+    step 9/9 IR=1.4287 loss=0.5713 (137.5s)
+  IR score -0.5235 -> 1.4287 (Δ=1.9522) best_step=9
+
+=== [3/8] shape_val:181: a pyramidal mountain and a conical volcano ===
+    step 0/9 IR=1.4726 loss=0.5274 (193.5s)
+    step 1/9 IR=1.6922 loss=0.3078 (220.8s)
+    step 2/9 IR=1.7637 loss=0.2363 (204.1s)
+    step 3/9 IR=1.7778 loss=0.2222 (190.4s)
+    step 4/9 IR=1.8122 loss=0.1878 (213.0s)
+    step 5/9 IR=1.8406 loss=0.1594 (227.5s)
+    step 6/9 IR=1.8509 loss=0.1491 (223.5s)
+    step 7/9 IR=1.8684 loss=0.1316 (207.9s)
+    step 8/9 IR=1.8861 loss=0.1139 (203.9s)
+    step 9/9 IR=1.8862 loss=0.1138 (102.9s)
+  IR score 1.4726 -> 1.8862 (Δ=0.4136) best_step=9
+
+=== [4/8] texture_val:15: a leather wallet and a glass window ===
+    step 0/9 IR=1.6984 loss=0.3016 (185.0s)
+    step 1/9 IR=1.8309 loss=0.1691 (167.1s)
+    step 2/9 IR=1.7361 loss=0.2639 (195.2s)
+    step 3/9 IR=1.7770 loss=0.2230 (200.7s)
+    step 4/9 IR=1.7955 loss=0.2045 (166.3s)
+    step 5/9 IR=1.8358 loss=0.1642 (168.3s)
+    step 6/9 IR=1.8576 loss=0.1424 (183.4s)
+    step 7/9 IR=1.8095 loss=0.1905 (192.1s)
+    step 8/9 IR=1.8668 loss=0.1332 (180.3s)
+    step 9/9 IR=1.8709 loss=0.1291 (101.1s)
+  IR score 1.6984 -> 1.8709 (Δ=0.1724) best_step=9
+
+=== [5/8] shape_val:83: a round cookie and a square tin ===
+    step 0/9 IR=-0.9209 loss=2.9209 (173.7s)
+    step 1/9 IR=-0.3034 loss=2.3034 (162.1s)
+    step 2/9 IR=0.3121 loss=1.6879 (182.4s)
+    step 3/9 IR=0.8125 loss=1.1875 (176.9s)
+    step 4/9 IR=0.8557 loss=1.1443 (168.8s)
+    step 5/9 IR=1.0948 loss=0.9052 (189.3s)
+    step 6/9 IR=1.3749 loss=0.6251 (194.7s)
+    step 7/9 IR=1.3129 loss=0.6871 (193.5s)
+    step 8/9 IR=1.3082 loss=0.6918 (165.4s)
+    step 9/9 IR=1.3608 loss=0.6392 (118.4s)
+  IR score -0.9209 -> 1.3749 (Δ=2.2958) best_step=6
+
+=== [6/8] shape_val:91: a big tiger and a small kitten ===
+    step 0/9 IR=1.6305 loss=0.3695 (219.4s)
+    step 1/9 IR=1.6244 loss=0.3756 (188.5s)
+    step 2/9 IR=1.6727 loss=0.3273 (203.6s)
+    step 3/9 IR=1.7614 loss=0.2386 (156.3s)
+    step 4/9 IR=1.8192 loss=0.1808 (199.5s)
+    step 5/9 IR=1.7999 loss=0.2001 (192.5s)
+    step 6/9 IR=1.7977 loss=0.2023 (185.0s)
+    step 7/9 IR=1.8134 loss=0.1866 (193.5s)
+    step 8/9 IR=1.8054 loss=0.1946 (172.7s)
+    step 9/9 IR=1.8278 loss=0.1722 (92.5s)
+  IR score 1.6305 -> 1.8278 (Δ=0.1974) best_step=9
+
+=== [7/8] color_val:136: a brown bird and a blue bear ===
+    step 0/9 IR=0.6150 loss=1.3850 (177.3s)
+    step 1/9 IR=0.6308 loss=1.3692 (175.6s)
+    step 2/9 IR=0.6797 loss=1.3203 (177.6s)
+    step 3/9 IR=0.6795 loss=1.3205 (166.8s)
+    step 4/9 IR=0.1443 loss=1.8557 (183.4s)
+    step 5/9 IR=0.7517 loss=1.2483 (204.1s)
+    step 6/9 IR=0.9930 loss=1.0070 (201.8s)
+    step 7/9 IR=1.2245 loss=0.7755 (182.4s)
+    step 8/9 IR=1.2568 loss=0.7432 (165.0s)
+    step 9/9 IR=1.3496 loss=0.6504 (112.8s)
+  IR score 0.6150 -> 1.3496 (Δ=0.7346) best_step=9
+
+=== [8/8] texture_val:207: a metallic bracelet and a fabric jacket ===
+    step 0/9 IR=-0.4877 loss=2.4877 (205.4s)
+    step 1/9 IR=-0.1548 loss=2.1548 (182.5s)
+    step 2/9 IR=-0.1208 loss=2.1208 (166.4s)
+    step 3/9 IR=0.1793 loss=1.8207 (184.3s)
+    step 4/9 IR=0.4614 loss=1.5386 (186.4s)
+    step 5/9 IR=0.5888 loss=1.4112 (193.5s)
+    step 6/9 IR=0.5593 loss=1.4407 (192.6s)
+    step 7/9 IR=0.5500 loss=1.4500 (147.5s)
+    step 8/9 IR=0.6993 loss=1.3007 (175.6s)
+    step 9/9 IR=0.7909 loss=1.2091 (116.0s)
+  IR score -0.4877 -> 0.7909 (Δ=1.2786) best_step=9
+{
+  "schema": "short-tto-mps-v1",
+  "ts": "2026-12-01T03:39:13.224647+00:00",
+  "device": "mps",
+  "dtype": "torch.float32",
+  "n_prompts": 8,
+  "n_ok": 8,
+  "steps": 10,
+  "lr": 0.05,
+  "reward": "ImageReward-only (ablation)",
+  "elapsed_sec": 15778.917759180069,
+  "mean_identity_score": 0.6439706236124039,
+  "mean_best_score": 1.5518420189619064,
+  "mean_delta_score": 0.9078713953495026,
+  "frac_improved": 1.0,
+  "distinguishable_reward_lift_ge_0_05": true,
+  "ladder": [
+    {
+      "k": 5,
+      "n": 8,
+      "mean_delta": 0.5872436016798019,
+      "frac_improved": 1.0
+    },
+    {
+      "k": 10,
+      "n": 8,
+      "mean_delta": 0.9078713953495026,
+      "frac_improved": 1.0
+    }
+  ],
+  "note": "Not full ReNO; MPS ImageReward ablation. Success signal is mean ImageReward score lift vs step0."
+}

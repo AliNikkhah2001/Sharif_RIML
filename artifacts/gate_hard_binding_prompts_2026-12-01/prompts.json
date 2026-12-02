@@ -1,0 +1,212 @@
+{
+  "schema": "gate-hard-binding-prompts-v1",
+  "ts": "2026-12-01T11:30:41.442205+00:00",
+  "source": "openrouter",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "spend_usd": 0.0,
+  "official_gate_digest_sha256": "1baef4609b6c51f05305304f4d4c1e7453500ac7e3171d510f3ca9d447a4910a",
+  "not_a_substitute_for_the_15_gate_prompts": true,
+  "replaces_gate_prompts": false,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "feed": "Diagnostic text only. Do not put these sentences in notebooks/kaggle_short_reno_gate.",
+  "n_requested": 15,
+  "n_accepted": 15,
+  "n_rejected": 0,
+  "prompts": [
+    {
+      "prompt_id": "color_val:12",
+      "category": "color",
+      "official_text": "a red bear and a brown book",
+      "synthetic_text": "A red bear and a brown book, with the bear and book remaining separate objects and each attribute staying on its own object.",
+      "required_tokens": [
+        "red",
+        "bear",
+        "brown",
+        "book"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:134",
+      "category": "color",
+      "official_text": "a yellow book and a red vase",
+      "synthetic_text": "A yellow book and a red vase, with the book and vase remaining separate objects and each attribute staying on its own object.",
+      "required_tokens": [
+        "yellow",
+        "book",
+        "red",
+        "vase"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:136",
+      "category": "color",
+      "official_text": "a brown bird and a blue bear",
+      "synthetic_text": "A brown bird and a blue bear, with the bird and bear remaining separate objects and each attribute staying on its own object.",
+      "required_tokens": [
+        "brown",
+        "bird",
+        "blue",
+        "bear"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:193",
+      "category": "color",
+      "official_text": "a yellow leaf and a green butterfly",
+      "synthetic_text": "A yellow leaf and a green butterfly, with the leaf and butterfly remaining separate objects and each attribute staying on its own object.",
+      "required_tokens": [
+        "yellow",
+        "leaf",
+        "green",
+        "butterfly"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "color_val:281",
+      "category": "color",
+      "official_text": "Many stoplights flash yellow on a snow covered street.",
+      "synthetic_text": "Many stoplights flash yellow on a snow covered street, with the stoplights and street remaining separate objects and each attribute staying on its own object.",
+      "required_tokens": [
+        "stoplight",
+        "yellow",
+        "snow"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "category": "shape",
+      "official_text": "a pyramidal mountain and a conical volcano",
+      "synthetic_text": "a pyramidal mountain and a conical volcano are separate objects; the mountain is pyramidal and the volcano is conical, and attributes must not move onto the other object.",
+      "required_tokens": [
+        "pyramid",
+        "mountain",
+        "conical",
+        "volcano"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "category": "shape",
+      "official_text": "The big elephant and the small mouse made an unlikely pair.",
+      "synthetic_text": "a big elephant and a small mouse are separate objects; the elephant is big and the mouse is small, and attributes must not move onto the other object.",
+      "required_tokens": [
+        "big",
+        "elephant",
+        "small",
+        "mouse"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "category": "shape",
+      "official_text": "a round cookie and a square tin",
+      "synthetic_text": "a round cookie and a square tin are separate objects; the cookie is round and the tin is square, and attributes must not move onto the other object.",
+      "required_tokens": [
+        "round",
+        "cookie",
+        "square",
+        "tin"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "category": "shape",
+      "official_text": "a big tiger and a small kitten",
+      "synthetic_text": "a big tiger and a small kitten are separate objects; the tiger is big and the kitten is small, and attributes must not move onto the other object.",
+      "required_tokens": [
+        "big",
+        "tiger",
+        "small",
+        "kitten"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "category": "shape",
+      "official_text": "a big elephant and a small cricket",
+      "synthetic_text": "a big elephant and a small cricket are separate objects; the elephant is big and the cricket is small, and attributes must not move onto the other object.",
+      "required_tokens": [
+        "big",
+        "elephant",
+        "small",
+        "cricket"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "category": "texture",
+      "official_text": "a rubber tire and a fluffy rug",
+      "synthetic_text": "a rubber tire and a fluffy rug, separate objects, tire stays rubber, rug stays fluffy",
+      "required_tokens": [
+        "rubber",
+        "tire",
+        "fluffy",
+        "rug"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "category": "texture",
+      "official_text": "a leather wallet and a glass window",
+      "synthetic_text": "a leather wallet and a glass window, separate objects, wallet stays leather, window stays glass",
+      "required_tokens": [
+        "leather",
+        "wallet",
+        "glass",
+        "window"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:207",
+      "category": "texture",
+      "official_text": "a metallic bracelet and a fabric jacket",
+      "synthetic_text": "a metallic bracelet and a fabric jacket, separate objects, bracelet stays metallic, jacket stays fabric",
+      "required_tokens": [
+        "metallic",
+        "bracelet",
+        "fabric",
+        "jacket"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "category": "texture",
+      "official_text": "a plastic container and a glass jar",
+      "synthetic_text": "a plastic container and a glass jar, separate objects, container stays plastic, jar stays glass",
+      "required_tokens": [
+        "plastic",
+        "container",
+        "glass",
+        "jar"
+      ],
+      "replaces_official_prompt": false
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "category": "texture",
+      "official_text": "a rubber tire and a plastic bottle",
+      "synthetic_text": "a rubber tire and a plastic bottle, separate objects, tire stays rubber, bottle stays plastic",
+      "required_tokens": [
+        "rubber",
+        "tire",
+        "plastic",
+        "bottle"
+      ],
+      "replaces_official_prompt": false
+    }
+  ]
+}

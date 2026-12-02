@@ -1,0 +1,90 @@
+{
+  "schema": "kaggle-session-status-v1",
+  "deadline": "2026-11-29T00:17:52.158992+00:00",
+  "progress": 0.75,
+  "auth": {
+    "primary": true,
+    "secondary": true
+  },
+  "jobs": [
+    {
+      "id": "path2-suite",
+      "title": "Path2 full suite (21 trials)",
+      "account": "secondary",
+      "slug": "alinikkhahiyan/research-path2-suite-suitev1",
+      "state": "done",
+      "detail": "local artifacts present",
+      "retries": 0,
+      "pushed_at": null,
+      "finished_at": null,
+      "download_dir": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_path2_suite_output"
+    },
+    {
+      "id": "path3-suite",
+      "title": "Path3 suite (trials 1\u20133)",
+      "account": "primary",
+      "slug": "alinikkhah2001/research-path3-suite-suitev1",
+      "state": "done",
+      "detail": "local artifacts present",
+      "retries": 0,
+      "pushed_at": null,
+      "finished_at": null,
+      "download_dir": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_path3_suite_output"
+    },
+    {
+      "id": "path4-suite",
+      "title": "Path4 geometry suite (3 trials)",
+      "account": "secondary",
+      "slug": "alinikkhahiyan/research-path4-suite-suitev1",
+      "state": "done",
+      "detail": "local artifacts present",
+      "retries": 0,
+      "pushed_at": null,
+      "finished_at": null,
+      "download_dir": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_path4_suite_output"
+    },
+    {
+      "id": "path5-suite",
+      "title": "Path5 mixture suite (5 trials)",
+      "account": "primary",
+      "slug": "alinikkhah2001/research-path5-suite-suitev1",
+      "state": "done",
+      "detail": "local artifacts present",
+      "retries": 0,
+      "pushed_at": null,
+      "finished_at": null,
+      "download_dir": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_path5_suite_output"
+    },
+    {
+      "id": "heldout-eval",
+      "title": "Held-out images + BLIP-VQA + plots",
+      "account": "primary",
+      "slug": "alinikkhah2001/heldout-eval-pipeline-v1",
+      "state": "running",
+      "detail": "RUNNING",
+      "retries": 0,
+      "pushed_at": null,
+      "finished_at": null,
+      "download_dir": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_heldout_eval_output"
+    },
+    {
+      "id": "heldout-eval-secondary",
+      "title": "Held-out on secondary (parallel)",
+      "account": "secondary",
+      "slug": "alinikkhahiyan/heldout-eval-pipeline-v1",
+      "state": "queued",
+      "detail": "QUEUED",
+      "retries": 0,
+      "pushed_at": null,
+      "finished_at": null,
+      "download_dir": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_heldout_eval_secondary_output"
+    }
+  ],
+  "counts": {
+    "done": 4,
+    "running": 2,
+    "failed": 0,
+    "pending": 0
+  },
+  "updated_at": "2026-11-28T16:19:01.685155+00:00"
+}

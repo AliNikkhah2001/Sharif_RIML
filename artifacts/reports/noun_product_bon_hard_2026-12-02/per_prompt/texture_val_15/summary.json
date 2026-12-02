@@ -1,0 +1,88 @@
+{
+  "schema": "noun-min-bon-select-v2",
+  "ts": "2026-12-02T12:37:07.405303+00:00",
+  "n": 16,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.0955662727355957,
+  "frac_noun_min_improves": 1.0,
+  "mean_delta_noun_product": 0.023258656276144762,
+  "frac_noun_product_improves": 1.0,
+  "results": [
+    {
+      "prompt_id": "texture_val:15",
+      "text": "a leather wallet and a glass window",
+      "nouns": [
+        "leather wallet",
+        "glass window"
+      ],
+      "required": [
+        "leather wallet"
+      ],
+      "n": 16,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31033679842948914,
+        "noun_min": 0.1643964946269989,
+        "noun_product": 0.05096669606106197,
+        "noun_sims": [
+          0.3100230097770691,
+          0.1643964946269989
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31033679842948914,
+        "noun_min": 0.1643964946269989,
+        "noun_product": 0.05096669606106197,
+        "noun_sims": [
+          0.3100230097770691,
+          0.1643964946269989
+        ]
+      },
+      "pick_noun_min": {
+        "k": 8,
+        "ir": null,
+        "clip_full": 0.32231083512306213,
+        "noun_min": 0.2599627673625946,
+        "noun_product": 0.07026434916381774,
+        "noun_sims": [
+          0.2702862024307251,
+          0.2599627673625946
+        ]
+      },
+      "pick_noun_product": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.34203797578811646,
+        "noun_min": 0.23834428191184998,
+        "noun_product": 0.07422535233720673,
+        "noun_sims": [
+          0.311420738697052,
+          0.23834428191184998
+        ]
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": null,
+        "clip_full": 0.34203797578811646,
+        "noun_min": 0.23834428191184998,
+        "noun_product": 0.07422535233720673,
+        "noun_sims": [
+          0.311420738697052,
+          0.23834428191184998
+        ]
+      },
+      "delta_noun_min": 0.0955662727355957,
+      "delta_noun_product": 0.023258656276144762,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/texture_val_15/samples/texture_val_15_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/texture_val_15/samples/texture_val_15_nounmin_best.png",
+      "nounprod_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/texture_val_15/samples/texture_val_15_nounprod_best.png"
+    }
+  ],
+  "wall_sec": 51.95832085609436
+}

@@ -1,0 +1,82 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/2686180789.py", line 30, in <cell line: 0>
+    run(manifest, root / 'diagnostic', DIAGNOSTIC_MODE)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/reno-joint-run/code/src/reno_kaggle_diagnostic.py", line 249, in run
+    result = diagnostic_gradient(z, PROMPT, generate, preprocess, scores, mode=mode)
+  File "/kaggle/working/reno-joint-run/code/src/reno_teacher.py", line 85, in diagnostic_gradient
+    image = generate(z, prompt)
+  File "/kaggle/working/reno-joint-run/code/src/reno_upstream_adapter.py", line 152, in generate
+    return pipeline.apply(latents=latent, prompt=prompt, generator=generator,
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          num_inference_steps=1, guidance_scale=0.0,
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          height=512, width=512)
+                          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/reno-inputs-nirwbf3m/reno/models/RewardStableDiffusion.py", line 209, in apply
+    noise_pred = self.unet(
+                 ~~~~~~~~~^
+        latent_model_input,
+        ^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        return_dict=False,
+        ^^^^^^^^^^^^^^^^^^
+    )[0]
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/unets/unet_2d_condition.py", line 1216, in forward
+    sample, res_samples = downsample_block(
+                          ~~~~~~~~~~~~~~~~^
+        hidden_states=sample,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        **additional_residuals,
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/unets/unet_2d_blocks.py", line 1318, in forward
+    hidden_states = torch.utils.checkpoint.checkpoint(
+        create_custom_forward(resnet),
+    ...<2 lines>...
+        **ckpt_kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/_compile.py", line 54, in inner
+    return disable_fn(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/torch/_dynamo/eval_frame.py", line 1263, in _fn
+    return fn(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/checkpoint.py", line 512, in checkpoint
+    ret = function(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/unets/unet_2d_blocks.py", line 1313, in custom_forward
+    return module(*inputs)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/resnet.py", line 365, in forward
+    hidden_states = self.dropout(hidden_states)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/memsave_torch/nn/Dropout.py", line 31, in forward
+    return dropoutMemSave(x, self.p, self.train)
+  File "/usr/local/lib/python3.13/dist-packages/memsave_torch/nn/functional/Dropout.py", line 51, in dropoutMemSave
+    return _MemSaveDropout.apply(x, p, training)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/function.py", line 596, in apply
+    return super().apply(*args, **kwargs)  # type: ignore[misc]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/memsave_torch/nn/functional/Dropout.py", line 15, in forward
+    out = torch.dropout(x, p, train)
+TypeError: dropout(): argument 'train' (position 3) must be bool, not method

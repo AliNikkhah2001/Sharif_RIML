@@ -1,0 +1,9 @@
+........................................................................ [ 80%]
+................s.                                                       [100%]
+=============================== warnings summary ===============================
+tests/test_fid_evaluation.py::test_rank_small_samples_and_numeric_failures
+  /Users/alinikkhah/Documents/RIML/Intro/tests/test_fid_evaluation.py:160: RuntimeWarning: FID has finite-sample bias; small samples are exploratory and equal counts do not remove model-dependent bias
+    feature_statistics([[0, 0], [1, 1]], metadata=META)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+89 passed, 1 skipped, 1 warning in 4.25s

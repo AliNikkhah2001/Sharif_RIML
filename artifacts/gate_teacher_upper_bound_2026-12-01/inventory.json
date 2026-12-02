@@ -1,0 +1,316 @@
+{
+  "schema": "gate-teacher-upper-bound-v1",
+  "ts": "2026-12-01T12:21:39.707962+00:00",
+  "root": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro",
+  "timing_files_in_pairs": 3610,
+  "sd_turbo_loaded": false,
+  "decoded_latents": false,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "visual_pass": null,
+  "reward_delta_is_not_a_pass": true,
+  "teacher_protocol": "joint mode, 50 points / 49 updates, weights HPS 5, ImageReward 1, CLIP 1, PickScore 0.05",
+  "gate_prompt_ids": [
+    "color_val:12",
+    "color_val:134",
+    "color_val:136",
+    "color_val:193",
+    "color_val:281",
+    "shape_val:181",
+    "shape_val:297",
+    "shape_val:83",
+    "shape_val:91",
+    "shape_val:96",
+    "texture_val:132",
+    "texture_val:15",
+    "texture_val:207",
+    "texture_val:30",
+    "texture_val:72"
+  ],
+  "present_prompt_ids": [
+    "color_val:12",
+    "color_val:281",
+    "shape_val:91",
+    "texture_val:30"
+  ],
+  "missing_prompt_ids": [
+    "color_val:134",
+    "color_val:136",
+    "color_val:193",
+    "shape_val:181",
+    "shape_val:297",
+    "shape_val:83",
+    "shape_val:96",
+    "texture_val:132",
+    "texture_val:15",
+    "texture_val:207",
+    "texture_val:72"
+  ],
+  "noun_gate_prompt_ids": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181"
+  ],
+  "noun_gate_present": [],
+  "n_unique_pairs": 5,
+  "n_exported_pngs": 5,
+  "pairs": [
+    {
+      "prompt_id": "color_val:12",
+      "category": "color",
+      "text": "a red bear and a brown book",
+      "seed": "821832794046793267",
+      "split": "validation",
+      "prompt_on_disk": "a red bear and a brown book",
+      "text_matches_gate": true,
+      "noun_gate": false,
+      "folder": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2d10cd582160b7f5ff97d156d5f7fa912fa4d7f1883a84c350c1eb65c2102302",
+      "image_present": true,
+      "synthetic": false,
+      "mode": "joint",
+      "kind": "measured",
+      "device": "cuda:0",
+      "reward_weights": {
+        "CLIP": 1.0,
+        "HPS": 5.0,
+        "ImageReward": 1.0,
+        "PickScore": 0.05
+      },
+      "weights_match_teacher": true,
+      "image_sha256_claimed": "765a4b40fc9973cd9f296079798f3da90d0bb0befaaa81c8c94d02349ab247f3",
+      "gpu_name": "Tesla T4",
+      "n_copies_on_disk": 1,
+      "copy_folders": [
+        "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2d10cd582160b7f5ff97d156d5f7fa912fa4d7f1883a84c350c1eb65c2102302"
+      ],
+      "export_png": "color_val_12__821832794046793267.png",
+      "image_sha256": "765a4b40fc9973cd9f296079798f3da90d0bb0befaaa81c8c94d02349ab247f3",
+      "image_sha256_matches_timing": true,
+      "trace": {
+        "best_index": 46,
+        "updates": 49,
+        "n_points": 50,
+        "identity_weighted_reward_loss": 68.0,
+        "best_weighted_reward_loss": 59.84375,
+        "identity_losses": {
+          "CLIP": 63.84375,
+          "HPS": 0.689453125,
+          "ImageReward": 0.3974609375,
+          "PickScore": 6.328125
+        },
+        "best_losses": {
+          "CLIP": 55.9375,
+          "HPS": 0.67626953125,
+          "ImageReward": 0.20703125,
+          "PickScore": 6.515625
+        }
+      }
+    },
+    {
+      "prompt_id": "color_val:12",
+      "category": "color",
+      "text": "a red bear and a brown book",
+      "seed": "9261708279818731131",
+      "split": "validation",
+      "prompt_on_disk": "a red bear and a brown book",
+      "text_matches_gate": true,
+      "noun_gate": false,
+      "folder": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2784778a12bece4bb57aba2f1dd3505cb7b81ae5d237c68ff5836857f041a5aa",
+      "image_present": true,
+      "synthetic": false,
+      "mode": "joint",
+      "kind": "measured",
+      "device": "cuda:0",
+      "reward_weights": {
+        "CLIP": 1.0,
+        "HPS": 5.0,
+        "ImageReward": 1.0,
+        "PickScore": 0.05
+      },
+      "weights_match_teacher": true,
+      "image_sha256_claimed": "19d3536c814e7b2ba337fc24df663abd15cb91fd006552554dfe015b06ec60de",
+      "gpu_name": "Tesla T4",
+      "n_copies_on_disk": 1,
+      "copy_folders": [
+        "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2784778a12bece4bb57aba2f1dd3505cb7b81ae5d237c68ff5836857f041a5aa"
+      ],
+      "export_png": "color_val_12__9261708279818731131.png",
+      "image_sha256": "19d3536c814e7b2ba337fc24df663abd15cb91fd006552554dfe015b06ec60de",
+      "image_sha256_matches_timing": true,
+      "trace": {
+        "best_index": 48,
+        "updates": 49,
+        "n_points": 50,
+        "identity_weighted_reward_loss": 66.5,
+        "best_weighted_reward_loss": 57.375,
+        "identity_losses": {
+          "CLIP": 62.46875,
+          "HPS": 0.6943359375,
+          "ImageReward": 0.1640625,
+          "PickScore": 7.171875
+        },
+        "best_losses": {
+          "CLIP": 53.28125,
+          "HPS": 0.689453125,
+          "ImageReward": 0.283203125,
+          "PickScore": 7.640625
+        }
+      }
+    },
+    {
+      "prompt_id": "color_val:281",
+      "category": "color",
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "seed": "4893686914086676541",
+      "split": "validation",
+      "prompt_on_disk": "Many stoplights flash yellow on a snow covered street.",
+      "text_matches_gate": true,
+      "noun_gate": false,
+      "folder": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/06cfb4be9cf14ba9c7d4b6758a39e48d76c85a0a6e90c916e41a57411696d53a",
+      "image_present": true,
+      "synthetic": false,
+      "mode": "joint",
+      "kind": "measured",
+      "device": "cuda:0",
+      "reward_weights": {
+        "CLIP": 1.0,
+        "HPS": 5.0,
+        "ImageReward": 1.0,
+        "PickScore": 0.05
+      },
+      "weights_match_teacher": true,
+      "image_sha256_claimed": "62b0d2ee9a5b9491ff9859b7b91c5b4988cd043f9aabd48dd6f5dac70ccedee0",
+      "gpu_name": "Tesla T4",
+      "n_copies_on_disk": 1,
+      "copy_folders": [
+        "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/06cfb4be9cf14ba9c7d4b6758a39e48d76c85a0a6e90c916e41a57411696d53a"
+      ],
+      "export_png": "color_val_281__4893686914086676541.png",
+      "image_sha256": "62b0d2ee9a5b9491ff9859b7b91c5b4988cd043f9aabd48dd6f5dac70ccedee0",
+      "image_sha256_matches_timing": true,
+      "trace": {
+        "best_index": 43,
+        "updates": 49,
+        "n_points": 50,
+        "identity_weighted_reward_loss": 69.5,
+        "best_weighted_reward_loss": 54.75,
+        "identity_losses": {
+          "CLIP": 63.875,
+          "HPS": 0.72216796875,
+          "ImageReward": 1.6484375,
+          "PickScore": 7.0625
+        },
+        "best_losses": {
+          "CLIP": 50.8125,
+          "HPS": 0.6640625,
+          "ImageReward": 0.26953125,
+          "PickScore": 6.890625
+        }
+      }
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "category": "shape",
+      "text": "a big tiger and a small kitten",
+      "seed": "766712249599464962",
+      "split": "validation",
+      "prompt_on_disk": "a big tiger and a small kitten",
+      "text_matches_gate": true,
+      "noun_gate": false,
+      "folder": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/6f5f9966047e8dac98be0b3340a1968b5158665ce5d978b4b104339b89db7e4a",
+      "image_present": true,
+      "synthetic": false,
+      "mode": "joint",
+      "kind": "measured",
+      "device": "cuda:0",
+      "reward_weights": {
+        "CLIP": 1.0,
+        "HPS": 5.0,
+        "ImageReward": 1.0,
+        "PickScore": 0.05
+      },
+      "weights_match_teacher": true,
+      "image_sha256_claimed": "9cf9cc22efc99fb21411fa3d80439444314020b0236a9b4f3eb75a455bc6ed0c",
+      "gpu_name": "Tesla T4",
+      "n_copies_on_disk": 1,
+      "copy_folders": [
+        "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/6f5f9966047e8dac98be0b3340a1968b5158665ce5d978b4b104339b89db7e4a"
+      ],
+      "export_png": "shape_val_91__766712249599464962.png",
+      "image_sha256": "9cf9cc22efc99fb21411fa3d80439444314020b0236a9b4f3eb75a455bc6ed0c",
+      "image_sha256_matches_timing": true,
+      "trace": {
+        "best_index": 49,
+        "updates": 49,
+        "n_points": 50,
+        "identity_weighted_reward_loss": 70.875,
+        "best_weighted_reward_loss": 60.90625,
+        "identity_losses": {
+          "CLIP": 66.5,
+          "HPS": 0.701171875,
+          "ImageReward": 0.50390625,
+          "PickScore": 8.078125
+        },
+        "best_losses": {
+          "CLIP": 57.15625,
+          "HPS": 0.65087890625,
+          "ImageReward": 0.1298828125,
+          "PickScore": 7.484375
+        }
+      }
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "category": "texture",
+      "text": "a plastic container and a glass jar",
+      "seed": "74022904943108912",
+      "split": "validation",
+      "prompt_on_disk": "a plastic container and a glass jar",
+      "text_matches_gate": true,
+      "noun_gate": false,
+      "folder": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_expscale1_primary_dl/teacher-expscale-shard-1-of-2/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf",
+      "image_present": true,
+      "synthetic": false,
+      "mode": "joint",
+      "kind": "measured",
+      "device": "cuda:0",
+      "reward_weights": {
+        "CLIP": 1.0,
+        "HPS": 5.0,
+        "ImageReward": 1.0,
+        "PickScore": 0.05
+      },
+      "weights_match_teacher": true,
+      "image_sha256_claimed": "e4770ae073b4a5686436596a9f0498f983a40b527cae9b7ce9ee203863f4e563",
+      "gpu_name": "Tesla T4",
+      "n_copies_on_disk": 3,
+      "copy_folders": [
+        "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_expscale1_primary_dl/teacher-expscale-shard-1-of-2/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf",
+        "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_expscale_resume_r1/provenance_shard1/original-output/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf",
+        "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/kaggle_teacher_downloads/alinikkhah2001__reno-teacher-expscale-1-of-2_authed/teacher-expscale-shard-1-of-2/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf"
+      ],
+      "export_png": "texture_val_30__74022904943108912.png",
+      "image_sha256": "e4770ae073b4a5686436596a9f0498f983a40b527cae9b7ce9ee203863f4e563",
+      "image_sha256_matches_timing": true,
+      "trace": {
+        "best_index": 48,
+        "updates": 49,
+        "n_points": 50,
+        "identity_weighted_reward_loss": 75.25,
+        "best_weighted_reward_loss": 50.03125,
+        "identity_losses": {
+          "CLIP": 68.9375,
+          "HPS": 0.7724609375,
+          "ImageReward": 2.0625,
+          "PickScore": 7.890625
+        },
+        "best_losses": {
+          "CLIP": 46.03125,
+          "HPS": 0.6943359375,
+          "ImageReward": 0.2587890625,
+          "PickScore": 5.765625
+        }
+      }
+    }
+  ]
+}

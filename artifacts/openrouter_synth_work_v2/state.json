@@ -1,0 +1,27 @@
+{
+  "schema": "openrouter-synthetic-pipeline-v1",
+  "status": "complete",
+  "config_sha256": "417366c2f9d625637d53e6887ac98ac4705bf19916cc49544f215db5b04772b7",
+  "config": {
+    "source": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/T2I-CompBench",
+    "output": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/synthetic_prompt_pool_openrouter_v2.json",
+    "per_category": 500,
+    "batch_size": 20,
+    "seed": 20261129,
+    "generator_model": "openai/gpt-4o-mini",
+    "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+    "api_base": "https://openrouter.ai/api/v1",
+    "audit": false,
+    "max_spend_usd": 0.25
+  },
+  "accepted_by_category": {
+    "color": 500,
+    "shape": 500,
+    "texture": 500
+  },
+  "batch_index": 109,
+  "failures": 1,
+  "created_unix": 1795964969,
+  "updated_unix": 1795970135,
+  "spend_usd": 0.0118932
+}

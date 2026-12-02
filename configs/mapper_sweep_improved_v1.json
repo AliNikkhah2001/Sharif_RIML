@@ -1,0 +1,130 @@
+{
+  "schema": "mapper-sweep-v1",
+  "status": "Improved capacity/regularization sweep after held-out failure (M1/M2 ≈ identity).",
+  "scope": "Larger FiLM CNNs, longer training, weight decay; select by min validation original-unit latent MSE.",
+  "data": "mapper-real-export-v1 train/validation only; test excluded.",
+  "metrics": "Min validation original-unit latent MSE; identity baseline must be beaten by a clear margin before held-out promotion.",
+  "baseline_note": "Prior selected M1 val MSE 0.041388 vs identity 0.041521 (~0.3% relative). Target: val MSE << 0.03 and visual departure from random.",
+  "trials": [
+    {
+      "model": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 128,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100,
+        "depth": 2
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.01,
+        "seed": 42
+      },
+      "epochs": 150,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 28800,
+      "snapshot_every_steps": 200
+    },
+    {
+      "model": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 256,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100,
+        "depth": 2
+      },
+      "training": {
+        "batch_size": 4,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.01,
+        "seed": 42
+      },
+      "epochs": 120,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 28800,
+      "snapshot_every_steps": 200
+    },
+    {
+      "model": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 128,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100,
+        "depth": 3
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "seed": 42
+      },
+      "epochs": 150,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 28800,
+      "snapshot_every_steps": 200
+    },
+    {
+      "model": {
+        "kind": "m2",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 128,
+        "latent_dim": 32,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 200,
+        "depth": 2
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.01,
+        "seed": 42
+      },
+      "epochs": 120,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 28800,
+      "snapshot_every_steps": 200
+    },
+    {
+      "model": {
+        "kind": "m1",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 64,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100,
+        "depth": 4
+      },
+      "training": {
+        "batch_size": 8,
+        "learning_rate": 0.00005,
+        "weight_decay": 0.05,
+        "seed": 7
+      },
+      "epochs": 200,
+      "eval_seed": 1234,
+      "sample_steps": 4,
+      "wall_seconds_cap": 32000,
+      "snapshot_every_steps": 200
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "checked_date": "2026-11-22",
+  "question": "Who has trained a learned initial-noise map for a frozen text-to-image generator, and which of those methods supervise explicit teacher pairs (p, z, z*) rather than an online reward? How does that sit next to M1 residual MSE, M2 CVAE of Delta, M3 diffusion of Delta, and Path 3 adaptive residual passes?",
+  "contribution_boundary": "Amortization of reward-guided initial-noise optimization is prior art (HyperNoise, and later LeNO). The proposed distinction is a controlled comparison of three supervised mapper families on the same explicit ReNO pairs. That comparison was not found in the sources searched on 2026-11-22. Absence from this search is not a novelty certificate.",
+  "citation_correction": {
+    "hypernoise_arxiv": "2508.09968",
+    "hypernoise_version_read": "v1",
+    "hypernoise_date": "2025-08-13",
+    "hypernoise_authors": ["Luca Eyring", "Shyamgopal Karthik", "Alexey Dosovitskiy", "Nataniel Ruiz", "Zeynep Akata"],
+    "hypernoise_code": "https://github.com/ExplainableML/HyperNoise",
+    "hypernoise_code_license": "MIT",
+    "hypernoise_code_pushed_at": "2025-12-05T17:33:17Z",
+    "wrong_id": "2407.16807",
+    "wrong_id_actual_paper": "Mikhail Terekhov and Caglar Gulcehre, In Search for Architectures and Loss Functions in Multi-Objective Reinforcement Learning, submitted 2024-07-23. Unrelated multi-objective RL paper.",
+    "proceedings_pdf_not_byte_compared": "https://proceedings.neurips.cc/paper_files/paper/2025/file/89436358ed603dd2665b5c1e20c36658-Paper-Conference.pdf"
+  },
+  "hypernoise_facts_from_local_v1_pdf": {
+    "loss": "E[1/2 ||f_phi(x0)||^2 - r(g_theta(x0 + f_phi(x0)))]",
+    "uses_stored_teacher_latent": false,
+    "architecture": "LoRA on the frozen generator, including text pathways; initialized so f=0",
+    "sd_turbo_hparams": {"lora_rank": 128, "lora_alpha": 256, "optimizer": "SGD", "lr": 1e-3, "batch_size": 48, "epochs_approx": 25, "image_size": 512, "gpus": "6 H100 for the preference runs"},
+    "prompts": "about 70k from Pick-a-Pic v2, T2I-CompBench train, and ABC-6K",
+    "rewards": ["ImageReward", "HPSv2.1", "PickScore", "CLIP"],
+    "author_geneval_sd_turbo": {
+      "source": "Table 1 of local arXiv v1, four seeds, their hardware",
+      "sd_turbo_mean": 0.49,
+      "hypernoise_mean": 0.57,
+      "hypernoise_time_s": 0.3,
+      "reno_mean": 0.63,
+      "reno_time_s": 20.0
+    },
+    "t2i_compbench_appendix_caveat": "Appendix Table 5 reports SANA-Sprint color/shape/texture and calls the benchmark T2I-CompBench with BLIP-VQA, but reference [66] is Park et al. NeurIPS Datasets and Benchmarks 2021. Do not import those numbers as official Disentangled BLIP-VQA for SD-Turbo.",
+    "conditioning_caveat": "Appendix B: a parameterization that did not reuse the generator text pathways was hard to condition with limited data."
+  },
+  "why_this_baseline": [
+    "Same author group as ReNO, same reward mix, frozen distilled generator, SD-Turbo column in their main table.",
+    "Residual algebra z + f(z, c) matches M1.",
+    "Loss is online reward tilting, not MSE to a stored ReNO z*.",
+    "Published GenEval numbers are not interchangeable with this project's BLIP-VQA.",
+    "Their prompt pool includes T2I-CompBench train, so a released checkpoint is not a held-out control for prompts drawn from that split.",
+    "A small CNN versus UNet-LoRA confounds architecture with objective. Their appendix already reports weak text conditioning without the generator pathways."
+  ],
+  "nearest_papers": [
+    {
+      "id": "2508.09968v1",
+      "name": "HyperNoise",
+      "role": "direct amortization baseline",
+      "trains_on_stored_noise_pairs": false,
+      "mapper_family": "deterministic residual via UNet LoRA",
+      "code": "https://github.com/ExplainableML/HyperNoise"
+    },
+    {
+      "id": "2611.06255v1",
+      "name": "LeNO",
+      "authors": ["Hongeun Kim", "Jeongsol Kim", "Jong Chul Ye"],
+      "date": "2026-11-04",
+      "role": "closest later amortization; scalar-reward residual transport with Local GRPO",
+      "trains_on_stored_noise_pairs": false,
+      "mapper_family": "stochastic Gaussian residual around a LoRA mean, then norm projection",
+      "generators_reported": ["SDXL-Turbo", "SANA-Sprint"],
+      "code": null,
+      "code_note": "No official repository found on 2026-11-22. ssecv/LeNo is an unrelated salient-object paper."
+    },
+    {
+      "id": "2411.09502v5",
+      "name": "Golden Noise / NPNet",
+      "authors": ["Zikai Zhou", "Shitong Shao", "Lichen Bai", "Shufei Zhang", "Zhiqiang Xu", "Bo Han", "Zeke Xie"],
+      "role": "closest open supervised noise-pair trainer",
+      "trains_on_stored_noise_pairs": true,
+      "teacher": "DDIM inversion with CFG-scale gap, then preference filter. Not ReNO gradients.",
+      "loss": "noise-space MSE of SVD prediction plus text-conditioned residual",
+      "mapper_family": "deterministic SVD + UNet/ViT residual. Menu does not include CVAE or diffusion of Delta.",
+      "code": "https://github.com/xie-lab-ml/Golden-Noise-for-Diffusion-Models",
+      "code_license": "Apache-2.0",
+      "training_entrypoints": ["training/dataset_collection.py", "training/main.py"],
+      "pipelines_in_readme": ["SDXL", "SD2.1", "DS-turbo", "DiT"],
+      "sd_turbo_note": "Paper turbo model is DreamShaper-xl-v2-turbo, not stabilityai/sd-turbo."
+    },
+    {
+      "id": "2412.03895v1",
+      "name": "NoiseRefine (A Noise is Worth Diffusion Guidance)",
+      "authors_lead": "Donghoon Ahn et al.",
+      "role": "LoRA residual trained so unguided sampling matches a guided image",
+      "trains_on_stored_noise_pairs": "constructs inversion pairs, then optimizes image L2 with stop-grad through the denoiser; authors say direct noise-space fit of inversion noise is limited by inversion error",
+      "code": "https://github.com/cvlab-kaist/NoiseRefine",
+      "code_note": "2026-11-22 root listing is a project page (README, index.html, img, qual, static). Description says code and weights will be available soon. License field empty."
+    },
+    {
+      "id": "2510.14526v1",
+      "name": "Noise Projection",
+      "authors": ["Yunze Tong", "Didi Zhu", "Zijing Hu", "Jinluan Yang", "Ziyu Zhao"],
+      "date": "2025-10-16",
+      "role": "nearest variational noise head",
+      "trains_on_stored_noise_pairs": false,
+      "mapper_family": "mu, sigma reparameterization plus KL toward N(0,I); reconstruction matches an intermediate feature, not a teacher Delta. Training signal is quasi-DPO from a VLM reward.",
+      "code": null
+    },
+    {
+      "id": "2506.01337v1",
+      "name": "NoiseAR",
+      "authors": ["Zeming Li", "Xiangyue Liu", "Xiangyu Zhang", "Ping Tan", "Heung-Yeung Shum"],
+      "role": "autoregressive prior p(z_T | c), not an anchor correction",
+      "trains_on_stored_noise_pairs": "NLL on 100k (c, z_T) inversion pairs. Does not regress z* - z.",
+      "code": "https://github.com/HKUST-SAIL/NoiseAR",
+      "code_note": "Root has try.py and eval.py. README todo still lists training-code release. License field empty."
+    },
+    {
+      "id": "2605.11347v3",
+      "name": "ZeNO",
+      "authors": ["Jeongsol Kim", "Hongeun Kim", "Jian Wang", "Jong Chul Ye"],
+      "role": "gradient-free per-sample noise search; the procedure LeNO amortizes",
+      "trains_on_stored_noise_pairs": false,
+      "is_learned_mapper": false
+    }
+  ],
+  "not_found": [
+    "No located paper trains a conditional diffusion model whose data are Delta = z* - z from a ReNO teacher.",
+    "No located paper trains a CVAE whose posterior is q(Delta | z, z*, p) on ReNO pairs.",
+    "No located paper compares residual MSE, CVAE, and diffusion of Delta on the same explicit ReNO pairs.",
+    "No located amortized-noise paper uses a detached risk head to choose a variable number of residual mapper passes."
+  ],
+  "search_limit": "arXiv API, paper PDFs, related-work sections, and GitHub listings on 2026-11-22. Not a complete bibliographic database sweep.",
+  "queries": [
+    "Noise Hypernetworks Amortizing Test-Time Compute Eyring 2508.09968",
+    "Golden Noise NPNet noise pairs residual 2411.09502",
+    "amortized initial noise optimization diffusion hypernetwork",
+    "arXiv 2407.16807",
+    "NoiseRefine diffusion hypernetwork initial noise",
+    "conditional VAE or diffusion model predict initial noise residual",
+    "LeNO Learning Noise Optimization Local GRPO",
+    "adaptive early exit diffusion sampling iterative residual refinement"
+  ],
+  "path3_neighbors": [
+    {
+      "id": "1603.08983",
+      "name": "Adaptive Computation Time",
+      "already_in_repo": true,
+      "relation": "Generic RNN halting. Already cited in reports/path-3.tex. Does not study noise mappers."
+    },
+    {
+      "id": "2107.05407v2",
+      "name": "PonderNet",
+      "authors": ["Andrea Banino", "Jan Balaguer", "Charles Blundell"],
+      "relation": "Probabilistic halting loss. No diffusion latent and no teacher-noise residual."
+    },
+    {
+      "id": "2309.17074v3",
+      "name": "AdaDiff",
+      "authors": ["Shengkun Tang", "Yaqing Wang", "Caiwen Ding", "Yi Liang", "Yao Li", "Dongkuan Xu"],
+      "relation": "Closest learned uncertainty exit. Head is supervised from denoiser prediction error and stops UNet depth, not a noise-mapper pass.",
+      "code": "https://github.com/Tangshengku/AdaDiff",
+      "code_license": "MIT"
+    },
+    {
+      "id": "2408.05927v1",
+      "name": "A Simple Early Exiting Framework for Accelerated Sampling in Diffusion Models",
+      "authors": ["Taehong Moon", "Moonseok Choi", "EungGu Yun", "Jongmin Yoon", "Gayoung Lee", "Jaewoong Cho", "Juho Lee"],
+      "relation": "Time-dependent block dropping inside the score network. Not per-example predicted residual risk.",
+      "code": "https://github.com/taehong-moon/ee-diffusion",
+      "code_license": null
+    },
+    {
+      "id": "2410.09873v1",
+      "name": "Training-Free Adaptive Diffusion with Bounded Difference Approximation Strategy",
+      "authors": ["Hancheng Ye", "Jiakang Yuan", "Renqiu Xia", "Xiangchao Yan", "Tao Chen", "Junchi Yan", "Botian Shi", "Bo Zhang"],
+      "relation": "Training-free skip of denoiser steps by a third-order latent difference. No learned mapper.",
+      "code": "https://github.com/UniModal4Reasoning/AdaptiveDiffusion",
+      "code_license": "Apache-2.0"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H-objective",
+      "statement": "On one frozen SD-Turbo and one prompt pool, HyperNoise's reward loss and M1 MSE to stored ReNO z* move alignment and latent MSE differently.",
+      "failure": "The reward-tilted model matches or beats the pair model on sealed alignment at equal measured latency, including when latent MSE is worse."
+    },
+    {
+      "id": "H-architecture",
+      "statement": "A small CNN underperforms UNet-LoRA under the same pair loss, consistent with HyperNoise's report that text conditioning was hard without the generator pathways.",
+      "failure": "The small CNN matches LoRA on held-out latent MSE and alignment."
+    },
+    {
+      "id": "H-family",
+      "statement": "M2 or M3 beats M1 on alignment only when repeated teacher runs on a fixed (p, z) yield more than one z*.",
+      "failure": "The teacher is effectively single-valued and M1 matches M2 and M3 on sealed VQA."
+    },
+    {
+      "id": "H-path3",
+      "statement": "At a matched mean step count, the detached risk head beats fixed passes and a histogram-matched random policy on sealed VQA.",
+      "failure": "The random policy matches it, or predicted latent error does not rank VQA gains. Four-step validation MSE checkpointing can favor the full unroll and must be reported separately."
+    }
+  ],
+  "downloads": [
+    {"local_file": "noise-hypernetworks-arxiv-2508.09968.pdf", "pdf_url": "https://arxiv.org/pdf/2508.09968v1", "sha256": "b14d6875a1511455848f912d438e8e79577194432e3d783e4914929fb8c69497", "status": "already_present_hash_reconfirmed", "bytes": 11588116},
+    {"local_file": "golden-noise-arxiv-2411.09502v5.pdf", "pdf_url": "https://arxiv.org/pdf/2411.09502v5", "sha256": "e005f2648779531f7d70b4344d8969f9644e42f5d47ca9c3b599bfeac2dbddc1", "pages": 34, "bytes": 52420101, "status": "downloaded_2026-11-22"},
+    {"local_file": "noise-refine-arxiv-2412.03895v1.pdf", "pdf_url": "https://arxiv.org/pdf/2412.03895v1", "sha256": "5a189ee1e19b51fe16ee05bdf7f0960c7292a89f8f07b06e5f33c3cbfdc108ef", "pages": 31, "bytes": 41922586, "status": "downloaded_2026-11-22"},
+    {"local_file": "leno-arxiv-2611.06255v1.pdf", "pdf_url": "https://arxiv.org/pdf/2611.06255v1", "sha256": "68024bb41b027ee992e09853dbb83938de4ed3aa89bad0588ea713f89b3cdbaa", "pages": 25, "bytes": 7704319, "status": "downloaded_2026-11-22"},
+    {"local_file": "noise-projection-arxiv-2510.14526v1.pdf", "pdf_url": "https://arxiv.org/pdf/2510.14526v1", "sha256": "75fa28ba8305243d1fbc34fe631c579fedfccf8df4d1d92574ac118a5872e121", "pages": 11, "bytes": 7307918, "status": "downloaded_2026-11-22"},
+    {"local_file": "noisear-arxiv-2506.01337v1.pdf", "pdf_url": "https://arxiv.org/pdf/2506.01337v1", "sha256": "13b1bcbb9df4afb2dcd018ccb73467c41b1836fdb4f52b3308e7510c5995aa74", "pages": 20, "bytes": 10364053, "status": "downloaded_2026-11-22"},
+    {"local_file": "zeno-arxiv-2605.11347v3.pdf", "pdf_url": "https://arxiv.org/pdf/2605.11347v3", "sha256": "9daf41503edc411cb2745f6c46ef9747053112a526d068388bafa13c1511ffc0", "pages": 25, "bytes": 11927926, "status": "downloaded_2026-11-22", "note": "Unversioned https://arxiv.org/pdf/2605.11347 returned identical bytes."},
+    {"local_file": "adadiff-arxiv-2309.17074v3.pdf", "pdf_url": "https://arxiv.org/pdf/2309.17074v3", "sha256": "100e2f0a9ae43bd9ac7ec97186cecba7c7dd6193c580e088792d6aaa90b68946", "pages": 17, "bytes": 1944061, "status": "downloaded_2026-11-22"},
+    {"local_file": "early-exit-diffusion-arxiv-2408.05927v1.pdf", "pdf_url": "https://arxiv.org/pdf/2408.05927v1", "sha256": "7c1eb36bd01bf0421a6f1146dac85a62b800b5e1a695bf493ab4268825386a58", "pages": 18, "bytes": 10303956, "status": "downloaded_2026-11-22"},
+    {"local_file": "adaptive-diffusion-arxiv-2410.09873v1.pdf", "pdf_url": "https://arxiv.org/pdf/2410.09873v1", "sha256": "31a4d1f4c3aeebaa067e6f8c23f1232150e0475cca459827ac46d671d02dc984", "pages": 21, "bytes": 9509456, "status": "downloaded_2026-11-22"},
+    {"local_file": "pondernet-arxiv-2107.05407v2.pdf", "pdf_url": "https://arxiv.org/pdf/2107.05407v2", "sha256": "2562cc63cb06bcf474e98102ef2116df097df35d207ee6e4846b217694fc2dfb", "pages": 16, "bytes": 571541, "status": "downloaded_2026-11-22"}
+  ]
+}

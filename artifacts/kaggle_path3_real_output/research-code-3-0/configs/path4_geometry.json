@@ -1,0 +1,13 @@
+{
+  "schema": "path4-v1",
+  "model": {"kind": "m1", "channels": 4, "text_dim": 1024, "width": 32},
+  "training": {"batch_size": 8, "learning_rate": 0.001, "weight_decay": 0.0, "seed": 42},
+  "epochs": 20,
+  "wall_seconds_cap": 1800,
+  "radial_weight": 0.1,
+  "trust_quantile": 0.90,
+  "inference_quantiles": [0.50, 0.90],
+  "projection_training": false,
+  "scales": [0.0, 0.5, 1.0, 1.5],
+  "branch": "baseline"
+}

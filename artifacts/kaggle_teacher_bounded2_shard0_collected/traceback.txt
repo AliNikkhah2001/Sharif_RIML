@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/kaggle/working/teacher-bounded2-shard-0-of-2/code/real_teacher_dataset.py", line 519, in run
+    result = run_trajectory(z, row['prompt'], generate, preprocess, scores, mode=mode, on_point=on_point)
+  File "/kaggle/working/teacher-bounded2-shard-0-of-2/code/reno_teacher.py", line 208, in run_trajectory
+    on_point({"row": {**row, "losses": dict(row["losses"])},
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              "updates": updates, "best_index": best_index,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              "current_latent_after_update": z.detach().cpu().clone(),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              "best_latent": best_z.clone(), "best_image": best_image.clone(),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              "initial_latent": initial.clone(), "initial_image": initial_image.clone()})
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/teacher-bounded2-shard-0-of-2/code/real_teacher_dataset.py", line 518, in on_point
+    raise TimeoutError('cooperative wall deadline reached after point')
+TimeoutError: cooperative wall deadline reached after point

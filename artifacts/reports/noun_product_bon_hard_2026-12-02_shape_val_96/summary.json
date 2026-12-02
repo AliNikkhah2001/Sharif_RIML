@@ -1,0 +1,88 @@
+{
+  "schema": "noun-min-bon-select-v2",
+  "ts": "2026-12-02T12:54:10.489148+00:00",
+  "n": 12,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.02514803409576416,
+  "frac_noun_min_improves": 1.0,
+  "mean_delta_noun_product": 0.0064847715041409515,
+  "frac_noun_product_improves": 1.0,
+  "results": [
+    {
+      "prompt_id": "shape_val:96",
+      "text": "a big elephant and a small cricket",
+      "nouns": [
+        "big elephant",
+        "small cricket"
+      ],
+      "required": [
+        "cricket"
+      ],
+      "n": 12,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31276917457580566,
+        "noun_min": 0.15325260162353516,
+        "noun_product": 0.043149538186526115,
+        "noun_sims": [
+          0.2815582752227783,
+          0.15325260162353516
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.31276917457580566,
+        "noun_min": 0.15325260162353516,
+        "noun_product": 0.043149538186526115,
+        "noun_sims": [
+          0.2815582752227783,
+          0.15325260162353516
+        ]
+      },
+      "pick_noun_min": {
+        "k": 11,
+        "ir": null,
+        "clip_full": 0.3280816376209259,
+        "noun_min": 0.17840063571929932,
+        "noun_product": 0.04961719617493543,
+        "noun_sims": [
+          0.27812230587005615,
+          0.17840063571929932
+        ]
+      },
+      "pick_noun_product": {
+        "k": 3,
+        "ir": null,
+        "clip_full": 0.3156335949897766,
+        "noun_min": 0.17048606276512146,
+        "noun_product": 0.04963430969066707,
+        "noun_sims": [
+          0.2911341190338135,
+          0.17048606276512146
+        ]
+      },
+      "pick_clip": {
+        "k": 11,
+        "ir": null,
+        "clip_full": 0.3280816376209259,
+        "noun_min": 0.17840063571929932,
+        "noun_product": 0.04961719617493543,
+        "noun_sims": [
+          0.27812230587005615,
+          0.17840063571929932
+        ]
+      },
+      "delta_noun_min": 0.02514803409576416,
+      "delta_noun_product": 0.0064847715041409515,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_product_bon_hard_2026-12-02_shape_val_96/samples/shape_val_96_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02_shape_val_96/samples/shape_val_96_nounmin_best.png",
+      "nounprod_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02_shape_val_96/samples/shape_val_96_nounprod_best.png"
+    }
+  ],
+  "wall_sec": 10.824036121368408
+}

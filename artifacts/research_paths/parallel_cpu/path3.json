@@ -1,0 +1,115 @@
+{
+  "assignment_metrics": null,
+  "best_epoch": 2,
+  "config": "configs/path3_sweep.json",
+  "device": "cpu",
+  "evidence_status": "NOT_EVIDENCE",
+  "histogram_match_2": true,
+  "histogram_match_4": true,
+  "hypothesis": "A shared residual block unrolled for four steps, with a detached risk head, can stop early while staying within a validation mean-step budget. Risk predicts teacher-distance error. It is not epistemic uncertainty and it is not a VQA gain.",
+  "main_results_claimed": false,
+  "module": "src/path3_refinement.py",
+  "name": "adaptive shared-residual refinement",
+  "outcome": "SMOKE / NOT_EVIDENCE. Trial 0 finished with status complete and label synthetic_smoke_not_research. Adaptive and histogram-matched random controls share step histograms at the 4-step and 2-step caps. Policy MSE values are smoke diagnostics. Trials 1\u20133 were not trained.",
+  "path": 3,
+  "policies": {
+    "adaptive": {
+      "mean_steps": 1.0,
+      "software_check_mse": 0.004168528349759291,
+      "step_histogram": {
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    "adaptive_2": {
+      "mean_steps": 1.0,
+      "software_check_mse": 0.004168528349759291,
+      "step_histogram": {
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    "fixed_1": {
+      "mean_steps": 1.0,
+      "software_check_mse": 0.004168528349759291,
+      "step_histogram": {
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    "fixed_2": {
+      "mean_steps": 2.0,
+      "software_check_mse": 0.0045811882732838555,
+      "step_histogram": {
+        "1": 0,
+        "2": 4,
+        "3": 0,
+        "4": 0
+      }
+    },
+    "fixed_4": {
+      "mean_steps": 4.0,
+      "software_check_mse": 0.005983858996595292,
+      "step_histogram": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 4
+      }
+    },
+    "random_matched_histogram": {
+      "mean_steps": 1.0,
+      "software_check_mse": 0.004168528349759291,
+      "step_histogram": {
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    "random_matched_histogram_2": {
+      "mean_steps": 1.0,
+      "software_check_mse": 0.004168528349759291,
+      "step_histogram": {
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    }
+  },
+  "provenance_kind": "synthetic_smoke_not_research",
+  "pytest": {
+    "errors": 0,
+    "failures": 0,
+    "file": "tests/test_path3_refinement.py",
+    "ok": true,
+    "passed": 6,
+    "returncode": 0,
+    "seconds": 2.613,
+    "skipped": 0,
+    "stdout_tail": "......                                                                   [100%]\n6 passed in 1.99s\n",
+    "tests": 6
+  },
+  "real_export_used": false,
+  "recorded_at": "2026-11-22T07:59:36.806495+00:00",
+  "registered_real_trials_not_run": [
+    1,
+    2,
+    3
+  ],
+  "run_label": "SMOKE",
+  "run_status": "complete",
+  "status": "smoke_pass",
+  "still_needs_gpu_or_real_teacher": "GPU training of registered trials 1\u20133 (width 16, 20 epochs, seeds 42/43/44) on the real export, plus the separate approved M1 baseline. Official paired VQA, category analysis, and held-out risk calibration are not implemented here. Trial 0 must stay synthetic.",
+  "threshold": 1.0,
+  "threshold_2": 1.0,
+  "trial": 0,
+  "what_tested": "Official synthetic() fixture through path3_refinement.run using configs/path3_sweep.json trial 0 (the synthetic-only trial) on CPU. Checked that trials 1\u20133 keep the registered field set and were not executed."
+}

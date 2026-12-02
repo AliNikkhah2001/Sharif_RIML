@@ -1,0 +1,41 @@
+{
+  "schema": "gate-teacher-upper-bound-read-v1",
+  "ts_local": "2026-12-01T15:52:00+03:30",
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "visual_pass_noun_gate": null,
+  "noun_gate_images_on_disk": [],
+  "note": "These are full joint ReNO teacher renders (50 points, 49 updates). They are not the Dec 5 short gate and not BLIP-VQA. A reward drop is not a pass.",
+  "reads": [
+    {
+      "png": "color_val_12__821832794046793267.png",
+      "prompt_id": "color_val:12",
+      "text": "a red bear and a brown book",
+      "verdict": "A reddish-brown plush bear sits on an open book. The cover is red and the pages are white. The bear and a book are both present. The book is not brown, so the two colors are not bound to the two nouns."
+    },
+    {
+      "png": "color_val_12__9261708279818731131.png",
+      "prompt_id": "color_val:12",
+      "text": "a red bear and a brown book",
+      "verdict": "A dark red plush bear is behind an open book. The pages are white, with a small orange bear drawing on the left page. No brown book. Red bear is present. Color binding fails."
+    },
+    {
+      "png": "color_val_281__4893686914086676541.png",
+      "prompt_id": "color_val:281",
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "verdict": "Snow-covered street with many yellow traffic-signal heads hung on poles and wires, plus a few red signals and one green. These are signal housings, not the string lanterns in the v3 ImageReward pair. A still frame cannot show flash. This prompt is not the bird/tin/volcano gate."
+    },
+    {
+      "png": "shape_val_91__766712249599464962.png",
+      "prompt_id": "shape_val:91",
+      "text": "a big tiger and a small kitten",
+      "verdict": "A large tiger fills the right side and a small tabby kitten sits on the left. The two animals and the size contrast are both visible. This is not the square tin or the volcano."
+    },
+    {
+      "png": "texture_val_30__74022904943108912.png",
+      "prompt_id": "texture_val:30",
+      "text": "a plastic container and a glass jar",
+      "verdict": "A clear mason jar with a metal lid is on the right. A glass bottle with a black cap and orange contents is on the left. A small clear dish sits in the center. The glass jar is present. The plastic container is not visually distinct from the glass vessels."
+    }
+  ]
+}

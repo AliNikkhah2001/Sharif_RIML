@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/168443181.py", line 107, in <cell line: 0>
+    restored = restore_shard(RESUME_MOUNT, root / 'dataset', code / 'manifest.json',
+                             shard_index=SHARD_INDEX, shard_count=SHARD_COUNT, splits=SPLITS)
+  File "/kaggle/working/teacher-secfresh1-shard-1-of-2/code/real_teacher_dataset.py", line 335, in restore_shard
+    raise ValueError('attachment must be a dataset directory')
+ValueError: attachment must be a dataset directory

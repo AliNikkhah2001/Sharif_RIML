@@ -1,0 +1,26 @@
+{
+  "device": {
+    "assignment_14_gib_exceeded": true,
+    "cuda_runtime": "13.0",
+    "name": "Tesla T4",
+    "physical_vram_bytes": 15636037632,
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "uuid": "40311ca5-9c26-5a90-981e-45a800dac960",
+    "visible_gpu_count": 2
+  },
+  "elapsed_seconds": 66.55715358699996,
+  "error": "Command '['/usr/bin/python3', '-m', 'pip', 'install', '--quiet', 'diffusers==0.30.3', 'transformers==4.44.2', 'accelerate==0.34.2', 'huggingface-hub==0.25.2', 'safetensors==0.4.5']' returned non-zero exit status 1.",
+  "error_type": "CalledProcessError",
+  "experiment": "exploratory_sd_turbo_baseline",
+  "limitations": [
+    "Not ReNO teacher, mapper training, or benchmark evaluation.",
+    "GPU capacity above 14 GiB deviates from assignment.",
+    "Allocator peaks do not cover other processes."
+  ],
+  "model": "stabilityai/sd-turbo",
+  "prompt": "A red cube beside a blue sphere.",
+  "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "seed": 1729,
+  "status": "failed"
+}

@@ -1,0 +1,28 @@
+{
+  "pair_id": "a2ab8542d4c577f1b64d81abbbe47f1f5cee412c32035664160b720f46621f9c",
+  "path": "artifacts/teacher_test_180_v1/pairs/a2ab8542d4c577f1b64d81abbbe47f1f5cee412c32035664160b720f46621f9c/image.png",
+  "prompt": "a rubber ball and a fabric curtain",
+  "prompt_id": "texture_val:58",
+  "seed": "5159357416248073019",
+  "split": "test",
+  "category": "texture",
+  "best_index": 49,
+  "weighted_reward_loss": 47.75,
+  "losses": {
+    "CLIP": 43.90625,
+    "HPS": 0.6865234375,
+    "ImageReward": 0.064453125,
+    "PickScore": 6.953125
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 89,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/089_texture_a2ab8542d4.png"
+}

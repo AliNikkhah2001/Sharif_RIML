@@ -1,0 +1,49 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/2686180789.py", line 30, in <cell line: 0>
+    run(manifest, root / 'diagnostic', DIAGNOSTIC_MODE)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/reno-joint-run/code/src/reno_kaggle_diagnostic.py", line 272, in run
+    result = diagnostic_gradient(z, PROMPT, generate, preprocess, scores, mode=mode)
+  File "/kaggle/working/reno-joint-run/code/src/reno_teacher.py", line 96, in diagnostic_gradient
+    (total + penalty.to(total.dtype)).backward()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/__init__.py", line 381, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/function.py", line 317, in apply
+    return user_fn(self, *args)
+  File "/usr/local/lib/python3.13/dist-packages/memsave_torch/nn/functional/Conv.py", line 75, in backward
+    grad_x, grad_weight, grad_bias = torch.ops.aten.convolution_backward(
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        grad_output,
+        ^^^^^^^^^^^^
+    ...<9 lines>...
+        ctx.needs_input_grad[:3],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/_ops.py", line 1269, in __call__
+    return self._op(*args, **kwargs)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^
+RuntimeError: Input type (torch.cuda.FloatTensor) and weight type (torch.cuda.HalfTensor) should be the same

@@ -1,0 +1,204 @@
+[{"stream_name":"stderr","time":6.685674596,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.68571671,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.685722281,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.685725845,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.241175814,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.241201762,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.241222896,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.241227651,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.399482916,"data":"[1/32] sd_turbo/model_index.json (616 bytes)\n"}
+,{"stream_name":"stdout","time":8.815830627,"data":"[2/32] sd_turbo/scheduler/scheduler_config.json (553 bytes)\n"}
+,{"stream_name":"stdout","time":9.152529482,"data":"[3/32] sd_turbo/text_encoder/config.json (618 bytes)\n"}
+,{"stream_name":"stdout","time":9.485374492,"data":"[4/32] sd_turbo/text_encoder/model.fp16.safetensors (680820392 bytes)\n"}
+,{"stream_name":"stdout","time":23.735531632,"data":"[5/32] sd_turbo/tokenizer/merges.txt (524619 bytes)\n"}
+,{"stream_name":"stdout","time":24.206701459,"data":"[6/32] sd_turbo/tokenizer/vocab.json (1059962 bytes)\n"}
+,{"stream_name":"stdout","time":24.591472127,"data":"[7/32] sd_turbo/tokenizer/special_tokens_map.json (574 bytes)\n"}
+,{"stream_name":"stdout","time":24.917311948,"data":"[8/32] sd_turbo/tokenizer/tokenizer_config.json (855 bytes)\n"}
+,{"stream_name":"stdout","time":25.230741806,"data":"[9/32] sd_turbo/unet/config.json (1867 bytes)\n"}
+,{"stream_name":"stdout","time":25.543441668,"data":"[10/32] sd_turbo/unet/diffusion_pytorch_model.fp16.safetensors (1731904736 bytes)\n"}
+,{"stream_name":"stdout","time":65.094144269,"data":"[11/32] sd_turbo/vae/config.json (655 bytes)\n"}
+,{"stream_name":"stdout","time":65.403964724,"data":"[12/32] sd_turbo/vae/diffusion_pytorch_model.fp16.safetensors (167335342 bytes)\n"}
+,{"stream_name":"stdout","time":70.123703816,"data":"[13/32] laion_clip/config.json (4725 bytes)\n"}
+,{"stream_name":"stdout","time":70.445603349,"data":"[14/32] laion_clip/open_clip_pytorch_model.bin (3944692325 bytes)\n"}
+,{"stream_name":"stdout","time":154.175830427,"data":"[15/32] laion_clip/model.safetensors (3944552236 bytes)\n"}
+,{"stream_name":"stdout","time":230.807865749,"data":"[16/32] laion_clip/preprocessor_config.json (316 bytes)\n"}
+,{"stream_name":"stdout","time":231.149197819,"data":"[17/32] laion_clip/tokenizer_config.json (904 bytes)\n"}
+,{"stream_name":"stdout","time":231.486069331,"data":"[18/32] laion_clip/special_tokens_map.json (389 bytes)\n"}
+,{"stream_name":"stdout","time":231.833668562,"data":"[19/32] laion_clip/tokenizer.json (2224041 bytes)\n"}
+,{"stream_name":"stdout","time":232.25063535,"data":"[20/32] laion_clip/vocab.json (862328 bytes)\n"}
+,{"stream_name":"stdout","time":232.648039817,"data":"[21/32] laion_clip/merges.txt (524618 bytes)\n"}
+,{"stream_name":"stdout","time":233.024163309,"data":"[22/32] hps/HPS_v2.1_compressed.pt (1972490005 bytes)\n"}
+,{"stream_name":"stdout","time":282.798909682,"data":"[23/32] image_reward/ImageReward.pt (1786880927 bytes)\n"}
+,{"stream_name":"stdout","time":322.304262385,"data":"[24/32] image_reward/med_config.json (485 bytes)\n"}
+,{"stream_name":"stdout","time":322.898627705,"data":"[25/32] pickscore/config.json (4514 bytes)\n"}
+,{"stream_name":"stdout","time":323.228288944,"data":"[26/32] pickscore/model.safetensors (3944552236 bytes)\n"}
+,{"stream_name":"stdout","time":399.743208782,"data":"[27/32] bert_tokenizer/vocab.txt (231508 bytes)\n"}
+,{"stream_name":"stdout","time":400.107151587,"data":"[28/32] bert_tokenizer/tokenizer_config.json (48 bytes)\n"}
+,{"stream_name":"stdout","time":400.453754368,"data":"[29/32] bert_tokenizer/config.json (570 bytes)\n"}
+,{"stream_name":"stdout","time":400.776720555,"data":"[30/32] hps_tokenizer/bpe_simple_vocab_16e6.txt.gz (1356917 bytes)\n"}
+,{"stream_name":"stdout","time":401.246150475,"data":"[31/32] environment/hpsv2-1.2.0-py3-none-any.whl (7659784 bytes)\n"}
+,{"stream_name":"stdout","time":401.780040865,"data":"[32/32] environment/image_reward-1.5-py3-none-any.whl (42320 bytes)\n"}
+,{"stream_name":"stderr","time":401.989692427,"data":"Cloning into '/tmp/reno-inputs-33gl5bnq/reno'...\n"}
+,{"stream_name":"stderr","time":402.191597496,"data":"Cloning into '/tmp/reno-inputs-33gl5bnq/reno'...\n"}
+,{"stream_name":"stderr","time":402.191621128,"data":"\n"}
+,{"stream_name":"stderr","time":402.191624727,"data":"Cloning into '/tmp/reno-inputs-33gl5bnq/reno'...\n"}
+,{"stream_name":"stderr","time":403.517218775,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":403.558309853,"data":"Cloning into '/tmp/reno-inputs-33gl5bnq/memsave_source'...\n"}
+,{"stream_name":"stderr","time":403.719482192,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":403.71954237,"data":"Cloning into '/tmp/reno-inputs-33gl5bnq/memsave_source'...\n"}
+,{"stream_name":"stderr","time":403.719551271,"data":"\n"}
+,{"stream_name":"stderr","time":403.719556845,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":403.719561972,"data":"Cloning into '/tmp/reno-inputs-33gl5bnq/memsave_source'...\n"}
+,{"stream_name":"stderr","time":405.004233741,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stderr","time":405.207606002,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stderr","time":405.207633724,"data":"\n"}
+,{"stream_name":"stderr","time":405.207638535,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stderr","time":607.728901145,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":607.728949163,"data":"  from pkg_resources import packaging\n"}
+,{"stream_name":"stderr","time":607.728953501,"data":"\n"}
+,{"stream_name":"stderr","time":607.728956498,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":607.728960088,"data":"  from pkg_resources import packaging\n"}
+,{"stream_name":"stderr","time":609.63928194,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n"}
+,{"stream_name":"stderr","time":609.639315427,"data":"  strip = re.compile(\"([^-_a-zA-Z0-9!@#%\u0026=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\\u003c\\\u003e\\\\]+|[^\\s]+)\")\n"}
+,{"stream_name":"stderr","time":609.63933094,"data":"/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n"}
+,{"stream_name":"stderr","time":609.639347549,"data":"  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n"}
+,{"stream_name":"stderr","time":609.639352594,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n"}
+,{"stream_name":"stderr","time":609.63935788,"data":"  if prompt[-1] is not ' ':\n"}
+,{"stream_name":"stderr","time":609.639362831,"data":"\n"}
+,{"stream_name":"stderr","time":609.639367253,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n"}
+,{"stream_name":"stderr","time":609.639371902,"data":"  strip = re.compile(\"([^-_a-zA-Z0-9!@#%\u0026=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\\u003c\\\u003e\\\\]+|[^\\s]+)\")\n"}
+,{"stream_name":"stderr","time":609.63937697,"data":"/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n"}
+,{"stream_name":"stderr","time":609.639381298,"data":"  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n"}
+,{"stream_name":"stderr","time":609.639385617,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n"}
+,{"stream_name":"stderr","time":609.639390205,"data":"  if prompt[-1] is not ' ':\n"}
+,{"stream_name":"stderr","time":613.701913338,"data":"You have disabled the safety checker for \u003cclass 'models.RewardStableDiffusion.RewardStableDiffusion'\u003e by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"}
+,{"stream_name":"stderr","time":613.701952988,"data":"\n"}
+,{"stream_name":"stderr","time":613.701956267,"data":"You have disabled the safety checker for \u003cclass 'models.RewardStableDiffusion.RewardStableDiffusion'\u003e by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"}
+,{"stream_name":"stderr","time":619.315916176,"data":"INFO:root:Loaded ViT-H-14 model config.\n"}
+,{"stream_name":"stderr","time":619.315954424,"data":"\n"}
+,{"stream_name":"stderr","time":619.315959126,"data":"INFO:root:Loaded ViT-H-14 model config.\n"}
+,{"stream_name":"stderr","time":628.090824355,"data":"INFO:root:Loading pretrained ViT-H-14 weights (/tmp/reno-inputs-33gl5bnq/laion_clip/open_clip_pytorch_model.bin).\n"}
+,{"stream_name":"stderr","time":628.09085621,"data":"\n"}
+,{"stream_name":"stderr","time":628.090861705,"data":"INFO:root:Loading pretrained ViT-H-14 weights (/tmp/reno-inputs-33gl5bnq/laion_clip/open_clip_pytorch_model.bin).\n"}
+,{"stream_name":"stdout","time":680.02879375,"data":"Preserved output: /kaggle/working/reno-joint-run.zip\n"}
+,{"stream_name":"stderr","time":684.085611184,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":684.086283394,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":684.086292855,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=3600)\n"}
+,{"stream_name":"stderr","time":684.086297949,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":684.086302108,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":684.086305853,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":684.08630952,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":684.086314559,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":684.086320006,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":684.08636884,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":684.08637507,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":684.086378679,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":684.086387456,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":684.086390416,"data":"ImportError                               Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":684.086392826,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py in _get_module(self, module_name)\n"}
+,{"stream_name":"stderr","time":684.086395303,"data":"   1862         try:\n"}
+,{"stream_name":"stderr","time":684.086397946,"data":"-\u003e 1863             return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":684.086401802,"data":"   1864         except Exception as e:\n"}
+,{"stream_name":"stderr","time":684.086405043,"data":"\n"}
+,{"stream_name":"stderr","time":684.086407476,"data":"/usr/lib/python3.13/importlib/__init__.py in import_module(name, package)\n"}
+,{"stream_name":"stderr","time":684.086409995,"data":"     87             level += 1\n"}
+,{"stream_name":"stderr","time":684.086412239,"data":"---\u003e 88     return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":684.086414818,"data":"     89 \n"}
+,{"stream_name":"stderr","time":684.086417035,"data":"\n"}
+,{"stream_name":"stderr","time":684.08641917,"data":"/usr/lib/python3.13/importlib/_bootstrap.py in _gcd_import(name, package, level)\n"}
+,{"stream_name":"stderr","time":684.086421459,"data":"\n"}
+,{"stream_name":"stderr","time":684.086423675,"data":"/usr/lib/python3.13/importlib/_bootstrap.py in _find_and_load(name, import_)\n"}
+,{"stream_name":"stderr","time":684.086425955,"data":"\n"}
+,{"stream_name":"stderr","time":684.086428069,"data":"/usr/lib/python3.13/importlib/_bootstrap.py in _find_and_load_unlocked(name, import_)\n"}
+,{"stream_name":"stderr","time":684.08643101,"data":"\n"}
+,{"stream_name":"stderr","time":684.086445503,"data":"/usr/lib/python3.13/importlib/_bootstrap.py in _load_unlocked(spec)\n"}
+,{"stream_name":"stderr","time":684.08645932,"data":"\n"}
+,{"stream_name":"stderr","time":684.086463032,"data":"/usr/lib/python3.13/importlib/_bootstrap_external.py in exec_module(self, module)\n"}
+,{"stream_name":"stderr","time":684.086466513,"data":"\n"}
+,{"stream_name":"stderr","time":684.086469531,"data":"/usr/lib/python3.13/importlib/_bootstrap.py in _call_with_frames_removed(f, *args, **kwds)\n"}
+,{"stream_name":"stderr","time":684.086472878,"data":"\n"}
+,{"stream_name":"stderr","time":684.086475961,"data":"/usr/local/lib/python3.13/dist-packages/transformers/models/timm_wrapper/configuration_timm_wrapper.py in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":684.086479639,"data":"     24 if is_timm_available():\n"}
+,{"stream_name":"stderr","time":684.086482892,"data":"---\u003e 25     from timm.data import ImageNetInfo, infer_imagenet_subset\n"}
+,{"stream_name":"stderr","time":684.086492391,"data":"     26 \n"}
+,{"stream_name":"stderr","time":684.086494831,"data":"\n"}
+,{"stream_name":"stderr","time":684.086496975,"data":"ImportError: cannot import name 'ImageNetInfo' from 'timm.data' (/usr/local/lib/python3.13/dist-packages/timm/data/__init__.py)\n"}
+,{"stream_name":"stderr","time":684.086499341,"data":"\n"}
+,{"stream_name":"stderr","time":684.086501457,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":684.086503803,"data":"\n"}
+,{"stream_name":"stderr","time":684.086505921,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":684.086508228,"data":"/tmp/ipykernel_23/1015150632.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":684.08653362,"data":"     28     os.environ['USE_FLAX'] = '0'\n"}
+,{"stream_name":"stderr","time":684.086543063,"data":"     29     from reno_kaggle_diagnostic import run\n"}
+,{"stream_name":"stderr","time":684.086547203,"data":"---\u003e 30     run(manifest, root / 'diagnostic', 'joint')\n"}
+,{"stream_name":"stderr","time":684.08655122,"data":"     31 except BaseException:\n"}
+,{"stream_name":"stderr","time":684.086555503,"data":"     32     (root / 'notebook-traceback.txt').write_text(traceback.format_exc())\n"}
+,{"stream_name":"stderr","time":684.08655897,"data":"\n"}
+,{"stream_name":"stderr","time":684.086562053,"data":"/kaggle/working/reno-joint-run/code/src/reno_kaggle_diagnostic.py in run(config_path, output_dir, mode)\n"}
+,{"stream_name":"stderr","time":684.086565585,"data":"    207         save()\n"}
+,{"stream_name":"stderr","time":684.086568796,"data":"    208         t = time.monotonic()\n"}
+,{"stream_name":"stderr","time":684.086572038,"data":"--\u003e 209         pipe, generate, preprocess, scores = load_objects(config['checkout'], config['roots'], config['revisions'], config['hashes'])\n"}
+,{"stream_name":"stderr","time":684.086576211,"data":"    210         torch.cuda.synchronize()\n"}
+,{"stream_name":"stderr","time":684.086579889,"data":"    211         record['load_seconds'] = time.monotonic() - t\n"}
+,{"stream_name":"stderr","time":684.086583847,"data":"\n"}
+,{"stream_name":"stderr","time":684.086586979,"data":"/kaggle/working/reno-joint-run/code/src/reno_kaggle_diagnostic.py in load_objects(checkout, roots, revisions, hashes)\n"}
+,{"stream_name":"stderr","time":684.08659071,"data":"    149     BaseRewardLoss.__init__(pick, 'PickScore', 0.05)\n"}
+,{"stream_name":"stderr","time":684.086593644,"data":"    150     pick.tokenizer = processor\n"}
+,{"stream_name":"stderr","time":684.086596808,"data":"--\u003e 151     model = AutoModel.from_pretrained(roots['pickscore'], local_files_only=True, use_safetensors=True)\n"}
+,{"stream_name":"stderr","time":684.086606189,"data":"    152     pick.pickscore_model = _freeze(memsave_torch.nn.convert_to_memory_saving(model), device, dtype)\n"}
+,{"stream_name":"stderr","time":684.086610065,"data":"    153     # Upstream private API: fail instead of silently changing implementation.\n"}
+,{"stream_name":"stderr","time":684.086613926,"data":"\n"}
+,{"stream_name":"stderr","time":684.086616995,"data":"/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py in from_pretrained(cls, pretrained_model_name_or_path, *model_args, **kwargs)\n"}
+,{"stream_name":"stderr","time":684.086621294,"data":"    541 \n"}
+,{"stream_name":"stderr","time":684.086625142,"data":"    542         has_remote_code = hasattr(config, \"auto_map\") and cls.__name__ in config.auto_map\n"}
+,{"stream_name":"stderr","time":684.086629446,"data":"--\u003e 543         has_local_code = type(config) in cls._model_mapping.keys()\n"}
+,{"stream_name":"stderr","time":684.08663378,"data":"    544         trust_remote_code = resolve_trust_remote_code(\n"}
+,{"stream_name":"stderr","time":684.086637597,"data":"    545             trust_remote_code, pretrained_model_name_or_path, has_local_code, has_remote_code\n"}
+,{"stream_name":"stderr","time":684.086640989,"data":"\n"}
+,{"stream_name":"stderr","time":684.086644069,"data":"/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py in keys(self)\n"}
+,{"stream_name":"stderr","time":684.086647912,"data":"    779     def keys(self):\n"}
+,{"stream_name":"stderr","time":684.086651639,"data":"    780         mapping_keys = [\n"}
+,{"stream_name":"stderr","time":684.086659385,"data":"--\u003e 781             self._load_attr_from_module(key, name)\n"}
+,{"stream_name":"stderr","time":684.08666296,"data":"    782             for key, name in self._config_mapping.items()\n"}
+,{"stream_name":"stderr","time":684.086666084,"data":"    783             if key in self._model_mapping.keys()\n"}
+,{"stream_name":"stderr","time":684.0866692,"data":"\n"}
+,{"stream_name":"stderr","time":684.086672271,"data":"/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py in _load_attr_from_module(self, model_type, attr)\n"}
+,{"stream_name":"stderr","time":684.086675806,"data":"    775         if module_name not in self._modules:\n"}
+,{"stream_name":"stderr","time":684.086679775,"data":"    776             self._modules[module_name] = importlib.import_module(f\".{module_name}\", \"transformers.models\")\n"}
+,{"stream_name":"stderr","time":684.086683227,"data":"--\u003e 777         return getattribute_from_module(self._modules[module_name], attr)\n"}
+,{"stream_name":"stderr","time":684.086687254,"data":"    778 \n"}
+,{"stream_name":"stderr","time":684.086690951,"data":"    779     def keys(self):\n"}
+,{"stream_name":"stderr","time":684.086694769,"data":"\n"}
+,{"stream_name":"stderr","time":684.086697898,"data":"/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py in getattribute_from_module(module, attr)\n"}
+,{"stream_name":"stderr","time":684.086701531,"data":"    691     if isinstance(attr, tuple):\n"}
+,{"stream_name":"stderr","time":684.086705064,"data":"    692         return tuple(getattribute_from_module(module, a) for a in attr)\n"}
+,{"stream_name":"stderr","time":684.086708778,"data":"--\u003e 693     if hasattr(module, attr):\n"}
+,{"stream_name":"stderr","time":684.086712731,"data":"    694         return getattr(module, attr)\n"}
+,{"stream_name":"stderr","time":684.086715962,"data":"    695     # Some of the mappings have entries model_type -\u003e object of another model type. In that case we try to grab the\n"}
+,{"stream_name":"stderr","time":684.086719388,"data":"\n"}
+,{"stream_name":"stderr","time":684.086727193,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py in __getattr__(self, name)\n"}
+,{"stream_name":"stderr","time":684.086731152,"data":"   1849             value = Placeholder\n"}
+,{"stream_name":"stderr","time":684.086735076,"data":"   1850         elif name in self._class_to_module.keys():\n"}
+,{"stream_name":"stderr","time":684.08673856,"data":"-\u003e 1851             module = self._get_module(self._class_to_module[name])\n"}
+,{"stream_name":"stderr","time":684.086742411,"data":"   1852             value = getattr(module, name)\n"}
+,{"stream_name":"stderr","time":684.086747534,"data":"   1853         elif name in self._modules:\n"}
+,{"stream_name":"stderr","time":684.086751024,"data":"\n"}
+,{"stream_name":"stderr","time":684.086754645,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py in _get_module(self, module_name)\n"}
+,{"stream_name":"stderr","time":684.08675862,"data":"   1863             return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":684.086763368,"data":"   1864         except Exception as e:\n"}
+,{"stream_name":"stderr","time":684.086767173,"data":"-\u003e 1865             raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":684.086770698,"data":"   1866                 f\"Failed to import {self.__name__}.{module_name} because of the following error (look up to see its\"\n"}
+,{"stream_name":"stderr","time":684.086774948,"data":"   1867                 f\" traceback):\\n{e}\"\n"}
+,{"stream_name":"stderr","time":684.08677917,"data":"\n"}
+,{"stream_name":"stderr","time":684.086782795,"data":"RuntimeError: Failed to import transformers.models.timm_wrapper.configuration_timm_wrapper because of the following error (look up to see its traceback):\n"}
+,{"stream_name":"stderr","time":684.086786879,"data":"cannot import name 'ImageNetInfo' from 'timm.data' (/usr/local/lib/python3.13/dist-packages/timm/data/__init__.py)\n"}
+,{"stream_name":"stderr","time":684.086790393,"data":"\n"}
+,{"stream_name":"stderr","time":687.418903696,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":687.418934114,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":687.616809923,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":687.61683584,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":688.436725919,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":688.517413365,"data":"[NbConvertApp] Writing 124398 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":691.052290963,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":691.812923786,"data":"[NbConvertApp] Writing 436837 bytes to __results__.html\n"}
+]

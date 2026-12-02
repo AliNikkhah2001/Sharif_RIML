@@ -1,0 +1,178 @@
+[{"stream_name":"stderr","time":8.545509168,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.545553463,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.545560221,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.545581433,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.179802701,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.179837616,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.179841675,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.179844384999999,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.493304962,"data":"[1/32] sd_turbo/model_index.json (616 bytes)\n"}
+,{"stream_name":"stdout","time":10.758584832,"data":"[2/32] sd_turbo/scheduler/scheduler_config.json (553 bytes)\n"}
+,{"stream_name":"stdout","time":10.964343655,"data":"[3/32] sd_turbo/text_encoder/config.json (618 bytes)\n"}
+,{"stream_name":"stdout","time":11.070479618,"data":"[4/32] sd_turbo/text_encoder/model.fp16.safetensors (680820392 bytes)\n"}
+,{"stream_name":"stdout","time":17.736960623,"data":"[5/32] sd_turbo/tokenizer/merges.txt (524619 bytes)\n"}
+,{"stream_name":"stdout","time":17.910038009,"data":"[6/32] sd_turbo/tokenizer/vocab.json (1059962 bytes)\n"}
+,{"stream_name":"stdout","time":18.085145751,"data":"[7/32] sd_turbo/tokenizer/special_tokens_map.json (574 bytes)\n"}
+,{"stream_name":"stdout","time":18.222153024,"data":"[8/32] sd_turbo/tokenizer/tokenizer_config.json (855 bytes)\n"}
+,{"stream_name":"stdout","time":18.327425998,"data":"[9/32] sd_turbo/unet/config.json (1867 bytes)\n"}
+,{"stream_name":"stdout","time":18.431489632,"data":"[10/32] sd_turbo/unet/diffusion_pytorch_model.fp16.safetensors (1731904736 bytes)\n"}
+,{"stream_name":"stdout","time":36.243636232,"data":"[11/32] sd_turbo/vae/config.json (655 bytes)\n"}
+,{"stream_name":"stdout","time":36.351107729,"data":"[12/32] sd_turbo/vae/diffusion_pytorch_model.fp16.safetensors (167335342 bytes)\n"}
+,{"stream_name":"stdout","time":38.503164841,"data":"[13/32] laion_clip/config.json (4725 bytes)\n"}
+,{"stream_name":"stdout","time":38.607999613,"data":"[14/32] laion_clip/open_clip_pytorch_model.bin (3944692325 bytes)\n"}
+,{"stream_name":"stdout","time":81.990965803,"data":"[15/32] laion_clip/model.safetensors (3944552236 bytes)\n"}
+,{"stream_name":"stdout","time":123.089894295,"data":"[16/32] laion_clip/preprocessor_config.json (316 bytes)\n"}
+,{"stream_name":"stdout","time":123.230006329,"data":"[17/32] laion_clip/tokenizer_config.json (904 bytes)\n"}
+,{"stream_name":"stdout","time":123.434412217,"data":"[18/32] laion_clip/special_tokens_map.json (389 bytes)\n"}
+,{"stream_name":"stdout","time":123.55822445,"data":"[19/32] laion_clip/tokenizer.json (2224041 bytes)\n"}
+,{"stream_name":"stdout","time":123.804128581,"data":"[20/32] laion_clip/vocab.json (862328 bytes)\n"}
+,{"stream_name":"stdout","time":123.983209357,"data":"[21/32] laion_clip/merges.txt (524618 bytes)\n"}
+,{"stream_name":"stdout","time":124.132277454,"data":"[22/32] hps/HPS_v2.1_compressed.pt (1972490005 bytes)\n"}
+,{"stream_name":"stdout","time":144.760490762,"data":"[23/32] image_reward/ImageReward.pt (1786880927 bytes)\n"}
+,{"stream_name":"stdout","time":162.53982671,"data":"[24/32] image_reward/med_config.json (485 bytes)\n"}
+,{"stream_name":"stdout","time":162.742368321,"data":"[25/32] pickscore/config.json (4514 bytes)\n"}
+,{"stream_name":"stdout","time":162.863476216,"data":"[26/32] pickscore/model.safetensors (3944552236 bytes)\n"}
+,{"stream_name":"stdout","time":207.470442359,"data":"[27/32] bert_tokenizer/vocab.txt (231508 bytes)\n"}
+,{"stream_name":"stdout","time":207.639155469,"data":"[28/32] bert_tokenizer/tokenizer_config.json (48 bytes)\n"}
+,{"stream_name":"stdout","time":207.75870875,"data":"[29/32] bert_tokenizer/config.json (570 bytes)\n"}
+,{"stream_name":"stdout","time":207.894151923,"data":"[30/32] hps_tokenizer/bpe_simple_vocab_16e6.txt.gz (1356917 bytes)\n"}
+,{"stream_name":"stdout","time":208.081723232,"data":"[31/32] environment/hpsv2-1.2.0-py3-none-any.whl (7659784 bytes)\n"}
+,{"stream_name":"stdout","time":208.266564121,"data":"[32/32] environment/image_reward-1.5-py3-none-any.whl (42320 bytes)\n"}
+,{"stream_name":"stderr","time":208.363837855,"data":"Cloning into '/tmp/reno-inputs-vd8e_nb1/reno'...\n"}
+,{"stream_name":"stderr","time":208.566057555,"data":"Cloning into '/tmp/reno-inputs-vd8e_nb1/reno'...\n"}
+,{"stream_name":"stderr","time":208.566095993,"data":"\n"}
+,{"stream_name":"stderr","time":208.566100122,"data":"Cloning into '/tmp/reno-inputs-vd8e_nb1/reno'...\n"}
+,{"stream_name":"stderr","time":209.287503606,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":209.359626915,"data":"Cloning into '/tmp/reno-inputs-vd8e_nb1/memsave_source'...\n"}
+,{"stream_name":"stderr","time":209.489919199,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":209.489955523,"data":"Cloning into '/tmp/reno-inputs-vd8e_nb1/memsave_source'...\n"}
+,{"stream_name":"stderr","time":209.489959758,"data":"\n"}
+,{"stream_name":"stderr","time":209.489962947,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":209.489966305,"data":"Cloning into '/tmp/reno-inputs-vd8e_nb1/memsave_source'...\n"}
+,{"stream_name":"stderr","time":210.161977719,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stderr","time":210.364502149,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stderr","time":210.364542328,"data":"\n"}
+,{"stream_name":"stderr","time":210.364547066,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stderr","time":444.076728675,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":444.076778107,"data":"  from pkg_resources import packaging\n"}
+,{"stream_name":"stderr","time":444.076790073,"data":"\n"}
+,{"stream_name":"stderr","time":444.076801199,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":444.076807587,"data":"  from pkg_resources import packaging\n"}
+,{"stream_name":"stderr","time":446.371981845,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n"}
+,{"stream_name":"stderr","time":446.372021408,"data":"  strip = re.compile(\"([^-_a-zA-Z0-9!@#%\u0026=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\\u003c\\\u003e\\\\]+|[^\\s]+)\")\n"}
+,{"stream_name":"stderr","time":446.372043548,"data":"/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n"}
+,{"stream_name":"stderr","time":446.372048286,"data":"  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n"}
+,{"stream_name":"stderr","time":446.372052437,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n"}
+,{"stream_name":"stderr","time":446.372056898,"data":"  if prompt[-1] is not ' ':\n"}
+,{"stream_name":"stderr","time":446.372061038,"data":"\n"}
+,{"stream_name":"stderr","time":446.372065099,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n"}
+,{"stream_name":"stderr","time":446.372069027,"data":"  strip = re.compile(\"([^-_a-zA-Z0-9!@#%\u0026=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\\u003c\\\u003e\\\\]+|[^\\s]+)\")\n"}
+,{"stream_name":"stderr","time":446.372073936,"data":"/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n"}
+,{"stream_name":"stderr","time":446.372078287,"data":"  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n"}
+,{"stream_name":"stderr","time":446.372083194,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n"}
+,{"stream_name":"stderr","time":446.37208809,"data":"  if prompt[-1] is not ' ':\n"}
+,{"stream_name":"stderr","time":451.041456532,"data":"You have disabled the safety checker for \u003cclass 'models.RewardStableDiffusion.RewardStableDiffusion'\u003e by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"}
+,{"stream_name":"stderr","time":451.041516503,"data":"\n"}
+,{"stream_name":"stderr","time":451.041522929,"data":"You have disabled the safety checker for \u003cclass 'models.RewardStableDiffusion.RewardStableDiffusion'\u003e by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"}
+,{"stream_name":"stderr","time":457.213771971,"data":"INFO:root:Loaded ViT-H-14 model config.\n"}
+,{"stream_name":"stderr","time":457.213838324,"data":"\n"}
+,{"stream_name":"stderr","time":457.213844398,"data":"INFO:root:Loaded ViT-H-14 model config.\n"}
+,{"stream_name":"stderr","time":466.732209763,"data":"INFO:root:Loading pretrained ViT-H-14 weights (/tmp/reno-inputs-vd8e_nb1/laion_clip/open_clip_pytorch_model.bin).\n"}
+,{"stream_name":"stderr","time":466.732299874,"data":"\n"}
+,{"stream_name":"stderr","time":466.73230842,"data":"INFO:root:Loading pretrained ViT-H-14 weights (/tmp/reno-inputs-vd8e_nb1/laion_clip/open_clip_pytorch_model.bin).\n"}
+,{"stream_name":"stdout","time":503.187299979,"data":"Preserved output: /kaggle/working/reno-joint-run.zip\n"}
+,{"stream_name":"stderr","time":506.950383216,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":506.951332059,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":506.951359908,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=3600)\n"}
+,{"stream_name":"stderr","time":506.951367819,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":506.951373336,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":506.95137815,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":506.951383039,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":506.951387839,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":506.95139257,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":506.951440419,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":506.951456824,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":506.951461984,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":506.951465969,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":506.951470473,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":506.95147432,"data":"/tmp/ipykernel_23/2686180789.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":506.951478849,"data":"     28     os.environ['USE_FLAX'] = '0'\n"}
+,{"stream_name":"stderr","time":506.951482576,"data":"     29     from reno_kaggle_diagnostic import run\n"}
+,{"stream_name":"stderr","time":506.951486516,"data":"---\u003e 30     run(manifest, root / 'diagnostic', DIAGNOSTIC_MODE)\n"}
+,{"stream_name":"stderr","time":506.951490661,"data":"     31 except BaseException:\n"}
+,{"stream_name":"stderr","time":506.951494255,"data":"     32     (root / 'notebook-traceback.txt').write_text(traceback.format_exc())\n"}
+,{"stream_name":"stderr","time":506.951498069,"data":"\n"}
+,{"stream_name":"stderr","time":506.951501583,"data":"/kaggle/working/reno-joint-run/code/src/reno_kaggle_diagnostic.py in run(config_path, output_dir, mode)\n"}
+,{"stream_name":"stderr","time":506.951505726,"data":"    270         save()\n"}
+,{"stream_name":"stderr","time":506.951509568,"data":"    271         t = time.monotonic()\n"}
+,{"stream_name":"stderr","time":506.951513183,"data":"--\u003e 272         result = diagnostic_gradient(z, PROMPT, generate, preprocess, scores, mode=mode)\n"}
+,{"stream_name":"stderr","time":506.951517421,"data":"    273         torch.cuda.synchronize()\n"}
+,{"stream_name":"stderr","time":506.951520949,"data":"    274         record['diagnostic_seconds'] = time.monotonic() - t\n"}
+,{"stream_name":"stderr","time":506.95152492,"data":"\n"}
+,{"stream_name":"stderr","time":506.95152826,"data":"/kaggle/working/reno-joint-run/code/src/reno_teacher.py in diagnostic_gradient(initial_latent, prompt, generate, preprocess, rewards, mode)\n"}
+,{"stream_name":"stderr","time":506.951544885,"data":"     98         funcs = [lambda x, name=name: _scalar(rewards[name](x, prompt), name)\n"}
+,{"stream_name":"stderr","time":506.951549771,"data":"     99                  for name, _ in REWARD_WEIGHTS]\n"}
+,{"stream_name":"stderr","time":506.951553788,"data":"--\u003e 100         gradient, losses = sequential_image_gradient(processed, funcs, [w for _, w in REWARD_WEIGHTS])\n"}
+,{"stream_name":"stderr","time":506.951557725,"data":"    101         total = sum(loss * weight for loss, (_, weight) in zip(losses, REWARD_WEIGHTS))\n"}
+,{"stream_name":"stderr","time":506.951561512,"data":"    102         _scalar(total, \"weighted reward loss\")\n"}
+,{"stream_name":"stderr","time":506.951565405,"data":"\n"}
+,{"stream_name":"stderr","time":506.95156907,"data":"/kaggle/working/reno-joint-run/code/src/sequential_reward_grad.py in sequential_image_gradient(image, reward_losses, weights, accumulation_dtype)\n"}
+,{"stream_name":"stderr","time":506.951573251,"data":"     54         if not torch.isfinite(loss).all():\n"}
+,{"stream_name":"stderr","time":506.951576716,"data":"     55             raise ValueError(\"reward loss must be finite\")\n"}
+,{"stream_name":"stderr","time":506.951581022,"data":"---\u003e 56         (loss * weight).backward()\n"}
+,{"stream_name":"stderr","time":506.95158488,"data":"     57         gradient = leaf.grad\n"}
+,{"stream_name":"stderr","time":506.951588717,"data":"     58         if gradient is None or not torch.isfinite(gradient).all():\n"}
+,{"stream_name":"stderr","time":506.95159283,"data":"\n"}
+,{"stream_name":"stderr","time":506.951597531,"data":"/usr/local/lib/python3.13/dist-packages/torch/_tensor.py in backward(self, gradient, retain_graph, create_graph, inputs)\n"}
+,{"stream_name":"stderr","time":506.951601879,"data":"    629                 inputs=inputs,\n"}
+,{"stream_name":"stderr","time":506.951606431,"data":"    630             )\n"}
+,{"stream_name":"stderr","time":506.951610425,"data":"--\u003e 631         torch.autograd.backward(\n"}
+,{"stream_name":"stderr","time":506.95162378,"data":"    632             self, gradient, retain_graph, create_graph, inputs=inputs\n"}
+,{"stream_name":"stderr","time":506.951627967,"data":"    633         )\n"}
+,{"stream_name":"stderr","time":506.951632201,"data":"\n"}
+,{"stream_name":"stderr","time":506.951636052,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/__init__.py in backward(tensors, grad_tensors, retain_graph, create_graph, grad_variables, inputs)\n"}
+,{"stream_name":"stderr","time":506.951641383,"data":"    379     # some Python versions print out the first line of a multi-line function\n"}
+,{"stream_name":"stderr","time":506.951645436,"data":"    380     # calls in the traceback and some print out the last line\n"}
+,{"stream_name":"stderr","time":506.951666483,"data":"--\u003e 381     _engine_run_backward(\n"}
+,{"stream_name":"stderr","time":506.951678468,"data":"    382         tensors,\n"}
+,{"stream_name":"stderr","time":506.951682763,"data":"    383         grad_tensors_,\n"}
+,{"stream_name":"stderr","time":506.951686594,"data":"\n"}
+,{"stream_name":"stderr","time":506.951690171,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py in _engine_run_backward(t_outputs, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":506.951694102,"data":"    867         unregister_hooks = _register_logging_hooks_on_whole_graph(t_outputs)\n"}
+,{"stream_name":"stderr","time":506.951699145,"data":"    868     try:\n"}
+,{"stream_name":"stderr","time":506.951703299,"data":"--\u003e 869         return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":506.951708045,"data":"    870             t_outputs, *args, **kwargs\n"}
+,{"stream_name":"stderr","time":506.95171799,"data":"    871         )  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":506.951721958,"data":"\n"}
+,{"stream_name":"stderr","time":506.95172581,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/function.py in apply(self, *args)\n"}
+,{"stream_name":"stderr","time":506.95173009,"data":"    315             )\n"}
+,{"stream_name":"stderr","time":506.951734735,"data":"    316         user_fn = vjp_fn if vjp_fn is not Function.vjp else backward_fn\n"}
+,{"stream_name":"stderr","time":506.951739368,"data":"--\u003e 317         return user_fn(self, *args)\n"}
+,{"stream_name":"stderr","time":506.951743728,"data":"    318 \n"}
+,{"stream_name":"stderr","time":506.951748011,"data":"    319     def apply_jvp(self, *args):\n"}
+,{"stream_name":"stderr","time":506.951751819,"data":"\n"}
+,{"stream_name":"stderr","time":506.951755251,"data":"/usr/local/lib/python3.13/dist-packages/memsave_torch/nn/functional/Conv.py in backward(ctx, grad_output)\n"}
+,{"stream_name":"stderr","time":506.951761362,"data":"     73             weight = torch.zeros(ctx.weight_shape, device=ctx.device)\n"}
+,{"stream_name":"stderr","time":506.951765325,"data":"     74 \n"}
+,{"stream_name":"stderr","time":506.951791324,"data":"---\u003e 75         grad_x, grad_weight, grad_bias = torch.ops.aten.convolution_backward(\n"}
+,{"stream_name":"stderr","time":506.951796276,"data":"     76             grad_output,\n"}
+,{"stream_name":"stderr","time":506.951800504,"data":"     77             x,\n"}
+,{"stream_name":"stderr","time":506.951804523,"data":"\n"}
+,{"stream_name":"stderr","time":506.951808635,"data":"/usr/local/lib/python3.13/dist-packages/torch/_ops.py in __call__(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":506.951813325,"data":"   1267             # pyrefly: ignore [bad-argument-type]\n"}
+,{"stream_name":"stderr","time":506.95181782,"data":"   1268             return _call_overload_packet_from_python(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":506.951821803,"data":"-\u003e 1269         return self._op(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":506.951825883,"data":"   1270 \n"}
+,{"stream_name":"stderr","time":506.951833376,"data":"   1271     # TODO: use this to make a __dir__\n"}
+,{"stream_name":"stderr","time":506.951843109,"data":"\n"}
+,{"stream_name":"stderr","time":506.951846025,"data":"RuntimeError: Input type (torch.cuda.FloatTensor) and weight type (torch.cuda.HalfTensor) should be the same\n"}
+,{"stream_name":"stderr","time":506.951848884,"data":"\n"}
+,{"stream_name":"stderr","time":510.419741768,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":510.419802221,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":510.694092803,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":510.694122474,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":511.669170134,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":511.764152994,"data":"[NbConvertApp] Writing 119973 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":514.646134777,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":515.555107907,"data":"[NbConvertApp] Writing 432379 bytes to __results__.html\n"}
+]

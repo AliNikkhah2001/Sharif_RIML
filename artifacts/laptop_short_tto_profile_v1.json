@@ -1,0 +1,35 @@
+{
+  "schema": "laptop-short-tto-profile-v1",
+  "status": "ABLATION_PROFILE_NOT_PROTOCOL_TEACHER",
+  "target_device": "cuda",
+  "assumed_vram_gb": 6,
+  "settings": {
+    "n_points": 8,
+    "updates": 7,
+    "dtype": "float16",
+    "batch_size": 1,
+    "resolution": 512,
+    "reward_subset_first_try": ["ImageReward"],
+    "reward_subset_if_fits": ["ImageReward", "Aesthetic"],
+    "full_reward_stack": ["HPS", "ImageReward", "Aesthetic", "CLIP"],
+    "full_reward_on_6gb": false,
+    "attention_slicing": true,
+    "vae_slicing": true,
+    "channels_last": false,
+    "grad_checkpointing": true
+  },
+  "workload": {
+    "smoke_prompts": 3,
+    "seeds_per_prompt": 2,
+    "purpose": "Measure whether short TTO beats identity on held prompts before investing Kaggle full-teacher hours in method pivot"
+  },
+  "gate": {
+    "promote_to_longer_tto": "val latent MSE relative improve vs identity >= 1% on smoke set",
+    "else": "keep Kaggle full teacher path; do not claim short-TTO equivalence"
+  },
+  "limitations": [
+    "Not bit-equivalent to upstream ReNO 50-point teacher.",
+    "Records from this profile must be labeled short-tto-ablation, never mixed unlabeled into protocol export.",
+    "This Mac session is MPS + disk-tight; run the profile on the 6GB NVIDIA laptop after freeing disk and installing CUDA torch."
+  ]
+}

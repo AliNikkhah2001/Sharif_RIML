@@ -1,0 +1,23 @@
+{
+  "schema": "blip-vqa-weight-stage-v1",
+  "ts": "2026-12-01T00:59:36.488653+00:00",
+  "url": "https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth",
+  "dest": "data/external/blip/model_base_vqa_capfilt_large.pth",
+  "expected_bytes": 1446244375,
+  "expected_md5": "b9f70c47b9d18477a31fd65f5fa364a1",
+  "bytes_on_disk": 1446244375,
+  "complete": true,
+  "status": "verified",
+  "loads_model": false,
+  "uses_mps": false,
+  "official_script": "data/external/T2I-CompBench/BLIPvqa_eval/BLIP_vqa.py",
+  "official_script_device": "cuda",
+  "spacy_model": "en_core_web_sm",
+  "spacy_installed_in_venv_tto": false,
+  "config_pretrained": "data/external/T2I-CompBench/BLIPvqa_eval/configs/vqa.yaml",
+  "not_a_vqa_score": true,
+  "held_out_vqa": false,
+  "clears_random_0_6135": false,
+  "md5": "b9f70c47b9d18477a31fd65f5fa364a1",
+  "md5_matches": true
+}

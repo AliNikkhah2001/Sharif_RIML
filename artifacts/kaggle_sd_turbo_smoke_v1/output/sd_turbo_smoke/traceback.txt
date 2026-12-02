@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/967990518.py", line 16, in <cell line: 0>
+    subprocess.run(cmd, check=True, timeout=300)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-m', 'pip', 'install', '--quiet', 'diffusers==0.30.3', 'transformers==4.44.2', 'accelerate==0.34.2', 'huggingface-hub==0.25.2', 'safetensors==0.4.5']' returned non-zero exit status 1.

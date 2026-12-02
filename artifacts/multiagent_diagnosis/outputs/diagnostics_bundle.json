@@ -1,0 +1,389 @@
+{
+  "schema": "evaluator-diagnostics-bundle-v1",
+  "ts": "2026-11-30T16:07:41.473028+00:00",
+  "elapsed_sec": 390.35278391838074,
+  "A_residual_dedup": {
+    "export": "mapper_export_merged_v2_dedup",
+    "n_val": 353,
+    "latent_dim": 16384,
+    "identity_mse_mean": 0.04162290692329407,
+    "identity_mse_std": 0.007995271123945713,
+    "identity_mse_p10": 0.03273316100239754,
+    "identity_mse_p50": 0.04158938676118851,
+    "identity_mse_p90": 0.050972212105989456,
+    "shuffle_z_mse_mean": 2.032294273376465,
+    "random_z_mse_mean": 2.0318551063537598,
+    "random_matched_delta_mse_mean": 0.08327896893024445,
+    "var_y_elementwise": 1.0323798656463623,
+    "r2_identity_vs_var_y": 0.9596825661674112,
+    "teacher_delta_mse": 0.04162290692329407,
+    "delta_rms_over_z_rms": 0.2039821296930313,
+    "snr_delta_vs_z_power": 0.04160870984196663,
+    "frac_samples_identity_below_0_03": 0.05099150165915489,
+    "note": "Identity already explains most of Var(y) (R^2 high); teacher \u0394 is tiny vs z scale. Promote gate 0.03 is below almost all per-sample identity MSE."
+  },
+  "A_residual_merged_v1": {
+    "export": "mapper_export_merged_v1",
+    "n_val": 270,
+    "latent_dim": 16384,
+    "identity_mse_mean": 0.04147818312048912,
+    "identity_mse_std": 0.008499893359839916,
+    "identity_mse_p10": 0.031519606709480286,
+    "identity_mse_p50": 0.041396550834178925,
+    "identity_mse_p90": 0.051278091967105865,
+    "shuffle_z_mse_mean": 2.0271360874176025,
+    "random_z_mse_mean": 2.0327188968658447,
+    "random_matched_delta_mse_mean": 0.08290328830480576,
+    "var_y_elementwise": 1.0324146747589111,
+    "r2_identity_vs_var_y": 0.9598241054349842,
+    "teacher_delta_mse": 0.04147818312048912,
+    "delta_rms_over_z_rms": 0.20354022085666656,
+    "snr_delta_vs_z_power": 0.04142862185835838,
+    "frac_samples_identity_below_0_03": 0.05925925821065903,
+    "note": "Identity already explains most of Var(y) (R^2 high); teacher \u0394 is tiny vs z scale. Promote gate 0.03 is below almost all per-sample identity MSE."
+  },
+  "B_scale_law": {
+    "export": "mapper_export_merged_v2_dedup",
+    "subsample_epochs": 6,
+    "subsample_width": 48,
+    "subsample_elapsed_sec": 238.176696062088,
+    "subsample_rows": [
+      {
+        "n_train": 200,
+        "best_val_mse": 0.04159151762723923,
+        "identity_val_mse": 0.04162290692329407,
+        "gap": 3.138929605484009e-05,
+        "relative_gap": 0.0007541351235435508
+      },
+      {
+        "n_train": 400,
+        "best_val_mse": 0.04152847081422806,
+        "identity_val_mse": 0.04162290692329407,
+        "gap": 9.443610906600952e-05,
+        "relative_gap": 0.002268849440046168
+      },
+      {
+        "n_train": 800,
+        "best_val_mse": 0.04148087650537491,
+        "identity_val_mse": 0.04162290692329407,
+        "gap": 0.00014203041791915894,
+        "relative_gap": 0.0034123137574437953
+      },
+      {
+        "n_train": 1200,
+        "best_val_mse": 0.04145563393831253,
+        "identity_val_mse": 0.04162290692329407,
+        "gap": 0.00016727298498153687,
+        "relative_gap": 0.00401877229021511
+      },
+      {
+        "n_train": 1714,
+        "best_val_mse": 0.04143216088414192,
+        "identity_val_mse": 0.04162290692329407,
+        "gap": 0.00019074603915214539,
+        "relative_gap": 0.0045827178650368425
+      }
+    ],
+    "historical_rows": [
+      {
+        "run": "hypernoise_local_v1",
+        "n_train": 1080,
+        "best_val_mse": 0.04137551039457321,
+        "identity_val_mse": 0.041520990431308746,
+        "gap": 0.00014548003673553467,
+        "relative_gap": 0.003503770869247762
+      },
+      {
+        "run": "hypernoise_merged_v1",
+        "n_train": 1352,
+        "best_val_mse": 0.04127943143248558,
+        "identity_val_mse": 0.04147818312048912,
+        "gap": 0.00019875168800354004,
+        "relative_gap": 0.004791716344618817
+      },
+      {
+        "run": "hypernoise_merged_v2",
+        "n_train": 2056,
+        "best_val_mse": 0.04143426567316055,
+        "identity_val_mse": 0.041652217507362366,
+        "gap": 0.00021795183420181274,
+        "relative_gap": 0.00523265860126866
+      },
+      {
+        "run": "hypernoise_merged_v2_dedup",
+        "n_train": 1714,
+        "best_val_mse": 0.04142099618911743,
+        "identity_val_mse": 0.04162290692329407,
+        "gap": 0.00020191073417663574,
+        "relative_gap": 0.004850952254457685
+      }
+    ],
+    "extrapolation": {
+      "need_gap_for_mse_0_03": 0.011622906923294068,
+      "hist_inv_n_asymp_gap": 0.000295981773369293,
+      "hist_power": {
+        "c": 2.908662855329238e-06,
+        "alpha": -0.5703416633191711
+      },
+      "sub_inv_n_asymp_gap": 0.00019483802489985311,
+      "sub_power": {
+        "c": 5.644517149496331e-07,
+        "alpha": -0.8052800327858983
+      },
+      "n_hist_power_for_0_03": null,
+      "n_sub_power_for_0_03": null,
+      "asymp_mse_hist": 0.041326925149924774,
+      "asymp_mse_sub": 0.04142806889839421,
+      "10x_n": 17140,
+      "predicted_gap_at_10x_hist_inv": 0.0002870271476562534,
+      "predicted_gap_at_10x_sub_inv": 0.0001928391805940299
+    },
+    "verdict_hint": "If asymptotic gap << need_gap_for_0_03, more data alone cannot hit promote gate."
+  },
+  "C_oracle": {
+    "export": "mapper_export_merged_v2_dedup",
+    "identity_val_mse": 0.04162290692329407,
+    "identity_train_mse": 0.04144919663667679,
+    "memorization_val_to_val": {
+      "epochs": 20,
+      "best_mse": 0.0410662442445755,
+      "gap": 0.0005566626787185669,
+      "elapsed_sec": 76.6992712020874,
+      "beats_identity": true,
+      "hits_promote_0_03": false
+    },
+    "train_self_fit_subset": {
+      "n": 400,
+      "epochs": 15,
+      "identity_mse": 0.04149649664759636,
+      "best_mse": 0.0407809354364872,
+      "gap": 0.0007155612111091614,
+      "elapsed_sec": 72.4671311378479,
+      "hits_promote_0_03": false
+    },
+    "prompt_stats": {
+      "n_train_prompts": 404,
+      "n_val_prompts": 176,
+      "n_overlap_prompts": 127,
+      "n_val_only_prompts": 49,
+      "frac_val_prompts_seen_in_train": 0.7215909090909091
+    },
+    "cross_vs_overlap_with_dedup_ckpt": {
+      "overlap_prompts": {
+        "n": 271,
+        "n_prompts": 127,
+        "pred_mse": 0.04131306707859039,
+        "identity_mse": 0.04152732342481613,
+        "gap": 0.00021425621525850147
+      },
+      "heldout_prompts": {
+        "n": 82,
+        "n_prompts": 49,
+        "pred_mse": 0.04177769646048546,
+        "identity_mse": 0.04193880036473274,
+        "gap": 0.00016110263823065907
+      }
+    },
+    "in_prompt_vs_cross_mean_delta": {
+      "n_multi_prompt_train": 283,
+      "n_leave_one_out_evals": 1593,
+      "in_prompt_sibling_mean_delta_mse": 0.05217198775239331,
+      "cross_global_mean_delta_mse": 0.04138641021266787,
+      "identity_on_multi_prompt_rows": 0.04144439473748207,
+      "in_prompt_gap": -0.01072759301491124,
+      "cross_gap": 5.798452481420302e-05
+    },
+    "ridge_pca_oracle": {
+      "n_pca": 64,
+      "ridge_alpha": 1.0,
+      "pca_delta_mse": 0.06297639012336731,
+      "pca_delta_var": 0.040662381798028946,
+      "pca_r2": -0.548762943503226,
+      "recon_val_mse": 0.041709817945957184,
+      "identity_val_mse": 0.04162290692329407,
+      "recon_gap": -8.691102266311646e-05
+    },
+    "interpretation": "If val\u2192val memorization cannot approach 0.03, capacity/target is the issue. If in-prompt sibling \u0394 helps but cross-prompt mean \u0394 does not, transfer is the issue."
+  },
+  "D_noise_to_signal": {
+    "export": "mapper_export_merged_v2_dedup",
+    "ckpt": "artifacts/hypernoise_merged_v2_dedup/best.pt",
+    "ckpt_val_mse_recorded": 0.04142099618911743,
+    "identity_val_mse": 0.04162290692329407,
+    "pred_val_mse": 0.04142099618911743,
+    "gap": 0.00020191073417663574,
+    "true_delta_mse": 0.04162290692329407,
+    "pred_delta_mse": 0.00029977201484143734,
+    "pred_over_true_delta_energy": 0.007202092237187579,
+    "cosine_mean": 0.07093362510204315,
+    "cosine_median": 0.07617860287427902,
+    "cosine_p10": -0.02603183314204216,
+    "cosine_frac_positive": 0.8555240631103516,
+    "pearson_per_sample_mean": 0.06863559782505035,
+    "global_element_corr": 0.07124760746955872,
+    "per_prompt_r2_mean": 0.005218442458208029,
+    "per_prompt_r2_median": 0.0046524272723181825,
+    "per_prompt_r2_frac_positive": 0.7727272727272727,
+    "n_prompts": 176,
+    "per_prompt_top5": [
+      {
+        "prompt_hash": "1e77d1c98fe6d71945028bb9c415f82a",
+        "n": 1,
+        "identity_mse": 0.04950476810336113,
+        "pred_mse": 0.04816146194934845,
+        "r2_vs_identity": 0.027134884284438776,
+        "mean_cosine": 0.1948065161705017
+      },
+      {
+        "prompt_hash": "da3e59d9956a6146e68ad5e6880e2407",
+        "n": 1,
+        "identity_mse": 0.04619000852108002,
+        "pred_mse": 0.045006509870290756,
+        "r2_vs_identity": 0.025622395160397993,
+        "mean_cosine": 0.21991504728794098
+      },
+      {
+        "prompt_hash": "331193c1110a9ce9ed7eb7affbc2e14c",
+        "n": 2,
+        "identity_mse": 0.036707326769828796,
+        "pred_mse": 0.035825762897729874,
+        "r2_vs_identity": 0.024016019407425593,
+        "mean_cosine": 0.19015178084373474
+      },
+      {
+        "prompt_hash": "a00b6f883c7c61392430a5a748050463",
+        "n": 1,
+        "identity_mse": 0.028836272656917572,
+        "pred_mse": 0.02814571186900139,
+        "r2_vs_identity": 0.02394764386272108,
+        "mean_cosine": 0.17465336620807648
+      },
+      {
+        "prompt_hash": "a0239fab35c35d4af2dcee5d11bb030b",
+        "n": 1,
+        "identity_mse": 0.029032759368419647,
+        "pred_mse": 0.028366658836603165,
+        "r2_vs_identity": 0.022943066601551876,
+        "mean_cosine": 0.15677835047245026
+      }
+    ],
+    "per_prompt_bottom5": [
+      {
+        "prompt_hash": "0993c03198518435cac68b5aa21a6eb9",
+        "n": 1,
+        "identity_mse": 0.04356522858142853,
+        "pred_mse": 0.0443076565861702,
+        "r2_vs_identity": -0.017041756210551817,
+        "mean_cosine": -0.09518124163150787
+      },
+      {
+        "prompt_hash": "7b29588b47754323c6e48e0543a15590",
+        "n": 2,
+        "identity_mse": 0.03924853354692459,
+        "pred_mse": 0.03988173231482506,
+        "r2_vs_identity": -0.01613305544635013,
+        "mean_cosine": -0.017290722578763962
+      },
+      {
+        "prompt_hash": "4ac7c17feb3a0712bb37585c201b532c",
+        "n": 2,
+        "identity_mse": 0.036113813519477844,
+        "pred_mse": 0.036687470972537994,
+        "r2_vs_identity": -0.015884709953180476,
+        "mean_cosine": -0.002657715231180191
+      },
+      {
+        "prompt_hash": "a06fa2ea6f3ff56aeb7e1b30ebc17dd3",
+        "n": 1,
+        "identity_mse": 0.053850673139095306,
+        "pred_mse": 0.05449873208999634,
+        "r2_vs_identity": -0.012034370475316303,
+        "mean_cosine": -0.08508209139108658
+      },
+      {
+        "prompt_hash": "1b9d7002e02749e50481bcb4d493b9c7",
+        "n": 4,
+        "identity_mse": 0.04353105276823044,
+        "pred_mse": 0.044033780694007874,
+        "r2_vs_identity": -0.011548719679583153,
+        "mean_cosine": 0.030431965366005898
+      }
+    ]
+  },
+  "E_thresholds": {
+    "identity_val_mse": 0.04162290692329407,
+    "bootstrap_se_identity_mean": 0.00042482296703383327,
+    "bootstrap_ci95_identity": [
+      0.04077957570552826,
+      0.04244626685976982
+    ],
+    "epoch_val_mse_std_mean_across_runs": 2.8939059518595827e-05,
+    "mse_distinguishable_gap_min": 0.0012744689011014998,
+    "mse_distinguishable_absolute_level": 0.04034843802219257,
+    "mse_relative_improvement_min": 0.030619411168234606,
+    "promote_gate_mse": 0.03,
+    "gap_needed_for_promote": 0.011622906923294068,
+    "vqa": {
+      "source": "artifacts/kaggle_vqa_v9_primary/vqa_summary.json",
+      "overall_means": {
+        "random": 0.6135094444444444,
+        "teacher": 0.7427133333333332,
+        "m1": 0.5890011111111111,
+        "m2": 0.5881466666666667
+      },
+      "teacher_minus_random_headroom": 0.12920388888888878,
+      "se_proxy_random": 0.0362947506169138,
+      "distinguishable_delta_min": 0.1088842518507414,
+      "promote_rule": "overall VQA >= random + distinguishable_delta_min (clear win); ideal toward teacher",
+      "m1_minus_random": -0.024508333333333354,
+      "m2_minus_random": -0.025362777777777734,
+      "mappers_beat_random": false
+    },
+    "current_best_gaps": {
+      "hypernoise_local_v1": 0.00014548003673553467,
+      "hypernoise_merged_v1": 0.00019875168800354004,
+      "hypernoise_merged_v2": 0.00021795183420181274,
+      "hypernoise_merged_v2_dedup": 0.00020191073417663574
+    },
+    "runs_distinguishable": {
+      "hypernoise_local_v1": false,
+      "hypernoise_merged_v1": false,
+      "hypernoise_merged_v2": false,
+      "hypernoise_merged_v2_dedup": false
+    }
+  },
+  "measured_runs": [
+    {
+      "run": "hypernoise_local_v1",
+      "n_train": 1080,
+      "n_val": 180,
+      "best_val_mse": 0.04137551039457321,
+      "identity_val_mse": 0.041520990431308746,
+      "gap": 0.00014548003673553467
+    },
+    {
+      "run": "hypernoise_merged_v1",
+      "n_train": 1352,
+      "n_val": 270,
+      "best_val_mse": 0.04127943143248558,
+      "identity_val_mse": 0.04147818312048912,
+      "gap": 0.00019875168800354004
+    },
+    {
+      "run": "hypernoise_merged_v2",
+      "n_train": 2056,
+      "n_val": 445,
+      "best_val_mse": 0.04143426567316055,
+      "identity_val_mse": 0.041652217507362366,
+      "gap": 0.00021795183420181274
+    },
+    {
+      "run": "hypernoise_merged_v2_dedup",
+      "n_train": 1714,
+      "n_val": 353,
+      "best_val_mse": 0.04142099618911743,
+      "identity_val_mse": 0.04162290692329407,
+      "gap": 0.00020191073417663574
+    }
+  ]
+}

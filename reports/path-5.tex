@@ -1,0 +1,48 @@
+\section{Research path: diversity-aware stochastic mixture}
+\label{sec:path}
+\textbf{Proposed only; no results.} Every statement below is a hypothesis. Mixture quality and diversity on images are \textbf{TBD/BLOCKED}.
+
+\textbf{Hypothesis.} A conditional mixture can represent useful correction variation without sacrificing alignment at a fixed inference budget. Mixture density networks warn that least-squares can average multi-valued inverses into invalid answers \cite{mdn}. A single selected teacher target per $(p,z)$ does \emph{not} establish multimodality here \cite{litmix}.
+
+\begin{center}
+\resizebox{0.58\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\tiny\mdseries, node distance=3mm and 3.5mm,
+  box/.style={draw,rounded corners=1.5pt,align=center,inner sep=2pt,minimum height=6.5mm,font=\sffamily\tiny\mdseries},
+  arr/.style={-{Latex[length=1.3mm]},semithick}]
+\node[box] (in) {$(z,e(p))$};
+\node[box,right=of in,fill=accent!12] (mix) {$K$ diagonal Gaussians\\$\pi_k,\mu_k,\sigma_k^2$};
+\node[box,right=of mix] (draw) {one draw\\(committed sweep)};
+\node[box,right=of draw] (out) {$\widehat\Delta\to\hat z^*$};
+\node[box,below=6mm of mix,draw=black!40] (reno) {ReNO store: one $z^*$\\per $(p,z)$};
+\node[box,left=5.5mm of reno,draw=black!40] (leno) {LeNO / NoiseProj:\\one Gaussian policy};
+\draw[arr] (in) -- (mix);
+\draw[arr] (mix) -- (draw);
+\draw[arr] (draw) -- (out);
+\draw[arr,dashed] (reno) -- (mix);
+\end{tikzpicture}}
+\par\smallskip
+\parbox{0.92\linewidth}{\footnotesize Figure~P5. Path~5 proposes $K$ components, but the teacher supplies one $z^*$. Nearest stochastic mappers use a \emph{single} Gaussian correction policy \cite{leno,noiseproj,litmix}.}
+\end{center}
+
+\textbf{Related work (why these baselines).}
+LeNO samples Gaussian actions around one predicted mean under local GRPO rewards, then applies one correction \cite{leno}. Noise Projection predicts one $(\mu,\sigma)$ on SDXL and reports \emph{narrower} diversity \cite{noiseproj}---a caution for a diversity rationale. HyperNoise is a deterministic residual \cite{hypernoise}; Golden Noise is MSE onto one inversion target \cite{golden}.
+Set-level diversity methods (CNO, MoNO, Couple-to-Control, CARINOX best-of-$N$) optimize or select \emph{galleries of seeds}, not modes of one fixed $(p,z)$ \cite{cno,mono,couple,carinox,litmix}. ReNO's own diversity table compares different seeds, not repeated optima of one start \cite{reno}.
+A 2026-11-22 scan found no paper that trains a $K$-component mixture by imitating one ReNO latent per input and then draws once; nor a combined routing$+$frequency$+$geometry mapper \cite{litmix}.
+
+\textbf{Method change.} \path{src/path5_mixture.py} predicts $K$ diagonal Gaussians over normalized corrections; weights depend on $(z,e(p))$. The checked-in sweep zeros gate/ranker weights and keeps the first draw. \path{src/path5_compare.py} rejects other policies when selecting among mixtures. Best-of-$K$ ranking exists in code but is outside the committed sweep.
+
+\textbf{Parameter sweep.} \pathconfig: $K\in\{1,2,4\}$, plus M2 and M3 rows; seed~$42$, width~$16$, batch~$8$, $20$~epochs. Declare the selection metric (group-mean MSE vs correction NLL) before treating a run as selected.
+
+\textbf{Acceptance evidence needed.} Freeze $K$, the variance floor and the one-draw policy. Require \textbf{TBD/BLOCKED} mixture diagnostics, within-input diversity, MSE/cosine and official VQA \cite{compbench} against identity, teacher, M1, sampled M2/M3 at matched draw count and cost. Collapsed components or a worse quality--cost frontier weaken the rationale. Generated diversity alone does not prove teacher multimodality \cite{litmix}.
+
+\textbf{Risks.} Diagonal covariances may be inadequate; likelihood can favor variance pathologies. One target per input cannot identify same-input modes without a separate repeated-teacher protocol.
+
+\newcommand{\pathbibliography}{%
+\bibitem{mdn} Bishop. \emph{Mixture Density Networks}. Aston NCRG/94/004, 1994.
+\bibitem{leno} Kim, Kim and Ye. \emph{LeNO}. 2026. \href{https://arxiv.org/abs/2611.06255}{arXiv:2611.06255}.
+\bibitem{noiseproj} Tong et al. \emph{Noise Projection}. 2025. \href{https://arxiv.org/abs/2510.14526}{arXiv:2510.14526}.
+\bibitem{cno} Kim, Um and Ye. \emph{Diverse T2I via Contrastive Noise Optimization}. 2025. \href{https://arxiv.org/abs/2510.03813}{arXiv:2510.03813}.
+\bibitem{mono} Shi et al. \emph{MoNO}. 2026. \href{https://arxiv.org/abs/2607.23937}{arXiv:2607.23937}.
+\bibitem{couple} Jia, Shen and Wang. \emph{Couple to Control}. 2026. \href{https://arxiv.org/abs/2605.11311}{arXiv:2605.11311}.
+\bibitem{carinox} Kasaei et al. \emph{CARINOX}. 2026. \href{https://arxiv.org/abs/2509.17458}{arXiv:2509.17458}.
+}

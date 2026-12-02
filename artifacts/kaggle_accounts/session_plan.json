@@ -1,0 +1,160 @@
+{
+  "schema": "kaggle-session-plan-v1",
+  "hours": 8,
+  "poll_seconds": 45,
+  "refresh_minutes": 30,
+  "max_concurrent": {
+    "primary": 2,
+    "secondary": 2
+  },
+  "accounts": {
+    "primary": "alinikkhah2001",
+    "secondary": "alinikkhahiyan"
+  },
+  "jobs": [
+    {
+      "id": "path2-suite",
+      "title": "Path2 full suite (21 trials)",
+      "account": "secondary",
+      "slug": "alinikkhahiyan/research-path2-suite-suitev1",
+      "build_dir": "artifacts/kaggle_path2_suite_v1",
+      "download_dir": "artifacts/kaggle_path2_suite_output",
+      "weight": 21,
+      "eta_minutes": 40,
+      "auto_push": true,
+      "auto_download": true,
+      "depends_on": [],
+      "success_markers": [
+        "suite_report.json"
+      ]
+    },
+    {
+      "id": "path3-suite",
+      "title": "Path3 suite (trials 1\u20133)",
+      "account": "primary",
+      "slug": "alinikkhah2001/research-path3-suite-suitev1",
+      "build_dir": "artifacts/kaggle_path3_suite_v1",
+      "download_dir": "artifacts/kaggle_path3_suite_output",
+      "weight": 3,
+      "eta_minutes": 15,
+      "auto_push": true,
+      "auto_download": true,
+      "depends_on": [],
+      "success_markers": [
+        "suite_report.json"
+      ]
+    },
+    {
+      "id": "path4-suite",
+      "title": "Path4 geometry suite (3 trials)",
+      "account": "secondary",
+      "slug": "alinikkhahiyan/research-path4-suite-suitev1",
+      "build_dir": "artifacts/kaggle_path4_suite_v1",
+      "download_dir": "artifacts/kaggle_path4_suite_output",
+      "weight": 3,
+      "eta_minutes": 15,
+      "auto_push": true,
+      "auto_download": true,
+      "depends_on": [],
+      "success_markers": [
+        "suite_report.json"
+      ]
+    },
+    {
+      "id": "path5-suite",
+      "title": "Path5 mixture suite (5 trials)",
+      "account": "primary",
+      "slug": "alinikkhah2001/research-path5-suite-suitev1",
+      "build_dir": "artifacts/kaggle_path5_suite_v1",
+      "download_dir": "artifacts/kaggle_path5_suite_output",
+      "weight": 5,
+      "eta_minutes": 20,
+      "auto_push": true,
+      "auto_download": true,
+      "depends_on": [],
+      "success_markers": [
+        "suite_report.json"
+      ]
+    },
+    {
+      "id": "teacher-test-s0",
+      "title": "Test-only teacher shard 0/2 (89 pairs)",
+      "account": "primary",
+      "slug": "alinikkhah2001/reno-teacher-testonly1-0-of-2",
+      "build_dir": "artifacts/kaggle_teacher_test_only_s0",
+      "download_dir": "artifacts/kaggle_teacher_test_only_s0_output",
+      "weight": 89,
+      "eta_minutes": 240,
+      "auto_push": false,
+      "auto_download": true,
+      "depends_on": [],
+      "success_markers": [
+        "provenance.json",
+        "status.json"
+      ]
+    },
+    {
+      "id": "teacher-test-s1",
+      "title": "Test-only teacher shard 1/2 (91 pairs)",
+      "account": "secondary",
+      "slug": "alinikkhahiyan/reno-teacher-testonly1-1-of-2",
+      "build_dir": "artifacts/kaggle_teacher_test_only_s1",
+      "download_dir": "artifacts/kaggle_teacher_test_only_s1_output",
+      "weight": 91,
+      "eta_minutes": 240,
+      "auto_push": false,
+      "auto_download": true,
+      "depends_on": [],
+      "success_markers": [
+        "provenance.json",
+        "status.json"
+      ]
+    },
+    {
+      "id": "heldout-eval",
+      "title": "Held-out images + BLIP-VQA + plots",
+      "account": "primary",
+      "slug": "alinikkhah2001/heldout-eval-pipeline-v1",
+      "build_dir": "artifacts/kaggle_eval_pipeline_v1",
+      "download_dir": "artifacts/kaggle_heldout_eval_output",
+      "weight": 10,
+      "eta_minutes": 180,
+      "auto_push": false,
+      "auto_download": true,
+      "depends_on": [
+        "teacher-test-s0",
+        "teacher-test-s1",
+        "path2-suite",
+        "path3-suite",
+        "path4-suite",
+        "path5-suite"
+      ],
+      "require_datasets": [
+        "alinikkhah2001/mapper-real-export-v1",
+        "alinikkhah2001/mapper-selection-v1",
+        "alinikkhah2001/teacher-merged-1260-v1"
+      ],
+      "success_markers": [
+        "eval_report.json"
+      ],
+      "blocked_reason": "waiting for test-only teacher records (180) with train-val-to-test provenance"
+    },
+    {
+      "id": "heldout-eval-secondary",
+      "title": "Held-out on secondary (parallel)",
+      "account": "secondary",
+      "slug": "alinikkhahiyan/heldout-eval-pipeline-v1",
+      "build_dir": "artifacts/kaggle_eval_pipeline_secondary_v1",
+      "download_dir": "artifacts/kaggle_heldout_eval_secondary_output",
+      "weight": 10,
+      "eta_minutes": 180,
+      "auto_push": false,
+      "auto_download": true,
+      "depends_on": [],
+      "success_markers": [
+        "eval_report.json"
+      ],
+      "blocked_reason": "waiting for test-only teacher records (180) with train-val-to-test provenance"
+    }
+  ]
+}

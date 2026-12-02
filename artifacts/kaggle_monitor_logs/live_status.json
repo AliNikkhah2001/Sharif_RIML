@@ -1,0 +1,40 @@
+{
+  "utc": "2026-12-01T15:01:04+03:30",
+  "local": "2026-12-01T15:01:04+03:30",
+  "canonical": "artifacts/live_status.json",
+  "goal_complete": false,
+  "goal": "held-out Equal-cat BLIP-VQA must beat random 0.6135 (teacher 0.7427) with visually validated samples",
+  "equal_cat_blip_vqa": {
+    "random": 0.6135,
+    "teacher": 0.7427,
+    "new_score_this_turn": false,
+    "clears_random": false,
+    "samples_read_this_turn": [
+      "artifacts/short_tto_mps_v3/images/00_identity.png",
+      "artifacts/short_tto_mps_v3/images/00_best.png"
+    ]
+  },
+  "gpu_quota": {
+    "repolled_this_turn": true,
+    "primary_gpu_remaining": "0.00h",
+    "secondary_gpu_remaining": "0.00h",
+    "gpu_refresh_at": "2026-12-05T00:00:00",
+    "kernels_pushed_this_turn": []
+  },
+  "jobs": {
+    "short_tto_mps_v3": {
+      "pid": 3931,
+      "alive": true,
+      "finished_latent_pairs": 1,
+      "prompt_index": "2/12",
+      "prompt_id": "color_val:281"
+    },
+    "watchers_alive": {
+      "v3_amortize": 4029,
+      "union": 34340,
+      "gate_autopush": 60764,
+      "resume_autopush": 86470
+    },
+    "watchers_restarted": []
+  }
+}

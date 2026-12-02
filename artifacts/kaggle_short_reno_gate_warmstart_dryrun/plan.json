@@ -1,0 +1,838 @@
+{
+  "schema": "short-reno-gate-warmstart-plan-v1",
+  "ts": "2026-12-01T13:27:39.813996+00:00",
+  "pushed": false,
+  "gpu_path_executed": false,
+  "held_out_vqa": false,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "equal_cat_random": 0.6135,
+  "equal_cat_teacher": 0.7427,
+  "not_sufficient_for_equal_cat": "Phase A is 15 prompts x 1 seed. Equal-cat is the mean of three category means, each over 5 prompts x 12 seeds. Do not compare these scores to 0.6135.",
+  "status": "cpu_dry_run",
+  "cuda": false,
+  "kernel_id": "alinikkhah2001/reno-short-multireward-gate-warmstart-v1",
+  "replaces_primary_autopush": false,
+  "manual_push_only": true,
+  "primary_kernel_id": "alinikkhah2001/reno-short-multireward-gate-v1",
+  "primary_kernel_path": "notebooks/kaggle_short_reno_gate",
+  "do_not_push_while_gpu_remaining_is_0": true,
+  "do_not_push_before": "2026-12-05T00:00:00",
+  "push_command": "artifacts/kaggle_accounts/kaggle_as.sh primary kernels push -p notebooks/kaggle_short_reno_gate_warmstart",
+  "push_when": "Manual only, after the from-scratch gate download and a Read that fails on color_val:12, color_val:281, shape_val:91, or texture_val:30. src/push_reno_gate_when_quota.py must not call this command.",
+  "not_this_kernel": "The autopush target remains alinikkhah2001/reno-short-multireward-gate-v1 (torch.randn, 50 points). alinikkhah2001/reno-short-tto-priority-v1 is ImageReward-only Adam and is not this screen.",
+  "call": "reno_teacher.run_trajectory(..., mode='joint', n_points=50)",
+  "best_latent_selection": {
+    "objective": "argmin of weighted_reward_loss",
+    "formula": "HPS*5 + ImageReward*1 + CLIP*1 + PickScore*0.05",
+    "weights": {
+      "HPS": 5.0,
+      "ImageReward": 1.0,
+      "CLIP": 1.0,
+      "PickScore": 0.05
+    },
+    "regularizer_excluded": true,
+    "imagereward_only_is_logged_not_selected": true
+  },
+  "n_points": 50,
+  "updates": 49,
+  "mode": "joint",
+  "rewards": {
+    "HPS": 5.0,
+    "ImageReward": 1.0,
+    "CLIP": 1.0,
+    "PickScore": 0.05
+  },
+  "optimizer": {
+    "name": "SGD",
+    "lr": 5,
+    "momentum": 0.9,
+    "nesterov": true
+  },
+  "grad_clip": 0.1,
+  "regularizer_weight": 0.01,
+  "guidance_scale": 0.0,
+  "num_inference_steps": 1,
+  "resolution": 512,
+  "budget_rationale": {
+    "raised_from_n_points": 10,
+    "teacher_n_points": 50,
+    "teacher_updates": 49,
+    "why": "Landed color_val:281 teacher seed 4893686914086676541 is joint, 50 points, best index 43, and the PNG shows traffic-signal housings. Indices 0-9 never score that frame. The local 8-step ImageReward pair of the same prompt produced lanterns. The other four landed gate-prompt teachers select best indices 46, 48, 49, and 48.",
+    "teacher_png": "artifacts/gate_teacher_upper_bound_2026-12-01/color_val_281__4893686914086676541.png",
+    "read_notes": "artifacts/gate_teacher_upper_bound_2026-12-01/read_notes.json",
+    "settings_matched_to_teacher": {
+      "mode": "joint",
+      "optimizer": "SGD",
+      "lr": 5,
+      "momentum": 0.9,
+      "nesterov": true,
+      "grad_clip": 0.1,
+      "regularizer_weight": 0.01,
+      "guidance_scale": 0.0,
+      "num_inference_steps": 1,
+      "resolution": 512,
+      "rewards": {
+        "HPS": 5.0,
+        "ImageReward": 1.0,
+        "CLIP": 1.0,
+        "PickScore": 0.05
+      }
+    },
+    "t4_optimization_seconds": {
+      "n_pairs": 1667,
+      "p50": 72.127,
+      "p90": 74.281,
+      "max": 80.293
+    },
+    "phase_a_gpu_hours": {
+      "n_prompts": 15,
+      "hours_at_p50": 0.301,
+      "hours_at_p90": 0.31,
+      "hours_at_max": 0.335,
+      "excludes_model_load": true
+    }
+  },
+  "dtype": "float16",
+  "memsave": true,
+  "base_seed": 1,
+  "pipeline_seed": 2718,
+  "seed_list": [
+    {
+      "index": 0,
+      "prompt_id": "color_val:12",
+      "seed": 1,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 1,
+      "prompt_id": "color_val:134",
+      "seed": 18,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 2,
+      "prompt_id": "color_val:136",
+      "seed": 35,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 3,
+      "prompt_id": "color_val:193",
+      "seed": 52,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 4,
+      "prompt_id": "color_val:281",
+      "seed": 69,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 5,
+      "prompt_id": "shape_val:181",
+      "seed": 86,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 6,
+      "prompt_id": "shape_val:297",
+      "seed": 103,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 7,
+      "prompt_id": "shape_val:83",
+      "seed": 120,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 8,
+      "prompt_id": "shape_val:91",
+      "seed": 137,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 9,
+      "prompt_id": "shape_val:96",
+      "seed": 154,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 10,
+      "prompt_id": "texture_val:132",
+      "seed": 171,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 11,
+      "prompt_id": "texture_val:15",
+      "seed": 188,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 12,
+      "prompt_id": "texture_val:207",
+      "seed": 205,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 13,
+      "prompt_id": "texture_val:30",
+      "seed": 222,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 14,
+      "prompt_id": "texture_val:72",
+      "seed": 239,
+      "pipeline_seed": 2718
+    }
+  ],
+  "sd_turbo_revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "reno_commit": "bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb",
+  "gate_digest_sha256": "1baef4609b6c51f05305304f4d4c1e7453500ac7e3171d510f3ca9d447a4910a",
+  "machine_shape": "NvidiaTeslaT4",
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "wall_seconds": 32400,
+  "binding_nouns": {
+    "color_val:136": [
+      "bird"
+    ],
+    "shape_val:83": [
+      "square tin"
+    ],
+    "shape_val:181": [
+      "separate volcano"
+    ]
+  },
+  "scores_schema": "short-reno-gate-warmstart-scores-v1",
+  "attribute_slots": {
+    "color_val:12": [
+      "red bear",
+      "brown book"
+    ],
+    "color_val:134": [
+      "yellow book",
+      "red vase"
+    ],
+    "color_val:136": [
+      "brown bird",
+      "blue bear"
+    ],
+    "color_val:193": [
+      "yellow leaf",
+      "green butterfly"
+    ],
+    "color_val:281": [
+      "yellow stoplights",
+      "snow covered street"
+    ],
+    "shape_val:181": [
+      "pyramidal mountain",
+      "conical volcano"
+    ],
+    "shape_val:297": [
+      "big elephant",
+      "small mouse"
+    ],
+    "shape_val:83": [
+      "round cookie",
+      "square tin"
+    ],
+    "shape_val:91": [
+      "big tiger",
+      "small kitten"
+    ],
+    "shape_val:96": [
+      "big elephant",
+      "small cricket"
+    ],
+    "texture_val:132": [
+      "rubber tire",
+      "fluffy rug"
+    ],
+    "texture_val:15": [
+      "leather wallet",
+      "glass window"
+    ],
+    "texture_val:207": [
+      "metallic bracelet",
+      "fabric jacket"
+    ],
+    "texture_val:30": [
+      "plastic container",
+      "glass jar"
+    ],
+    "texture_val:72": [
+      "rubber tire",
+      "plastic bottle"
+    ]
+  },
+  "pass_rule": "Human read of the 15 identity-vs-best PNGs. Phase A passes only if the prompts ImageReward left unbound gain the missing noun: bird in color_val:136, square tin in shape_val:83, separate volcano in shape_val:181. Weighted-loss or ImageReward delta alone is not a pass. phase_a_passed stays null in this file.",
+  "phase_a_passed": null,
+  "gate_prompts": [
+    {
+      "prompt_id": "color_val:12",
+      "category": "color",
+      "text": "a red bear and a brown book"
+    },
+    {
+      "prompt_id": "color_val:134",
+      "category": "color",
+      "text": "a yellow book and a red vase"
+    },
+    {
+      "prompt_id": "color_val:136",
+      "category": "color",
+      "text": "a brown bird and a blue bear"
+    },
+    {
+      "prompt_id": "color_val:193",
+      "category": "color",
+      "text": "a yellow leaf and a green butterfly"
+    },
+    {
+      "prompt_id": "color_val:281",
+      "category": "color",
+      "text": "Many stoplights flash yellow on a snow covered street."
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "category": "shape",
+      "text": "a pyramidal mountain and a conical volcano"
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "category": "shape",
+      "text": "The big elephant and the small mouse made an unlikely pair."
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "category": "shape",
+      "text": "a round cookie and a square tin"
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "category": "shape",
+      "text": "a big tiger and a small kitten"
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "category": "shape",
+      "text": "a big elephant and a small cricket"
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "category": "texture",
+      "text": "a rubber tire and a fluffy rug"
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "category": "texture",
+      "text": "a leather wallet and a glass window"
+    },
+    {
+      "prompt_id": "texture_val:207",
+      "category": "texture",
+      "text": "a metallic bracelet and a fabric jacket"
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "category": "texture",
+      "text": "a plastic container and a glass jar"
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "category": "texture",
+      "text": "a rubber tire and a plastic bottle"
+    }
+  ],
+  "artifacts": {
+    "plan": "plan.json",
+    "scores_schema": "scores_schema.json",
+    "selection_check": "selection_check.json",
+    "post_hoc_critique": "post_hoc_critique.json",
+    "scores": "scores.json",
+    "summary": "summary.json",
+    "images": "images/{index:02d}_identity.png and images/{index:02d}_best.png",
+    "latents": "images/{index:02d}_latents.pt (partial file written after each scored point)",
+    "failures": "failures.json"
+  },
+  "follow_on": "src/equal_cat_blip_vqa_followon.py consumes scores.json only after a visual pass, then the 12 manifest seeds",
+  "role": "dec5_fallback_if_from_scratch_fails_on_overlapping_prompts_only",
+  "primary_z0_init": "torch.randn",
+  "z0_init": [
+    {
+      "index": 0,
+      "prompt_id": "color_val:12",
+      "z0_init": "teacher.npy",
+      "reason": "overlapping_prompt_one_teacher_latent",
+      "schedule_seed": 1,
+      "schedule_seed_draws_z0": false,
+      "teacher_seed": "9261708279818731131",
+      "teacher_best_index": 48,
+      "teacher_sha256": "0657d609b77c118a4b8abb6383c12474d24a4730aa606e22011b33ffd05ad065",
+      "bundled_file": "teacher_latents/color_val_12.npy",
+      "source_teacher_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2784778a12bece4bb57aba2f1dd3505cb7b81ae5d237c68ff5836857f041a5aa/teacher.npy",
+      "on_disk_shape": [
+        4,
+        64,
+        64
+      ],
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [
+        {
+          "seed": "821832794046793267",
+          "best_index": 46,
+          "reason": "batch_is_1"
+        }
+      ],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "selection_rule": "highest best_index, then smaller seed integer; one latent, not a stack",
+      "array_checked": true,
+      "source_sha_matches": true
+    },
+    {
+      "index": 1,
+      "prompt_id": "color_val:134",
+      "z0_init": "torch.randn",
+      "reason": "no_landed_teacher",
+      "schedule_seed": 18,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "array_checked": false
+    },
+    {
+      "index": 2,
+      "prompt_id": "color_val:136",
+      "z0_init": "torch.randn",
+      "reason": "noun_gate_no_teacher",
+      "schedule_seed": 35,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": true,
+      "noun_gate_left_randn": true,
+      "array_checked": false
+    },
+    {
+      "index": 3,
+      "prompt_id": "color_val:193",
+      "z0_init": "torch.randn",
+      "reason": "no_landed_teacher",
+      "schedule_seed": 52,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "array_checked": false
+    },
+    {
+      "index": 4,
+      "prompt_id": "color_val:281",
+      "z0_init": "teacher.npy",
+      "reason": "overlapping_prompt_one_teacher_latent",
+      "schedule_seed": 69,
+      "schedule_seed_draws_z0": false,
+      "teacher_seed": "4893686914086676541",
+      "teacher_best_index": 43,
+      "teacher_sha256": "20f2e40305585d3f63e4065ace73ff57a221fef0ca21ba6489fb85646902fc7c",
+      "bundled_file": "teacher_latents/color_val_281.npy",
+      "source_teacher_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/06cfb4be9cf14ba9c7d4b6758a39e48d76c85a0a6e90c916e41a57411696d53a/teacher.npy",
+      "on_disk_shape": [
+        4,
+        64,
+        64
+      ],
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "selection_rule": "highest best_index, then smaller seed integer; one latent, not a stack",
+      "array_checked": true,
+      "source_sha_matches": true
+    },
+    {
+      "index": 5,
+      "prompt_id": "shape_val:181",
+      "z0_init": "torch.randn",
+      "reason": "noun_gate_no_teacher",
+      "schedule_seed": 86,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": true,
+      "noun_gate_left_randn": true,
+      "array_checked": false
+    },
+    {
+      "index": 6,
+      "prompt_id": "shape_val:297",
+      "z0_init": "torch.randn",
+      "reason": "no_landed_teacher",
+      "schedule_seed": 103,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "array_checked": false
+    },
+    {
+      "index": 7,
+      "prompt_id": "shape_val:83",
+      "z0_init": "torch.randn",
+      "reason": "noun_gate_no_teacher",
+      "schedule_seed": 120,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": true,
+      "noun_gate_left_randn": true,
+      "array_checked": false
+    },
+    {
+      "index": 8,
+      "prompt_id": "shape_val:91",
+      "z0_init": "teacher.npy",
+      "reason": "overlapping_prompt_one_teacher_latent",
+      "schedule_seed": 137,
+      "schedule_seed_draws_z0": false,
+      "teacher_seed": "766712249599464962",
+      "teacher_best_index": 49,
+      "teacher_sha256": "925ee31efafe82c98774c5d7ed5fd8bd4dec8b87ad6797f24dc709de8acb4141",
+      "bundled_file": "teacher_latents/shape_val_91.npy",
+      "source_teacher_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/6f5f9966047e8dac98be0b3340a1968b5158665ce5d978b4b104339b89db7e4a/teacher.npy",
+      "on_disk_shape": [
+        4,
+        64,
+        64
+      ],
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "selection_rule": "highest best_index, then smaller seed integer; one latent, not a stack",
+      "array_checked": true,
+      "source_sha_matches": true
+    },
+    {
+      "index": 9,
+      "prompt_id": "shape_val:96",
+      "z0_init": "torch.randn",
+      "reason": "no_landed_teacher",
+      "schedule_seed": 154,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "array_checked": false
+    },
+    {
+      "index": 10,
+      "prompt_id": "texture_val:132",
+      "z0_init": "torch.randn",
+      "reason": "no_landed_teacher",
+      "schedule_seed": 171,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "array_checked": false
+    },
+    {
+      "index": 11,
+      "prompt_id": "texture_val:15",
+      "z0_init": "torch.randn",
+      "reason": "no_landed_teacher",
+      "schedule_seed": 188,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "array_checked": false
+    },
+    {
+      "index": 12,
+      "prompt_id": "texture_val:207",
+      "z0_init": "torch.randn",
+      "reason": "no_landed_teacher",
+      "schedule_seed": 205,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "array_checked": false
+    },
+    {
+      "index": 13,
+      "prompt_id": "texture_val:30",
+      "z0_init": "teacher.npy",
+      "reason": "overlapping_prompt_one_teacher_latent",
+      "schedule_seed": 222,
+      "schedule_seed_draws_z0": false,
+      "teacher_seed": "74022904943108912",
+      "teacher_best_index": 48,
+      "teacher_sha256": "7067cf1a207f447f87b559c1af391d2133a3e77fd74c5755ea94ef00db19c195",
+      "bundled_file": "teacher_latents/texture_val_30.npy",
+      "source_teacher_npy": "artifacts/kaggle_teacher_expscale1_primary_dl/teacher-expscale-shard-1-of-2/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf/teacher.npy",
+      "on_disk_shape": [
+        4,
+        64,
+        64
+      ],
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "selection_rule": "highest best_index, then smaller seed integer; one latent, not a stack",
+      "array_checked": true,
+      "source_sha_matches": true
+    },
+    {
+      "index": 14,
+      "prompt_id": "texture_val:72",
+      "z0_init": "torch.randn",
+      "reason": "no_landed_teacher",
+      "schedule_seed": 239,
+      "schedule_seed_draws_z0": true,
+      "teacher_seed": null,
+      "teacher_best_index": null,
+      "teacher_sha256": null,
+      "bundled_file": null,
+      "source_teacher_npy": null,
+      "on_disk_shape": null,
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "dtype": null,
+      "cuda_dtype": "float16",
+      "unused_teacher_seeds": [],
+      "initial_npy_used": false,
+      "noun_gate_prompt": false,
+      "noun_gate_left_randn": false,
+      "array_checked": false
+    }
+  ],
+  "warm_start_prompt_ids": [
+    "color_val:12",
+    "color_val:281",
+    "shape_val:91",
+    "texture_val:30"
+  ],
+  "randn_prompt_ids": [
+    "color_val:134",
+    "color_val:136",
+    "color_val:193",
+    "shape_val:181",
+    "shape_val:297",
+    "shape_val:83",
+    "shape_val:96",
+    "texture_val:132",
+    "texture_val:15",
+    "texture_val:207",
+    "texture_val:72"
+  ],
+  "noun_gate_left_randn": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181"
+  ],
+  "batch_rule": "teacher.npy is float32 (4, 64, 64). np.expand_dims(array, 0) yields (1, 4, 64, 64) before the float16 CUDA move. Two seeds are not stacked. initial.npy is not loaded.",
+  "fallback_rule": "Manual push only after the from-scratch 50-point gate is downloaded and a Read fails on color_val:12, color_val:281, shape_val:91, or texture_val:30. Do not push this kernel to retry the bird, the square tin, or the volcano. Those three stay torch.randn. Loading teacher.npy is not a visual pass and does not clear 0.6135.",
+  "post_hoc_critique": {
+    "role": "post_hoc_critique_metadata",
+    "replaces_gate_prompts": false,
+    "used_as_generation_prompt": false,
+    "attached": true,
+    "n": 15,
+    "artifact": "post_hoc_critique.json"
+  }
+}

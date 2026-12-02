@@ -1,0 +1,32 @@
+{
+  "ts": "2026-11-29T23:49:42.767299+00:00",
+  "goal_complete": false,
+  "requirements": {
+    "samples_ge_100_checked": {
+      "status": "partial",
+      "gallery_n": 120,
+      "manual_reviews": 12,
+      "verdicts": {
+        "PASS": 5,
+        "PASS_WITH_RESERVATION": 6,
+        "FAIL_BINDING": 1
+      },
+      "gap": "Mapper-side improved samples still missing; expand human reviews further while teachers finish"
+    },
+    "measurable_mapper_improvement": {
+      "status": "not_achieved",
+      "evidence": "best improved trials ~0.04141 vs identity 0.04152; VQA M1/M2 < random",
+      "gap": "Await expscale teacher export then retrain/HyperNoise"
+    },
+    "continuous_monitoring": {
+      "status": "active_degraded",
+      "evidence": "forever_dual monitor running with 45s timeouts; current polls may TIMEOUT during SSL outages"
+    },
+    "report_enhancement": {
+      "status": "partial",
+      "evidence": "improvement_campaign_2026-11-30.tex + teacher QA figure + HyperNoise note"
+    }
+  },
+  "teachers_live": "see live_status.json",
+  "kaggle_api_note": "Intermittent SSL/EOF failures on www.kaggle.com OAuth introspect; monitor retries with timeouts."
+}

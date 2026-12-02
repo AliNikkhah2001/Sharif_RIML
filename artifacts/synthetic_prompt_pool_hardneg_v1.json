@@ -1,0 +1,1272 @@
+{
+  "schema": "synthetic-prompt-pool-v1",
+  "status": "CANDIDATE_SYNTHETIC_PROMPT_POOL_NOT_YET_TEACHER_DATA",
+  "mode": "openrouter",
+  "selection_seed": "20261130",
+  "source": {
+    "repository": "https://github.com/Karine-Huang/T2I-CompBench",
+    "revision": "4aa404212eb5d06e5adbcd9cee696c750d0d25a5",
+    "files": {
+      "color_train": {
+        "path": "examples/dataset/color_train.txt",
+        "sha256": "db5d3287027d453f8c977f0c7315f8a01a770f02f61fa54ae19406762982393f",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/color_train.txt"
+      },
+      "color_val": {
+        "path": "examples/dataset/color_val.txt",
+        "sha256": "1634259756dbc77d13093d907d414480080ec9790a8c97ad09efaea7b2534f2d",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/color_val.txt"
+      },
+      "shape_train": {
+        "path": "examples/dataset/shape_train.txt",
+        "sha256": "451bdfccd330d4cf979d45664817be7959e89250b93d5c591cc562b858175a87",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/shape_train.txt"
+      },
+      "shape_val": {
+        "path": "examples/dataset/shape_val.txt",
+        "sha256": "37e1a276906c7ea9516cbd7ac8501be896006c0c17ca7344f260562834455bae",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/shape_val.txt"
+      },
+      "texture_train": {
+        "path": "examples/dataset/texture_train.txt",
+        "sha256": "4846315c5972f9e9cc82e4833099e8ec2c28b999ca77269512715f3f56bde54f",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/texture_train.txt"
+      },
+      "texture_val": {
+        "path": "examples/dataset/texture_val.txt",
+        "sha256": "fbb5363515b4a28009e360afaaaf389d2dd2289e50dbb0c6ef4ea0c7fe4f3d4f",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/texture_val.txt"
+      }
+    },
+    "license": "MIT; Copyright (c) 2023 HKU",
+    "license_url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/License.txt",
+    "license_sha256": "905b2fb8de6611b855171c41985efc7a36698016c083f1b39485a6f9e9d4ae00",
+    "license_text": "MIT License\r\n\r\nCopyright (c) 2023 HKU\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\r\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\r\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\r\nSOFTWARE."
+  },
+  "counts": {
+    "color": 40,
+    "shape": 40,
+    "texture": 40
+  },
+  "limitations": [
+    "Synthetic prompts are candidate training data only; not an approved held-out protocol.",
+    "Lexical dedup does not guarantee semantic novelty or quality.",
+    "API-generated prompts inherit provider/model bias and can hallucinate implausible object combinations.",
+    "OpenRouter generation is exploratory; auditor pass is heuristic only.",
+    "Do not mix into sealed held-out evaluation without an independent review."
+  ],
+  "pipeline": {
+    "schema": "openrouter-synthetic-pipeline-v1",
+    "generator_model": "openai/gpt-4o-mini",
+    "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+    "work_dir": "artifacts/openrouter_hardneg_v1"
+  },
+  "prompts": [
+    {
+      "id": "openrouter:color:0001",
+      "category": "color",
+      "prompt": "an orange sunset and an azure ocean",
+      "normalized_sha256": "d1898c70e032b3710ca7b525213929b1f3f9584968be214d4ec2a020590493b3",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0002",
+      "category": "color",
+      "prompt": "a yellow banana and a brown wooden table",
+      "normalized_sha256": "85fce53a7077624859ebfd2b99c8970daccf64c8c3c2e499f6666e2d7c424768",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0003",
+      "category": "color",
+      "prompt": "a purple grape and a vibrant yellow flower",
+      "normalized_sha256": "a91c2bd16fc0b589aeac17966f5237cd06913f10a0ca1a95f23c7cb4a63ec97b",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0004",
+      "category": "color",
+      "prompt": "a pink rose and a grey vase",
+      "normalized_sha256": "57ddb988d0c01afc85564c11624fd5e661261ed830506c65405a2f2f3fd3c7b3",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0005",
+      "category": "color",
+      "prompt": "a cyan teacup and a beige saucer",
+      "normalized_sha256": "68b1813aa3bdfbd326590f5c5fc8a59f275320d1ef203b940babddd13346159a",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0006",
+      "category": "color",
+      "prompt": "a maroon carpet and a tan armchair",
+      "normalized_sha256": "c9f2ee6626ae2faa9722c4222a348e06a85d31e18c2cbf95c97db90d7971480c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0007",
+      "category": "color",
+      "prompt": "a golden ring and a silver necklace",
+      "normalized_sha256": "8726dbd5a9dd0111d8251d5454b39115ebb73215413e399320a220bef8477341",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0008",
+      "category": "color",
+      "prompt": "a teal notebook and a coral pen",
+      "normalized_sha256": "a6235667c5bee2c6447328b8c5d5ed84d1f63636e1e6687358ec7b283cdfa91d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:shape:0001",
+      "category": "shape",
+      "prompt": "a triangle and a circle",
+      "normalized_sha256": "3911fd0de002a51a151e49b3a9764e40966a29f12635980393b73658a3cf3eb7",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0002",
+      "category": "shape",
+      "prompt": "an octagon and a rectangle",
+      "normalized_sha256": "2397329914e6f5485f4437037ff7d38a1e783c9d239e3574368a2b7b9f197fa6",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0003",
+      "category": "shape",
+      "prompt": "a square and an ellipse",
+      "normalized_sha256": "df16c3f520ed42a3eb682872e0442081dbb405c34d81c7e8124cc85dced98816",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0004",
+      "category": "shape",
+      "prompt": "a hexagon and a star",
+      "normalized_sha256": "ea5891a99bd16a9b13370cdfff54db95fce4a6c4339da9b3c39e90c9671e8f58",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0005",
+      "category": "shape",
+      "prompt": "an oval and a trapezoid",
+      "normalized_sha256": "1c5e3f9adfad14bc3537413db55b59bbde57fadb156efbdb584407366f30b486",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0006",
+      "category": "shape",
+      "prompt": "a parallelogram and a crescent",
+      "normalized_sha256": "f6b4f83671e32b6f5e920db36661753d0875417defd1ae59b9c13ca08ecdb966",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0007",
+      "category": "shape",
+      "prompt": "a diamond and a pentagon",
+      "normalized_sha256": "71fbc42fb484deb1fbfff3789e50f89aa3bb7f6d69bb361956c11778770e2191",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0008",
+      "category": "shape",
+      "prompt": "an arrow and a heart",
+      "normalized_sha256": "1972c4d354f6988228d218195f324eeb4585fe4cc8ac83e2e2d53f07f9a76f84",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0009",
+      "category": "shape",
+      "prompt": "a cube and a sphere",
+      "normalized_sha256": "54fe7889a099e24338985de1fc452d04f02d28432bfe40a8382dcafd5b2505d7",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0010",
+      "category": "shape",
+      "prompt": "a cylinder and a cone",
+      "normalized_sha256": "9cbe2c52041213b07b43393c8b4056aa2a590e3bb9c36ce1188d97c7e753901f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:color:0009",
+      "category": "color",
+      "prompt": "an indigo scarf and a white shirt",
+      "normalized_sha256": "88eff4da5b2aed9093f8152d1def0fd269988f33497c66ba83f5938c5f546b31",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:color:0010",
+      "category": "color",
+      "prompt": "a black cat and a yellow pumpkin",
+      "normalized_sha256": "eb7445bfe0279eac80ce73ad98b03b484aeefdac58843c83546d19e1b9264b2b",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:color:0011",
+      "category": "color",
+      "prompt": "a lavender candle and a gold holder",
+      "normalized_sha256": "9e29d190680e7c3d83c344500674d31b8e42b6bca66a275814908cd584004004",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:color:0012",
+      "category": "color",
+      "prompt": "an emerald necklace and a cream-colored dress",
+      "normalized_sha256": "516dfebe85ecb6d7d96f1f0f4b46604d65f5b6399bbf5d967ab06c29bccdd374",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:color:0013",
+      "category": "color",
+      "prompt": "a blue sky and a bright red barn",
+      "normalized_sha256": "7aae2e7b0ac2970e4e1cb2668ef8840a66833759e7948148fbf45caeba4746e8",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:color:0014",
+      "category": "color",
+      "prompt": "a brown teddy bear and a pink blanket",
+      "normalized_sha256": "21c87c0cf679af7f665b304ad88eedf1862bb7615d463fe39ce8a7adad3cd169",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:color:0015",
+      "category": "color",
+      "prompt": "a silver spoon and a dark blue plate",
+      "normalized_sha256": "684e7e91d4d7004c15e1f6ed076ae98bbbfc8c379ecd955f5b7a4d26a945c368",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:color:0016",
+      "category": "color",
+      "prompt": "a turquoise backpack and a sandy beach",
+      "normalized_sha256": "13ed65cebe56cd1f5504d76f1f0bb5b743984130d2976d1f34ea893eaea1300f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:color:0017",
+      "category": "color",
+      "prompt": "a violet flower and a rusty gate",
+      "normalized_sha256": "eba7c2b90960a2fcab8635fbde4eaa67ad33417002b1fe090f5ee7a4fdb1bb5d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:shape:0011",
+      "category": "shape",
+      "prompt": "a rectangle and a pentagon",
+      "normalized_sha256": "268d2f1f0cdf907ea6004749b7eb09c678d1ba24f3152837a6de7621d24784db",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:shape:0012",
+      "category": "shape",
+      "prompt": "an oval and a hexagon",
+      "normalized_sha256": "5bb641a4ba1dba60868314518fd437e1824aca4bd985ec8f322d166e8fe191ff",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:shape:0013",
+      "category": "shape",
+      "prompt": "a trapezoid and a crescent moon",
+      "normalized_sha256": "1e5c64d6c1643151c26d80215af8fa83f1e21c00d10eb4e4f9c9d0f27eb7406c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:shape:0014",
+      "category": "shape",
+      "prompt": "a diamond and a circle",
+      "normalized_sha256": "34089fc2df8bda527c8567dd59e7854553e1a264c05e63301e520a5c63ec6440",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:shape:0015",
+      "category": "shape",
+      "prompt": "a cube and a triangle",
+      "normalized_sha256": "46fff2b3fa185f5606c18ad6e3018301dadafd68ec647b16897be6b19e4a2d5a",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:shape:0016",
+      "category": "shape",
+      "prompt": "an octagon and a heart shape",
+      "normalized_sha256": "302b2fb20b6cdad60d638836f661e9e35cd9e7b6ea83aff802d2a9d386c85505",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:shape:0017",
+      "category": "shape",
+      "prompt": "a star and a parallelogram",
+      "normalized_sha256": "b1e71899cfabce0785f7471b00914618dde36840f13ecdc4adf74322914c2417",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:shape:0018",
+      "category": "shape",
+      "prompt": "a sphere and a cylinder",
+      "normalized_sha256": "35fbe9d5ed56971cf473f369217c24ffbaf7329e8bb1e63f21d90ef7994de212",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:shape:0019",
+      "category": "shape",
+      "prompt": "a cone and an arrow",
+      "normalized_sha256": "466b84d8f7f7c8cba33067ec562e87d094ea7f6bb34b0099ebe02756b671995a",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:shape:0020",
+      "category": "shape",
+      "prompt": "a square and a kite",
+      "normalized_sha256": "5f4f796a6ece6855949ee5f5ae61b14d9fce0df10de846dc01f124cf4bc07ea3",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:texture:0001",
+      "category": "texture",
+      "prompt": "a wooden table and a smooth glass vase",
+      "normalized_sha256": "43b81195312ed71f2d5492aedac1c6032d13d7a3b63b48e727916e6ce3934b4d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:texture:0002",
+      "category": "texture",
+      "prompt": "an aged leather wallet and an intricate fabric pocket square",
+      "normalized_sha256": "8f2883dc9bf90f7625a80f20438a0eb7f6a908b93c733ce5abfb41a6bb9e69b1",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:texture:0003",
+      "category": "texture",
+      "prompt": "a polished ceramic bowl and a coarse jute mat",
+      "normalized_sha256": "9d92b6ccb3d422f7dcefb761bc0a81d26b4829795be56e62e817d01276adfcd2",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:texture:0004",
+      "category": "texture",
+      "prompt": "an embossed metal keychain and a soft velvet pouch",
+      "normalized_sha256": "44afe7fefcefeabd4b16129c2359d2cb637e564fae519b8e71039b55285c4958",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:texture:0005",
+      "category": "texture",
+      "prompt": "a crumpled paper bag and a glossy plastic water bottle",
+      "normalized_sha256": "e0a9f47fe046e82632a38ae7054372b175389575d460ed87d20f4717674ccf25",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:texture:0006",
+      "category": "texture",
+      "prompt": "a woven basket and a slick stainless steel spoon",
+      "normalized_sha256": "8e9d3b4d52363e043fa422f701ba8ce742ccf04f83cb86c937c02f00438d811c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:texture:0007",
+      "category": "texture",
+      "prompt": "a fluffy cotton throw and a rough stone sculpture",
+      "normalized_sha256": "95612a3769508bc4db242fae482e899b812215a3558fde16c4e691ebfa0f95e1",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:texture:0008",
+      "category": "texture",
+      "prompt": "a shiny marble countertop and a fibrous bamboo cutting board",
+      "normalized_sha256": "eaa3069ca5dc53480502191fa191bc1d1ef55a6fbb090677b496946c271e48cd",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:texture:0009",
+      "category": "texture",
+      "prompt": "an ornate lace curtain and a sturdy canvas backpack",
+      "normalized_sha256": "044fcfc2b338af4ae6f472b2987c4de00e1743164b105f1891cbd0a5444470fd",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:texture:0010",
+      "category": "texture",
+      "prompt": "a delicate porcelain tea set and a rugged burlap sack",
+      "normalized_sha256": "5307e34ce8254ebd995fd3a4117c7a272314a066ea91f8d26a01cb4a14505d92",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:color:0018",
+      "category": "color",
+      "prompt": "a crimson apple and a green leaf",
+      "normalized_sha256": "acef1a6bbcb9d44d5a8093914ebcfa97b173b16755415ed0591913e1a6d04ea3",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:color:0019",
+      "category": "color",
+      "prompt": "an orange notebook and a purple highlighter",
+      "normalized_sha256": "f5df6e5d4c860a8a404b0ffb1b319dcf152762717bc911163d97f9fff5b06608",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:color:0020",
+      "category": "color",
+      "prompt": "a navy blue wallet and a mustard yellow keychain",
+      "normalized_sha256": "3bd1c26aa4d1139bc6b93b33a1ec67fb40a3077e8246270af012de82a1f02d0d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:color:0021",
+      "category": "color",
+      "prompt": "a peach-colored vase and a sky blue flower",
+      "normalized_sha256": "061a3ae7d1f8a208aee2d5aaa3861a36e88b51160c28bceacb736aa7d2503c22",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:color:0022",
+      "category": "color",
+      "prompt": "a marigold scarf and a charcoal gray coat",
+      "normalized_sha256": "4ca20c2d2eedacfc0564eeeee4822305550203cb97bb11e60b3864b661d55110",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:color:0023",
+      "category": "color",
+      "prompt": "a burgundy book and a soft beige cover",
+      "normalized_sha256": "8d05d1767d925ef3f0f2362e109abb28a855f0e631e5876bf1df55b6401b9e9c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:color:0024",
+      "category": "color",
+      "prompt": "a pastel pink mug and a mint green coaster",
+      "normalized_sha256": "eb1b82fb5e0e335b97a2468ce36e987cc56ba6139892c931f8b231db3da32c6f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:color:0025",
+      "category": "color",
+      "prompt": "an olive green backpack and a bright white water bottle",
+      "normalized_sha256": "729c5fa222e1947c16ae2469cb45bbe16f1cf0b984be2bdbfe5d1b0a9b033d71",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:color:0026",
+      "category": "color",
+      "prompt": "a turquoise chair and a chocolate brown table",
+      "normalized_sha256": "0e87f58df5f95cfebfb86389cd6614d4f24140c047e3d553b650b30c38cd3874",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:color:0027",
+      "category": "color",
+      "prompt": "a ruby red dress and a soft lavender shawl",
+      "normalized_sha256": "781168d9bdfbc9ab020c19176abb253e592a78e43c9d1bca150b023095735850",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:shape:0021",
+      "category": "shape",
+      "prompt": "an ellipse and a rhombus",
+      "normalized_sha256": "ee77ac8dadbb950d40146167ae168c48c608f4dd92bbc5cf2fb27acb683b1051",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:shape:0022",
+      "category": "shape",
+      "prompt": "a wedge and a prism",
+      "normalized_sha256": "c2059f31992fb69fa80358c09a6443697d8af1e060a2b78eb62c54e12320a830",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:shape:0023",
+      "category": "shape",
+      "prompt": "a semicircle and an icosahedron",
+      "normalized_sha256": "5bae3a3e1b45d617264a0716f1744de93255c45baeb755d75b579a333d3eeaa6",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:shape:0024",
+      "category": "shape",
+      "prompt": "a torus and a trapezium",
+      "normalized_sha256": "b10c2efb86e14bbb15ff6dcbe5e79a6ace52e43ef3a04c0cb53fe5267e7387a6",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:shape:0025",
+      "category": "shape",
+      "prompt": "a cross and a cylinder",
+      "normalized_sha256": "2404e911c2d30c0586cddc86b382d50947e2dab89b788bbab2e1ac5b4851ed9a",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:shape:0026",
+      "category": "shape",
+      "prompt": "a cube and a jagged shape",
+      "normalized_sha256": "9d31ea9e28847a18820f3650486d8d9eb651f1111f878525f8a9aa419f81e730",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:shape:0027",
+      "category": "shape",
+      "prompt": "a spiral and a dodecagon",
+      "normalized_sha256": "6d501a673299ff18ffbef30b0f45abbd7ea39f76f3077f702f2156e674c9dea9",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:shape:0028",
+      "category": "shape",
+      "prompt": "a parallelogram and an oval",
+      "normalized_sha256": "740b2b725b39036f52ad40916a66ad6bd40bc70f4e98284aea6955871a7bc181",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:shape:0029",
+      "category": "shape",
+      "prompt": "a tetrahedron and a crescent",
+      "normalized_sha256": "3c6d242e54f239654fb36438cc62cb340f71133c1f29db6bddd49954581311d2",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:shape:0030",
+      "category": "shape",
+      "prompt": "a pyramid and a leaf shape",
+      "normalized_sha256": "59dfe720bcd4fc7c75ddf3ba0a06ad6c640f2b076c45c6cee9cfc34431b1a588",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:texture:0011",
+      "category": "texture",
+      "prompt": "a textured stone pathway and a smooth wooden bench",
+      "normalized_sha256": "67eccada217ff184dee42424a5507951ff1b66a1693d117948de84ab2e6eeca8",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:texture:0012",
+      "category": "texture",
+      "prompt": "an intricate woven rug and a sleek glass coffee table",
+      "normalized_sha256": "4a76a619d1f37abd75e3422c5cdf7a6fde3da15484bf495231da6d6810a1529a",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:texture:0013",
+      "category": "texture",
+      "prompt": "a crinkled aluminum foil and a soft cotton napkin",
+      "normalized_sha256": "1c10f3b5ce4b98a898c95845fc121fab20e6f488638aaa87c5695e0d5b18f6ae",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:texture:0014",
+      "category": "texture",
+      "prompt": "a vibrant ceramic tile and a coarse linen fabric",
+      "normalized_sha256": "4a16e1f0f4675f5ee00ade3e4b7284eab38b69173f9f731f3e4874b36d62536f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:texture:0015",
+      "category": "texture",
+      "prompt": "a rough tree bark and a polished brass doorknob",
+      "normalized_sha256": "132e857518b39ae4c56efad27f7cf03b2b077e80f404a250c17d032cbd6a7c47",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:texture:0016",
+      "category": "texture",
+      "prompt": "a fuzzy wool sweater and a shiny chrome lamp",
+      "normalized_sha256": "ca26d9da1ed0ea3f9b9085f04c19a0a04de3aa5c97556a99d843eb3cfeaca4c2",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:texture:0017",
+      "category": "texture",
+      "prompt": "a vintage newspaper and a glossy ceramic mug",
+      "normalized_sha256": "e97ed12a51f132894c040b24cfb662df1646cef44818fb6c39ed9833ca37df17",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:texture:0018",
+      "category": "texture",
+      "prompt": "a weathered leather journal and a delicate silk scarf",
+      "normalized_sha256": "423aa8a819dcc91ae4ce06b354309d85730c27087175dea72bdd292bbafbb04e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:texture:0019",
+      "category": "texture",
+      "prompt": "a bumpy clay pot and a soft woolen blanket",
+      "normalized_sha256": "93f5ead206ad770216ba6744626655d2abb1c2969bb7461761dd247f81fde5cf",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:texture:0020",
+      "category": "texture",
+      "prompt": "an ornate wooden frame and a transparent acrylic sheet",
+      "normalized_sha256": "819b6bd724328b041e83cda7a303401eac699fad514e4aab4b6635846e16c257",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:color:0028",
+      "category": "color",
+      "prompt": "a coral reef and a cerulean ocean",
+      "normalized_sha256": "32d284766d4ff1ab911e9afc81cc124158f7e73caf7104b3e8f78d05835949c7",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:color:0029",
+      "category": "color",
+      "prompt": "an emerald green plant and a creamy white pot",
+      "normalized_sha256": "fd5725eee1bdcfd686a90705f8deb86c24a3d788e02d4f177a70a072866c576a",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:color:0030",
+      "category": "color",
+      "prompt": "a slate gray laptop and a bright orange case",
+      "normalized_sha256": "b33a3da0827fc53093b758eb5b032a9919f097f9f50327107d41d982cf5fbdaa",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:color:0031",
+      "category": "color",
+      "prompt": "a sunflower yellow dress and a light blue parasol",
+      "normalized_sha256": "90b88a84895d33aba1600f3ce376bdef83d3c1c1158a1b0749db714bfd6d8e13",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:color:0032",
+      "category": "color",
+      "prompt": "a fuchsia tumbler and a lemon yellow straw",
+      "normalized_sha256": "f415ff9bb619ba8d95c6a1b86651a84ef7ad5ec40d31ed6c1a1d871209a0ca06",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:color:0033",
+      "category": "color",
+      "prompt": "a deep indigo book and a pale ivory bookmark",
+      "normalized_sha256": "085b67700c55125abeb4cc784828a610c2731105fb53c4a7f279fb83c0180dea",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:color:0034",
+      "category": "color",
+      "prompt": "an ash gray sweater and a ruby red scarf",
+      "normalized_sha256": "5796e6cfeed73c289d679a33e5a2a6229e42f5fcc553e6768e4ed9823633b34b",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:color:0035",
+      "category": "color",
+      "prompt": "a neon pink skateboard and a turquoise helmet",
+      "normalized_sha256": "c1ee5aaa9a5b7644bee463695699b74eb2c48747025b92eae0f906cbbdccf054",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:color:0036",
+      "category": "color",
+      "prompt": "a goldenrod photo frame and a rich mahogany table",
+      "normalized_sha256": "06dffef1a769d7cf7436a8dede38337574ed16fbc0221a1d278da104260b2adc",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:color:0037",
+      "category": "color",
+      "prompt": "a mint green bicycle and a cherry red bell",
+      "normalized_sha256": "7a10c232162d25fd887789ebda685f7bf8c20d273ef6ffdf538075be36a25ad2",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:shape:0031",
+      "category": "shape",
+      "prompt": "a triangle and a balloon",
+      "normalized_sha256": "5aa272085702d87e1d8a56f4662bf5b5226acb6d2b63351a9918914dcd94c2f6",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:shape:0032",
+      "category": "shape",
+      "prompt": "an octagon and a bottle",
+      "normalized_sha256": "192ee0cbdf57311968a33e9e23c03a37a54d6d1d3786cbd7c05c92e42fd5569b",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:shape:0033",
+      "category": "shape",
+      "prompt": "a hexagon and a notebook",
+      "normalized_sha256": "e46fcd3ffc4a3646ef4f8d234332e3b1c540cc6cf28164e93543589acab5e20e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:shape:0034",
+      "category": "shape",
+      "prompt": "a rectangle and a clock",
+      "normalized_sha256": "acc8509f7fe79a26f9963ace17f5ecfb203629037039d4ed441167097c411160",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:shape:0035",
+      "category": "shape",
+      "prompt": "a pentagon and a paintbrush",
+      "normalized_sha256": "f78f54f1c390ded323237df0121f7bddd25749c6df522e0eb46f2cf7c46c19b9",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:shape:0036",
+      "category": "shape",
+      "prompt": "a circle and a spoon",
+      "normalized_sha256": "f1c8d7d15a5281857fb290c655ff1b2808e5ff43b21152603f125d0ece261ad7",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:shape:0037",
+      "category": "shape",
+      "prompt": "an orbit and a slice of cake",
+      "normalized_sha256": "16d8710c7b08a44c783c8348011a6e176c0f9cbabe8d427a5299ffd79f6f56a9",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:shape:0038",
+      "category": "shape",
+      "prompt": "a diamond and a pair of sunglasses",
+      "normalized_sha256": "3b486d5f70c2c60637b5fc7c7d3084468313472ee98d66bae27ffb09fda54185",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:shape:0039",
+      "category": "shape",
+      "prompt": "a cylinder and a piece of bread",
+      "normalized_sha256": "fd09146255d1eea4cf06986a7aa2f8a66976dce1a5a025c8afbada509f14058d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:shape:0040",
+      "category": "shape",
+      "prompt": "a sphere and a cupcake",
+      "normalized_sha256": "6259497afa99fb80f785b2875d20240154d80572c14a0ac19fc428a07c48a7b6",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:texture:0021",
+      "category": "texture",
+      "prompt": "a weathered stone wall and a plush velvet cushion",
+      "normalized_sha256": "40153d234eb780e5aecdb861818e1cce935462a445f17c61b3591ff6795c7c09",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:texture:0022",
+      "category": "texture",
+      "prompt": "an intricate beaded necklace and a matte cardboard box",
+      "normalized_sha256": "59b609f73175d831e857b7b12312b6c153ba7fffaf4ea7094e24dd4339397044",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:texture:0023",
+      "category": "texture",
+      "prompt": "a shiny metal bowl and a crinkled paper bag",
+      "normalized_sha256": "13909277dd113dd68d414efdc065ada50118bca079c75085dc0e370eabfc8917",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:texture:0024",
+      "category": "texture",
+      "prompt": "a smooth marble countertop and a rough jute rug",
+      "normalized_sha256": "3953e46c61420efba2c70619f540ec2444785e61a3929d8b28515938214b98a1",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:texture:0025",
+      "category": "texture",
+      "prompt": "a soft fleece blanket and a polished wooden table",
+      "normalized_sha256": "c45722f9aea11a315d284436f9cebb1b73be20ba855e3503cb5cee489ecbf294",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:texture:0026",
+      "category": "texture",
+      "prompt": "an embossed leather wallet and a silky satin ribbon",
+      "normalized_sha256": "d74339b928ee2ea70cc55b49ab3a4be314487556544acc13a7558b1a7b456274",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:texture:0027",
+      "category": "texture",
+      "prompt": "a textured terracotta tile and a glossy metal spoon",
+      "normalized_sha256": "ec5d32288d808adc994b1bb58f946bf6e7b625a5494e4622144b6365fb499545",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:texture:0028",
+      "category": "texture",
+      "prompt": "a fluffy kitchen sponge and a sturdy plastic cutting board",
+      "normalized_sha256": "3676a491fb1065712a80b2403a13bdcb43b725f987dd8a42f38460c315205ac7",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:texture:0029",
+      "category": "texture",
+      "prompt": "a patterned fabric shower curtain and a sleek ceramic vase",
+      "normalized_sha256": "6e6570b6e12d12a186b72c59149e6f72e31b8d53d699ac8e07e6b3ea54ef5c63",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:texture:0030",
+      "category": "texture",
+      "prompt": "a rugged canvas tent and a delicate lace tablecloth",
+      "normalized_sha256": "a48dc413b611e6f4fcb25fb00b810408fef62f86cfd1c1e2f5afb1e03bb5d1da",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:color:0038",
+      "category": "color",
+      "prompt": "a cobalt blue vase and a soft peach tablecloth",
+      "normalized_sha256": "0c47103d012efa07d4c40aa667a4e9a75be4db1a98ff757896a01a6b5a32d16c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:color:0039",
+      "category": "color",
+      "prompt": "an olive green backpack and a sandy beige notebook",
+      "normalized_sha256": "6e2ac4b4676fa12555a5e980a0fd7c4a3c63e2fb76e86a2092db02f67917978c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:color:0040",
+      "category": "color",
+      "prompt": "a burnt orange rug and a slate blue armchair",
+      "normalized_sha256": "22b4d3e871d8c62ac0878962ac1d0e86bb1bf70aec496ae5e70298ec7ddfd555",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:texture:0031",
+      "category": "texture",
+      "prompt": "a cracked ceramic mug and a fuzzy cotton towel",
+      "normalized_sha256": "a70d2e8d135b15a182f4f84a32eeb654147f372c66798d48764ca6d8f118fd6b",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:texture:0032",
+      "category": "texture",
+      "prompt": "an aged leather suitcase and a soft cashmere scarf",
+      "normalized_sha256": "90c4cbd0e4a113128c250e3204899d1c302c6da413bea9bec2bf7f9babaa17b1",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:texture:0033",
+      "category": "texture",
+      "prompt": "a wrinkled linen tablecloth and a shiny glass pitcher",
+      "normalized_sha256": "682e7e35dd97bf5424278ac19eec317f67df2d03cb561fc32ef3ffa8019ee64d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:texture:0034",
+      "category": "texture",
+      "prompt": "a coarse burlap sack and a smooth porcelain dish",
+      "normalized_sha256": "1fb60b5a826ba14832463a1b28354b0c281f4e1c6e1555743ed9a4ae4d4a421c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:texture:0035",
+      "category": "texture",
+      "prompt": "a textured rubber mat and a sleek stainless steel fork",
+      "normalized_sha256": "97de35c27d11116af22c8a76840ad15d449565443224324b517f0267d3b11262",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:texture:0036",
+      "category": "texture",
+      "prompt": "an embroidered silk pillow and a rough stone countertop",
+      "normalized_sha256": "952e7f0aa08dab5ff925e6c05c08862fabbc6452ade707c6214a44abcd1e14e5",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:texture:0037",
+      "category": "texture",
+      "prompt": "a floral patterned wallpaper and a clear acrylic block",
+      "normalized_sha256": "f59a7e2c69dc9a6308053c343fd23b70fd0792fb3160522267dc860312aede06",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:texture:0038",
+      "category": "texture",
+      "prompt": "a soft microfiber cloth and a sturdy wooden crate",
+      "normalized_sha256": "5ab84ceeebb800404f6b6b036f73cc6f527b2d064a1cf669ac951ee4eed0d02f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:texture:0039",
+      "category": "texture",
+      "prompt": "a woven seagrass basket and a polished granite slab",
+      "normalized_sha256": "fc33e29c3b7c9e8a050d5bb06ee61a2d4c428d6e0fb7f34cad0b884bb71030c7",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:texture:0040",
+      "category": "texture",
+      "prompt": "a ribbed glass bottle and a fluffy terry cloth robe",
+      "normalized_sha256": "db202ae252e67c2ad984f4f60cec3b3a074db164e90cfcedda9d9a5e064bf9ba",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openai/gpt-4o-mini",
+      "auditor_model": null,
+      "batch_index": 12
+    }
+  ]
+}

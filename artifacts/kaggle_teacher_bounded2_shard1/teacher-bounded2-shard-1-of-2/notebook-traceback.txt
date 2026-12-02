@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/3831146019.py", line 11, in watched
+    status = process.wait(timeout=timeout)
+  File "/usr/lib/python3.13/subprocess.py", line 1281, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 2078, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/usr/bin/python3', '/kaggle/working/teacher-bounded2-shard-1-of-2/code/real_teacher_dataset.py', '--manifest', '/kaggle/working/teacher-bounded2-shard-1-of-2/code/manifest.json', '--source', '/tmp/teacher-inputs-oy6axol7/t2i-compbench', '--inputs', '/kaggle/working/teacher-bounded2-shard-1-of-2/setup/runtime-manifest.json', '--output', '/kaggle/working/teacher-bounded2-shard-1-of-2/dataset', '--mode', 'joint', '--split-design', 'approved-automated-bounded', '--wall-seconds', '2841.522108402', '--shard-index', '1', '--shard-count', '2', '--splits', 'train', 'validation']' timed out after 2851.522108402 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/3831146019.py", line 60, in <cell line: 0>
+    watched(cmd, timeout=remaining + 10, env=env, stdout=log, stderr=subprocess.STDOUT)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_23/3831146019.py", line 15, in watched
+    raise TimeoutError('process watchdog expired')
+TimeoutError: process watchdog expired

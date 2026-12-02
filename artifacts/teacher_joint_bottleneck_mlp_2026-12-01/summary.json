@@ -1,0 +1,21 @@
+{
+  "schema": "teacher-joint-bottleneck-mlp-probe-v1",
+  "ts": "2026-12-01T16:21:46.267070+00:00",
+  "export": "artifacts/mapper_export_expscale_partial_v1",
+  "device": "cpu",
+  "epochs": 8,
+  "width": 512,
+  "identity_train_mse": 0.04198114946484566,
+  "identity_val_mse": 0.04110501706600189,
+  "best": {
+    "val_mse": 0.04115018899867077,
+    "epoch": 1
+  },
+  "best_val_vs_identity_rel": -0.0010989396402960778,
+  "final_train_mse": 0.01515177587668101,
+  "final_val_mse": 0.0415374253759321,
+  "wall_sec": 36.672452211380005,
+  "not_a_promotion": true,
+  "not_equal_cat_blip": true,
+  "finding": "MLP memorizes train (0.042\u21920.015) but val never beats identity; best val is epoch1 slightly worse than identity."
+}

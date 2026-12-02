@@ -1,0 +1,16 @@
+\documentclass[11pt,letterpaper]{article}
+\newcommand{\variantnumber}{3}
+\newcommand{\variantlabel}{Spacious reading edition}
+\newcommand{\pathconfig}{\texttt{configs/path3\_sweep.json}}
+\newcommand{\pathsource}{\texttt{src/path3\_refinement.py}}
+\usepackage{layout-common}
+\geometry{left=0.27in,right=0.27in,top=0.23in,bottom=0.23in,headheight=14pt,headsep=6pt,includeheadfoot}
+\definecolor{accent}{RGB}{62,71,82}
+\linespread{1.02}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.1em}{0.45em}
+\begin{document}
+\reporttitle
+\input{report-body}
+\end{document}

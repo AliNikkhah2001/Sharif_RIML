@@ -1,0 +1,132 @@
+{
+  "schema": "eval-pipeline-report-v1",
+  "tag": "heldoutv9",
+  "steps": [
+    {
+      "step": "mounts_resolved",
+      "elapsed": 9.902755033999995,
+      "export": "/kaggle/input/datasets/alinikkhah2001/mapper-real-export-v1",
+      "teacher": "/kaggle/input/datasets/alinikkhah2001/teacher-test-180-v1",
+      "selection": "/kaggle/input/datasets/alinikkhah2001/mapper-selection-v1",
+      "input_children": [
+        "datasets"
+      ]
+    },
+    {
+      "step": "stage_begin",
+      "elapsed": 9.93436713700001,
+      "staging": "/kaggle/working/eval-pipeline-heldoutv9/teacher-inputs",
+      "free_gib": 19.5
+    },
+    {
+      "step": "stage_inventory",
+      "elapsed": 10.966325756999993,
+      "n_files": 18,
+      "bytes": 2590941936
+    },
+    {
+      "step": "stage_manifest",
+      "elapsed": 50.44734223400002,
+      "path": "/kaggle/working/eval-pipeline-heldoutv9/teacher-inputs/manifest.json",
+      "roles_staged": [
+        "bert_tokenizer",
+        "environment",
+        "hps_tokenizer",
+        "sd_turbo"
+      ]
+    },
+    {
+      "step": "memsave_install",
+      "elapsed": 55.761840291,
+      "code": 0
+    },
+    {
+      "step": "stage_done",
+      "elapsed": 55.762903748000014,
+      "exists": true,
+      "free_gib": 17.06
+    },
+    {
+      "step": "selection_flat",
+      "elapsed": 55.79778162900001,
+      "path": "/kaggle/working/eval-pipeline-heldoutv9/selection_flat.json",
+      "kinds": [
+        "m1",
+        "m2",
+        "m3"
+      ]
+    },
+    {
+      "step": "inputs_manifest",
+      "elapsed": 55.798846798,
+      "path": "/kaggle/working/eval-pipeline-heldoutv9/teacher-inputs/manifest.json"
+    },
+    {
+      "step": "heldout_cmd",
+      "elapsed": 55.807383918,
+      "cmd": [
+        "/usr/bin/python3",
+        "-m",
+        "src.heldout_images",
+        "--dataset",
+        "/kaggle/input/datasets/alinikkhah2001/teacher-test-180-v1",
+        "--export",
+        "/kaggle/input/datasets/alinikkhah2001/mapper-real-export-v1",
+        "--selection",
+        "/kaggle/working/eval-pipeline-heldoutv9/selection_flat.json",
+        "--inputs",
+        "/kaggle/working/eval-pipeline-heldoutv9/teacher-inputs/manifest.json",
+        "--output",
+        "/kaggle/working/eval-pipeline-heldoutv9/heldout-images",
+        "--mapper-seed",
+        "1234",
+        "--release-test"
+      ]
+    },
+    {
+      "step": "heldout_exit",
+      "elapsed": 724.698480504,
+      "code": 0
+    },
+    {
+      "step": "heldout_zip",
+      "elapsed": 725.7220867159999,
+      "path": "/kaggle/working/eval-pipeline-heldoutv9/heldout-images.zip",
+      "bytes": 392971205,
+      "n_files": 3244
+    },
+    {
+      "step": "heldout_json_copied",
+      "elapsed": 725.724195123,
+      "name": "generation.json"
+    },
+    {
+      "step": "heldout_json_copied",
+      "elapsed": 725.725699072,
+      "name": "m3_failures.json"
+    },
+    {
+      "step": "heldout_json_copied",
+      "elapsed": 725.727451484,
+      "name": "completed-images.jsonl"
+    },
+    {
+      "step": "heldout_json_copied",
+      "elapsed": 725.728826404,
+      "name": "resume-identity.json"
+    },
+    {
+      "step": "heldout_tree_removed_after_zip",
+      "elapsed": 725.8286217489999
+    },
+    {
+      "step": "plots_done",
+      "elapsed": 725.8451488659999,
+      "n": 0
+    }
+  ],
+  "errors": [],
+  "score_files": [],
+  "status": "complete",
+  "elapsed_seconds": 725.84587227
+}

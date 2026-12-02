@@ -1,0 +1,30 @@
+% Conceptual recovery-gate explainer (no empirical numbers).
+\begin{center}
+\resizebox{0.92\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+  box/.style={draw,rounded corners=1.2pt,align=center,inner sep=3pt,minimum height=7mm},
+  good/.style={box,fill=green!12},
+  bad/.style={box,fill=red!10},
+  neut/.style={box,fill=black!4},
+  arr/.style={-{Latex[length=1.3mm]},semithick}]
+\node[neut] (rand) {$R_{\mathrm{random}}$};
+\node[neut,right=11mm of rand] (map) {$R_{\mathrm{mapper}}$};
+\node[neut,right=11mm of map] (tch) {$R_{\mathrm{teacher}}$};
+\node[below=8mm of map] (num) {numerator $R_{\mathrm{mapper}}-R_{\mathrm{random}}$};
+\node[above=8mm of map] (den) {denominator $R_{\mathrm{teacher}}-R_{\mathrm{random}}$};
+\draw[arr] (rand) -- (map);
+\draw[arr] (map) -- (tch);
+\draw[arr,dashed] (rand) |- (num);
+\draw[arr,dashed] (map) -- (num);
+\draw[arr,dashed] (rand) |- (den);
+\draw[arr,dashed] (tch) -- (den);
+\node[good,below=14mm of num] (ok) {if denom $\ge \tau$: report Recovery\%};
+\node[bad,below=14mm of den] (no) {if denom $< \tau$: withhold Recovery};
+\draw[arr] (num) -- (ok);
+\draw[arr] (den) -- (ok);
+\draw[arr] (den) -- (no);
+\end{tikzpicture}}
+\par\vspace{0.25em}
+\parbox{0.95\linewidth}{\footnotesize Recovery gate for higher-is-better metric $R$ (Eq.~\eqref{eq:recovery}).
+Threshold $\tau>0$ must be predeclared; this figure is a protocol schematic, not a measured result.}
+\end{center}

@@ -1,0 +1,312 @@
+[{"stream_name":"stderr","time":8.353620133,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.35366794,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.353674229,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.353678621,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.965939513,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.965983865,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.965992301,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.965996788,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.507999238,"data":"resolved export /kaggle/input/datasets/alinikkhah2001/mapper-real-export-v1\n"}
+,{"stream_name":"stderr","time":10.732055571,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":10.73254324,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":10.732557398,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":10.732562132,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":10.732565961,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":10.732569289,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":10.732572533,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":10.732576309,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":10.7325826,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.732587732,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":10.732591225,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":10.732594737,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.73259971,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":10.732603173,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":10.732606931,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.732610468,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-0'\n"}
+,{"stream_name":"stderr","time":10.868557248,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":10.869339892,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":10.869357643,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":10.86936198,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":10.869365818,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":10.869369033,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":10.869387315,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":10.869391748,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":10.869395158,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.869398484,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":10.869401953,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":10.869405127,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.86940833,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":10.869411807,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":10.869414968,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.869418102000001,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-1'\n"}
+,{"stream_name":"stderr","time":10.935041848000001,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":10.935064296,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":10.935070219,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":10.935074945,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":10.935079631,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":10.935083685,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":10.935088533,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":10.935092954,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":10.935098131,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.935102568,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":10.935107028000001,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":10.93511125,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.935115393,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":10.93511977,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":10.935123743,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.935127835,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-0'\n"}
+,{"stream_name":"stderr","time":10.935132263,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":10.935136189,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":10.935140448,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":10.935144666,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":10.935159086,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":10.935163125999999,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":10.93516691,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":10.935171064,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":10.93517597,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.935180118,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":10.935184327,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":10.935188243,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.935192193,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":10.935196483,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":10.935200258,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.93520428,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-1'\n"}
+,{"stream_name":"stderr","time":10.935219471,"data":"\n"}
+,{"stream_name":"stderr","time":10.93522283,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":10.935226485,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":10.935230396,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":10.935234918999999,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":10.93523931,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":10.935242894,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":10.935246407,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":10.935250608,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":10.935254642,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.935258408,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":10.935262882,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":10.935266528,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.935270246,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":10.935274126,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":10.935277798,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.935281608,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-0'\n"}
+,{"stream_name":"stderr","time":10.935285516,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":10.935289161,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":10.935293038,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":10.935301443,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":10.935305821,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":10.935309636,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":10.935313291,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":10.935317266,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":10.935321182,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.935324957,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":10.935328918,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":10.935332576,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.935336779,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":10.93534099,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":10.935344957,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.93534864,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-1'\n"}
+,{"stream_name":"stderr","time":11.02923541,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11.030190219,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":11.030215769,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":11.030254375,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11.030259743,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":11.030263738,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":11.030267189,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":11.030271079,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":11.030274892,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.030278758,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":11.030282609,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":11.030286256,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.030290165,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":11.030294308,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":11.030297617,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.030301264,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-2'\n"}
+,{"stream_name":"stderr","time":11.168545022,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11.169263243,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":11.169286338,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":11.169290968,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11.169294719,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":11.169298082,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":11.1693017,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":11.169306092,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":11.16931029,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.169313922,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":11.169318173,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":11.169321541,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.169324838,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":11.16932819,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":11.169331372,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.169334637,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-3'\n"}
+,{"stream_name":"stderr","time":11.231505372,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11.231528477,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":11.231533429,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":11.231537417,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11.23154138,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":11.231544843,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":11.231548535,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":11.231552538,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":11.231556055,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231559612,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":11.231563266,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":11.231566768,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231570093,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":11.231573726,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":11.231577011,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231580312,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-2'\n"}
+,{"stream_name":"stderr","time":11.231584319,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11.231596204,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":11.231599965,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":11.231603598,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11.231607377,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":11.231611055,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":11.23161479,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":11.231618563,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":11.23162204,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231625511,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":11.231629601,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":11.231633365,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231636833,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":11.231640374,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":11.231643704,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231647021,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-3'\n"}
+,{"stream_name":"stderr","time":11.231650769,"data":"\n"}
+,{"stream_name":"stderr","time":11.231653955,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11.231657336,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":11.23166097,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":11.231665581,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11.231669314,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":11.231672595,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":11.231675882,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":11.231679525,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":11.231683088,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231686559,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":11.231690434,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":11.231693808,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231697235,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":11.231707915,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":11.231711394,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231714638,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-2'\n"}
+,{"stream_name":"stderr","time":11.231721869,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11.231725319,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":11.231728861,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":11.231732383,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11.231736071,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":11.231739916,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":11.231743427,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":11.231746995,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":11.231750501,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.23175391,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":11.231760864,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":11.231764222,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231767732,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":11.231771324,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":11.231774592,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.231777926,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-3'\n"}
+,{"stream_name":"stderr","time":11.299966558,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11.30050802,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":11.300524321,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":11.300528713,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11.300532621,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":11.300536048,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":11.300540926,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":11.300550993,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":11.300553343,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.300555658,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":11.300557978,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":11.300560212,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.300562526,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":11.300565012,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":11.300567154,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.300578956,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-4'\n"}
+,{"stream_name":"stderr","time":11.502119396,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11.502144864,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":11.502149846,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":11.502153973,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11.502157845,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":11.502161512,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":11.502165187,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":11.502169127,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":11.502172726,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.502176155,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":11.502179995,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":11.502183145,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.502186242,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":11.50218949,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":11.502192782,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.502196047,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-4'\n"}
+,{"stream_name":"stderr","time":11.502199327,"data":"\n"}
+,{"stream_name":"stderr","time":11.502208995,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11.502211555,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":11.502214025,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":11.502216347,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11.502218935,"data":"    if __name__ == '__main__': main()\n"}
+,{"stream_name":"stderr","time":11.502221175,"data":"                               ~~~~^^\n"}
+,{"stream_name":"stderr","time":11.502223394,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 198, in main\n"}
+,{"stream_name":"stderr","time":11.502225739,"data":"    run(json.loads(Path(a.settings).read_text()), Path(a.code), Path(a.output))\n"}
+,{"stream_name":"stderr","time":11.502228081,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.502230314,"data":"  File \"/kaggle/working/path-suite-code-5/src/research_kaggle_runtime.py\", line 140, in run\n"}
+,{"stream_name":"stderr","time":11.502232633,"data":"    root.mkdir(parents=True, exist_ok=False)\n"}
+,{"stream_name":"stderr","time":11.502234825,"data":"    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.50223709,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n"}
+,{"stream_name":"stderr","time":11.502249799,"data":"    os.mkdir(self, mode)\n"}
+,{"stream_name":"stderr","time":11.502252131,"data":"    ~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.502254307,"data":"FileExistsError: [Errno 17] File exists: '/kaggle/working/path-suite-5-suitev1/trial-4'\n"}
+,{"stream_name":"stdout","time":11.816260329,"data":"{\n"}
+,{"stream_name":"stdout","time":11.81628501,"data":"  \"path\": 5,\n"}
+,{"stream_name":"stdout","time":11.816290046,"data":"  \"tests\": {\n"}
+,{"stream_name":"stdout","time":11.816294063,"data":"    \"suite_report_exists\": true,\n"}
+,{"stream_name":"stdout","time":11.816298098,"data":"    \"n_trial_dirs\": 5,\n"}
+,{"stream_name":"stdout","time":11.816302563,"data":"    \"n_plots\": 0,\n"}
+,{"stream_name":"stdout","time":11.816307205,"data":"    \"n_errors\": 5,\n"}
+,{"stream_name":"stdout","time":11.816311524,"data":"    \"n_ok\": 0\n"}
+,{"stream_name":"stdout","time":11.816315486,"data":"  },\n"}
+,{"stream_name":"stdout","time":11.816319827000001,"data":"  \"selection\": null\n"}
+,{"stream_name":"stdout","time":11.81632377,"data":"}\n"}
+,{"stream_name":"stdout","time":11.904053552,"data":"{\n"}
+,{"stream_name":"stdout","time":11.904084291,"data":"  \"path\": 5,\n"}
+,{"stream_name":"stdout","time":11.904089066000001,"data":"  \"tests\": {\n"}
+,{"stream_name":"stdout","time":11.904092771,"data":"    \"suite_report_exists\": true,\n"}
+,{"stream_name":"stdout","time":11.904096145,"data":"    \"n_trial_dirs\": 5,\n"}
+,{"stream_name":"stdout","time":11.904099612,"data":"    \"n_plots\": 0,\n"}
+,{"stream_name":"stdout","time":11.904114682,"data":"    \"n_errors\": 5,\n"}
+,{"stream_name":"stdout","time":11.904118493,"data":"    \"n_ok\": 0\n"}
+,{"stream_name":"stdout","time":11.904121642,"data":"  },\n"}
+,{"stream_name":"stdout","time":11.904125194,"data":"  \"selection\": null\n"}
+,{"stream_name":"stdout","time":11.904128646,"data":"}\n"}
+,{"stream_name":"stderr","time":12.137786262,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":12.138431356,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":12.138447477,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":12.138460354,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":12.138472279,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":12.13847936,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":12.138481706,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":12.138483955,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":12.138486467,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":12.13848874,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":12.13849098,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":12.138493291,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":12.138503411,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":12.138506641,"data":"CalledProcessError                        Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":12.138528462,"data":"/tmp/ipykernel_23/4234257598.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":12.138532716,"data":"     48     cmd += ['--trials', SETTINGS['trials']]\n"}
+,{"stream_name":"stderr","time":12.138536392,"data":"     49 print('resolved export', export, flush=True)\n"}
+,{"stream_name":"stderr","time":12.138539801,"data":"---\u003e 50 subprocess.run(cmd, cwd=str(code), env=env, check=True)\n"}
+,{"stream_name":"stderr","time":12.138543679,"data":"     51 print((out / 'suite_report.json').read_text()[:2000])\n"}
+,{"stream_name":"stderr","time":12.138547551,"data":"\n"}
+,{"stream_name":"stderr","time":12.138550684,"data":"/usr/lib/python3.13/subprocess.py in run(input, capture_output, timeout, check, *popenargs, **kwargs)\n"}
+,{"stream_name":"stderr","time":12.138554129,"data":"    576         retcode = process.poll()\n"}
+,{"stream_name":"stderr","time":12.138557402,"data":"    577         if check and retcode:\n"}
+,{"stream_name":"stderr","time":12.138560571,"data":"--\u003e 578             raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":12.138563978,"data":"    579                                      output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":12.138567359,"data":"    580     return CompletedProcess(process.args, retcode, stdout, stderr)\n"}
+,{"stream_name":"stderr","time":12.138570736,"data":"\n"}
+,{"stream_name":"stderr","time":12.138575287,"data":"CalledProcessError: Command '['/usr/bin/python3', '-m', 'src.path_suite_runner', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1', '--path', '5', '--export-mount', '/kaggle/input/datasets/alinikkhah2001/mapper-real-export-v1', '--device', 'cuda', '--mode', 'real', '--sidecar-mount', '/kaggle/input/SIDECAR', '--watchdog-seconds', '28800']' returned non-zero exit status 1.\n"}
+,{"stream_name":"stderr","time":12.138584901,"data":"\n"}
+,{"stream_name":"stderr","time":14.429380644,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":14.429409136,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":14.580947094999999,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":14.580988047,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15.346927147,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":15.423159819,"data":"[NbConvertApp] Writing 419591 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":17.941792662,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":18.465017302,"data":"[NbConvertApp] Writing 708608 bytes to __results__.html\n"}
+]

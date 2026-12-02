@@ -1,0 +1,112 @@
+{
+  "schema": "short-reno-gate-warmstart-latents-v1",
+  "init_file": "teacher.npy",
+  "not_initial_npy": true,
+  "on_disk_shape": [
+    4,
+    64,
+    64
+  ],
+  "batched_shape": [
+    1,
+    4,
+    64,
+    64
+  ],
+  "batch_rule": "np.expand_dims(array, 0) on float32 (4, 64, 64); exactly one seed; noun prompts omitted",
+  "selection_rule": "highest best_index, then smaller seed integer; never stack seeds",
+  "noun_prompt_ids_randn": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181"
+  ],
+  "replaces_primary_autopush": false,
+  "prompts": [
+    {
+      "prompt_id": "color_val:12",
+      "seed": "9261708279818731131",
+      "best_index": 48,
+      "sha256": "0657d609b77c118a4b8abb6383c12474d24a4730aa606e22011b33ffd05ad065",
+      "file": "teacher_latents/color_val_12.npy",
+      "source_teacher_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2784778a12bece4bb57aba2f1dd3505cb7b81ae5d237c68ff5836857f041a5aa/teacher.npy",
+      "on_disk_shape": [
+        4,
+        64,
+        64
+      ],
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "unused_teacher_seeds": [
+        {
+          "seed": "821832794046793267",
+          "best_index": 46,
+          "reason": "batch_is_1"
+        }
+      ]
+    },
+    {
+      "prompt_id": "color_val:281",
+      "seed": "4893686914086676541",
+      "best_index": 43,
+      "sha256": "20f2e40305585d3f63e4065ace73ff57a221fef0ca21ba6489fb85646902fc7c",
+      "file": "teacher_latents/color_val_281.npy",
+      "source_teacher_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/06cfb4be9cf14ba9c7d4b6758a39e48d76c85a0a6e90c916e41a57411696d53a/teacher.npy",
+      "on_disk_shape": [
+        4,
+        64,
+        64
+      ],
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "unused_teacher_seeds": []
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "seed": "766712249599464962",
+      "best_index": 49,
+      "sha256": "925ee31efafe82c98774c5d7ed5fd8bd4dec8b87ad6797f24dc709de8acb4141",
+      "file": "teacher_latents/shape_val_91.npy",
+      "source_teacher_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/6f5f9966047e8dac98be0b3340a1968b5158665ce5d978b4b104339b89db7e4a/teacher.npy",
+      "on_disk_shape": [
+        4,
+        64,
+        64
+      ],
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "unused_teacher_seeds": []
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "seed": "74022904943108912",
+      "best_index": 48,
+      "sha256": "7067cf1a207f447f87b559c1af391d2133a3e77fd74c5755ea94ef00db19c195",
+      "file": "teacher_latents/texture_val_30.npy",
+      "source_teacher_npy": "artifacts/kaggle_teacher_expscale1_primary_dl/teacher-expscale-shard-1-of-2/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf/teacher.npy",
+      "on_disk_shape": [
+        4,
+        64,
+        64
+      ],
+      "batched_shape": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "unused_teacher_seeds": []
+    }
+  ]
+}

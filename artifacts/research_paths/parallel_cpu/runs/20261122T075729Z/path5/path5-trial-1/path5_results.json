@@ -1,0 +1,222 @@
+{
+  "checkpoint_sha256": "b62803dc3a0e4f6ed4c0f5e8f547efb19fce0f183aae8fbd86568cd5a9c75b4d",
+  "history": [
+    {
+      "epoch": 1,
+      "last_batch": {
+        "gate_balance": 0.010603204369544983,
+        "gate_entropy": 0.6825439929962158,
+        "mixture_loss": 0.7780050039291382,
+        "rank_loss": 0.06553328782320023
+      }
+    }
+  ],
+  "label": "synthetic_fixture_not_research",
+  "peak_cuda_allocated_bytes": null,
+  "peak_cuda_reserved_bytes": null,
+  "selected": {
+    "metrics": {
+      "group_ids": [
+        "b",
+        "b",
+        "c"
+      ],
+      "identity_mse": {
+        "bootstrap_95": [
+          0.010000000707805157,
+          0.010000000707805157
+        ],
+        "draws": 1000,
+        "group_mean": 0.010000000707805157,
+        "groups": 2,
+        "seed": 999
+      },
+      "latent_diversity": {
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "draws": 1000,
+        "group_mean": 0.0,
+        "groups": 2,
+        "seed": 999
+      },
+      "mse": {
+        "bootstrap_95": [
+          7.240714104683743e-13,
+          7.484456305585641e-13
+        ],
+        "draws": 1000,
+        "group_mean": 7.362585205134692e-13,
+        "groups": 2,
+        "seed": 999
+      },
+      "normalized_correction_log_likelihood_per_coordinate": {
+        "bootstrap_95": [
+          -0.7774792611598969,
+          -0.7768982648849487
+        ],
+        "draws": 1000,
+        "group_mean": -0.7771887630224228,
+        "groups": 2,
+        "seed": 999
+      },
+      "paired_mse_difference_vs_identity": {
+        "bootstrap_95": [
+          -0.010000000707081085,
+          -0.01000000070705671
+        ],
+        "draws": 1000,
+        "group_mean": -0.010000000707068898,
+        "groups": 2,
+        "seed": 999
+      },
+      "per_example_mse": [
+        7.926602083041523e-13,
+        7.042310528129758e-13,
+        7.240714104683743e-13
+      ],
+      "records": [
+        {
+          "components": [
+            0
+          ],
+          "predicted_errors": [],
+          "seeds": [
+            8448063015082467803
+          ],
+          "selected": 0
+        },
+        {
+          "components": [
+            0
+          ],
+          "predicted_errors": [],
+          "seeds": [
+            1319963880540550491
+          ],
+          "selected": 0
+        },
+        {
+          "components": [
+            0
+          ],
+          "predicted_errors": [],
+          "seeds": [
+            4727414648450029562
+          ],
+          "selected": 0
+        }
+      ]
+    },
+    "setting": {
+      "count": 1,
+      "noise_scale": 1.0,
+      "policy": "first"
+    }
+  },
+  "training_seconds": 0.01386783300404204,
+  "validation": [
+    {
+      "metrics": {
+        "group_ids": [
+          "b",
+          "b",
+          "c"
+        ],
+        "identity_mse": {
+          "bootstrap_95": [
+            0.010000000707805157,
+            0.010000000707805157
+          ],
+          "draws": 1000,
+          "group_mean": 0.010000000707805157,
+          "groups": 2,
+          "seed": 999
+        },
+        "latent_diversity": {
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "draws": 1000,
+          "group_mean": 0.0,
+          "groups": 2,
+          "seed": 999
+        },
+        "mse": {
+          "bootstrap_95": [
+            7.240714104683743e-13,
+            7.484456305585641e-13
+          ],
+          "draws": 1000,
+          "group_mean": 7.362585205134692e-13,
+          "groups": 2,
+          "seed": 999
+        },
+        "normalized_correction_log_likelihood_per_coordinate": {
+          "bootstrap_95": [
+            -0.7774792611598969,
+            -0.7768982648849487
+          ],
+          "draws": 1000,
+          "group_mean": -0.7771887630224228,
+          "groups": 2,
+          "seed": 999
+        },
+        "paired_mse_difference_vs_identity": {
+          "bootstrap_95": [
+            -0.010000000707081085,
+            -0.01000000070705671
+          ],
+          "draws": 1000,
+          "group_mean": -0.010000000707068898,
+          "groups": 2,
+          "seed": 999
+        },
+        "per_example_mse": [
+          7.926602083041523e-13,
+          7.042310528129758e-13,
+          7.240714104683743e-13
+        ],
+        "records": [
+          {
+            "components": [
+              0
+            ],
+            "predicted_errors": [],
+            "seeds": [
+              8448063015082467803
+            ],
+            "selected": 0
+          },
+          {
+            "components": [
+              0
+            ],
+            "predicted_errors": [],
+            "seeds": [
+              1319963880540550491
+            ],
+            "selected": 0
+          },
+          {
+            "components": [
+              0
+            ],
+            "predicted_errors": [],
+            "seeds": [
+              4727414648450029562
+            ],
+            "selected": 0
+          }
+        ]
+      },
+      "setting": {
+        "count": 1,
+        "noise_scale": 1.0,
+        "policy": "first"
+      }
+    }
+  ]
+}

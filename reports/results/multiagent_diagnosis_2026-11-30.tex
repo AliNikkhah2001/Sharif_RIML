@@ -1,0 +1,118 @@
+\subsection*{Multi-agent diagnosis (2026-11-30)}
+\label{sec:multiagent-diagnosis}
+\noindent\textit{Preliminary synthesis from Researcher + Evaluator diagnostics on frozen artifacts.
+Numbers are measured; no promote-gate success is claimed.
+Sources: \path{artifacts/multiagent\_diagnosis/}.}
+
+\paragraph{Verdict.}
+Supervised ReNO$\to$mapper MSE amortization is \textbf{not} a viable route to the promote gate
+(val MSE~$\ll 0.03$ \textbf{or} clear held-out VQA win).
+More data/compute under the same objective will not move val MSE from ${\sim}0.0415$ to $\ll 0.03$.
+Distinguishable gains require test-time reward optimization and/or true HyperNoise reward-tilt amortization,
+with sealed VQA as the primary success metric.
+Local residual code remains supervised MSE to $z^*$, distinct from paper HyperNoise.
+
+\paragraph{A --- Identity floor (dedup validation).}
+\begin{center}\footnotesize\begin{tabular}{lr}
+\hline
+Quantity & Value \\
+\hline
+Identity floor $\mathbb{E}\|y-z\|^2$ & $0.041623$ \\
+p10 / p50 / p90 identity MSE & $0.0327$ / $0.0416$ / $0.0510$ \\
+Frac.\ samples with identity MSE $<0.03$ & $5.1\%$ \\
+$R^2$ of identity vs $\mathrm{Var}(y)$ & $0.960$ \\
+$\mathrm{rms}(\Delta)/\mathrm{rms}(z)$ & $0.204$ \\
+Shuffle-$z$ MSE (pairing destroyed) & ${\approx}2.03$ \\
+\hline
+\end{tabular}\end{center}
+
+\paragraph{B --- Measured HyperNoise / residual MSE gaps.}
+\begin{center}\footnotesize\begin{tabular}{lrrr}
+\hline
+Run & $n_{\mathrm{train}}$ & Best val MSE & Gap (id$-$best) \\
+\hline
+local\_v1 & $1080$ & $0.041376$ & $1.45\times 10^{-4}$ \\
+merged\_v1 & $1352$ & $0.041279$ & $1.99\times 10^{-4}$ \\
+merged\_v2 (pre-dedup) & $2056$ & $0.041434$ & $2.18\times 10^{-4}$ \\
+merged\_v2\_dedup & $1714$ & $0.041421$ & $2.02\times 10^{-4}$ \\
+\hline
+\end{tabular}\end{center}
+All gaps $<0.5\%$ relative; none approach MSE~$0.03$. Dedup merge does not beat prior merged best.
+
+\paragraph{C --- Scale-law / backoff.}
+\begin{center}\footnotesize\begin{tabular}{lr}
+\hline
+Quantity & Value \\
+\hline
+Gap needed for MSE~$=0.03$ & $1.16\times 10^{-2}$ \\
+Inv-$n$ asymptote gap (hist / subsample) & ${\approx}3.0\times 10^{-4}$ / ${\approx}2.0\times 10^{-4}$ \\
+Asymp.\ MSE (hist / subsample) & ${\approx}0.04133$ / ${\approx}0.04143$ \\
+Predicted gap at $10\times n$ & ${\sim}1.9$--$2.9\times 10^{-4}$ \\
+$n$ under power-law to reach gate & null \\
+More data alone plausible for $0.03$? & \textbf{false} \\
+\hline
+\end{tabular}\end{center}
+
+\paragraph{D --- Oracle / capacity probes.}
+\begin{center}\footnotesize\begin{tabular}{lrc}
+\hline
+Probe & MSE & Hits $0.03$? \\
+\hline
+Identity val & $0.041623$ & no \\
+Memorize val$\to$val (20~ep) & $0.041066$ & \textbf{no} \\
+Train self-fit ($n{=}400$) & $0.040781$ & no \\
+Sibling-seed mean $\Delta$ (in-prompt) & $0.0522$ & no (worse) \\
+\hline
+\end{tabular}\end{center}
+Teacher $\Delta$ is seed/$z$-specific, not a shared prompt-level offset.
+Even same-set memorization fails the absolute MSE gate for this model class.
+
+\paragraph{E --- Held-out VQA and correction alignment.}
+\begin{center}\footnotesize\begin{tabular}{lrrr}
+\hline
+Method & Equal-cat VQA & Latent MSE vs $z^*$ & Corr.\ cosine \\
+\hline
+random & $0.6135$ & $0.040773$ & --- \\
+teacher & $0.7427$ & $0$ & $1$ \\
+M1 & $0.5890$ & $0.040708$ & $0.049$ \\
+M2 & $0.5881$ & $0.040674$ & $0.054$ \\
+\hline
+\end{tabular}\end{center}
+M1/M2 fail every VQA distinguishable bar (practical $+0.02$, strong $+0.065$).
+Dedup ckpt mean $\cos(\widehat\Delta,\Delta)\approx 0.071$; predicted $\Delta$ energy ${\approx}0.72\%$ of true.
+
+\paragraph{F --- TTO proxy (positive control; not live reward).}
+On $64$ val pairs, Adam steps minimizing $\|z-y\|^2$: identity $0.0414$;
+$5$ steps $0.0072$ (hits $<0.03$); $10$ steps $0.0036$; $40$ steps $0.00019$.
+Proxy caveat: teacher latent stand-in, not BLIP-VQA/reward. Shows optimization can reach the
+MSE gate when the objective sees the right signal; feedforward $\Delta$ amortization does not.
+
+\begin{center}
+\includegraphics[width=0.48\linewidth]{figures/measured/multiagent_diagnosis/A_residual_magnitude_hist.png}\hfill
+\includegraphics[width=0.48\linewidth]{figures/measured/multiagent_diagnosis/B_scale_law_gap_vs_n.png}\\[0.35em]
+\includegraphics[width=0.48\linewidth]{figures/measured/multiagent_diagnosis/C_oracle_capacity.png}\hfill
+\includegraphics[width=0.48\linewidth]{figures/measured/multiagent_diagnosis/E_distinguishable_thresholds.png}\\[0.25em]
+\parbox{0.95\linewidth}{\footnotesize
+Figures from \path{artifacts/multiagent\_diagnosis/figures/}
+(A residual magnitude; B scale-law gap vs $n$; C oracle/capacity; E distinguishable thresholds).
+Copied under \path{reports/figures/measured/multiagent\_diagnosis/}.}
+\end{center}
+
+\paragraph{Ranked next experiments.}
+\begin{center}\footnotesize\begin{tabular}{clp{0.52\linewidth}}
+\hline
+\# & Path & Pass / fail sketch \\
+\hline
+1 & GPU short ReNO TTO $\{5,10,20\}$ &
+  Pass: sealed VQA $\ge$ random+$0.03$; fail: no lift in budget. \\
+2 & True HyperNoise reward-tilt LoRA &
+  Pass: reward student beats MSE-LoRA on sealed VQA by $\ge 0.03$. \\
+3 & LoRA MSE vs LoRA reward ablation &
+  Isolates objective vs architecture; pre-register cosine/VQA bars. \\
+4 & Gate recalibration (process) &
+  VQA primary; MSE~$\ll 0.03$ stretch diagnostic only. \\
+\hline
+\end{tabular}\end{center}
+Deprecated: scaling FiLM/ConvResidualHyperNoise MSE pair counts as the mainline.
+Backup after TTO headroom: LeNO / Local GRPO (arXiv:2611.06255).
+Full JSON: \path{artifacts/multiagent\_diagnosis/combined\_path\_selection.json}.

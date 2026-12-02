@@ -1,0 +1,105 @@
+{
+  "schema": "overnight-orchestrator-v1",
+  "deadline": "2026-11-28T06:05:01.497590+00:00",
+  "phase": "paths",
+  "known": {
+    "0": [
+      "secondary",
+      "alinikkhahiyan/mapper-export-trial-trial0r3-m1w16"
+    ],
+    "1": [
+      "primary",
+      "alinikkhah2001/mapper-export-trial-trial1r2-m1w32"
+    ],
+    "2": [
+      "secondary",
+      "alinikkhahiyan/mapper-export-trial-t2-m1w32-lr0p0003"
+    ],
+    "3": [
+      "primary",
+      "alinikkhah2001/mapper-export-trial-t3-m2w16-lr0p001"
+    ],
+    "4": [
+      "secondary",
+      "alinikkhahiyan/mapper-export-trial-t4-m2w32-lr0p001"
+    ],
+    "5": [
+      "primary",
+      "alinikkhah2001/mapper-export-trial-t5-m2w32-lr0p001"
+    ],
+    "6": [
+      "secondary",
+      "alinikkhahiyan/mapper-export-trial-t6-m3w16-lr0p001"
+    ],
+    "7": [
+      "primary",
+      "alinikkhah2001/mapper-export-trial-t7-m3w32-lr0p001"
+    ],
+    "8": [
+      "secondary",
+      "alinikkhahiyan/mapper-export-trial-t8-m3w32-lr0p0003"
+    ]
+  },
+  "pushed_paths": [
+    "alinikkhah2001/research-path3-realexpt1",
+    "alinikkhah2001/research-path5-realexpt0",
+    "alinikkhahiyan/research-path4-realexpt0",
+    "alinikkhahiyan/research-path2-realexpt0"
+  ],
+  "selection_done": true,
+  "errors": [],
+  "done_trials": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "primary_auth_ok": true,
+  "secondary_auth_ok": true,
+  "pending_trials": [],
+  "active": {
+    "primary": null,
+    "secondary": null
+  },
+  "kind_coverage": {
+    "m1": [
+      0,
+      1,
+      2
+    ],
+    "m2": [
+      3,
+      4,
+      5
+    ],
+    "m3": [
+      6,
+      7,
+      8
+    ]
+  },
+  "updated_at": "2026-11-27T20:06:12.982597+00:00",
+  "selection_path": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/selection.json",
+  "selection_fingerprint": [
+    "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/trial0/mapper-trial0r3-m1w16/trial",
+    "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/trial1/mapper-trial1r2-m1w32/trial",
+    "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/trial2/mapper-t2-m1w32-lr0p0003/trial",
+    "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/trial3/mapper-t3-m2w16-lr0p001/trial",
+    "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/trial4/mapper-t4-m2w32-lr0p001/trial",
+    "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/trial5/mapper-t5-m2w32-lr0p001/trial",
+    "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/trial6/mapper-t6-m3w16-lr0p001/trial",
+    "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/trial7/mapper-t7-m3w32-lr0p001/trial",
+    "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/trial8/mapper-t8-m3w32-lr0p0003/trial"
+  ],
+  "path_started": [
+    "alinikkhah2001/research-path3-realexpt1",
+    "alinikkhah2001/research-path5-realexpt0",
+    "alinikkhahiyan/research-path2-realexpt0",
+    "alinikkhahiyan/research-path4-realexpt0"
+  ]
+}

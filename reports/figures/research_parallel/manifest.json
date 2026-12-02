@@ -1,0 +1,87 @@
+[
+  {
+    "name": "01_system_architecture",
+    "paths": [
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/01_system_architecture.png",
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/01_system_architecture.svg"
+    ],
+    "data_sources": [
+      "artifacts/pipeline_notebook_run/final_dashboard.json",
+      "artifacts/pipeline_notebook_run/inventory.json",
+      "reports/layout-common.sty (planned pipeline schematic)"
+    ]
+  },
+  {
+    "name": "02_research_paths_concept",
+    "paths": [
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/02_research_paths_concept.png",
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/02_research_paths_concept.svg"
+    ],
+    "data_sources": [
+      "configs/path1_semantic_routing.json",
+      "configs/path2_sweep.json",
+      "configs/path3_sweep.json",
+      "configs/path4_geometry.json",
+      "configs/path5_sweep.json",
+      "reports/path-1.tex \u2026 path-5.tex (titles)"
+    ]
+  },
+  {
+    "name": "03_teacher_coverage_progress",
+    "paths": [
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/03_teacher_coverage_progress.png",
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/03_teacher_coverage_progress.svg"
+    ],
+    "data_sources": [
+      "artifacts/pipeline_notebook_run/inventory.json",
+      "artifacts/kaggle_fresh12_outputs/shard0/.../status.json",
+      "artifacts/kaggle_fresh15_shard1/.../status.json"
+    ]
+  },
+  {
+    "name": "04_mapper_trial_matrix",
+    "paths": [
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/04_mapper_trial_matrix.png",
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/04_mapper_trial_matrix.svg"
+    ],
+    "data_sources": [
+      "configs/mapper_sweep_real.json",
+      "artifacts/pipeline_notebook_run/mapper_report.json"
+    ]
+  },
+  {
+    "name": "05_report_variants_divergence",
+    "paths": [
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/05_report_variants_divergence.png",
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/05_report_variants_divergence.svg"
+    ],
+    "data_sources": [
+      "reports/report-body.tex",
+      "reports/variant-1-balanced.tex \u2026 variant-5-annotated.tex",
+      "reports/path-1.tex \u2026 path-5.tex"
+    ]
+  },
+  {
+    "name": "06_teacher_best_index_hist",
+    "paths": [
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/06_teacher_best_index_hist.png",
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/06_teacher_best_index_hist.svg"
+    ],
+    "data_sources": [
+      "artifacts/kaggle_shard0_extracted/.../dataset/records/*.json",
+      "artifacts/kaggle_shard1_extracted/.../dataset/records/*.json",
+      "artifacts/pipeline_notebook_run/teacher_record_analysis.json"
+    ]
+  },
+  {
+    "name": "07_teacher_trace_reward_summary",
+    "paths": [
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/07_teacher_trace_reward_summary.png",
+      "/Users/alinikkhah/Documents/RIML/Intro/reports/figures/research_parallel/07_teacher_trace_reward_summary.svg"
+    ],
+    "data_sources": [
+      "teacher record JSON traces (payload.teacher.trace[].weighted_reward_loss)",
+      "882 records across shard0 + shard1 extracted datasets"
+    ]
+  }
+]

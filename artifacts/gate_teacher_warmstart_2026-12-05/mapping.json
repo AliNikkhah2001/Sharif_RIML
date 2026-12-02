@@ -1,0 +1,209 @@
+{
+  "schema": "gate-teacher-warmstart-v1",
+  "ts": "2026-12-01T13:08:42.486272+00:00",
+  "timing_files_in_pairs": 3610,
+  "sd_turbo_loaded": false,
+  "decoded_latents": false,
+  "arrays_checked_for_shape": true,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "visual_pass": null,
+  "primary_autopush": {
+    "kernel_path": "notebooks/kaggle_short_reno_gate",
+    "kernel_id": "alinikkhah2001/reno-short-multireward-gate-v1",
+    "init": "torch.randn",
+    "n_points": 50,
+    "updates": 49,
+    "uses_warm_start_mapping": false,
+    "unchanged": true
+  },
+  "warm_start": {
+    "init_file": "teacher.npy",
+    "meaning": "optimized_latent, the same tensor as the teacher best_latent",
+    "on_disk_shape": [
+      4,
+      64,
+      64
+    ],
+    "dtype": "float32",
+    "gate_latent_shape": [
+      1,
+      4,
+      64,
+      64
+    ],
+    "unsqueeze_leading_one": true,
+    "initial_npy_is_the_warm_start": false,
+    "initial_npy_meaning": "Gaussian the teacher trajectory started from"
+  },
+  "present_prompt_ids": [
+    "color_val:12",
+    "color_val:281",
+    "shape_val:91",
+    "texture_val:30"
+  ],
+  "absent_prompt_ids": [
+    "color_val:134",
+    "color_val:136",
+    "color_val:193",
+    "shape_val:181",
+    "shape_val:297",
+    "shape_val:83",
+    "shape_val:96",
+    "texture_val:132",
+    "texture_val:15",
+    "texture_val:207",
+    "texture_val:72"
+  ],
+  "noun_gate_prompt_ids": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181"
+  ],
+  "noun_gate_with_latent": [],
+  "n_prompts": 4,
+  "n_seeds": 5,
+  "rejected_seeds": [],
+  "prompts": [
+    {
+      "prompt_id": "color_val:12",
+      "category": "color",
+      "text": "a red bear and a brown book",
+      "noun_gate": false,
+      "seeds": [
+        {
+          "seed": "821832794046793267",
+          "folder": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2d10cd582160b7f5ff97d156d5f7fa912fa4d7f1883a84c350c1eb65c2102302",
+          "initial_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2d10cd582160b7f5ff97d156d5f7fa912fa4d7f1883a84c350c1eb65c2102302/initial.npy",
+          "teacher_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2d10cd582160b7f5ff97d156d5f7fa912fa4d7f1883a84c350c1eb65c2102302/teacher.npy",
+          "warm_start_init": "teacher.npy",
+          "initial_sha256": "7c63e3bdf3b22ea56e79d9669bff37d597d1cec7fda86e05b9c656305ab49219",
+          "teacher_sha256": "0a65252a5f1abb58642dc1addf3d19a7bad25a4867c1dd14d4d7f4cb7126ea51",
+          "sha256_matches_timing": true,
+          "shape": [
+            4,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "best_index": 46,
+          "image_present": true,
+          "n_copies_on_disk": 1,
+          "alternate_teacher_npy": [],
+          "skipped_copies": []
+        },
+        {
+          "seed": "9261708279818731131",
+          "folder": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2784778a12bece4bb57aba2f1dd3505cb7b81ae5d237c68ff5836857f041a5aa",
+          "initial_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2784778a12bece4bb57aba2f1dd3505cb7b81ae5d237c68ff5836857f041a5aa/initial.npy",
+          "teacher_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/2784778a12bece4bb57aba2f1dd3505cb7b81ae5d237c68ff5836857f041a5aa/teacher.npy",
+          "warm_start_init": "teacher.npy",
+          "initial_sha256": "8960374218828b8c8996e5c8a431286e8d55c2a1ec96c43d24c53913761d4e1c",
+          "teacher_sha256": "0657d609b77c118a4b8abb6383c12474d24a4730aa606e22011b33ffd05ad065",
+          "sha256_matches_timing": true,
+          "shape": [
+            4,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "best_index": 48,
+          "image_present": true,
+          "n_copies_on_disk": 1,
+          "alternate_teacher_npy": [],
+          "skipped_copies": []
+        }
+      ]
+    },
+    {
+      "prompt_id": "color_val:281",
+      "category": "color",
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "noun_gate": false,
+      "seeds": [
+        {
+          "seed": "4893686914086676541",
+          "folder": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/06cfb4be9cf14ba9c7d4b6758a39e48d76c85a0a6e90c916e41a57411696d53a",
+          "initial_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/06cfb4be9cf14ba9c7d4b6758a39e48d76c85a0a6e90c916e41a57411696d53a/initial.npy",
+          "teacher_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/06cfb4be9cf14ba9c7d4b6758a39e48d76c85a0a6e90c916e41a57411696d53a/teacher.npy",
+          "warm_start_init": "teacher.npy",
+          "initial_sha256": "f881e0ec0a9636eca9ff05ce8cd9e896cbe9d1c9624c101a63a283d193381a2c",
+          "teacher_sha256": "20f2e40305585d3f63e4065ace73ff57a221fef0ca21ba6489fb85646902fc7c",
+          "sha256_matches_timing": true,
+          "shape": [
+            4,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "best_index": 43,
+          "image_present": true,
+          "n_copies_on_disk": 1,
+          "alternate_teacher_npy": [],
+          "skipped_copies": []
+        }
+      ]
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "category": "shape",
+      "text": "a big tiger and a small kitten",
+      "noun_gate": false,
+      "seeds": [
+        {
+          "seed": "766712249599464962",
+          "folder": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/6f5f9966047e8dac98be0b3340a1968b5158665ce5d978b4b104339b89db7e4a",
+          "initial_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/6f5f9966047e8dac98be0b3340a1968b5158665ce5d978b4b104339b89db7e4a/initial.npy",
+          "teacher_npy": "artifacts/kaggle_teacher_downloads/alinikkhahiyan__reno-teacher-expscalev2-2-of-4/teacher-expscalev2-shard-2-of-4/dataset/pairs/6f5f9966047e8dac98be0b3340a1968b5158665ce5d978b4b104339b89db7e4a/teacher.npy",
+          "warm_start_init": "teacher.npy",
+          "initial_sha256": "63a7fe7f28af05ea68d21701ce1558b80906148b6cd188466b566da9bd4f8726",
+          "teacher_sha256": "925ee31efafe82c98774c5d7ed5fd8bd4dec8b87ad6797f24dc709de8acb4141",
+          "sha256_matches_timing": true,
+          "shape": [
+            4,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "best_index": 49,
+          "image_present": true,
+          "n_copies_on_disk": 1,
+          "alternate_teacher_npy": [],
+          "skipped_copies": []
+        }
+      ]
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "category": "texture",
+      "text": "a plastic container and a glass jar",
+      "noun_gate": false,
+      "seeds": [
+        {
+          "seed": "74022904943108912",
+          "folder": "artifacts/kaggle_teacher_expscale1_primary_dl/teacher-expscale-shard-1-of-2/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf",
+          "initial_npy": "artifacts/kaggle_teacher_expscale1_primary_dl/teacher-expscale-shard-1-of-2/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf/initial.npy",
+          "teacher_npy": "artifacts/kaggle_teacher_expscale1_primary_dl/teacher-expscale-shard-1-of-2/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf/teacher.npy",
+          "warm_start_init": "teacher.npy",
+          "initial_sha256": "e5addb30aeebc950276d9dbacc6695a810cc8de0fbf093db8517b50dfcc4044c",
+          "teacher_sha256": "7067cf1a207f447f87b559c1af391d2133a3e77fd74c5755ea94ef00db19c195",
+          "sha256_matches_timing": true,
+          "shape": [
+            4,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "best_index": 48,
+          "image_present": true,
+          "n_copies_on_disk": 3,
+          "alternate_teacher_npy": [
+            "artifacts/kaggle_teacher_expscale_resume_r1/provenance_shard1/original-output/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf/teacher.npy",
+            "artifacts/kaggle_teacher_downloads/alinikkhah2001__reno-teacher-expscale-1-of-2_authed/teacher-expscale-shard-1-of-2/dataset/pairs/52f498a914f4630937155e532cc19492e7b8fa23f4a654378b0a06a18b2ccbaf/teacher.npy"
+          ],
+          "skipped_copies": []
+        }
+      ]
+    }
+  ]
+}

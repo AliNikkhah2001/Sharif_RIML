@@ -1,0 +1,83 @@
+{
+  "schema": "short-tto-mps-v2-ir-rescore-v1",
+  "n": 8,
+  "mean_ir_identity": 0.640240054577589,
+  "mean_ir_best": 1.551721453666687,
+  "mean_delta": 0.911481399089098,
+  "frac_improved": 1.0,
+  "distinguishable_reward_lift_ge_0_05": true,
+  "rows": [
+    {
+      "i": 0,
+      "prompt_id": "texture_val:132",
+      "text": "a rubber tire and a fluffy rug",
+      "ir_identity": 1.649831771850586,
+      "ir_best": 1.8854644298553467,
+      "delta": 0.23563265800476074,
+      "train_delta": 0.2183387279510498
+    },
+    {
+      "i": 1,
+      "prompt_id": "color_val:281",
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "ir_identity": -0.5655854344367981,
+      "ir_best": 1.4263752698898315,
+      "delta": 1.9919607043266296,
+      "train_delta": 1.952172040939331
+    },
+    {
+      "i": 2,
+      "prompt_id": "shape_val:181",
+      "text": "a pyramidal mountain and a conical volcano",
+      "ir_identity": 1.4731900691986084,
+      "ir_best": 1.8883910179138184,
+      "delta": 0.41520094871520996,
+      "train_delta": 0.41364192962646484
+    },
+    {
+      "i": 3,
+      "prompt_id": "texture_val:15",
+      "text": "a leather wallet and a glass window",
+      "ir_identity": 1.6921495199203491,
+      "ir_best": 1.8671962022781372,
+      "delta": 0.17504668235778809,
+      "train_delta": 0.17243468761444092
+    },
+    {
+      "i": 4,
+      "prompt_id": "shape_val:83",
+      "text": "a round cookie and a square tin",
+      "ir_identity": -0.8870149850845337,
+      "ir_best": 1.3859118223190308,
+      "delta": 2.2729268074035645,
+      "train_delta": 2.2958273887634277
+    },
+    {
+      "i": 5,
+      "prompt_id": "shape_val:91",
+      "text": "a big tiger and a small kitten",
+      "ir_identity": 1.6277482509613037,
+      "ir_best": 1.8272120952606201,
+      "delta": 0.1994638442993164,
+      "train_delta": 0.19737660884857178
+    },
+    {
+      "i": 6,
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "ir_identity": 0.6155955791473389,
+      "ir_best": 1.3569540977478027,
+      "delta": 0.7413585186004639,
+      "train_delta": 0.7345696687698364
+    },
+    {
+      "i": 7,
+      "prompt_id": "texture_val:207",
+      "text": "a metallic bracelet and a fabric jacket",
+      "ir_identity": -0.48399433493614197,
+      "ir_best": 0.7762666940689087,
+      "delta": 1.2602610290050507,
+      "train_delta": 1.278610110282898
+    }
+  ]
+}

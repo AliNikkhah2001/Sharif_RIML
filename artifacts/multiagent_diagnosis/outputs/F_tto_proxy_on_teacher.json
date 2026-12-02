@@ -1,0 +1,35 @@
+{
+  "n": 64,
+  "identity_mse": 0.04141755402088165,
+  "rows": [
+    {
+      "steps": 5,
+      "lr": 0.05,
+      "mse": 0.007220117840915918,
+      "gap": 0.034197436179965734,
+      "below_0_03": true
+    },
+    {
+      "steps": 10,
+      "lr": 0.05,
+      "mse": 0.003622118616476655,
+      "gap": 0.037795435404405,
+      "below_0_03": true
+    },
+    {
+      "steps": 20,
+      "lr": 0.1,
+      "mse": 0.0013591740280389786,
+      "gap": 0.040058379992842674,
+      "below_0_03": true
+    },
+    {
+      "steps": 40,
+      "lr": 0.15,
+      "mse": 0.00019224497373215854,
+      "gap": 0.041225309047149494,
+      "below_0_03": true
+    }
+  ],
+  "note": "proxy: MSE to teacher y as stand-in for reward ascent; not real VQA/reward"
+}

@@ -1,0 +1,144 @@
+[{"stream_name":"stderr","time":11.209357975,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.209393584,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.20939765,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.209400502,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.946881022,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.94691033,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.946913991,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.946916604,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.528878228,"data":"{\"step\": \"mounts\", \"elapsed\": 2.1111256730000036, \"heldout\": \"/kaggle/input/notebooks/alinikkhah2001/heldout-eval-pipeline-heldoutv9/eval-pipeline-heldoutv9\", \"compbench\": \"/kaggle/input/datasets/alinikkhah2001/t2i-compbench-blipvqa-4aa4042\", \"ckpt\": \"/kaggle/input/datasets/alinikkhah2001/blip-vqa-capfilt-large-official\", \"input_children\": [\"datasets\", \"notebooks\"], \"notebook_children\": [\"alinikkhah2001\"]}\n"}
+,{"stream_name":"stdout","time":15.725345332,"data":"{\"step\": \"compbench_verified\", \"elapsed\": 2.307784072000004}\n"}
+,{"stream_name":"stdout","time":15.727211591,"data":"{\"step\": \"checkpoint\", \"elapsed\": 2.3100014569999985, \"path\": \"/kaggle/input/datasets/alinikkhah2001/blip-vqa-capfilt-large-official/model_base_vqa_capfilt_large.pth\", \"bytes\": 1446244375}\n"}
+,{"stream_name":"stdout","time":17.483640732,"data":"{\"step\": \"images_ready\", \"elapsed\": 4.066498156000023, \"n_records\": 720, \"methods\": [\"m1\", \"m2\", \"random\", \"teacher\"], \"pngs\": 720}\n"}
+,{"stream_name":"stderr","time":18.468036329,"data":"\u001b[33mWarning: `huggingface-cli` is deprecated and no longer works. Use `hf` instead.\n"}
+,{"stream_name":"stderr","time":18.468061722,"data":"\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.535315298,"data":"\u001b[90mHint: A new version of huggingface_hub (2.5.0) is available! You are using version 1.33.0.\n"}
+,{"stream_name":"stderr","time":18.535339344,"data":"To update, run: hf update\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.535343836,"data":"\u001b[90mHint: `hf` is already installed! Use it directly.\n"}
+,{"stream_name":"stderr","time":18.535347278,"data":"\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.535350543,"data":"\u001b[90mHint: Examples:\n"}
+,{"stream_name":"stderr","time":18.535353849,"data":"  hf auth login\n"}
+,{"stream_name":"stderr","time":18.535356916,"data":"  hf download unsloth/gemma-4-31B-it-GGUF\n"}
+,{"stream_name":"stderr","time":18.535360283,"data":"  hf upload my-cool-model . .\n"}
+,{"stream_name":"stderr","time":18.535363493,"data":"  hf models ls --search \"gemma\"\n"}
+,{"stream_name":"stderr","time":18.535366796,"data":"  hf repos ls --format json\n"}
+,{"stream_name":"stderr","time":18.535370318,"data":"  hf jobs run python:3.12 python -c 'print(\"Hello!\")'\n"}
+,{"stream_name":"stderr","time":18.535373906,"data":"  hf --help\n"}
+,{"stream_name":"stderr","time":18.535377129,"data":"\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.672537679,"data":"\u001b[33mWarning: `huggingface-cli` is deprecated and no longer works. Use `hf` instead.\n"}
+,{"stream_name":"stderr","time":18.672567519,"data":"\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.672606203,"data":"\u001b[90mHint: A new version of huggingface_hub (2.5.0) is available! You are using version 1.33.0.\n"}
+,{"stream_name":"stderr","time":18.672611621,"data":"To update, run: hf update\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.672615595,"data":"\u001b[90mHint: `hf` is already installed! Use it directly.\n"}
+,{"stream_name":"stderr","time":18.672619692,"data":"\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.672622888,"data":"\u001b[90mHint: Examples:\n"}
+,{"stream_name":"stderr","time":18.672626093,"data":"  hf auth login\n"}
+,{"stream_name":"stderr","time":18.672629356,"data":"  hf download unsloth/gemma-4-31B-it-GGUF\n"}
+,{"stream_name":"stderr","time":18.672632706,"data":"  hf upload my-cool-model . .\n"}
+,{"stream_name":"stderr","time":18.672635963,"data":"  hf models ls --search \"gemma\"\n"}
+,{"stream_name":"stderr","time":18.672639217,"data":"  hf repos ls --format json\n"}
+,{"stream_name":"stderr","time":18.672642367999998,"data":"  hf jobs run python:3.12 python -c 'print(\"Hello!\")'\n"}
+,{"stream_name":"stderr","time":18.672645734,"data":"  hf --help\n"}
+,{"stream_name":"stderr","time":18.67264932,"data":"\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.672652618,"data":"\n"}
+,{"stream_name":"stderr","time":18.672655781,"data":"\u001b[33mWarning: `huggingface-cli` is deprecated and no longer works. Use `hf` instead.\n"}
+,{"stream_name":"stderr","time":18.672659267,"data":"\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.672662403,"data":"\u001b[90mHint: A new version of huggingface_hub (2.5.0) is available! You are using version 1.33.0.\n"}
+,{"stream_name":"stderr","time":18.672665863,"data":"To update, run: hf update\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.672669126,"data":"\u001b[90mHint: `hf` is already installed! Use it directly.\n"}
+,{"stream_name":"stderr","time":18.67268986,"data":"\u001b[0m\n"}
+,{"stream_name":"stderr","time":18.672693143,"data":"\u001b[90mHint: Examples:\n"}
+,{"stream_name":"stderr","time":18.672696733,"data":"  hf auth login\n"}
+,{"stream_name":"stderr","time":18.672700581,"data":"  hf download unsloth/gemma-4-31B-it-GGUF\n"}
+,{"stream_name":"stderr","time":18.672704965,"data":"  hf upload my-cool-model . .\n"}
+,{"stream_name":"stderr","time":18.67270935,"data":"  hf models ls --search \"gemma\"\n"}
+,{"stream_name":"stderr","time":18.672713441,"data":"  hf repos ls --format json\n"}
+,{"stream_name":"stderr","time":18.672717535,"data":"  hf jobs run python:3.12 python -c 'print(\"Hello!\")'\n"}
+,{"stream_name":"stderr","time":18.672721171,"data":"  hf --help\n"}
+,{"stream_name":"stderr","time":18.672724514,"data":"\u001b[0m\n"}
+,{"stream_name":"stderr","time":19.514271231,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":19.514297457,"data":"\n"}
+,{"stream_name":"stderr","time":19.514301741,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":26.615168558,"data":"{\"step\": \"bert_ready\", \"elapsed\": 13.196276079000029, \"path\": \"/kaggle/working/vqa-followup-vqav3/staging/bert_tokenizer\"}\n"}
+,{"stream_name":"stdout","time":37.753655021,"data":"{\"step\": \"pip_eval_deps\", \"elapsed\": 24.334976565000034, \"code\": 0}\n"}
+,{"stream_name":"stdout","time":54.376715141,"data":"Collecting en-core-web-sm==3.8.0\n"}
+,{"stream_name":"stdout","time":54.558127562,"data":"  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)\n"}
+,{"stream_name":"stdout","time":54.581166809,"data":"Collecting en-core-web-sm==3.8.0\n"}
+,{"stream_name":"stdout","time":54.581190612,"data":"  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)\n"}
+,{"stream_name":"stdout","time":54.88535804,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 43.6 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":55.087591997,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 43.6 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":56.564445414,"data":"\u001b[38;5;2m✔ Download and installation successful\u001b[0m\n"}
+,{"stream_name":"stdout","time":56.56447069,"data":"You can now load the package via spacy.load('en_core_web_sm')\n"}
+,{"stream_name":"stdout","time":56.564480452,"data":"\u001b[38;5;3m⚠ Restart to reload dependencies\u001b[0m\n"}
+,{"stream_name":"stdout","time":56.564483348,"data":"If you are in a Jupyter or Colab notebook, you may need to restart Python in\n"}
+,{"stream_name":"stdout","time":56.564485921,"data":"order to load all the package's dependencies. You can do this by selecting the\n"}
+,{"stream_name":"stdout","time":56.564488434,"data":"'Restart kernel' or 'Restart runtime' option.\n"}
+,{"stream_name":"stdout","time":56.766893515,"data":"\u001b[38;5;2m✔ Download and installation successful\u001b[0m\n"}
+,{"stream_name":"stdout","time":56.766928956,"data":"You can now load the package via spacy.load('en_core_web_sm')\n"}
+,{"stream_name":"stdout","time":56.766933188,"data":"\u001b[38;5;3m⚠ Restart to reload dependencies\u001b[0m\n"}
+,{"stream_name":"stdout","time":56.766936959,"data":"If you are in a Jupyter or Colab notebook, you may need to restart Python in\n"}
+,{"stream_name":"stdout","time":56.766940292,"data":"order to load all the package's dependencies. You can do this by selecting the\n"}
+,{"stream_name":"stdout","time":56.766943575,"data":"'Restart kernel' or 'Restart runtime' option.\n"}
+,{"stream_name":"stdout","time":61.743143089,"data":"{\"step\": \"spacy_model\", \"elapsed\": 48.325211155000034}\n"}
+,{"stream_name":"stdout","time":62.103160788,"data":"{\"step\": \"evaluator_adapted\", \"elapsed\": 48.68238212900002, \"patch\": {\"description\": \"Local checkpoint, explicit weights_only, disable checkpoint URL, local tokenizer, fail-closed gradient-checkpoint shim, transformers chunking import shim, log missing/unexpected keys; scoring unchanged but equivalence unverified.\", \"files\": {\"models/blip.py\": {\"original_sha256\": \"118f1f96297af174d665fb75a62ce6f93c8451a8681458fff5a4240f444d27ea\", \"modified_sha256\": \"9fe687ca5cae2cb30273cd07277d7afad143828016d979067d28dbf9b8cfcc6f\"}, \"models/blip_vqa.py\": {\"original_sha256\": \"00d79b488ea5c675e2c16d0f57d61df6c402d601f0537676a8adb4f933036792\", \"modified_sha256\": \"8d4b9bdb76d7184802b1f956e3a86a5cece4598a1e41cbfce28d336a60487bec\"}, \"models/vit.py\": {\"original_sha256\": \"c16ef04bd471dc4d6ea1cae57982891670949bd9117ad209750bc88622539454\", \"modified_sha256\": \"0fd7d47c458e0d45b69d3dc54ebf4133ca0de7750f2c30a81f2a0b9cef81e287\"}, \"models/med.py\": {\"original_sha256\": \"faf785d868e0f758a27cc621c238a762e1c870328ac104e178d8c7f9db9b9159\", \"modified_sha256\": \"e3747b498ecec1fa5c28dd62c32e4add3a55ce5fa4f80f192229f7f01a276d44\"}, \"configs/vqa.yaml\": {\"original_sha256\": \"de17d2a8c819b5cf70108359c3a80533eb7ea8f22767aeca30bc42f27bb16830\", \"modified_sha256\": \"f464815244b4d467c0e441a86050a4d309e14bd8ca11c0ec7b2b56053a8f08c8\"}}}}\n"}
+,{"stream_name":"stdout","time":63.623673119,"data":"{\"step\": \"vqa_staged\", \"elapsed\": 50.206474851999985, \"n_runs\": 12, \"runs\": [\"color-m1\", \"color-m2\", \"color-random\", \"color-teacher\", \"shape-m1\", \"shape-m2\", \"shape-random\", \"shape-teacher\", \"texture-m1\", \"texture-m2\", \"texture-random\", \"texture-teacher\"]}\n"}
+,{"stream_name":"stdout","time":63.715921356,"data":"{\"step\": \"heldout_extract_removed\", \"elapsed\": 50.29824593500001}\n"}
+,{"stream_name":"stdout","time":63.716791574,"data":"VQA 1/12: color-m1\n"}
+,{"stream_name":"stdout","time":96.815277749,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":96.815307481,"data":"  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/BLIP_vqa.py\", line 14, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":96.815313539,"data":"    from BLIP.train_vqa_func import VQA_main\n"}
+,{"stream_name":"stdout","time":96.815323453,"data":"  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 30, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":96.815328883,"data":"    from models.blip_vqa import blip_vqa\n"}
+,{"stream_name":"stdout","time":96.815332008,"data":"  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/models/blip_vqa.py\", line 2, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":96.815335119,"data":"    from models.med import BertConfig, BertModel, BertLMHeadModel\n"}
+,{"stream_name":"stdout","time":96.815338113,"data":"  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/models/med.py\", line 39, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":96.815341221,"data":"    from transformers.modeling_utils import (\n"}
+,{"stream_name":"stdout","time":96.815344073,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stdout","time":96.815347014,"data":"    )\n"}
+,{"stream_name":"stdout","time":96.815349941,"data":"ImportError: cannot import name 'find_pruneable_heads_and_indices' from 'transformers.modeling_utils' (/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py)\n"}
+,{"stream_name":"stdout","time":96.815353053,"data":"\n"}
+,{"stream_name":"stderr","time":97.155866965,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":97.156591239,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":97.156609953,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":97.156616191,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":97.156621431,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":97.156626415,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":97.156630782,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":97.156635256,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":97.156639963,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":97.156644547,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":97.156649684,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":97.156654212,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":97.156658666,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":97.156673691,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":97.156678045,"data":"/tmp/ipykernel_23/1133416650.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":97.156681287,"data":"    219             tail = log_path.read_text(errors='replace')[-4000:] if log_path.is_file() else ''\n"}
+,{"stream_name":"stderr","time":97.156684989,"data":"    220             print(tail, flush=True)\n"}
+,{"stream_name":"stderr","time":97.156688427,"data":"--\u003e 221             raise RuntimeError('BLIP_vqa failed: ' + run_dir.name + '; see ' + log_path.name + '\\n' + tail[-1500:])\n"}
+,{"stream_name":"stderr","time":97.1566919,"data":"    222         result = adapter.read_run(run_dir, np_num=SETTINGS['np_num'])\n"}
+,{"stream_name":"stderr","time":97.156696224,"data":"    223         (run_dir / 'audited_results.json').write_text(json.dumps(result, indent=2) + '\\n')\n"}
+,{"stream_name":"stderr","time":97.15669995,"data":"\n"}
+,{"stream_name":"stderr","time":97.156703662,"data":"RuntimeError: BLIP_vqa failed: color-m1; see vqa-color-m1.log\n"}
+,{"stream_name":"stderr","time":97.156707527,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":97.156711761,"data":"  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/BLIP_vqa.py\", line 14, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":97.156715378,"data":"    from BLIP.train_vqa_func import VQA_main\n"}
+,{"stream_name":"stderr","time":97.156719178,"data":"  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 30, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":97.156723049,"data":"    from models.blip_vqa import blip_vqa\n"}
+,{"stream_name":"stderr","time":97.156727892,"data":"  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/models/blip_vqa.py\", line 2, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":97.156731713,"data":"    from models.med import BertConfig, BertModel, BertLMHeadModel\n"}
+,{"stream_name":"stderr","time":97.156735757,"data":"  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/models/med.py\", line 39, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":97.156739682,"data":"    from transformers.modeling_utils import (\n"}
+,{"stream_name":"stderr","time":97.156743917,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":97.156747979,"data":"    )\n"}
+,{"stream_name":"stderr","time":97.156760577,"data":"ImportError: cannot import name 'find_pruneable_heads_and_indices' from 'transformers.modeling_utils' (/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py)\n"}
+,{"stream_name":"stderr","time":97.156764939,"data":"\n"}
+,{"stream_name":"stderr","time":97.156768451,"data":"\n"}
+,{"stream_name":"stderr","time":99.619669568,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":99.619704803,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":99.794495698,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":99.79451997,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":100.579326211,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":100.662405644,"data":"[NbConvertApp] Writing 123176 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":103.208692371,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":103.774621288,"data":"[NbConvertApp] Writing 434216 bytes to __results__.html\n"}
+]

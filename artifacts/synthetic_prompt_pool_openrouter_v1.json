@@ -1,0 +1,1272 @@
+{
+  "schema": "synthetic-prompt-pool-v1",
+  "status": "CANDIDATE_SYNTHETIC_PROMPT_POOL_NOT_YET_TEACHER_DATA",
+  "mode": "openrouter",
+  "selection_seed": "20261129",
+  "source": {
+    "repository": "https://github.com/Karine-Huang/T2I-CompBench",
+    "revision": "4aa404212eb5d06e5adbcd9cee696c750d0d25a5",
+    "files": {
+      "color_train": {
+        "path": "examples/dataset/color_train.txt",
+        "sha256": "db5d3287027d453f8c977f0c7315f8a01a770f02f61fa54ae19406762982393f",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/color_train.txt"
+      },
+      "color_val": {
+        "path": "examples/dataset/color_val.txt",
+        "sha256": "1634259756dbc77d13093d907d414480080ec9790a8c97ad09efaea7b2534f2d",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/color_val.txt"
+      },
+      "shape_train": {
+        "path": "examples/dataset/shape_train.txt",
+        "sha256": "451bdfccd330d4cf979d45664817be7959e89250b93d5c591cc562b858175a87",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/shape_train.txt"
+      },
+      "shape_val": {
+        "path": "examples/dataset/shape_val.txt",
+        "sha256": "37e1a276906c7ea9516cbd7ac8501be896006c0c17ca7344f260562834455bae",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/shape_val.txt"
+      },
+      "texture_train": {
+        "path": "examples/dataset/texture_train.txt",
+        "sha256": "4846315c5972f9e9cc82e4833099e8ec2c28b999ca77269512715f3f56bde54f",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/texture_train.txt"
+      },
+      "texture_val": {
+        "path": "examples/dataset/texture_val.txt",
+        "sha256": "fbb5363515b4a28009e360afaaaf389d2dd2289e50dbb0c6ef4ea0c7fe4f3d4f",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/texture_val.txt"
+      }
+    },
+    "license": "MIT; Copyright (c) 2023 HKU",
+    "license_url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/License.txt",
+    "license_sha256": "905b2fb8de6611b855171c41985efc7a36698016c083f1b39485a6f9e9d4ae00",
+    "license_text": "MIT License\r\n\r\nCopyright (c) 2023 HKU\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\r\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\r\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\r\nSOFTWARE."
+  },
+  "counts": {
+    "color": 40,
+    "shape": 40,
+    "texture": 40
+  },
+  "limitations": [
+    "Synthetic prompts are candidate training data only; not an approved held-out protocol.",
+    "Lexical dedup does not guarantee semantic novelty or quality.",
+    "API-generated prompts inherit provider/model bias and can hallucinate implausible object combinations.",
+    "OpenRouter generation is exploratory; auditor pass is heuristic only.",
+    "Do not mix into sealed held-out evaluation without an independent review."
+  ],
+  "pipeline": {
+    "schema": "openrouter-synthetic-pipeline-v1",
+    "generator_model": "openrouter/free",
+    "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+    "work_dir": "artifacts/openrouter_synth_work_v1"
+  },
+  "prompts": [
+    {
+      "id": "openrouter:color:0001",
+      "category": "color",
+      "prompt": "a blue ocean and a turquoise lake",
+      "normalized_sha256": "199aa9ca81ce57463e06aabe631f503c7f100ef55da35c91305e86fb8a93832e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0002",
+      "category": "color",
+      "prompt": "a pink rose and a violet orchid",
+      "normalized_sha256": "95631cdf2af95710b83b6f4df411d6d7548f5b0467abeb688bdb81adf00de7f4",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0003",
+      "category": "color",
+      "prompt": "a brown wooden chair and a gray metal table",
+      "normalized_sha256": "7877ec63a775c1b57e870ef2e7e7713ef7a7ef8e2b7b608fcf593de7a8027426",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0004",
+      "category": "color",
+      "prompt": "a white coffee cup and a black laptop",
+      "normalized_sha256": "d29acf7e383999bb6b9f403aba512213726b6b1ab8d5b2131b9a470a1b83fab1",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0005",
+      "category": "color",
+      "prompt": "a teal shirt and a navy sweater",
+      "normalized_sha256": "ef03076de27c89445540f1d6360c4d0756f65c9c572c891822a6932e0a7da9fb",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0006",
+      "category": "color",
+      "prompt": "a gold coin and a silver key",
+      "normalized_sha256": "2b0cf7f5622e57e26e0c659fd92e83f82dbcee1157edbff65b3d0a35cbf12f47",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:color:0007",
+      "category": "color",
+      "prompt": "a lavender pillow and a teal blanket",
+      "normalized_sha256": "e3b5ca0c8d020e91d760a7fe1ba8f10faa708dea2d4a1b9ca696728b057ae236",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 0
+    },
+    {
+      "id": "openrouter:shape:0001",
+      "category": "shape",
+      "prompt": "a round wooden table and a square ceramic plate",
+      "normalized_sha256": "e31ec39729d0474b0ebc8340b1ba92f9ed3eb6c6288157bf02d7c74c8cc93efc",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0002",
+      "category": "shape",
+      "prompt": "a rectangular dining table and a circular rug",
+      "normalized_sha256": "0b3fa540ce8831c6449fe96641b840824d69df95f00782f3d4895400ccda37ff",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0003",
+      "category": "shape",
+      "prompt": "a hexagonal coffee table and a triangular tray",
+      "normalized_sha256": "023d2ced6a09ffd383d3901156237388bb61d18e07f2497291dfd5fca8cb14b7",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0004",
+      "category": "shape",
+      "prompt": "a star-shaped wall clock and a circular picture frame",
+      "normalized_sha256": "d2a155dd5ce14628a426ff1c5dd2dd7773551394d6daab812aa5cc141e6c8d3b",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0005",
+      "category": "shape",
+      "prompt": "a cone-shaped ice cream cone and a pyramid-shaped gift box",
+      "normalized_sha256": "87abf5a4caee3ba5558f00fe960c7c55b60fe305c5add573854b2fd498d8bbf6",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0006",
+      "category": "shape",
+      "prompt": "a cylindrical vase and a spherical lamp",
+      "normalized_sha256": "dffe4af3fa830a6c7e5cfe7e7a65b60f666c8f5c0e3baf7b6232bf77b1e8937d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0007",
+      "category": "shape",
+      "prompt": "a trapezoidal bookshelf and a triangular mirror",
+      "normalized_sha256": "e7c219f2cb1902350558bd6d07289245d17730b460f9f0ed5bd59e72fb0aa619",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0008",
+      "category": "shape",
+      "prompt": "a heart-shaped pancake and a star-shaped cookie",
+      "normalized_sha256": "07a2e6bc38fdb426a9a7e687c1f819bc33b6d7eca6ceca838029ca01f1587838",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0009",
+      "category": "shape",
+      "prompt": "a dome-shaped greenhouse and a cuboid storage bin",
+      "normalized_sha256": "08f8c181bdc4e683d3cef53debb61497ccc1431ac726cfffa5cd056f944e9a44",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:shape:0010",
+      "category": "shape",
+      "prompt": "a crescent moon-shaped lamp and a spiral-shaped stair railing",
+      "normalized_sha256": "94532db69c92d280b1cc984b0fafc04fdcd0cf6b52e402d73095056a85b1fdb2",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 1
+    },
+    {
+      "id": "openrouter:texture:0001",
+      "category": "texture",
+      "prompt": "a gritty pavement and a rough sidewalk",
+      "normalized_sha256": "c75bfacd1267544aa82a08f88eb39d79a294f149acb7ad563753fd16f7fbb3c6",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:texture:0002",
+      "category": "texture",
+      "prompt": "a sleek ceramic and a chipped mug",
+      "normalized_sha256": "39b5f9540b168abec21f431079800b2af350d34aab08b413f20d155f5ffe065f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:texture:0003",
+      "category": "texture",
+      "prompt": "a fluffy carpet and a worn rug",
+      "normalized_sha256": "ad6b91c863eabb709c1b45d1cbe1d27d540ce4a9c5e1ab899e8fbbd52fb9199e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:texture:0004",
+      "category": "texture",
+      "prompt": "a glossy paint and a dried brush",
+      "normalized_sha256": "8ed69ba5b76666b9bdf9ec1ae1815821bfca4e8ae810fc1c43ef19f36f86ff98",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:texture:0005",
+      "category": "texture",
+      "prompt": "a sandy beach and a rocky shore",
+      "normalized_sha256": "6d7c1b2987e10bef3a506044548dd4b558860549596a409ad358b4217787117f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:texture:0006",
+      "category": "texture",
+      "prompt": "a flaky pastry and a crumbly cookie",
+      "normalized_sha256": "e7cd042a333c2efc0fa7c0e201b086666b00a291037198b982218ac77a482e36",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:texture:0007",
+      "category": "texture",
+      "prompt": "a corrugated cardboard and a crumpled paper",
+      "normalized_sha256": "d17c5ccebe43c79c743c3a87268aaa5001f8cc273c4466fb9355bf222bec61c2",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:texture:0008",
+      "category": "texture",
+      "prompt": "a velvet rope and a suede jacket",
+      "normalized_sha256": "1c17bd88642a11043d3ba2d63d66ffa098de627e766622db8ec798b4102dc321",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:texture:0009",
+      "category": "texture",
+      "prompt": "a dimpled apple and a textured peach",
+      "normalized_sha256": "795a550248b98d43bdd7fcae585b52c11b2f536984aa6671e71238694bbcfecb",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 2
+    },
+    {
+      "id": "openrouter:color:0008",
+      "category": "color",
+      "prompt": "a crimson apple and a golden pear",
+      "normalized_sha256": "7162a015a28570ffe8c20ddb9aec4c474542cb8f0d9467e1380bb23b278f6c22",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:color:0009",
+      "category": "color",
+      "prompt": "a teal mug and a copper kettle",
+      "normalized_sha256": "3789791f72b850af078f59a806077db0eecebef3a7e6e7fbba6f9c935d0f8273",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:color:0010",
+      "category": "color",
+      "prompt": "a lavender candle and a mauve scarf",
+      "normalized_sha256": "68e36c696e2a1d0ee2e83f30196a867be02ed89a1e8bc8d02e87200d3bd32c57",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:color:0011",
+      "category": "color",
+      "prompt": "a sapphire necklace and a ruby pendant",
+      "normalized_sha256": "cbc88b4170ea287e0a2af39c4d0c9d63ec53a8d2d131d4ccea73a46c1e68dd6d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:color:0012",
+      "category": "color",
+      "prompt": "a mint salad and a papaya smoothie",
+      "normalized_sha256": "a78faea4fb94b24b4a6ad7b56645d535abbc615cc2b9e705dfb6784fa87ae28e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:color:0013",
+      "category": "color",
+      "prompt": "a coral necklace and a garnet brooch",
+      "normalized_sha256": "b17d087fc5b9d47d3f1c1fd3c5148a991cb55178469f08d37453da548d726a2e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:color:0014",
+      "category": "color",
+      "prompt": "a crimson rose and a gold lily",
+      "normalized_sha256": "c0e0ad3cfb7842eee67ce11bd998686c6bd2a425bab21256565cec0a05ed7558",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:color:0015",
+      "category": "color",
+      "prompt": "a mint green shirt and a coral scarf",
+      "normalized_sha256": "eccd60e897006adc0f6a485f9caf27418dd72ef680d65c975e10a2484ea27d1e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 3
+    },
+    {
+      "id": "openrouter:shape:0011",
+      "category": "shape",
+      "prompt": "an oval picture frame and an oblong notebook",
+      "normalized_sha256": "6c20f77ff2411182b6a18a178d25977e1bda60d5a5fff68c693c44cfcf3c5107",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:shape:0012",
+      "category": "shape",
+      "prompt": "an elliptical mirror and an oblong tray",
+      "normalized_sha256": "eae3d5d3fcc6eeccf2e94231768d111cd679bc5538de009978f9e264e82aafe1",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:shape:0013",
+      "category": "shape",
+      "prompt": "an octagonal shelf and an oval basket",
+      "normalized_sha256": "27bfb21cc3bbca5ae5425fa6a7cbb096d62d7000b2326329684be5b051d7320d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:shape:0014",
+      "category": "shape",
+      "prompt": "an oblong serving platter and an elliptical photo frame",
+      "normalized_sha256": "359c0ab1a49fd91133d9f99783b8f9fc561ea0a642f2c12639a2064238a91bc9",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:shape:0015",
+      "category": "shape",
+      "prompt": "an oval serving platter and an oblong book",
+      "normalized_sha256": "f2aa6fa47e5a5a9a7d117a9931a077578a09ed97a0eac06dfb44e98e791d8d9c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:shape:0016",
+      "category": "shape",
+      "prompt": "an elliptical window and an oblong serving board",
+      "normalized_sha256": "7b4c8f57c96ae43b315b7f253d25bc9e14ed339096e06f43d0e60693ed51af3e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:shape:0017",
+      "category": "shape",
+      "prompt": "an octagonal corkboard and an oval pin",
+      "normalized_sha256": "1a14ced373541057269058939156eb0bae8b4eb1f33167bb194f21e25a608a10",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:shape:0018",
+      "category": "shape",
+      "prompt": "an oblong placemat and an oval napkin",
+      "normalized_sha256": "16801125c8175f9783f5262532faeda164bf8b64a90f51dc4dc30c451b4e09d7",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:shape:0019",
+      "category": "shape",
+      "prompt": "an octagonal tray and an oval bowl",
+      "normalized_sha256": "55d1a05940d250a507be50328fa517163c6524f60f580085d466e881f5608b60",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:shape:0020",
+      "category": "shape",
+      "prompt": "an elliptical frame and an oblong clipboard",
+      "normalized_sha256": "13e84dcfa6c7dd80ab24c2694d9cba55a441673daf776c9adb9bdfdbf3025923",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 4
+    },
+    {
+      "id": "openrouter:texture:0010",
+      "category": "texture",
+      "prompt": "a nubby jute tote and a polished walnut stool",
+      "normalized_sha256": "2f5442c4e29fc552852d712d7af24ae899539f73185389c093ad1741aaacb466",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:texture:0011",
+      "category": "texture",
+      "prompt": "a chalky limestone tile and a waxy cherry wood table",
+      "normalized_sha256": "930becde86f6ef44c0b6d40df3cb13eba583766b79d50b20f94a393c8b5727a1",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:texture:0012",
+      "category": "texture",
+      "prompt": "a pebbled leather journal and a satin bookmark",
+      "normalized_sha256": "2e55e3438fa5b96af74d6b71f56a3a99b25db57d4da837b9d1ccf13f68b9a2b3",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:texture:0013",
+      "category": "texture",
+      "prompt": "a fuzzy mohair cardigan and a brushed cotton apron",
+      "normalized_sha256": "c641bc5e94bb4b7b8547461c1360706b77c93a19bce797276263f5d240d4c55f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:texture:0014",
+      "category": "texture",
+      "prompt": "a rough hemp rope and a smooth cork coaster",
+      "normalized_sha256": "903903ccd78f6d9d1dd265ecdb15f6d1fa42aecdc326d7ab8a42d0051a9b0518",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:texture:0015",
+      "category": "texture",
+      "prompt": "a coarse linen apron and a glossy enamel pan",
+      "normalized_sha256": "266b86713b0f7b7fb42e1bd99873abde287ea3bbe7926fd780ba0d7ab485cd3d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:texture:0016",
+      "category": "texture",
+      "prompt": "a matte clay pot and a satiny tin bowl",
+      "normalized_sha256": "a90a51a5c6b8cc50bffd957135a1fa670e91a1e9077d6635816a865255baf9cc",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:texture:0017",
+      "category": "texture",
+      "prompt": "a gritty roasted coffee bean and a silky porcelain mug",
+      "normalized_sha256": "fd3575452799a9fb14d9371c3db03deebc3a44dacae90fdaf46e5bb85314236e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:texture:0018",
+      "category": "texture",
+      "prompt": "a spongy burlap sack and a slick oilcloth sheet",
+      "normalized_sha256": "6261e65c87497982ddae327cbb3bde860e28182fa64496bad5a63847b6a4ddea",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:texture:0019",
+      "category": "texture",
+      "prompt": "a ridged cork sheet and a velvety linen napkin",
+      "normalized_sha256": "598151433a4fa3accf9609adadc16f1bff11b586aca5a8ae5eed4473fe2a4f63",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 5
+    },
+    {
+      "id": "openrouter:color:0016",
+      "category": "color",
+      "prompt": "a teal bicycle and a maroon helmet",
+      "normalized_sha256": "824488aea43ada22528a4de32672d4f7ab8f04e6e415ece06e2627acd6271dd2",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:color:0017",
+      "category": "color",
+      "prompt": "a magenta tote bag and a charcoal umbrella",
+      "normalized_sha256": "c9a4f2d8428a5d5956ae9f810fe5dd9e5595ec2fe28c736700de80c09014619c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:color:0018",
+      "category": "color",
+      "prompt": "a burnt orange scarf and a slate gray glove",
+      "normalized_sha256": "371d0a0cafd8b2657fb9a7f668ffde6a25c49fde40f9e9c84d350c32d19bc7dd",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:color:0019",
+      "category": "color",
+      "prompt": "a sand colored pillow and a midnight blue blanket",
+      "normalized_sha256": "33285d13c5edf34cf7f7c3e7bb32514e6a663806bcf3a9cff3b9630c9fa8d1d5",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:color:0020",
+      "category": "color",
+      "prompt": "a mustard yellow chair and a plum cushion",
+      "normalized_sha256": "a2309682a524ca0cafc06d924b536db2046199edf0b1606b14866db90b450e0c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:color:0021",
+      "category": "color",
+      "prompt": "a pearl white plate and a charcoal black bowl",
+      "normalized_sha256": "1d2e5e45320d25fa0eee6e004f1d2a3be6d8b35e6e5ebce26349ed153c4c9256",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 6
+    },
+    {
+      "id": "openrouter:shape:0021",
+      "category": "shape",
+      "prompt": "a cylindrical water bottle and a rectangular lunchbox",
+      "normalized_sha256": "6517eaa91bc16e2a1f30857a3771976a167546b86e78fd82e60ae778a8399061",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:shape:0022",
+      "category": "shape",
+      "prompt": "a conical party hat and a spherical snow globe",
+      "normalized_sha256": "c3cf530e59d41b535470d94fdb47619dec76001bcabf1fd090d6b8af0daf199f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:shape:0023",
+      "category": "shape",
+      "prompt": "a hexagonal floor tile and a pentagonal coaster",
+      "normalized_sha256": "77124c5108499712504a6d5eea9ec561671605738de34b589a2a8fe2dbf42258",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:shape:0024",
+      "category": "shape",
+      "prompt": "a trapezoidal bookshelf and a rhombic wall mirror",
+      "normalized_sha256": "dd87b4c786af2f0f274e8f86eeaf46fbd437f18b4eb6ed6ee7eeab4388053696",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:shape:0025",
+      "category": "shape",
+      "prompt": "a pyramidal paperweight and a toroidal keychain",
+      "normalized_sha256": "9a91207bb161a8c4d4b358979fd0fb53642f88589de94dd76a6ee8fb9dcab11b",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:shape:0026",
+      "category": "shape",
+      "prompt": "a cubical dice and a spherical marble",
+      "normalized_sha256": "88e31de9c13a218e392962912c62638c7660c4b1818bda00c5dba1db8250c7c5",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:shape:0027",
+      "category": "shape",
+      "prompt": "a semicircular fan and a parallelogram-shaped placemat",
+      "normalized_sha256": "09ae336ed9d024f34432bd7e2f0ecce3719c1d13e3b7c3522e637a472b7a30ac",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:shape:0028",
+      "category": "shape",
+      "prompt": "a star-shaped cookie cutter and a heart-shaped pendant",
+      "normalized_sha256": "5855769c72ef3f160f50ed570c9e8564f20a2f167ce0f5809f6f4bcd852dadf6",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:shape:0029",
+      "category": "shape",
+      "prompt": "a flat circular plate and a tall cylindrical vase",
+      "normalized_sha256": "372a09aa3aabfb5026948ed9fb3c998939ba18fc91bb98ac2a24c6733b54a25e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:shape:0030",
+      "category": "shape",
+      "prompt": "an octagonal clock face and a square picture frame",
+      "normalized_sha256": "eb8c46a107eea0019ac570dcb0e1e9dfe7f30551c4a4f71e15dde72e19493557",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 7
+    },
+    {
+      "id": "openrouter:texture:0020",
+      "category": "texture",
+      "prompt": "a fluffy fleece blanket and a crisp linen towel",
+      "normalized_sha256": "cd41aaf597924ddf3f0e71565a6a3cc3016e65f67602a4513051acdec9ac907a",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:texture:0021",
+      "category": "texture",
+      "prompt": "a polished marble countertop and a matte concrete planter",
+      "normalized_sha256": "713275c5b111acc704eb5ff26281e5a921378caa5a41a028b2a5711222919dea",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:texture:0022",
+      "category": "texture",
+      "prompt": "a brushed stainless steel kettle and a hammered copper mug",
+      "normalized_sha256": "bd9c1ba8169ca77d6d1b00c486dd02bcc1bc5c4e56ec7cef2701ae8804cf0fa4",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:texture:0023",
+      "category": "texture",
+      "prompt": "a soft suede shoe and a stiff canvas backpack",
+      "normalized_sha256": "d2dada329b070e58b04238608e0f94781d13c643490adc4bc787d9cef6001d6a",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:texture:0024",
+      "category": "texture",
+      "prompt": "a glossy ceramic tile and a rough stone coaster",
+      "normalized_sha256": "b7d5a7c501df48bc8c079cda6d5799111de2adefe06eabe4350bbf1cb7f47325",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:texture:0025",
+      "category": "texture",
+      "prompt": "a silky satin pillowcase and a coarse burlap sack",
+      "normalized_sha256": "3c14e86ed00e6263d2785454ddc7572d13999cf60ecc92d97e94a9ccc5222405",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:texture:0026",
+      "category": "texture",
+      "prompt": "a smooth glass jar and a textured terracotta pot",
+      "normalized_sha256": "98980b0b2898b4bca0eda665cb6dc29ef672d848f9bae1447123150ffb127140",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:texture:0027",
+      "category": "texture",
+      "prompt": "a velvety microfiber cloth and a gritty sandpaper block",
+      "normalized_sha256": "993d4df71fca87fba2bb22bf56109d2305297285ca084c2470dece459fddc5f6",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:texture:0028",
+      "category": "texture",
+      "prompt": "a shiny chrome faucet and a dull brushed aluminum handle",
+      "normalized_sha256": "2da1b0092c45f1d98cc5f2010f1d7d23c023d17586d5eb8b946a08ae82b0e150",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:texture:0029",
+      "category": "texture",
+      "prompt": "a plush velvet cushion and a crisp paper napkin",
+      "normalized_sha256": "8d682f44a20bf6b37c675194513af84edff5bf868ee80386664322e4605e3a1e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 8
+    },
+    {
+      "id": "openrouter:color:0022",
+      "category": "color",
+      "prompt": "an emerald tea kettle and an amber honey jar",
+      "normalized_sha256": "ba2adae824924b1dea75a80ddf801a92ddc15b5785f24a7580ef657083d09443",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:color:0023",
+      "category": "color",
+      "prompt": "a turquoise ceramic vase and a terracotta planter",
+      "normalized_sha256": "e9934db4f236a09769cb45aa0862e19358a1e8c9cc6060d4d9981201d9990735",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:color:0024",
+      "category": "color",
+      "prompt": "a lemon yellow raincoat and a navy blue rainboot",
+      "normalized_sha256": "4bd1ca5d1b1f31c16e44d0424b76f3fb00a96501a605cb32225f558729aae3f1",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:color:0025",
+      "category": "color",
+      "prompt": "a violet silk ribbon and a sage green notebook",
+      "normalized_sha256": "3fa3e81e50eeea66768cf81409b9d9f4ed08588b6825e8f9db6e2303bfcf7040",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:color:0026",
+      "category": "color",
+      "prompt": "a peach colored mug and a cocoa brown coaster",
+      "normalized_sha256": "e28878db78e924b24ff809d36da98763addef00c5e79bada3c33c8c7ed26484e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:color:0027",
+      "category": "color",
+      "prompt": "a sky blue towel and an apricot sunblock bottle",
+      "normalized_sha256": "9a0cbeff47335c537e000cbc4672d59292c6e2c73fc117a9ba0e108727da8b23",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:color:0028",
+      "category": "color",
+      "prompt": "a forest green sweater and a beige corduroy skirt",
+      "normalized_sha256": "7157701f3b5849aaa0a8145711a5fdecb37e879d25399a4092d99944db1044d9",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:color:0029",
+      "category": "color",
+      "prompt": "a crimson leather wallet and a tan suede belt",
+      "normalized_sha256": "f3a1d77ffad671539da4a06a7729a821dc653a23a1126f87d13e4dc2ec24b04a",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:color:0030",
+      "category": "color",
+      "prompt": "an indigo denim jacket and a cream cotton tee",
+      "normalized_sha256": "68cfca2dd50ad116b9d498a7babaa29e21bf80d178837c19fd65208bf72c5719",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:color:0031",
+      "category": "color",
+      "prompt": "a bronze desk lamp and a copper paperweight",
+      "normalized_sha256": "4e0509e20e2068ea92d824d466898357303a0f5fd73db529bf1848a07d5b89f2",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 9
+    },
+    {
+      "id": "openrouter:shape:0031",
+      "category": "shape",
+      "prompt": "a triangular sandwich and a rectangular sandwich",
+      "normalized_sha256": "4ba57b0e6fdb912915a1700abecbb008cc515a08b950a145bdcc22d1114f2d45",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:shape:0032",
+      "category": "shape",
+      "prompt": "a round coffee mug and a square notebook",
+      "normalized_sha256": "ce528aa3612f0f353935b24d0563e6ce49c0a3180cdf9768d66c1b9ec651522b",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:shape:0033",
+      "category": "shape",
+      "prompt": "a circular coin and a rectangular smartphone",
+      "normalized_sha256": "2056717c32375548e88c719696eebac5324db07513788df44941d762bf36ceaf",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:shape:0034",
+      "category": "shape",
+      "prompt": "a triangular pizza slice and a rectangular pizza box",
+      "normalized_sha256": "636273fb8ce94fb80372a5f5fa697f64dfb6de4da3e53d3457a9ed0e0aab26f7",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:shape:0035",
+      "category": "shape",
+      "prompt": "an oval mirror and an oval plate",
+      "normalized_sha256": "8e7b53776e9a1e86fd9ad3a0f9add61e70d8fee00da0c619be2a6fac86941419",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:shape:0036",
+      "category": "shape",
+      "prompt": "a diamond-shaped kite and a rectangular kite",
+      "normalized_sha256": "b9cb66d9e91c055a4044aa7121277ef2413aaa9faac5a881ee0dee62fa53ed85",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:shape:0037",
+      "category": "shape",
+      "prompt": "a circular bottle and a rectangular bottle",
+      "normalized_sha256": "7104d1634a6d33b4acd6db6c7c263f80580c5c21d7d2f3fe2e5046d994828725",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:shape:0038",
+      "category": "shape",
+      "prompt": "a triangular ruler and a rectangular ruler",
+      "normalized_sha256": "de81ad1bf8b797efd83beaee91a3a77d61e9be702ade07b7d5d098a5d6a13249",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:shape:0039",
+      "category": "shape",
+      "prompt": "a circular balloon and a rectangular balloon",
+      "normalized_sha256": "18e82fccfaec660aef78d2b5c637b9238e6689a4d83b8ed4269992b69c9b5054",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:shape:0040",
+      "category": "shape",
+      "prompt": "a diamond-shaped balloon and a square-shaped balloon",
+      "normalized_sha256": "1ae8c040ed1eed1e83c6d0aef736685d34a3f09ef28ef10d0b5f1e5adee28bc0",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 10
+    },
+    {
+      "id": "openrouter:texture:0030",
+      "category": "texture",
+      "prompt": "a pebbled leather wallet and a brushed cotton handkerchief",
+      "normalized_sha256": "1d2b7b4ad6a1200f2ccadccb60ca2b53ceb461e5c656fc705e14768a69c8f222",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:texture:0031",
+      "category": "texture",
+      "prompt": "a waffle-knit dish towel and a satin ribbon spool",
+      "normalized_sha256": "4cc99b63c615aa496a067c66efaf70c6c972440c1169e75ff420eda35bd2756c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:texture:0032",
+      "category": "texture",
+      "prompt": "a hammered pewter sugar bowl and a quilted oven mitt",
+      "normalized_sha256": "86b0729a7108d9d44071c13da25687740084ad16c1e334d7444e6a37dca9bc4f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:texture:0033",
+      "category": "texture",
+      "prompt": "a nubby tweed jacket and a patent leather belt",
+      "normalized_sha256": "0a559e5ffe8448c29b705c96eff5902c5d5d6bb6f61dbb41b943f26a6544c8c9",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:texture:0034",
+      "category": "texture",
+      "prompt": "a cracked enamel mug and a ribbed glass vase",
+      "normalized_sha256": "748d27a93933aef8627ac27368c653a0c8cef66c033d8eec51f3a4363b7217bc",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:texture:0035",
+      "category": "texture",
+      "prompt": "a woven straw hat and a felted wool coaster",
+      "normalized_sha256": "c584ccfd42059906c006702fb867758cde1db2f7b624dbbbad3828663e5e9f42",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:texture:0036",
+      "category": "texture",
+      "prompt": "a distressed denim jacket and a smooth resin keychain",
+      "normalized_sha256": "a85200d1c4c417308e29221fd25e64800f50c5c111df625389d11f64d140bd8e",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:texture:0037",
+      "category": "texture",
+      "prompt": "a cork bulletin board and a polished walnut cutting board",
+      "normalized_sha256": "95d89607dd7a21004549991c48fc7bb1539d17a7a49d623610b17e119f4299df",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:texture:0038",
+      "category": "texture",
+      "prompt": "a lace tablecloth and a corduroy cushion",
+      "normalized_sha256": "b70a2c96102fdc51d15ad1dfaed0f6493487c195f4f9b2d8ca4fd424b54ae5ec",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:texture:0039",
+      "category": "texture",
+      "prompt": "a powdered sugar doughnut and a glossy red apple",
+      "normalized_sha256": "84e9fd1f4a150eef6fcee20fa6c0573fdcb0bbfb3dc9fe216c51a68d452a2c31",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 11
+    },
+    {
+      "id": "openrouter:color:0032",
+      "category": "color",
+      "prompt": "a ruby ring and a sapphire cuff",
+      "normalized_sha256": "064560681073d7c06e48e620c93eba993fb70a878daf46d96383462cd0a80e31",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:color:0033",
+      "category": "color",
+      "prompt": "a teal mug and a coral plate",
+      "normalized_sha256": "996448bd722a68d00338bd91e394a6bb55dbc46bc48ced9371cb105162ace14f",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:color:0034",
+      "category": "color",
+      "prompt": "a magenta folder and a cherry binder",
+      "normalized_sha256": "4d3ac08d047a18a01dc398288009877ee738af1f94635943ed7d495d75e4556d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:color:0035",
+      "category": "color",
+      "prompt": "a slate coaster and a khaki satchel",
+      "normalized_sha256": "ffa917c3cb7276c668873138cf38ff5d295f335ad8416131994e50246ee7becd",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:color:0036",
+      "category": "color",
+      "prompt": "a rose gold key and a brass bell",
+      "normalized_sha256": "81a7f9b910ac5f889d126002f1a1d9e9434941ccb05cf7a76f4c0e567a4d5328",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:color:0037",
+      "category": "color",
+      "prompt": "a coral sunglasses and a magenta case",
+      "normalized_sha256": "86f43166f714a731dff88131f90c6a9cc7656e0793550ad343b98cdd13e2a85c",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:color:0038",
+      "category": "color",
+      "prompt": "a lime keychain and a tangerine strap",
+      "normalized_sha256": "1e0efba550ffabb3bd43b8f109f2e9629509a6d86cb0c1c31b82b256a735261d",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 12
+    },
+    {
+      "id": "openrouter:texture:0040",
+      "category": "texture",
+      "prompt": "a fluffy microfiber blanket and a sleek stainless steel spoon",
+      "normalized_sha256": "45f827a61b1e779977812db9d936d44394853d13e25a915c406d547cc110f1fd",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 13
+    },
+    {
+      "id": "openrouter:color:0039",
+      "category": "color",
+      "prompt": "a mustard pepper and a lavender notebook",
+      "normalized_sha256": "1cb4c13f2f96267cb5c5656cf967722efc863aa4a9925a56b31820078da631b3",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 14
+    },
+    {
+      "id": "openrouter:color:0040",
+      "category": "color",
+      "prompt": "a navy backpack and a golden pencil case",
+      "normalized_sha256": "0dc5e8b49413e42dc91bb77da549c310b20311677575bd8fe9654dddd37ef5fd",
+      "generator": "openrouter-pipeline",
+      "generator_model": "openrouter/free",
+      "auditor_model": "nvidia/nemotron-3.5-lightning:free",
+      "batch_index": 15
+    }
+  ]
+}

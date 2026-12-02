@@ -1,0 +1,80 @@
+{
+  "device": "cuda",
+  "elapsed_seconds": 0.7078379090000055,
+  "errors": [
+    {
+      "error": "Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-0/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-0']' returned non-zero exit status 1.",
+      "trial": 0
+    },
+    {
+      "error": "Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-1/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-1']' returned non-zero exit status 1.",
+      "trial": 1
+    },
+    {
+      "error": "Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-2/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-2']' returned non-zero exit status 1.",
+      "trial": 2
+    },
+    {
+      "error": "Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-3/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-3']' returned non-zero exit status 1.",
+      "trial": 3
+    },
+    {
+      "error": "Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-4/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-4']' returned non-zero exit status 1.",
+      "trial": 4
+    }
+  ],
+  "export_mount": "/kaggle/input/datasets/alinikkhah2001/mapper-real-export-v1",
+  "mode": "real",
+  "path": 5,
+  "planned_trials": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "plots": [],
+  "schema": "path-suite-report-v1",
+  "trials": [
+    {
+      "error": "Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-0/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-0']' returned non-zero exit status 1.",
+      "ok": false,
+      "output": "/kaggle/working/path-suite-5-suitev1/trial-0",
+      "started_elapsed": 0.0001433779999899798,
+      "traceback": "Traceback (most recent call last):\n  File \"/kaggle/working/path-suite-code-5/src/path_suite_runner.py\", line 275, in main\n    run_one(code, settings, trial_out)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/working/path-suite-code-5/src/path_suite_runner.py\", line 195, in run_one\n    subprocess.run(cmd, cwd=str(code), env=env, check=True)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-0/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-0']' returned non-zero exit status 1.\n",
+      "trial": 0
+    },
+    {
+      "error": "Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-1/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-1']' returned non-zero exit status 1.",
+      "ok": false,
+      "output": "/kaggle/working/path-suite-5-suitev1/trial-1",
+      "started_elapsed": 0.14385400199998344,
+      "traceback": "Traceback (most recent call last):\n  File \"/kaggle/working/path-suite-code-5/src/path_suite_runner.py\", line 275, in main\n    run_one(code, settings, trial_out)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/working/path-suite-code-5/src/path_suite_runner.py\", line 195, in run_one\n    subprocess.run(cmd, cwd=str(code), env=env, check=True)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-1/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-1']' returned non-zero exit status 1.\n",
+      "trial": 1
+    },
+    {
+      "error": "Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-2/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-2']' returned non-zero exit status 1.",
+      "ok": false,
+      "output": "/kaggle/working/path-suite-5-suitev1/trial-2",
+      "started_elapsed": 0.276563149999987,
+      "traceback": "Traceback (most recent call last):\n  File \"/kaggle/working/path-suite-code-5/src/path_suite_runner.py\", line 275, in main\n    run_one(code, settings, trial_out)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/working/path-suite-code-5/src/path_suite_runner.py\", line 195, in run_one\n    subprocess.run(cmd, cwd=str(code), env=env, check=True)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-2/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-2']' returned non-zero exit status 1.\n",
+      "trial": 2
+    },
+    {
+      "error": "Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-3/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-3']' returned non-zero exit status 1.",
+      "ok": false,
+      "output": "/kaggle/working/path-suite-5-suitev1/trial-3",
+      "started_elapsed": 0.44192399799999293,
+      "traceback": "Traceback (most recent call last):\n  File \"/kaggle/working/path-suite-code-5/src/path_suite_runner.py\", line 275, in main\n    run_one(code, settings, trial_out)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/working/path-suite-code-5/src/path_suite_runner.py\", line 195, in run_one\n    subprocess.run(cmd, cwd=str(code), env=env, check=True)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-3/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-3']' returned non-zero exit status 1.\n",
+      "trial": 3
+    },
+    {
+      "error": "Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-4/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-4']' returned non-zero exit status 1.",
+      "ok": false,
+      "output": "/kaggle/working/path-suite-5-suitev1/trial-4",
+      "started_elapsed": 0.5763072990000069,
+      "traceback": "Traceback (most recent call last):\n  File \"/kaggle/working/path-suite-code-5/src/path_suite_runner.py\", line 275, in main\n    run_one(code, settings, trial_out)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/working/path-suite-code-5/src/path_suite_runner.py\", line 195, in run_one\n    subprocess.run(cmd, cwd=str(code), env=env, check=True)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['/usr/bin/python3', '-m', 'src.research_kaggle_runtime', '--settings', '/kaggle/working/path-suite-5-suitev1/trial-4/settings.json', '--code', '/kaggle/working/path-suite-code-5', '--output', '/kaggle/working/path-suite-5-suitev1/trial-4']' returned non-zero exit status 1.\n",
+      "trial": 4
+    }
+  ]
+}

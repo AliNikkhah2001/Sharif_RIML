@@ -1,0 +1,411 @@
+{
+  "schema": "heldout-amortize-preview-v1",
+  "ts": "2026-12-01T10:34:40.820727+00:00",
+  "held_out_vqa": false,
+  "clears_random_0_6135": false,
+  "why_not_the_gate": "Equal-cat BLIP-VQA is the mean of three category means, each over 60 official images. A latent MSE on the pairs saved so far is not that score.",
+  "equal_cat": {
+    "published_random": 0.6135,
+    "published_teacher": 0.7427,
+    "recomputed_random": 0.6135094444444444,
+    "recomputed_teacher": 0.7427133333333332,
+    "source": "artifacts/kaggle_vqa_v9_primary/vqa_summary.json",
+    "n_per_category": 60
+  },
+  "checkpoint": "artifacts/amortize_tto_v2/best.pt",
+  "checkpoint_epoch": 22,
+  "short_tto_pids": [
+    3931
+  ],
+  "decode": "deferred_mps_busy",
+  "blip_vqa_weights": "data/external/blip/model_base_vqa_capfilt_large.pth",
+  "blip_vqa_status": "weights_present_not_run",
+  "official_vqa_script": "data/external/T2I-CompBench/BLIPvqa_eval/BLIP_vqa.py",
+  "gate_prompts": [
+    {
+      "prompt_id": "color_val:12",
+      "category": "color",
+      "text": "a red bear and a brown book",
+      "latent_saved": false,
+      "questions": {
+        "questions": [
+          "a red bear?",
+          "a brown book?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "color_val:134",
+      "category": "color",
+      "text": "a yellow book and a red vase",
+      "latent_saved": false,
+      "questions": {
+        "questions": [
+          "a yellow book?",
+          "a red vase?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "color_val:136",
+      "category": "color",
+      "text": "a brown bird and a blue bear",
+      "latent_saved": true,
+      "questions": {
+        "questions": [
+          "a brown bird?",
+          "a blue bear?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "color_val:193",
+      "category": "color",
+      "text": "a yellow leaf and a green butterfly",
+      "latent_saved": false,
+      "questions": {
+        "questions": [
+          "a yellow leaf?",
+          "a green butterfly?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "color_val:281",
+      "category": "color",
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "latent_saved": true,
+      "questions": {
+        "questions": [],
+        "extractor": "needs_official_spacy",
+        "usable_for_product": false
+      }
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "category": "shape",
+      "text": "a pyramidal mountain and a conical volcano",
+      "latent_saved": true,
+      "questions": {
+        "questions": [
+          "a pyramidal mountain?",
+          "a conical volcano?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "category": "shape",
+      "text": "The big elephant and the small mouse made an unlikely pair.",
+      "latent_saved": false,
+      "questions": {
+        "questions": [
+          "The big elephant?",
+          "the small mouse made an unlikely pair?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "category": "shape",
+      "text": "a round cookie and a square tin",
+      "latent_saved": true,
+      "questions": {
+        "questions": [
+          "a round cookie?",
+          "a square tin?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "category": "shape",
+      "text": "a big tiger and a small kitten",
+      "latent_saved": true,
+      "questions": {
+        "questions": [
+          "a big tiger?",
+          "a small kitten?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "category": "shape",
+      "text": "a big elephant and a small cricket",
+      "latent_saved": false,
+      "questions": {
+        "questions": [
+          "a big elephant?",
+          "a small cricket?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "category": "texture",
+      "text": "a rubber tire and a fluffy rug",
+      "latent_saved": true,
+      "questions": {
+        "questions": [
+          "a rubber tire?",
+          "a fluffy rug?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "category": "texture",
+      "text": "a leather wallet and a glass window",
+      "latent_saved": true,
+      "questions": {
+        "questions": [
+          "a leather wallet?",
+          "a glass window?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "texture_val:207",
+      "category": "texture",
+      "text": "a metallic bracelet and a fabric jacket",
+      "latent_saved": true,
+      "questions": {
+        "questions": [
+          "a metallic bracelet?",
+          "a fabric jacket?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "category": "texture",
+      "text": "a plastic container and a glass jar",
+      "latent_saved": false,
+      "questions": {
+        "questions": [
+          "a plastic container?",
+          "a glass jar?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "category": "texture",
+      "text": "a rubber tire and a plastic bottle",
+      "latent_saved": false,
+      "questions": {
+        "questions": [
+          "a rubber tire?",
+          "a plastic bottle?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    }
+  ],
+  "n_gate_prompts": 15,
+  "n_latents": 8,
+  "pair_latent_mse": [
+    {
+      "stem": "00",
+      "prompt_id": "texture_val:132",
+      "text": "a rubber tire and a fluffy rug",
+      "identity_mse": 0.00019618631631601602,
+      "amortized_mse": 0.00019229146710131317,
+      "beats_identity": true,
+      "relative_improvement": 0.019852807717889148,
+      "questions": {
+        "questions": [
+          "a rubber tire?",
+          "a fluffy rug?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "stem": "01",
+      "prompt_id": "color_val:281",
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "identity_mse": 0.0002891099138651043,
+      "amortized_mse": 0.0002789171994663775,
+      "beats_identity": true,
+      "relative_improvement": 0.03525549941356434,
+      "questions": {
+        "questions": [],
+        "extractor": "needs_official_spacy",
+        "usable_for_product": false
+      }
+    },
+    {
+      "stem": "02",
+      "prompt_id": "shape_val:181",
+      "text": "a pyramidal mountain and a conical volcano",
+      "identity_mse": 0.00025646836729720235,
+      "amortized_mse": 0.00024690310237929225,
+      "beats_identity": true,
+      "relative_improvement": 0.037296080677371085,
+      "questions": {
+        "questions": [
+          "a pyramidal mountain?",
+          "a conical volcano?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "stem": "03",
+      "prompt_id": "texture_val:15",
+      "text": "a leather wallet and a glass window",
+      "identity_mse": 0.00012438214616850019,
+      "amortized_mse": 0.0001238129916600883,
+      "beats_identity": true,
+      "relative_improvement": 0.004575853737407393,
+      "questions": {
+        "questions": [
+          "a leather wallet?",
+          "a glass window?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "stem": "04",
+      "prompt_id": "shape_val:83",
+      "text": "a round cookie and a square tin",
+      "identity_mse": 0.00012062136374879628,
+      "amortized_mse": 0.00012326010619290173,
+      "beats_identity": false,
+      "relative_improvement": -0.021876244490162126,
+      "questions": {
+        "questions": [
+          "a round cookie?",
+          "a square tin?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "stem": "05",
+      "prompt_id": "shape_val:91",
+      "text": "a big tiger and a small kitten",
+      "identity_mse": 0.00017752830171957612,
+      "amortized_mse": 0.00017319308244623244,
+      "beats_identity": true,
+      "relative_improvement": 0.024419876894849132,
+      "questions": {
+        "questions": [
+          "a big tiger?",
+          "a small kitten?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "stem": "06",
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "identity_mse": 6.01665087742731e-05,
+      "amortized_mse": 7.059207564452663e-05,
+      "beats_identity": false,
+      "relative_improvement": -0.17327857445355802,
+      "questions": {
+        "questions": [
+          "a brown bird?",
+          "a blue bear?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    },
+    {
+      "stem": "07",
+      "prompt_id": "texture_val:207",
+      "text": "a metallic bracelet and a fabric jacket",
+      "identity_mse": 0.00012141617480665445,
+      "amortized_mse": 0.00012936248094774783,
+      "beats_identity": false,
+      "relative_improvement": -0.06544684967836642,
+      "questions": {
+        "questions": [
+          "a metallic bracelet?",
+          "a fabric jacket?"
+        ],
+        "extractor": "single_and_split_not_spacy",
+        "usable_for_product": false,
+        "note": "Not the official noun-chunk product. Do not compare this list to 0.6135."
+      }
+    }
+  ],
+  "vs_smoke": {
+    "smoke_n_pairs": 1,
+    "smoke_identity_val_mse": 2.4686774850124493e-05,
+    "smoke_best_val_mse": 1.4321319213195238e-05,
+    "smoke_relative_improvement": 0.41987889061486633,
+    "v2": {
+      "n_pairs": 8,
+      "n_train": 6,
+      "n_val": 2,
+      "identity_val_mse": 9.079134179046378e-05,
+      "best_val_mse": 9.997728193411604e-05,
+      "best_epoch": 22,
+      "relative_improvement": -0.10117638931752301,
+      "split": "held_out_temporal",
+      "code_version": "amortize-tto-targets-v2",
+      "in_sample": false
+    }
+  },
+  "contact_sheet": "artifacts/heldout_amortize_preview/tto_identity_best_contact.png",
+  "next_decode": "After short_tto_mps_v2 exits, run python src/heldout_amortize_preview.py --decode"
+}

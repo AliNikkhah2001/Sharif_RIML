@@ -1,0 +1,369 @@
+{
+  "schema": "enhancement-campaign-bon-v1",
+  "ts": "2026-12-02T10:36:30.892475+00:00",
+  "device": "mps",
+  "n_candidates": 6,
+  "master_seed": 20261202,
+  "mean_delta_ir": 0.661922017733256,
+  "mean_delta_noun_min": 0.024641449252764385,
+  "frac_noun_min_improves": 1.0,
+  "frac_ir_improves": 1.0,
+  "not_equal_cat_blip": true,
+  "results": [
+    {
+      "id": "leaf_butterfly",
+      "prompt": "a yellow leaf and a green butterfly",
+      "nouns": [
+        "yellow leaf",
+        "green butterfly"
+      ],
+      "n_candidates": 6,
+      "identity_k": 0,
+      "identity_ir": 0.6787737607955933,
+      "identity_clip": 0.32783228158950806,
+      "identity_noun_min": 0.24284280836582184,
+      "pick_ir": {
+        "k": 5,
+        "ir": 1.5694282054901123,
+        "noun_min": 0.2194066047668457,
+        "clip": 0.316835880279541
+      },
+      "pick_clip": {
+        "k": 3,
+        "ir": 1.4950636625289917,
+        "noun_min": 0.2654253840446472,
+        "clip": 0.3515687584877014
+      },
+      "pick_noun_min": {
+        "k": 4,
+        "ir": 1.3621009588241577,
+        "noun_min": 0.2724192440509796,
+        "clip": 0.3440629243850708,
+        "noun_sims": [
+          0.2724192440509796,
+          0.2858998477458954
+        ]
+      },
+      "pick_noun_prod": {
+        "k": 3,
+        "ir": 1.4950636625289917,
+        "noun_min": 0.2654253840446472,
+        "noun_prod": 0.08606597185662856
+      },
+      "delta_ir_vs_id": 0.890654444694519,
+      "delta_noun_min_vs_id": 0.029576435685157776,
+      "grid": "artifacts/reports/enhancement_campaign_2026-12-02/samples/leaf_butterfly_grid.png",
+      "candidates": [
+        {
+          "k": 0,
+          "ir": 0.6787737607955933,
+          "clip_full": 0.32783228158950806,
+          "noun_sims": [
+            0.24284280836582184,
+            0.29749900102615356
+          ],
+          "noun_min": 0.24284280836582184,
+          "noun_prod": 0.07224549289521764,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/leaf_butterfly_cand00.png"
+        },
+        {
+          "k": 1,
+          "ir": -0.24473929405212402,
+          "clip_full": 0.32053786516189575,
+          "noun_sims": [
+            0.2507162094116211,
+            0.27985817193984985
+          ],
+          "noun_min": 0.2507162094116211,
+          "noun_prod": 0.07016498004162486,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/leaf_butterfly_cand01.png"
+        },
+        {
+          "k": 2,
+          "ir": 0.7652078866958618,
+          "clip_full": 0.31041839718818665,
+          "noun_sims": [
+            0.25856414437294006,
+            0.272514283657074
+          ],
+          "noun_min": 0.25856414437294006,
+          "noun_prod": 0.07046242258319602,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/leaf_butterfly_cand02.png"
+        },
+        {
+          "k": 3,
+          "ir": 1.4950636625289917,
+          "clip_full": 0.3515687584877014,
+          "noun_sims": [
+            0.2654253840446472,
+            0.3242567479610443
+          ],
+          "noun_min": 0.2654253840446472,
+          "noun_prod": 0.08606597185662856,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/leaf_butterfly_cand03.png"
+        },
+        {
+          "k": 4,
+          "ir": 1.3621009588241577,
+          "clip_full": 0.3440629243850708,
+          "noun_sims": [
+            0.2724192440509796,
+            0.2858998477458954
+          ],
+          "noun_min": 0.2724192440509796,
+          "noun_prod": 0.07788462039722699,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/leaf_butterfly_cand04.png"
+        },
+        {
+          "k": 5,
+          "ir": 1.5694282054901123,
+          "clip_full": 0.316835880279541,
+          "noun_sims": [
+            0.2194066047668457,
+            0.31316137313842773
+          ],
+          "noun_min": 0.2194066047668457,
+          "noun_prod": 0.0687096736244257,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/leaf_butterfly_cand05.png"
+        }
+      ]
+    },
+    {
+      "id": "elephant_mouse",
+      "prompt": "The big elephant and the small mouse made an unlikely pair.",
+      "nouns": [
+        "big elephant",
+        "small mouse made an unlikely pair"
+      ],
+      "n_candidates": 6,
+      "identity_k": 0,
+      "identity_ir": -0.1758131980895996,
+      "identity_clip": 0.32795602083206177,
+      "identity_noun_min": 0.22917285561561584,
+      "pick_ir": {
+        "k": 3,
+        "ir": 0.7372134923934937,
+        "noun_min": 0.2504579424858093,
+        "clip": 0.3279547095298767
+      },
+      "pick_clip": {
+        "k": 1,
+        "ir": 0.5747044086456299,
+        "noun_min": 0.25991290807724,
+        "clip": 0.3370388448238373
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": 0.5747044086456299,
+        "noun_min": 0.25991290807724,
+        "clip": 0.3370388448238373,
+        "noun_sims": [
+          0.27116864919662476,
+          0.25991290807724
+        ]
+      },
+      "pick_noun_prod": {
+        "k": 1,
+        "ir": 0.5747044086456299,
+        "noun_min": 0.25991290807724,
+        "noun_prod": 0.07048023219207167
+      },
+      "delta_ir_vs_id": 0.9130266904830933,
+      "delta_noun_min_vs_id": 0.030740052461624146,
+      "grid": "artifacts/reports/enhancement_campaign_2026-12-02/samples/elephant_mouse_grid.png",
+      "candidates": [
+        {
+          "k": 0,
+          "ir": -0.1758131980895996,
+          "clip_full": 0.32795602083206177,
+          "noun_sims": [
+            0.2781304121017456,
+            0.22917285561561584
+          ],
+          "noun_min": 0.22917285561561584,
+          "noun_prod": 0.06373994077490508,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/elephant_mouse_cand00.png"
+        },
+        {
+          "k": 1,
+          "ir": 0.5747044086456299,
+          "clip_full": 0.3370388448238373,
+          "noun_sims": [
+            0.27116864919662476,
+            0.25991290807724
+          ],
+          "noun_min": 0.25991290807724,
+          "noun_prod": 0.07048023219207167,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/elephant_mouse_cand01.png"
+        },
+        {
+          "k": 2,
+          "ir": -0.6425576210021973,
+          "clip_full": 0.3099195957183838,
+          "noun_sims": [
+            0.2777225375175476,
+            0.21715617179870605
+          ],
+          "noun_min": 0.21715617179870605,
+          "noun_prod": 0.060309163069533156,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/elephant_mouse_cand02.png"
+        },
+        {
+          "k": 3,
+          "ir": 0.7372134923934937,
+          "clip_full": 0.3279547095298767,
+          "noun_sims": [
+            0.27113980054855347,
+            0.2504579424858093
+          ],
+          "noun_min": 0.2504579424858093,
+          "noun_prod": 0.06790911657140342,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/elephant_mouse_cand03.png"
+        },
+        {
+          "k": 4,
+          "ir": 0.34187769889831543,
+          "clip_full": 0.31396204233169556,
+          "noun_sims": [
+            0.2825876772403717,
+            0.21861429512500763
+          ],
+          "noun_min": 0.21861429512500763,
+          "noun_prod": 0.06177770587091702,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/elephant_mouse_cand04.png"
+        },
+        {
+          "k": 5,
+          "ir": -1.113572597503662,
+          "clip_full": 0.303947389125824,
+          "noun_sims": [
+            0.26652583479881287,
+            0.20477047562599182
+          ],
+          "noun_min": 0.20477047562599182,
+          "noun_prod": 0.05457662195836743,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/elephant_mouse_cand05.png"
+        }
+      ]
+    },
+    {
+      "id": "square_tin",
+      "prompt": "a square tin and a round cookie",
+      "nouns": [
+        "square tin",
+        "round cookie"
+      ],
+      "n_candidates": 6,
+      "identity_k": 0,
+      "identity_ir": 1.5618473291397095,
+      "identity_clip": 0.307903915643692,
+      "identity_noun_min": 0.24166333675384521,
+      "pick_ir": {
+        "k": 5,
+        "ir": 1.7439322471618652,
+        "noun_min": 0.2454831451177597,
+        "clip": 0.3104149103164673
+      },
+      "pick_clip": {
+        "k": 4,
+        "ir": 0.2514457702636719,
+        "noun_min": 0.25392550230026245,
+        "clip": 0.33391034603118896
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "ir": 0.8911933898925781,
+        "noun_min": 0.25527119636535645,
+        "clip": 0.3183528780937195,
+        "noun_sims": [
+          0.25527119636535645,
+          0.285480260848999
+        ]
+      },
+      "pick_noun_prod": {
+        "k": 4,
+        "ir": 0.2514457702636719,
+        "noun_min": 0.25392550230026245,
+        "noun_prod": 0.07587687309252544
+      },
+      "delta_ir_vs_id": 0.18208491802215576,
+      "delta_noun_min_vs_id": 0.01360785961151123,
+      "grid": "artifacts/reports/enhancement_campaign_2026-12-02/samples/square_tin_grid.png",
+      "candidates": [
+        {
+          "k": 0,
+          "ir": 1.5618473291397095,
+          "clip_full": 0.307903915643692,
+          "noun_sims": [
+            0.24166333675384521,
+            0.27244871854782104
+          ],
+          "noun_min": 0.24166333675384521,
+          "noun_prod": 0.06584086641857567,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/square_tin_cand00.png"
+        },
+        {
+          "k": 1,
+          "ir": 0.8911933898925781,
+          "clip_full": 0.3183528780937195,
+          "noun_sims": [
+            0.25527119636535645,
+            0.285480260848999
+          ],
+          "noun_min": 0.25527119636535645,
+          "noun_prod": 0.07287488772561801,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/square_tin_cand01.png"
+        },
+        {
+          "k": 2,
+          "ir": 0.8783893585205078,
+          "clip_full": 0.2894553542137146,
+          "noun_sims": [
+            0.245885968208313,
+            0.25908851623535156
+          ],
+          "noun_min": 0.245885968208313,
+          "noun_prod": 0.06370623066618464,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/square_tin_cand02.png"
+        },
+        {
+          "k": 3,
+          "ir": 0.41019511222839355,
+          "clip_full": 0.28959548473358154,
+          "noun_sims": [
+            0.2164522409439087,
+            0.2827339172363281
+          ],
+          "noun_min": 0.2164522409439087,
+          "noun_prod": 0.061198389976652834,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/square_tin_cand03.png"
+        },
+        {
+          "k": 4,
+          "ir": 0.2514457702636719,
+          "clip_full": 0.33391034603118896,
+          "noun_sims": [
+            0.2988154888153076,
+            0.25392550230026245
+          ],
+          "noun_min": 0.25392550230026245,
+          "noun_prod": 0.07587687309252544,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/square_tin_cand04.png"
+        },
+        {
+          "k": 5,
+          "ir": 1.7439322471618652,
+          "clip_full": 0.3104149103164673,
+          "noun_sims": [
+            0.2723909318447113,
+            0.2454831451177597
+          ],
+          "noun_min": 0.2454831451177597,
+          "noun_prod": 0.06686738265079706,
+          "path": "artifacts/reports/enhancement_campaign_2026-12-02/samples/square_tin_cand05.png"
+        }
+      ]
+    }
+  ],
+  "wall_sec": 2552.1926667690277
+}

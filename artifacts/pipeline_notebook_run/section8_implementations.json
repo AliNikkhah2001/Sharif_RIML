@@ -1,0 +1,322 @@
+[
+  {
+    "id": "reno",
+    "title": "ReNO: Enhancing One-step Text-to-Image Models through Reward-based Noise Optimization",
+    "url": "https://arxiv.org/abs/2406.04312",
+    "code_url": "https://github.com/ExplainableML/ReNO",
+    "path_ids": [0, 3, 4],
+    "usable_for": ["teacher", "baseline", "upstream_control", "reward_noise_optimization"],
+    "notes": "NeurIPS 2024. Code license MIT (GitHub API, 2026-11-22). README lists one-step models sd-turbo, sdxl-turbo, pixart, and hyper-sd. environment.yml pins diffusers==0.30.0, hpsv2, and image-reward. This is the teacher for paired (z, p, z*) data. SD-Turbo weights use the Stability AI license on the model card, separate from the MIT code. Full four-reward SD-Turbo is the setting whose paper reports about 15 GB on an A100; that figure is author-reported, not a local measurement.",
+    "verified_link": true
+  },
+  {
+    "id": "hypernoise",
+    "title": "Noise Hypernetworks: Amortizing Test-Time Compute in Diffusion Models",
+    "url": "https://arxiv.org/abs/2508.09968",
+    "code_url": "https://github.com/ExplainableML/HyperNoise",
+    "path_ids": [0, 3],
+    "usable_for": ["amortization_baseline", "sd_turbo_training", "reward_tilted_noise"],
+    "notes": "NeurIPS 2025. arXiv title checked 2026-11-22. Code license MIT. main.py has an sd-turbo branch (512, UNet, latent from vae_scale_factor) plus sana and flux. Training is reward-tilted LoRA modulation of the generator, which is a different objective from paired residual regression. The 2026-11-22 seed row that cited arXiv:2407.16807 and code TBD is superseded by this record. Closest runnable SD-Turbo training baseline for a learned noise module.",
+    "verified_link": true
+  },
+  {
+    "id": "initno",
+    "title": "InitNO: Boosting Text-to-Image Diffusion Models via Initial Noise Optimization",
+    "url": "https://arxiv.org/abs/2404.04650",
+    "code_url": "https://github.com/xiefan-guo/initno",
+    "path_ids": [0, 1, 3, 4],
+    "usable_for": ["section8_compare", "attention_scores", "training_free_noise_opt"],
+    "notes": "CVPR 2024. Code license Apache-2.0. README and run_sd.py target CompVis/stable-diffusion-v1-4 and name runwayml/stable-diffusion-v1-5. Built on Attend-and-Excite. Training-free latent optimization with cross-attention response and self-attention conflict scores. No SD-Turbo or SDXL path in the checked README. Useful as an attention diagnostic and a noise-optimization baseline on SD 1.x, not as the SD-Turbo teacher.",
+    "verified_link": true
+  },
+  {
+    "id": "golden_noise",
+    "title": "Golden Noise for Diffusion Models: A Learning Framework",
+    "url": "https://arxiv.org/abs/2411.09502",
+    "code_url": "https://github.com/xie-lab-ml/Golden-Noise-for-Diffusion-Models",
+    "path_ids": [3, 4],
+    "usable_for": ["paired_noise_training", "noise_mapper_reference"],
+    "notes": "ICCV 2025. Code license Apache-2.0. training/dataset_collection.py writes source/target noise pairs; training/main.py trains NPNet. Checked README --pipeline choices: SDXL, SD2.1, DS-turbo, DiT. Paper experiments name SDXL, DreamShaper-xl-v2-turbo, and Hunyuan-DiT. DS-turbo in that list is not stabilityai/sd-turbo. SD2.1 matches SD-Turbo's checked latent layout (4 channels, 64 spatial, cross-attention 1024) but the checkpoint and 1-step scheduler differ. README says some training assets are on Google Drive rather than in the git tree.",
+    "verified_link": true
+  },
+  {
+    "id": "noise_diffusion",
+    "title": "Noise Diffusion for Enhancing Semantic Faithfulness in Text-to-Image Synthesis",
+    "url": "https://arxiv.org/abs/2411.16503",
+    "code_url": "https://github.com/Bomingmiao/NoiseDiffusion",
+    "path_ids": [0, 3, 4],
+    "usable_for": ["lvlm_noise_optimization", "initno_followup"],
+    "notes": "CVPR 2025. Code license MIT. README demos are run_sd.py and run_sd3.py and state a 48 GB GPU requirement. Training-free LVLM/VQA latent updates with a forward-diffusion noise step. No checked SD-Turbo entry point. Author scores in the paper are not results of this project.",
+    "verified_link": true
+  },
+  {
+    "id": "add_generative_models",
+    "title": "Adversarial Diffusion Distillation",
+    "url": "https://arxiv.org/abs/2311.17042",
+    "code_url": "https://github.com/Stability-AI/generative-models",
+    "path_ids": [0, 5],
+    "usable_for": ["sd_turbo_origin", "few_step_sampler"],
+    "notes": "2023 technical report behind SD-Turbo (model card, checked 2026-11-22). Code license MIT. SD-Turbo weights remain under the Stability AI license linked from https://huggingface.co/stabilityai/sd-turbo. Use this repo to understand the 1-4 step distilled generator. It does not train the assignment's residual mapper.",
+    "verified_link": true
+  },
+  {
+    "id": "attend",
+    "title": "Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models",
+    "url": "https://arxiv.org/abs/2301.13826",
+    "code_url": "https://github.com/yuval-alaluf/Attend-and-Excite",
+    "path_ids": [1],
+    "usable_for": ["path1_routing_prior", "attention_diagnostics", "generator_side_baseline"],
+    "notes": "SIGGRAPH 2023. Code license MIT. GitHub API on 2026-11-22 resolved https://github.com/AttendAndExcite/Attend-and-Excite to yuval-alaluf/Attend-and-Excite. Default model is SD 1.4; README documents --sd_2_1 True. Diffusers also ships StableDiffusionAttendAndExcitePipeline; the fetched diffusers main docs mark that pipeline deprecated. Inference-time generator cross-attention, distinct from a trained mapper that reads token states once. CFG 7.5 and 50 steps in the examples do not match the SD-Turbo model-card setting (guidance 0, 1-4 steps).",
+    "verified_link": true
+  },
+  {
+    "id": "syngen",
+    "title": "Linguistic Binding in Diffusion Models: Enhancing Attribute Correspondence through Attention Map Alignment",
+    "url": "https://arxiv.org/abs/2306.08877",
+    "code_url": "https://github.com/RoyiRa/Linguistic-Binding-in-Diffusion-Models",
+    "path_ids": [1],
+    "usable_for": ["attribute_binding_baseline", "attention_alignment"],
+    "notes": "NeurIPS 2023 (SynGen). arXiv title checked 2026-11-22. README runs CompVis/stable-diffusion-v1-4 via diffusers and spaCy. GitHub API returned license=None; no redistribution terms were found in this check. Inference-time noun/modifier attention overlap. A generator-side binding baseline for path 1, not an SD-Turbo or SDXL trainer.",
+    "verified_link": true
+  },
+  {
+    "id": "structured_diffusion",
+    "title": "Training-Free Structured Diffusion Guidance for Compositional Text-to-Image Synthesis",
+    "url": "https://arxiv.org/abs/2212.05032",
+    "code_url": "https://github.com/weixi-feng/Structured-Diffusion-Guidance",
+    "path_ids": [1],
+    "usable_for": ["token_structure_baseline", "cross_attention_control"],
+    "notes": "ICLR 2023. LICENSE file on master begins 'MIT License' (fetched 2026-11-22); GitHub's SPDX field was NOASSERTION. README inference is SD 1.4 with PLMS. Parser-conditioned cross-attention. Training-free and SD 1.4-specific in the checked README.",
+    "verified_link": true
+  },
+  {
+    "id": "divide_and_bind",
+    "title": "Divide & Bind Your Attention for Improved Generative Semantic Nursing",
+    "url": "https://arxiv.org/abs/2307.10864",
+    "code_url": "https://github.com/boschresearch/Divide-and-Bind",
+    "path_ids": [1],
+    "usable_for": ["attribute_binding_baseline", "attention_losses"],
+    "notes": "BMVC 2023. GitHub API: license AGPL-3.0 and archived=true (pushed 2024-01-25). README targets SD 1.5 and notes a Diffusers 0.21.4 update. Attendance plus attribute-binding losses on latents during sampling. AGPL applies to the code; treat it as a read-and-compare baseline unless the license is acceptable for the experiment repo.",
+    "verified_link": true
+  },
+  {
+    "id": "moddit",
+    "title": "MoDDiT: Simple Token Routing in Diffusion Transformers",
+    "url": "https://arxiv.org/abs/2610.28086",
+    "code_url": null,
+    "path_ids": [1],
+    "usable_for": ["related_work", "dit_compute_routing"],
+    "notes": "arXiv submitted 2026-10-20; abstract page checked 2026-11-22. No official GitHub repository was found in search on that date. Routes DiT tokens through MLP and self-attention for compute sparsity. That is a different mechanism from path 1's cross-attention onto text tokens. Do not cite a code URL.",
+    "verified_link": true
+  },
+  {
+    "id": "tread",
+    "title": "TREAD: Token Routing for Efficient Architecture-agnostic Diffusion Training",
+    "url": "https://arxiv.org/abs/2501.04765",
+    "code_url": "https://github.com/CompVis/tread",
+    "path_ids": [1],
+    "usable_for": ["training_token_routing", "dit_ablation"],
+    "notes": "ICCV 2025. arXiv title checked 2026-11-22. LICENSE.txt heading is Creative Commons Attribution-NonCommercial-ShareAlike 4.0. train.py and routing_module.py are PyTorch; the released script expects precomputed latents and trains DiT/EDM-style models, with routes applied at training time. Non-commercial and share-alike. ImageNet-style class-conditional training, not SD-Turbo text-token routing.",
+    "verified_link": true
+  },
+  {
+    "id": "fresca",
+    "title": "FreSca: Scaling in Frequency Space Enhances Diffusion Models",
+    "url": "https://arxiv.org/abs/2504.02154",
+    "code_url": "https://github.com/WikiChao/FreSca",
+    "path_ids": [2],
+    "usable_for": ["path2_freq", "inference_plugin", "fft_residual"],
+    "notes": "2025; project page also lists a CVPR 2025 workshop version. Code license MIT. core/fresca.py was fetched 2026-11-22 and implements Fourier_filter on a tensor. Paper applies scaling to the CFG noise difference and reports SDXL and SD3 among targets. SD-Turbo's model card uses guidance_scale 0, so there is no CFG difference at the assignment's one-step setting. The FFT helper can still scale a mapper residual on a 4x64 latent. Author quality numbers are not local results.",
+    "verified_link": true
+  },
+  {
+    "id": "flexiedit",
+    "title": "FlexiEdit: Frequency-Aware Latent Refinement for Enhanced Non-Rigid Editing",
+    "url": "https://arxiv.org/abs/2407.17850",
+    "code_url": "https://github.com/kookie12/FlexiEdit",
+    "path_ids": [2],
+    "usable_for": ["frequency_latent_edit", "ddim_latent_reference"],
+    "notes": "ECCV 2024. Code license Apache-2.0. README says tested on SD v1-4, v1-5, and v2-1, and states about 20 GB GPU memory. Editing pipeline (DDIM inversion plus masked high-frequency latent refinement), not a text-to-image noise mapper and not SD-Turbo or SDXL in the checked README.",
+    "verified_link": true
+  },
+  {
+    "id": "freeu",
+    "title": "FreeU: Free Lunch in Diffusion U-Net",
+    "url": "https://arxiv.org/abs/2309.11497",
+    "code_url": "https://github.com/ChenyangSi/FreeU",
+    "path_ids": [2],
+    "usable_for": ["unet_frequency_reweight", "inference_plugin"],
+    "notes": "CVPR 2024. Code license MIT. arXiv title checked 2026-11-22. README lists scale pairs for SD1.4, SD1.5, SD2.1, and SDXL. Diffusers exposes enable_freeu on UNet pipelines. SD-Turbo's checked UNet is in_channels 4, sample_size 64, cross_attention_dim 1024, so the hook can attach to that UNet class. Published scales are for the named base models; they are not an SD-Turbo result. FreeU rescales backbone and skip features inside the UNet, which is separate from path 2's radial FFT of the correction.",
+    "verified_link": true
+  },
+  {
+    "id": "pytorch_vae_cvae",
+    "title": "PyTorch-VAE ConditionalVAE",
+    "url": "https://github.com/AntixK/PyTorch-VAE",
+    "code_url": "https://github.com/AntixK/PyTorch-VAE/blob/master/models/cvae.py",
+    "path_ids": [3],
+    "usable_for": ["cvae_training_scaffold", "m2_reference"],
+    "notes": "Apache-2.0. models/cvae.py defines ConditionalVAE (fetched 2026-11-22): class embedding broadcast over a spatial image, default img_size 64, convolutional encoder. It is a runnable PyTorch CVAE training pattern. The conditioner is a class vector, not a prompt embedding, and the target is an image rather than a 4-channel SD residual. Use it to check ELBO plumbing, then keep the assignment M2 for text-conditioned latent corrections.",
+    "verified_link": true
+  },
+  {
+    "id": "vq_diffusion",
+    "title": "Vector Quantized Diffusion Model for Text-to-Image Synthesis",
+    "url": "https://arxiv.org/abs/2111.14822",
+    "code_url": "https://github.com/microsoft/VQ-Diffusion",
+    "path_ids": [3, 5],
+    "usable_for": ["discrete_latent_reference"],
+    "notes": "CVPR 2022. arXiv title checked 2026-11-22. Code license MIT. Discrete VQ-token diffusion with its own VQ-VAE. It does not load SD 1.5, SD-Turbo, or SDXL latents. Reference for the notebook's latent-diffusion discussion, not a drop-in mapper trainer.",
+    "verified_link": true
+  },
+  {
+    "id": "labridge",
+    "title": "LABridge: Text–Image Latent Alignment Framework via Mean-Conditioned OU Process",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4a17cd29ced0443bcff689fbb0d32d5e-Paper-Conference.pdf",
+    "code_url": null,
+    "path_ids": [3, 4],
+    "usable_for": ["related_work", "text_conditioned_latent_prior"],
+    "notes": "NeurIPS 2025. Authors on the fetched proceedings PDF: Huiyang Shao, Xin Xia, Yuxi Ren, Xing Wang, Xuefeng Xiao. No public implementation was found on 2026-11-22. The PDF describes a text-to-latent-mean encoder plus a mean-conditioned OU diffusion in a frozen VAE latent. Paper-only until code is released. OpenReview lists the submission; that page was not used as a code source.",
+    "verified_link": true
+  },
+  {
+    "id": "kaleido",
+    "title": "Kaleido Diffusion: Improving Conditional Diffusion Models with Autoregressive Latent Modeling",
+    "url": "https://arxiv.org/abs/2405.21048",
+    "code_url": null,
+    "path_ids": [3, 5],
+    "usable_for": ["related_work", "autoregressive_latent_prior"],
+    "notes": "2024, Apple ML research page also lists the paper. No official training repository was found on 2026-11-22. https://github.com/zai-org/Kaleido is a different multi-subject video model and must not be used as this paper's code. Relevant only as a diversity/latent-prior citation for path 5.",
+    "verified_link": true
+  },
+  {
+    "id": "ddim",
+    "title": "Denoising Diffusion Implicit Models",
+    "url": "https://arxiv.org/abs/2010.02502",
+    "code_url": "https://github.com/ermongroup/ddim",
+    "path_ids": [5],
+    "usable_for": ["m3_sampling", "algorithm_reference"],
+    "notes": "ICLR 2021. Code license MIT. Official repo is pixel-space DDPM sampling and interpolation, not a Stable Diffusion pipeline. For SD 1.5 or SD-Turbo latents, use diffusers schedulers. SD-Turbo's model card example is 1 step with guidance 0; a 50-step DDIM schedule is a different generator.",
+    "verified_link": true
+  },
+  {
+    "id": "diffusers",
+    "title": "Hugging Face Diffusers",
+    "url": "https://github.com/huggingface/diffusers",
+    "code_url": "https://github.com/huggingface/diffusers",
+    "path_ids": [0, 3, 5],
+    "usable_for": ["pipeline", "sd_turbo", "sd15", "sdxl", "training_utils", "schedulers"],
+    "notes": "Apache-2.0. Checked SD-Turbo config on 2026-11-22: text encoder hidden_size 1024, UNet in_channels 4, sample_size 64, cross_attention_dim 1024. SD 1.5 text encoder hidden_size is 768. SDXL UNet sample_size 128 and cross_attention_dim 2048, with text encoders 768 and 1280. This repo's path configs declare text_dim 768, which matches SD 1.5 and does not match the checked SD-Turbo text width. Model card for stabilityai/sd-turbo: distilled SD 2.1, 1-4 steps, example guidance_scale 0.0. Also the practical home for Euler/DDIM/DPM schedulers, enable_freeu, and the Attend-and-Excite pipeline.",
+    "verified_link": true
+  },
+  {
+    "id": "dpm_solver",
+    "title": "DPM-Solver and DPM-Solver++",
+    "url": "https://arxiv.org/abs/2206.00927",
+    "code_url": "https://github.com/LuChengTHU/dpm-solver",
+    "path_ids": [5],
+    "usable_for": ["multistep_ode_sampler"],
+    "notes": "DPM-Solver (arXiv:2206.00927) and DPM-Solver++ (arXiv:2211.01095), both titles checked 2026-11-22. Code license MIT. Fast ODE samplers for multi-step diffusion. Diffusers includes DPMSolverMultistepScheduler, which is the easier SD 1.5/SDXL hook. SD-Turbo is distilled for 1-4 steps; swapping in a 10-20 step DPM solver changes the generator the teacher optimized.",
+    "verified_link": true
+  },
+  {
+    "id": "lcm",
+    "title": "Latent Consistency Models: Synthesizing High-Resolution Images with Few-Step Inference",
+    "url": "https://arxiv.org/abs/2310.04378",
+    "code_url": "https://github.com/luosiallen/latent-consistency-model",
+    "path_ids": [5],
+    "usable_for": ["few_step_distillation_reference"],
+    "notes": "2023. arXiv title checked 2026-11-22. Code license MIT. Few-step latent consistency distillation for Stable Diffusion-family UNets. A related fast sampler, and a different method from Adversarial Diffusion Distillation / SD-Turbo. Do not load an LCM-LoRA checkpoint as if it were stabilityai/sd-turbo.",
+    "verified_link": true
+  },
+  {
+    "id": "t2i_compbench",
+    "title": "T2I-CompBench: A Comprehensive Benchmark for Open-world Compositional Text-to-image Generation",
+    "url": "https://arxiv.org/abs/2307.06350",
+    "code_url": "https://github.com/Karine-Huang/T2I-CompBench",
+    "path_ids": [0],
+    "usable_for": ["evaluation", "prompts", "blip_vqa"],
+    "notes": "NeurIPS 2023; later arXiv versions are T2I-CompBench++. Code license MIT. Official attribute-binding score for this assignment is the repo's Disentangled BLIP-VQA, run per color/shape/texture prompt file. Image-level and model-agnostic, so it scores SD-Turbo, SD 1.5, and SDXL outputs alike. Pin a commit; v1 and ++ prompt sets and papers differ. Filename parsing is underscore-sensitive (see research/literature/literature-review.md). A custom 120-prompt subset is not an official benchmark-wide score.",
+    "verified_link": true
+  },
+  {
+    "id": "tifa",
+    "title": "TIFA: Accurate and Interpretable Text-to-Image Faithfulness Evaluation with Question Answering",
+    "url": "https://arxiv.org/abs/2303.11897",
+    "code_url": "https://github.com/Yushi-Hu/tifa",
+    "path_ids": [0],
+    "usable_for": ["secondary_vqa", "faithfulness_diagnostic"],
+    "notes": "ICCV 2023. Code license Apache-2.0. arXiv title checked 2026-11-22. Question-generation plus VQA. Model-agnostic on images. Supplementary diagnostic. The assignment's primary attribute-binding number remains official T2I-CompBench BLIP-VQA.",
+    "verified_link": true
+  },
+  {
+    "id": "geneval",
+    "title": "GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment",
+    "url": "https://arxiv.org/abs/2310.11513",
+    "code_url": "https://github.com/djghosh13/geneval",
+    "path_ids": [0],
+    "usable_for": ["secondary_alignment", "object_detection_eval"],
+    "notes": "NeurIPS 2023. Code license MIT. Detector-based object, count, color, and position scores. ReNO's README can generate Geneval prompts. Secondary to Disentangled BLIP-VQA for this assignment. Depends on mmdet and a downloaded Mask2Former.",
+    "verified_link": true
+  },
+  {
+    "id": "pytorch_fid",
+    "title": "Fréchet Inception Distance (PyTorch FID)",
+    "url": "https://arxiv.org/abs/1706.08500",
+    "code_url": "https://github.com/mseitzer/pytorch-fid",
+    "path_ids": [0],
+    "usable_for": ["fid", "image_distribution"],
+    "notes": "Heusel et al., NeurIPS 2017, introduce FID. Code license Apache-2.0. Runnable on image folders from any generator, including SD-Turbo, SD 1.5, and SDXL, after a shared resize. FID does not measure attribute binding. The assignment's 180-image test split is too small for a stable full-rank Inception covariance; label any small-N FID exploratory. Reference set and preprocessing must be declared.",
+    "verified_link": true
+  },
+  {
+    "id": "clean_fid",
+    "title": "On Aliased Resizing and Surprising Subtleties in GAN Evaluation (clean-fid)",
+    "url": "https://github.com/GaParmar/clean-fid",
+    "code_url": "https://github.com/GaParmar/clean-fid",
+    "path_ids": [0],
+    "usable_for": ["fid", "resize_controlled_fid"],
+    "notes": "MIT. Implementation companion to Parmar, Zhang, and Zhu on aliased resizing in GAN evaluation. Use one FID implementation for every method. No generator-specific code. Paper PDF was not re-fetched in this pass; the repository URL was confirmed via GitHub API on 2026-11-22.",
+    "verified_link": true
+  },
+  {
+    "id": "blip",
+    "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+    "url": "https://arxiv.org/abs/2201.12086",
+    "code_url": "https://github.com/salesforce/BLIP",
+    "path_ids": [0],
+    "usable_for": ["vqa_backbone_reference"],
+    "notes": "ICML 2022. arXiv title checked 2026-11-22. Code license BSD-3-Clause; GitHub API archived=true. Generic BLIP. T2I-CompBench vendors the scoring script that this assignment needs; prefer that script over a fresh BLIP checkout so question templates and aggregation stay official.",
+    "verified_link": true
+  },
+  {
+    "id": "imagereward",
+    "title": "ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation",
+    "url": "https://arxiv.org/abs/2304.05977",
+    "code_url": "https://github.com/zai-org/ImageReward",
+    "path_ids": [0, 3],
+    "usable_for": ["teacher_reward", "hypernoise_reward"],
+    "notes": "arXiv title checked 2026-11-22. GitHub API request for THUDM/ImageReward resolved to zai-org/ImageReward, license Apache-2.0. One of the four ReNO/HyperNoise rewards. Differentiable preference model for teacher or reward-tilted training. It is not the assignment's reported alignment metric. BLIP-family overlap with the VQA evaluator is a known leakage concern in the local audit.",
+    "verified_link": true
+  },
+  {
+    "id": "hpsv2",
+    "title": "Human Preference Score v2: A Solid Benchmark for Evaluating Human Preferences of Text-to-Image Synthesis",
+    "url": "https://arxiv.org/abs/2306.09341",
+    "code_url": "https://github.com/tgxs002/HPSv2",
+    "path_ids": [0, 3],
+    "usable_for": ["teacher_reward", "hypernoise_reward"],
+    "notes": "arXiv title checked 2026-11-22. Code license Apache-2.0. ReNO's README warns that HPSv2 may not auto-download the OpenCLIP tokenizer. Preference reward for the teacher, not a substitute for BLIP-VQA.",
+    "verified_link": true
+  },
+  {
+    "id": "pickscore",
+    "title": "Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation",
+    "url": "https://arxiv.org/abs/2305.01569",
+    "code_url": "https://github.com/yuvalkirstain/PickScore",
+    "path_ids": [0, 3],
+    "usable_for": ["teacher_reward", "hypernoise_reward"],
+    "notes": "NeurIPS 2023. arXiv title checked 2026-11-22. Code license MIT. PickScore is the reward used by ReNO and also by Golden Noise's optional filtering. Preference model, not the primary compositional metric.",
+    "verified_link": true
+  }
+]

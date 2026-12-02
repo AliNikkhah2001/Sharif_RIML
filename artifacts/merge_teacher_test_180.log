@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/Users/alinikkhah/Documents/RIML/Intro/src/t2i_prompt_manifest.py", line 126, in load_sources
+    license_bytes = license_path.read_bytes()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/pathlib.py", line 1050, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/raw/reno-staging/License.txt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "/Users/alinikkhah/Documents/RIML/Intro/src/real_teacher_dataset.py", line 387, in merge_shards
+    validate_teacher_manifest(manifest_raw, manifest, source_root, split_design=split_design)
+  File "/Users/alinikkhah/Documents/RIML/Intro/src/real_teacher_dataset.py", line 65, in validate_teacher_manifest
+    validate_approved_bounded_manifest(raw, manifest, Path(source_root))
+  File "/Users/alinikkhah/Documents/RIML/Intro/src/t2i_approved_bounded.py", line 53, in validate_approved_bounded_manifest
+    rows, provenance = base.load_sources(Path(source_root))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/RIML/Intro/src/t2i_prompt_manifest.py", line 128, in load_sources
+    raise ValueError(f"Cannot read upstream MIT license: {exc}") from exc
+ValueError: Cannot read upstream MIT license: [Errno 2] No such file or directory: 'data/raw/reno-staging/License.txt'

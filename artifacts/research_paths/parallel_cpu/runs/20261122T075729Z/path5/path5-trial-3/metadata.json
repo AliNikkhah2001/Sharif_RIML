@@ -1,0 +1,143 @@
+{
+  "config": {
+    "schema": "path5-sweep-v1",
+    "status": "Exploratory proposal; not results. Shape inferred from train data. Select using validation only.",
+    "trials": [
+      {
+        "batch_size": 2,
+        "calibration": [
+          {
+            "count": 1,
+            "noise_scale": 1.0,
+            "policy": "first"
+          }
+        ],
+        "components": 1,
+        "epochs": 1,
+        "eval_seed": 1234,
+        "gate_balance": 0.0,
+        "kind": "path5",
+        "learning_rate": 0.001,
+        "min_diversity": 0.0,
+        "noise_std": 0.25,
+        "rank_weight": 0.0,
+        "seed": 42,
+        "width": 4
+      },
+      {
+        "batch_size": 2,
+        "calibration": [
+          {
+            "count": 1,
+            "noise_scale": 1.0,
+            "policy": "first"
+          }
+        ],
+        "components": 2,
+        "epochs": 1,
+        "eval_seed": 1234,
+        "gate_balance": 0.0,
+        "kind": "path5",
+        "learning_rate": 0.001,
+        "min_diversity": 0.0,
+        "noise_std": 0.25,
+        "rank_weight": 0.0,
+        "seed": 42,
+        "width": 4
+      },
+      {
+        "batch_size": 2,
+        "calibration": [
+          {
+            "count": 1,
+            "noise_scale": 1.0,
+            "policy": "first"
+          }
+        ],
+        "components": 4,
+        "epochs": 1,
+        "eval_seed": 1234,
+        "gate_balance": 0.0,
+        "kind": "path5",
+        "learning_rate": 0.001,
+        "min_diversity": 0.0,
+        "noise_std": 0.25,
+        "rank_weight": 0.0,
+        "seed": 42,
+        "width": 4
+      },
+      {
+        "batch_size": 2,
+        "comparison_count": 1,
+        "diffusion_steps": 4,
+        "epochs": 1,
+        "eval_seed": 1234,
+        "kind": "m2",
+        "latent_dim": 2,
+        "learning_rate": 0.001,
+        "sample_steps": 2,
+        "seed": 42,
+        "width": 4
+      },
+      {
+        "batch_size": 2,
+        "comparison_count": 1,
+        "diffusion_steps": 4,
+        "epochs": 1,
+        "eval_seed": 1234,
+        "kind": "m3",
+        "latent_dim": 2,
+        "learning_rate": 0.001,
+        "sample_steps": 2,
+        "seed": 42,
+        "width": 4
+      }
+    ]
+  },
+  "cublas_workspace_config": ":4096:8",
+  "cuda_runtime": null,
+  "deterministic_algorithms": true,
+  "device": "cpu",
+  "device_name": "arm",
+  "gpu_total_bytes": null,
+  "platform": "macOS-26.6.1-arm64-arm-64bit",
+  "provenance": {
+    "file_sha256": {
+      "train": "a1c1d47b9389ea03e176103d4f72e28ff2c04ea5505ee369c06df4b73e8a2f44",
+      "validation": "b79a79bab9fa9a40225776adb20a12abd2bd54557ec00535e7c21c88c3a25e72"
+    },
+    "kind": "synthetic_fixture_not_research",
+    "manifest_sha256": "0330295c3d9ffa2a09f1900bf272bdb906a8d9fce252301c46e38c6ea32a036d"
+  },
+  "python": "3.11.4",
+  "revision": "7676def8b3ec3af6657786e781fc6febda3d86cc",
+  "source_sha256": {
+    "mapper_sampling.py": "f2272ff5fbed8ed0176dfd5cfa7d88fe9816a669cdf90f23f8c61237818bf25e",
+    "mapper_sweep.py": "2546dbe73c0cb6d88880ac46d0053d91942b3bf09b43ead9b2e268514144ad48",
+    "mapper_training.py": "baa905b1367b0f56a1f4479022bb2f2e269b29badceec5fbe91092fb213f2de4",
+    "path5_experiment.py": "be958f1334e3afadf6d60c0d3c8434517622710a1493fbb51b753af1a91a3188",
+    "path5_mixture.py": "cdcea50a7bf802cf14dbe6f4b85f9a5ca44fbf8438a52fdf5947d96be9cbda42",
+    "production_mappers.py": "5f5745b1741cb3f0d69341f0a5fa4d4c6e81a40e4eddd30908eb7ecd2b0686f3",
+    "research_checkpoint.py": "ffb2243c141259d9883bd2731d976f2be5fa371afe8745ffd66bcf0d7b69d178",
+    "t2i_prompt_manifest.py": "cd5346d1fba539099d6a7e092a7a3c8e7647d0b8f6f009f79204f71490017798",
+    "teacher_dataset.py": "9928e83d8094060c904842a37db54035c9dee623c1815465410066d6f7f0d550"
+  },
+  "synthetic_not_research": true,
+  "torch": "2.11.0",
+  "train_hash": "50c9d2a6dfac47b2a7875d6327120cd96e632957cb3ec94de1d8c3acebe0b645",
+  "trial": {
+    "batch_size": 2,
+    "comparison_count": 1,
+    "diffusion_steps": 4,
+    "epochs": 1,
+    "eval_seed": 1234,
+    "kind": "m2",
+    "latent_dim": 2,
+    "learning_rate": 0.001,
+    "sample_steps": 2,
+    "seed": 42,
+    "width": 4
+  },
+  "trial_index": 3,
+  "validation_hash": "a51b3aa03602953076d0e037e39cea049e1da62b12770015ba131bb87bb00fe8"
+}

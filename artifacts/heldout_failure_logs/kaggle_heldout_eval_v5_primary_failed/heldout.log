@@ -1,0 +1,75 @@
+/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+Loading weights:  64%|██████▎   | 237/372 [00:00<00:00, 2338.17it/s][ALoading weights: 100%|██████████| 372/372 [00:00<00:00, 2411.88it/s]
+Loading pipeline components...:  20%|██        | 1/5 [00:00<00:01,  2.93it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:02<00:01,  1.20it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  2.31it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  2.03it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+Generating 180 pairs, 8 methods each
+Generation pair 1/180
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/kaggle/working/eval-pipeline-heldoutv5/code/src/heldout_images.py", line 625, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/working/eval-pipeline-heldoutv5/code/src/heldout_images.py", line 620, in main
+    run(a.dataset, a.export, a.selection, a.inputs, a.output, release_test=a.release_test,
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        mapper_seed=a.mapper_seed, vqa_source=a.vqa_source, resume_from=a.resume_from)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/eval-pipeline-heldoutv5/code/src/heldout_images.py", line 555, in run
+    generated = generate(records, models, pipe, output, mapper_seed=mapper_seed, device=device,
+                         resume_context=context, resume_from=resume_from)
+  File "/kaggle/working/eval-pipeline-heldoutv5/code/src/heldout_images.py", line 443, in generate
+    image = pipe.apply(latents=input_latent, prompt=row['text'], generator=generator,
+                       num_inference_steps=1, guidance_scale=0.0, height=512, width=512)
+  File "/kaggle/working/eval-pipeline-heldoutv5/teacher-inputs/reno/models/RewardStableDiffusion.py", line 230, in apply
+    image = self.decode_latents_tensors(latents)
+  File "/kaggle/working/eval-pipeline-heldoutv5/teacher-inputs/reno/models/RewardStableDiffusion.py", line 60, in decode_latents_tensors
+    image = self.vae.decode(latents).sample
+            ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/accelerate_utils.py", line 49, in wrapper
+    return method(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl.py", line 235, in decode
+    decoded = self._decode(z).sample
+              ~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl.py", line 206, in _decode
+    dec = self.decoder(z)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/vae.py", line 300, in forward
+    sample = self.mid_block(sample, latent_embeds)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/unets/unet_2d_blocks.py", line 737, in forward
+    hidden_states = self.resnets[0](hidden_states, temb)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/resnet.py", line 364, in forward
+    hidden_states = self.dropout(hidden_states)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/memsave_torch/nn/Dropout.py", line 31, in forward
+    return dropoutMemSave(x, self.p, self.train)
+  File "/usr/local/lib/python3.13/dist-packages/memsave_torch/nn/functional/Dropout.py", line 51, in dropoutMemSave
+    return _MemSaveDropout.apply(x, p, training)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/function.py", line 596, in apply
+    return super().apply(*args, **kwargs)  # type: ignore[misc]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/memsave_torch/nn/functional/Dropout.py", line 15, in forward
+    out = torch.dropout(x, p, train)
+TypeError: dropout(): argument 'train' (position 3) must be bool, not method

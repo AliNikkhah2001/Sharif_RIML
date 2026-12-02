@@ -1,0 +1,345 @@
+{
+  "adapter": {
+    "loss_dtypes": {
+      "CLIP": "torch.float16",
+      "HPS": "torch.float16",
+      "ImageReward": "torch.float16",
+      "PickScore": "torch.float16"
+    },
+    "losses": {
+      "CLIP": 59.28125,
+      "HPS": 0.69873046875,
+      "ImageReward": 0.2451171875,
+      "PickScore": 6.96875
+    },
+    "objective": -649.5,
+    "regularizer": -712.9879760742188,
+    "regularizer_dtype": "torch.float32",
+    "reward_total": 63.375,
+    "reward_total_dtype": "torch.float16",
+    "weighted_losses": {
+      "CLIP": 59.28125,
+      "HPS": 3.494140625,
+      "ImageReward": 0.2451171875,
+      "PickScore": 0.348388671875
+    }
+  },
+  "adapter_step_sha256": "077b5aa7b2cf3ec565d0991593929664870701b33bd10bc6cfb0105ad74bd876",
+  "constructor_patches": {
+    "convolution_backward": "candidate dtype-preserving patch",
+    "dropout_replacements": {
+      "clip": 0,
+      "hps": 0,
+      "image_reward": 0,
+      "pickscore": 0,
+      "text_encoder": 0,
+      "unet": 70,
+      "vae": 26
+    }
+  },
+  "default_dimensions": [
+    512,
+    512
+  ],
+  "device": {
+    "name": "Tesla T4",
+    "physical_vram_bytes": 15636037632,
+    "uuid": "9b828122-bd48-c505-460a-ad4a27a6c71e"
+  },
+  "elapsed_seconds": 173.80225637499996,
+  "environment": {
+    "packages": {
+      "accelerate": "1.3.0",
+      "diffusers": "0.32.2",
+      "hpsv2": "1.2.0",
+      "image-reward": "1.5",
+      "memsave-torch": "1.0.0",
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "transformers": "4.49.0"
+    },
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "torch_cuda": "13.0"
+  },
+  "guidance_scale": 0.0,
+  "latent_seed_cpu": 1729,
+  "latent_tensor_bytes_sha256": "35b06ba5259b2daf619a686722e0abbc3b7099e7b7454a8001a3409ebcda1bd7",
+  "limitations": [
+    "Not an independent upstream constructor or unpatched upstream execution.",
+    "Guidance 0 is matched, unlike upstream trainer default 1.",
+    "Component gradients isolate source objective with recomputation, not trainer hooks.",
+    "A single point cannot establish trajectory equivalence or performance."
+  ],
+  "loss_dtypes_match": true,
+  "paired_sha256": "e47d15cb03400496346f80b60bbcbb7b919a86eaf872fcc823023d0b63fc66ca",
+  "peak_allocated_bytes": 13491819520,
+  "peak_reserved_bytes": 15487467520,
+  "phase": "completed",
+  "pipeline_seed": 2718,
+  "preparation": {
+    "adapter_input_vs_saved": {
+      "allclose_atol_1e-4_rtol_1e-4": true,
+      "cosine_similarity": 0.9999999999999999,
+      "exact": true,
+      "l2": 0.0,
+      "max_absolute": 0.0,
+      "relative_l2": 0.0
+    },
+    "prepared_upstream_vs_adapter": {
+      "allclose_atol_1e-4_rtol_1e-4": true,
+      "cosine_similarity": 1.0000000000000002,
+      "exact": true,
+      "l2": 0.0,
+      "max_absolute": 0.0,
+      "relative_l2": 0.0
+    },
+    "upstream_input_vs_saved": {
+      "allclose_atol_1e-4_rtol_1e-4": true,
+      "cosine_similarity": 0.9999999999999999,
+      "exact": true,
+      "l2": 0.0,
+      "max_absolute": 0.0,
+      "relative_l2": 0.0
+    },
+    "upstream_vs_sigma_scaled": {
+      "allclose_atol_1e-4_rtol_1e-4": true,
+      "cosine_similarity": 1.0000000000000002,
+      "exact": true,
+      "l2": 0.0,
+      "max_absolute": 0.0,
+      "relative_l2": 0.0
+    }
+  },
+  "preparation_sha256": "71e2a01b587bd24f4d361899d737178f48b0c2d438b289b8d88ecdd7d0893b8b",
+  "project_source_sha256": {
+    "reno_kaggle_bundle.py": "af1983cb79a760db86f50f3c00b95cd7c8460ba95bf2cd93fbee6dbb44cccfb0",
+    "reno_kaggle_diagnostic.py": "69ac50dc15ae82f90f0a8c8042deafed913a2c2b99c4ce7f4a686dcd90e1c227",
+    "reno_loader_preflight.py": "b7d1ccb8e2ec75064d46ec821656377d55dcf92459cabffcfdd3fac8f610797e",
+    "reno_local_constructors.py": "559c457e1646ce26abf5f68e2ba381477c32dee956228701991e935095cb82b3",
+    "reno_pilot.py": "93aa7e95f9b8298a04c5cd0431b7a2f3ac5d44bbf8c535802282f43acdc8e3c6",
+    "reno_teacher.py": "8dcd3c41ab41cd5777ea716b0b941be71cdbb0838e7c798ef894c1cbb7c3f7a1",
+    "reno_upstream_adapter.py": "ea46160826d3ff0ce915a15c65438c95fab081d7fd9b9832eac3ca02c4d24810",
+    "reno_upstream_control.py": "4204de6cb4bd142be0fad9bfcbca2ab6b8ef5c914cf8a46b5aa64f97ca9e9a8e",
+    "sequential_reward_grad.py": "0292f89e4ac7df3844d8eae720a4798ae9dfa992e5b6420ec4f5b3b28da803c7",
+    "stage_reno_inputs.py": "b5a15cfa348c1056bfae7fcf71ac2a60fa269b5cbc90ef627d9279a448b1cbb9"
+  },
+  "prompt": "A red cube beside a blue sphere.",
+  "reference": "pinned upstream trainer with guidance-0/512 proxy; locally wired shared constructors and candidate memsave patches",
+  "revisions_expected": {
+    "bert_tokenizer": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "hps": "697403c78157020a1ae59d23f111aa58ced35b0a",
+    "image_reward": "5736be03b2652728fb87788c9797b0570450ab72",
+    "laion_clip": "1c2b8495b28150b8a4922ee1c8edee224c284c0c",
+    "pickscore": "a4e4367c6dfa7288a00c550414478f865b875800",
+    "sd_turbo": "b261bac6fd2cf515557d5d0707481eafa0485ec2"
+  },
+  "runtime_manifest_sha256": "da2289e39dd5019d85b3b41fdf52fb01674e5f8609a1bb5c02fba451d8f9f719",
+  "saved_latent_sha256": "297de6c42f54fc3dcda619e075177764be5218edb449e9b34da6f830b996dff5",
+  "scalar_differences": {
+    "losses": {
+      "CLIP": 0.0,
+      "HPS": 0.0,
+      "ImageReward": 0.0,
+      "PickScore": 0.0
+    },
+    "objective": 0.0,
+    "regularizer": 0.0,
+    "reward_total": 0.0,
+    "weighted_losses": {
+      "CLIP": 0.0,
+      "HPS": 0.0,
+      "ImageReward": 0.0,
+      "PickScore": 0.0
+    }
+  },
+  "scheduler": {
+    "class": "EulerDiscreteScheduler",
+    "config": {
+      "_class_name": "EulerDiscreteScheduler",
+      "_diffusers_version": "0.24.0.dev0",
+      "_use_default_values": [
+        "final_sigmas_type",
+        "rescale_betas_zero_snr",
+        "use_beta_sigmas",
+        "use_exponential_sigmas"
+      ],
+      "beta_end": 0.012,
+      "beta_schedule": "scaled_linear",
+      "beta_start": 0.00085,
+      "clip_sample": false,
+      "final_sigmas_type": "zero",
+      "interpolation_type": "linear",
+      "num_train_timesteps": 1000,
+      "prediction_type": "epsilon",
+      "rescale_betas_zero_snr": false,
+      "sample_max_value": 1.0,
+      "set_alpha_to_one": false,
+      "sigma_max": null,
+      "sigma_min": null,
+      "skip_prk_steps": true,
+      "steps_offset": 1,
+      "timestep_spacing": "trailing",
+      "timestep_type": "discrete",
+      "trained_betas": null,
+      "use_beta_sigmas": false,
+      "use_exponential_sigmas": false,
+      "use_karras_sigmas": false
+    },
+    "init_noise_sigma": 14.614646911621094,
+    "timesteps": [
+      999.0
+    ]
+  },
+  "scope": "controlled_one_point_not_trajectory_or_constructor_equivalence",
+  "status": "completed_unverified",
+  "tensor_comparisons": {
+    "CLIP_image_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.9999957096224803,
+      "exact": false,
+      "l2": 0.16756426766992719,
+      "max_absolute": 0.0166015625,
+      "relative_l2": 0.0031254790196530006
+    },
+    "CLIP_latent_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.9999895465652892,
+      "exact": false,
+      "l2": 0.1605660265437108,
+      "max_absolute": 0.05712890625,
+      "relative_l2": 0.004599354629548231
+    },
+    "HPS_image_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.9996904442175841,
+      "exact": false,
+      "l2": 0.04549992181929683,
+      "max_absolute": 0.0059814453125,
+      "relative_l2": 0.028611939319960856
+    },
+    "HPS_latent_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.9933291461553472,
+      "exact": false,
+      "l2": 0.0481499394040598,
+      "max_absolute": 0.0028858184814453125,
+      "relative_l2": 0.11766186604942845
+    },
+    "ImageReward_image_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": true,
+      "cosine_similarity": 0.9999999999999998,
+      "exact": true,
+      "l2": 0.0,
+      "max_absolute": 0.0,
+      "relative_l2": 0.0
+    },
+    "ImageReward_latent_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.9999280578925293,
+      "exact": false,
+      "l2": 0.027491427102726937,
+      "max_absolute": 0.0029296875,
+      "relative_l2": 0.018390964680681843
+    },
+    "PickScore_image_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.998681714360807,
+      "exact": false,
+      "l2": 0.036079946527941026,
+      "max_absolute": 0.00274658203125,
+      "relative_l2": 0.06045750881499717
+    },
+    "PickScore_latent_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.9933523268630015,
+      "exact": false,
+      "l2": 0.026555585104360274,
+      "max_absolute": 0.0023193359375,
+      "relative_l2": 0.11561825334618131
+    },
+    "clipped_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.999984812294473,
+      "exact": false,
+      "l2": 0.0005518500470582853,
+      "max_absolute": 0.00011968612670898438,
+      "relative_l2": 0.005518227373415617
+    },
+    "image": {
+      "allclose_atol_1e-4_rtol_1e-4": true,
+      "cosine_similarity": 1.0,
+      "exact": true,
+      "l2": 0.0,
+      "max_absolute": 0.0,
+      "relative_l2": 0.0
+    },
+    "momentum_buffer": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.999984812294473,
+      "exact": false,
+      "l2": 0.0005518500470582853,
+      "max_absolute": 0.00011968612670898438,
+      "relative_l2": 0.005518227373415617
+    },
+    "raw_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.999984833383782,
+      "exact": false,
+      "l2": 0.20597988077686485,
+      "max_absolute": 0.042809128761291504,
+      "relative_l2": 0.005751356448905954
+    },
+    "regularizer_gradient": {
+      "allclose_atol_1e-4_rtol_1e-4": true,
+      "cosine_similarity": 0.9999999999999999,
+      "exact": true,
+      "l2": 0.0,
+      "max_absolute": 0.0,
+      "relative_l2": 0.0
+    },
+    "updated_latent": {
+      "allclose_atol_1e-4_rtol_1e-4": false,
+      "cosine_similarity": 0.9999999937220558,
+      "exact": false,
+      "l2": 0.014329562646455279,
+      "max_absolute": 0.001953125,
+      "relative_l2": 0.0001120535558771913
+    }
+  },
+  "trainer_source_sha256": "849f849b70105d20464caec003bec18618e0292ece25087f7533979e3665b5ff",
+  "unet_time_cond_proj_dim": null,
+  "upstream": {
+    "loss_dtypes": {
+      "CLIP": "torch.float16",
+      "HPS": "torch.float16",
+      "ImageReward": "torch.float16",
+      "PickScore": "torch.float16"
+    },
+    "losses": {
+      "CLIP": 59.28125,
+      "HPS": 0.69873046875,
+      "ImageReward": 0.2451171875,
+      "PickScore": 6.96875
+    },
+    "objective": -649.5,
+    "regularizer": -712.9879760742188,
+    "regularizer_dtype": "torch.float32",
+    "reward_total": 63.375,
+    "reward_total_dtype": "torch.float16",
+    "weighted_losses": {
+      "CLIP": 59.28125,
+      "HPS": 3.494140625,
+      "ImageReward": 0.2451171875,
+      "PickScore": 0.348388671875
+    }
+  },
+  "upstream_commit_verified": "bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb",
+  "upstream_step_sha256": "094f459fb5f72ba88326db0e85dffeaf33479bcd499a104944f591d93e6c7a89",
+  "weights": {
+    "CLIP": 1.0,
+    "HPS": 5.0,
+    "ImageReward": 1.0,
+    "PickScore": 0.05
+  }
+}

@@ -1,0 +1,25 @@
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:00<00:02,  1.40it/s]Loading pipeline components...:  40%|████      | 2/5 [00:00<00:01,  2.58it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.42it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.49it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+models_ready
+=== shape_val:297 nouns=['big elephant', 'small mouse'] ===
+  k0: ir=None clip=0.305 noun_min=0.207 noun_prod=0.0580 [0.2798885703086853, 0.20709875226020813]
+  k1: ir=None clip=0.334 noun_min=0.250 noun_prod=0.0707 [0.283290296792984, 0.24952085316181183]
+  k2: ir=None clip=0.320 noun_min=0.202 noun_prod=0.0565 [0.27887555956840515, 0.202463299036026]
+  k3: ir=None clip=0.283 noun_min=0.190 noun_prod=0.0522 [0.275296151638031, 0.18954312801361084]
+  k4: ir=None clip=0.315 noun_min=0.210 noun_prod=0.0589 [0.2802664041519165, 0.21006514132022858]
+  k5: ir=None clip=0.308 noun_min=0.204 noun_prod=0.0568 [0.27790361642837524, 0.20425546169281006]
+  k6: ir=None clip=0.302 noun_min=0.188 noun_prod=0.0497 [0.264479398727417, 0.18788966536521912]
+  k7: ir=None clip=0.308 noun_min=0.203 noun_prod=0.0546 [0.26898813247680664, 0.20299872756004333]
+{
+  "schema": "noun-min-bon-select-v2",
+  "ts": "2026-12-02T12:35:37.248208+00:00",
+  "n": 8,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.0424221009016037,
+  "frac_noun_min_improves": 1.0,
+  "mean_delta_noun_product": 0.012722262865425993,
+  "frac_noun_product_improves": 1.0,
+  "wall_sec": 17.49564790725708
+}

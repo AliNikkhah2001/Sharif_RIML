@@ -1,0 +1,69 @@
+{
+  "assignment_metrics": null,
+  "config": "configs/path1_semantic_routing.json",
+  "control_no_prompt": true,
+  "device": "cpu",
+  "evidence_status": "NOT_EVIDENCE",
+  "hypothesis": "Frozen contextual token states routed into a low-resolution latent bottleneck can improve held-out attribute binding relative to pooled FiLM M1. The rival outcomes are no gain, template learning, or worse quality or latency. Attention weights are not localization or causal evidence.",
+  "main_results_claimed": false,
+  "matrix_trials": 3,
+  "module": "src/path1_routing.py",
+  "name": "semantic token routing",
+  "outcome": "SYNTHETIC / NOT_EVIDENCE. The plan emits routing blocks 0, 1 and 2, the control is a separate no-prompt trial, and each CPU profile completed one batch. Profile losses are not research results. Registered 20-epoch real-dimension trials were not trained.",
+  "path": 1,
+  "profiles": [
+    {
+      "device": "cpu",
+      "elapsed_seconds_including_setup": 0.1237,
+      "no_prompt": false,
+      "parameters": 1278,
+      "profile_label": "one batch feasibility only; not a research result",
+      "routing_blocks": 0,
+      "trial": 0
+    },
+    {
+      "device": "cpu",
+      "elapsed_seconds_including_setup": 0.0315,
+      "no_prompt": false,
+      "parameters": 1374,
+      "profile_label": "one batch feasibility only; not a research result",
+      "routing_blocks": 1,
+      "trial": 1
+    },
+    {
+      "device": "cpu",
+      "elapsed_seconds_including_setup": 0.0281,
+      "no_prompt": false,
+      "parameters": 1470,
+      "profile_label": "one batch feasibility only; not a research result",
+      "routing_blocks": 2,
+      "trial": 2
+    }
+  ],
+  "provenance_kind": "synthetic_fixture_not_research",
+  "pytest": {
+    "errors": 0,
+    "failures": 0,
+    "file": "tests/path1_test_routing.py",
+    "ok": true,
+    "passed": 3,
+    "returncode": 0,
+    "seconds": 5.505,
+    "skipped": 0,
+    "stdout_tail": "...                                                                      [100%]\n3 passed in 4.32s\n",
+    "tests": 3
+  },
+  "real_export_used": false,
+  "recorded_at": "2026-11-22T07:59:36.485324+00:00",
+  "registered_config_epochs": 20,
+  "routing_blocks": [
+    0,
+    1,
+    2
+  ],
+  "run_label": "SYNTHETIC",
+  "smoke_epochs": 1,
+  "status": "smoke_pass",
+  "still_needs_gpu_or_real_teacher": "A complete train/validation mapper-real-export-v1, a provenance-matched token sidecar from the pinned SD-Turbo encoder, GPU single-batch profiles, then independently trained trials 0\u20132 plus a fresh no-prompt control. Official VQA selection and held-out generation are separate and are not implemented by this CPU check.",
+  "what_tested": "Loaded configs/path1_semantic_routing.json, rewrote it to the tiny synthetic fixture dimensions, built the Stage A matrix and the separate no-prompt control, and ran one CPU training batch profile per routing trial. No Stage A study and no image or VQA evaluation."
+}

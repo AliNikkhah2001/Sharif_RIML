@@ -1,0 +1,979 @@
+2026-11-22T23:18:06.996627+00:00 start overnight orchestrator until 2026-11-23T09:18:06.992175+00:00 pending=[4, 5, 6, 7, 8]
+2026-11-22T23:18:06.996627+00:00 start overnight orchestrator until 2026-11-23T09:18:06.992175+00:00 pending=[4, 5, 6, 7, 8]
+2026-11-22T23:18:07.612222+00:00 primary OAuth refreshed
+2026-11-22T23:18:07.612222+00:00 primary OAuth refreshed
+2026-11-22T23:18:09.342033+00:00 bootstrap trial0 COMPLETE
+2026-11-22T23:18:09.342033+00:00 bootstrap trial0 COMPLETE
+2026-11-22T23:18:10.930746+00:00 bootstrap trial1 COMPLETE
+2026-11-22T23:18:10.930746+00:00 bootstrap trial1 COMPLETE
+2026-11-22T23:18:12.787628+00:00 bootstrap trial2 COMPLETE
+2026-11-22T23:18:12.787628+00:00 bootstrap trial2 COMPLETE
+2026-11-22T23:18:14.255452+00:00 bootstrap trial3 COMPLETE
+2026-11-22T23:18:14.255452+00:00 bootstrap trial3 COMPLETE
+2026-11-22T23:18:15.743258+00:00 bootstrap trial4 COMPLETE
+2026-11-22T23:18:15.743258+00:00 bootstrap trial4 COMPLETE
+2026-11-22T23:19:29.929219+00:00 start overnight orchestrator until 2026-11-23T09:19:29.924876+00:00 pending=[4, 5, 6, 7, 8]
+2026-11-22T23:19:29.929219+00:00 start overnight orchestrator until 2026-11-23T09:19:29.924876+00:00 pending=[4, 5, 6, 7, 8]
+2026-11-22T23:19:31.952201+00:00 primary OAuth refreshed
+2026-11-22T23:19:31.952201+00:00 primary OAuth refreshed
+2026-11-22T23:19:34.219628+00:00 bootstrap trial0 COMPLETE
+2026-11-22T23:19:34.219628+00:00 bootstrap trial0 COMPLETE
+2026-11-22T23:19:36.271768+00:00 bootstrap trial1 COMPLETE
+2026-11-22T23:19:36.271768+00:00 bootstrap trial1 COMPLETE
+2026-11-22T23:19:38.295914+00:00 bootstrap trial2 COMPLETE
+2026-11-22T23:19:38.295914+00:00 bootstrap trial2 COMPLETE
+2026-11-22T23:19:40.184042+00:00 bootstrap trial3 COMPLETE
+2026-11-22T23:19:40.184042+00:00 bootstrap trial3 COMPLETE
+2026-11-22T23:19:41.958273+00:00 bootstrap trial4 COMPLETE
+2026-11-22T23:19:41.958273+00:00 bootstrap trial4 COMPLETE
+2026-11-22T23:20:55.432761+00:00 start overnight orchestrator until 2026-11-23T09:20:55.428390+00:00 pending=[5, 6, 7, 8]
+2026-11-22T23:20:56.069521+00:00 primary OAuth refreshed
+2026-11-22T23:20:56.070556+00:00 bootstrap trial0 already local
+2026-11-22T23:20:56.071221+00:00 bootstrap trial1 already local
+2026-11-22T23:20:56.071827+00:00 bootstrap trial2 already local
+2026-11-22T23:20:56.072415+00:00 bootstrap trial3 already local
+2026-11-22T23:20:56.073013+00:00 bootstrap trial4 already local
+2026-11-22T23:20:59.241159+00:00 push primary alinikkhah2001/mapper-export-trial-t5-m2w32-lr0p001 exit=0 :: Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5) Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/alinikkhah2001/mapper-export-trial-t5-m2w32-lr0p001 
+2026-11-22T23:21:04.082269+00:00 push secondary alinikkhahiyan/mapper-export-trial-t6-m3w16-lr0p001 exit=0 :: Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5) Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/alinikkhahiyan/mapper-export-trial-t6-m3w16-lr0p001 [kaggle_as] account=secondary 
+2026-11-22T23:25:11.051871+00:00 reusing prior deadline 2026-11-23T09:25:08.817557+00:00
+2026-11-22T23:25:11.056046+00:00 start overnight orchestrator until 2026-11-23T09:25:08.817557+00:00 pending=[5, 6, 7, 8]
+2026-11-22T23:25:11.535540+00:00 FATAL
+Traceback (most recent call last):
+  File "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_accounts/overnight_orchestrator.py", line 466, in <module>
+    main()
+  File "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_accounts/overnight_orchestrator.py", line 268, in main
+    refresh_primary()
+  File "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_accounts/overnight_orchestrator.py", line 80, in refresh_primary
+    with urllib.request.urlopen(req, timeout=60) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/urllib/request.py", line 525, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/urllib/request.py", line 634, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/urllib/request.py", line 563, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/urllib/request.py", line 643, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: Forbidden
+
+2026-11-22T23:27:02.345342+00:00 primary OAuth refresh failed (non-fatal): HTTP Error 403: Forbidden
+2026-11-22T23:29:27.169971+00:00 reusing prior deadline 2026-11-23T09:25:08.817557+00:00
+2026-11-22T23:29:27.175134+00:00 start overnight orchestrator until 2026-11-23T09:25:08.817557+00:00 pending=[5, 6, 7, 8]
+2026-11-22T23:29:28.199257+00:00 primary OAuth refresh failed (non-fatal): HTTP Error 403: Forbidden
+2026-11-22T23:29:29.480762+00:00 ALL KAGGLE AUTH DOWN (403) — sleeping 10 min then retry
+2026-11-22T23:30:15.009671+00:00 reusing prior deadline 2026-11-23T09:25:08.817557+00:00
+2026-11-22T23:30:15.014880+00:00 start overnight orchestrator until 2026-11-23T09:25:08.817557+00:00 pending=[5, 6, 7, 8]
+2026-11-22T23:30:15.946633+00:00 primary OAuth refresh failed (non-fatal): HTTP Error 403: Forbidden
+2026-11-22T23:30:17.219387+00:00 ALL KAGGLE AUTH DOWN (403) — sleeping 10 min then retry
+2026-11-23T06:52:09.317336+00:00 monitor window hours=12 deadline=2026-11-23T18:52:09.317113+00:00
+2026-11-23T06:52:09.320332+00:00 start overnight orchestrator until 2026-11-23T18:52:09.317113+00:00 pending=[7, 8]
+2026-11-23T06:52:10.007977+00:00 primary OAuth refreshed
+2026-11-23T06:52:11.619110+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-23T06:52:11.619878+00:00 bootstrap trial0 already local
+2026-11-23T06:52:11.621153+00:00 bootstrap trial1 already local
+2026-11-23T06:52:11.621480+00:00 bootstrap trial2 already local
+2026-11-23T06:52:11.621781+00:00 bootstrap trial3 already local
+2026-11-23T06:52:11.622080+00:00 bootstrap trial4 already local
+2026-11-23T06:52:11.622383+00:00 bootstrap trial5 already local
+2026-11-23T06:52:11.622676+00:00 bootstrap trial6 already local
+2026-11-23T06:52:13.359372+00:00 bootstrap trial7 COMPLETE
+2026-11-23T06:54:10.802687+00:00 monitor window hours=12 deadline=2026-11-23T18:54:10.802275+00:00
+2026-11-23T06:54:10.810660+00:00 start overnight orchestrator until 2026-11-23T18:54:10.802275+00:00 pending=[7, 8]
+2026-11-23T06:54:11.442589+00:00 primary OAuth refreshed
+2026-11-23T06:54:13.135446+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-23T06:54:13.136183+00:00 bootstrap trial0 already local
+2026-11-23T06:54:13.136607+00:00 bootstrap trial1 already local
+2026-11-23T06:54:13.137014+00:00 bootstrap trial2 already local
+2026-11-23T06:54:13.137408+00:00 bootstrap trial3 already local
+2026-11-23T06:54:13.137807+00:00 bootstrap trial4 already local
+2026-11-23T06:54:13.138199+00:00 bootstrap trial5 already local
+2026-11-23T06:54:13.138592+00:00 bootstrap trial6 already local
+2026-11-23T06:54:14.672259+00:00 bootstrap trial7 COMPLETE
+2026-11-23T06:55:32.812276+00:00 monitor window hours=12 deadline=2026-11-23T18:55:32.812082+00:00
+2026-11-23T06:55:32.815580+00:00 start overnight orchestrator until 2026-11-23T18:55:32.812082+00:00 pending=[]
+2026-11-23T06:55:33.526846+00:00 primary OAuth refreshed
+2026-11-23T06:55:35.078845+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-23T06:55:35.079473+00:00 bootstrap trial0 already local
+2026-11-23T06:55:35.079850+00:00 bootstrap trial1 already local
+2026-11-23T06:55:35.080169+00:00 bootstrap trial2 already local
+2026-11-23T06:55:35.080521+00:00 bootstrap trial3 already local
+2026-11-23T06:55:35.080840+00:00 bootstrap trial4 already local
+2026-11-23T06:55:35.081225+00:00 bootstrap trial5 already local
+2026-11-23T06:55:35.081574+00:00 bootstrap trial6 already local
+2026-11-23T06:55:35.081910+00:00 bootstrap trial7 already local
+2026-11-23T06:55:35.082239+00:00 bootstrap trial8 already local
+2026-11-23T06:55:35.152613+00:00 selection exit=0 n_roots=9
+2026-11-23T06:55:35.152795+00:00 selection written /Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/selection.json
+2026-11-23T06:55:38.681504+00:00 push primary alinikkhah2001/research-path3-realexpt0 exit=0 :: Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5) Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/alinikkhah2001/research-path3-realexpt0 
+2026-11-23T06:55:38.682092+00:00 started path alinikkhah2001/research-path3-realexpt0
+2026-11-23T06:55:42.066093+00:00 push secondary alinikkhahiyan/research-path4-realexpt0 exit=0 :: Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5) Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/alinikkhahiyan/research-path4-realexpt0 [kaggle_as] account=secondary 
+2026-11-23T06:55:42.066671+00:00 started path alinikkhahiyan/research-path4-realexpt0
+2026-11-23T06:55:42.083922+00:00 sleeping poll interval
+2026-11-23T07:38:17.954977+00:00 reusing prior deadline 2026-11-23T18:55:32.812082+00:00
+2026-11-23T07:38:17.955277+00:00 monitor window hours=12 deadline=2026-11-23T18:55:32.812082+00:00
+2026-11-23T07:38:17.963437+00:00 start overnight orchestrator until 2026-11-23T18:55:32.812082+00:00 pending=[]
+2026-11-23T07:38:18.647878+00:00 primary OAuth refreshed
+2026-11-23T07:38:20.326095+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-23T07:38:20.326720+00:00 bootstrap trial0 already local
+2026-11-23T07:38:20.327018+00:00 bootstrap trial1 already local
+2026-11-23T07:38:20.327302+00:00 bootstrap trial2 already local
+2026-11-23T07:38:20.327583+00:00 bootstrap trial3 already local
+2026-11-23T07:38:20.327857+00:00 bootstrap trial4 already local
+2026-11-23T07:38:20.328126+00:00 bootstrap trial5 already local
+2026-11-23T07:38:20.328399+00:00 bootstrap trial6 already local
+2026-11-23T07:38:20.328696+00:00 bootstrap trial7 already local
+2026-11-23T07:38:20.329221+00:00 bootstrap trial8 already local
+2026-11-23T07:38:20.416321+00:00 selection exit=0 n_roots=9
+2026-11-23T07:38:20.416533+00:00 selection written /Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/selection.json
+2026-11-23T07:38:24.359825+00:00 push primary alinikkhah2001/research-path3-realexpt0 exit=0 :: Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5) Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/alinikkhah2001/research-path3-realexpt0 
+2026-11-23T07:38:24.360264+00:00 started path alinikkhah2001/research-path3-realexpt0
+2026-11-23T07:38:27.712799+00:00 push secondary alinikkhahiyan/research-path4-realexpt0 exit=0 :: Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5) Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/alinikkhahiyan/research-path4-realexpt0 [kaggle_as] account=secondary 
+2026-11-23T07:38:27.713205+00:00 started path alinikkhahiyan/research-path4-realexpt0
+2026-11-23T07:38:27.730727+00:00 sleeping poll interval
+2026-11-23T07:56:56.249231+00:00 monitor window hours=12 deadline=2026-11-23T19:56:56.249055+00:00
+2026-11-23T07:56:56.258822+00:00 start overnight orchestrator until 2026-11-23T19:56:56.249055+00:00 pending=[]
+2026-11-23T07:56:56.975087+00:00 primary OAuth refreshed
+2026-11-23T07:56:58.771988+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-23T07:56:58.772815+00:00 bootstrap trial0 already local
+2026-11-23T07:56:58.773307+00:00 bootstrap trial1 already local
+2026-11-23T07:56:58.773764+00:00 bootstrap trial2 already local
+2026-11-23T07:56:58.774200+00:00 bootstrap trial3 already local
+2026-11-23T07:56:58.774639+00:00 bootstrap trial4 already local
+2026-11-23T07:56:58.775081+00:00 bootstrap trial5 already local
+2026-11-23T07:56:58.775517+00:00 bootstrap trial6 already local
+2026-11-23T07:56:58.776061+00:00 bootstrap trial7 already local
+2026-11-23T07:56:58.776556+00:00 bootstrap trial8 already local
+2026-11-23T07:56:58.868975+00:00 selection exit=0 n_roots=9
+2026-11-23T07:56:58.869160+00:00 selection written /Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/selection.json
+2026-11-23T07:57:00.363772+00:00 adopt in-flight path alinikkhah2001/research-path3-realexpt1 status=QUEUED
+2026-11-23T07:57:02.045887+00:00 skip COMPLETE path alinikkhahiyan/research-path4-realexpt0
+2026-11-23T07:57:02.061771+00:00 sleeping poll interval
+2026-11-23T08:00:22.319966+00:00 monitor window hours=12 deadline=2026-11-23T20:00:22.319774+00:00
+2026-11-23T08:00:22.329625+00:00 start overnight orchestrator until 2026-11-23T20:00:22.319774+00:00 pending=[]
+2026-11-23T08:00:22.935226+00:00 primary OAuth refreshed
+2026-11-23T08:00:24.436014+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-23T08:00:24.436672+00:00 bootstrap trial0 already local
+2026-11-23T08:00:24.437007+00:00 bootstrap trial1 already local
+2026-11-23T08:00:24.437321+00:00 bootstrap trial2 already local
+2026-11-23T08:00:24.437788+00:00 bootstrap trial3 already local
+2026-11-23T08:00:24.438277+00:00 bootstrap trial4 already local
+2026-11-23T08:00:24.438620+00:00 bootstrap trial5 already local
+2026-11-23T08:00:24.438911+00:00 bootstrap trial6 already local
+2026-11-23T08:00:24.439218+00:00 bootstrap trial7 already local
+2026-11-23T08:00:24.439507+00:00 bootstrap trial8 already local
+2026-11-23T08:00:24.530968+00:00 selection exit=0 n_roots=9
+2026-11-23T08:00:24.531165+00:00 selection written /Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/selection.json
+2026-11-23T08:00:25.989791+00:00 adopt in-flight path alinikkhah2001/research-path3-realexpt1 status=QUEUED
+2026-11-23T08:00:27.521084+00:00 skip COMPLETE path alinikkhahiyan/research-path4-realexpt0
+2026-11-23T08:00:27.537918+00:00 sleeping poll interval
+2026-11-23T08:00:56.701678+00:00 monitor window hours=12 deadline=2026-11-23T20:00:56.701466+00:00
+2026-11-23T08:00:56.704208+00:00 start overnight orchestrator until 2026-11-23T20:00:56.701466+00:00 pending=[]
+2026-11-23T08:00:57.370818+00:00 primary OAuth refreshed
+2026-11-23T08:00:59.083844+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-23T08:00:59.084519+00:00 bootstrap trial0 already local
+2026-11-23T08:00:59.084859+00:00 bootstrap trial1 already local
+2026-11-23T08:00:59.085176+00:00 bootstrap trial2 already local
+2026-11-23T08:00:59.085471+00:00 bootstrap trial3 already local
+2026-11-23T08:00:59.085764+00:00 bootstrap trial4 already local
+2026-11-23T08:00:59.086061+00:00 bootstrap trial5 already local
+2026-11-23T08:00:59.086342+00:00 bootstrap trial6 already local
+2026-11-23T08:00:59.086635+00:00 bootstrap trial7 already local
+2026-11-23T08:00:59.086913+00:00 bootstrap trial8 already local
+2026-11-23T08:00:59.173027+00:00 selection exit=0 n_roots=9
+2026-11-23T08:00:59.173217+00:00 selection written /Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/selection.json
+2026-11-23T08:01:00.906919+00:00 adopt in-flight path alinikkhah2001/research-path3-realexpt1 status=QUEUED
+2026-11-23T08:01:03.441289+00:00 skip COMPLETE path alinikkhahiyan/research-path4-realexpt0
+2026-11-23T08:01:05.716888+00:00 skip COMPLETE path alinikkhahiyan/research-path2-realexpt0
+2026-11-23T08:01:05.731641+00:00 sleeping poll interval
+2026-11-23T08:03:38.476471+00:00 monitor window hours=12 deadline=2026-11-23T20:03:38.476309+00:00
+2026-11-23T08:03:38.487491+00:00 start overnight orchestrator until 2026-11-23T20:03:38.476309+00:00 pending=[]
+2026-11-23T08:03:39.062614+00:00 primary OAuth refreshed
+2026-11-23T08:03:40.780289+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-23T08:03:40.781029+00:00 bootstrap trial0 already local
+2026-11-23T08:03:40.781363+00:00 bootstrap trial1 already local
+2026-11-23T08:03:40.781674+00:00 bootstrap trial2 already local
+2026-11-23T08:03:40.781978+00:00 bootstrap trial3 already local
+2026-11-23T08:03:40.782279+00:00 bootstrap trial4 already local
+2026-11-23T08:03:40.782590+00:00 bootstrap trial5 already local
+2026-11-23T08:03:40.782882+00:00 bootstrap trial6 already local
+2026-11-23T08:03:40.783212+00:00 bootstrap trial7 already local
+2026-11-23T08:03:40.783508+00:00 bootstrap trial8 already local
+2026-11-23T08:03:40.872828+00:00 selection exit=0 n_roots=9
+2026-11-23T08:03:40.873036+00:00 selection written /Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/selection.json
+2026-11-23T08:03:42.462035+00:00 adopt in-flight path alinikkhah2001/research-path3-realexpt1 status=QUEUED
+2026-11-23T08:03:43.895045+00:00 skip COMPLETE path alinikkhahiyan/research-path4-realexpt0
+2026-11-23T08:03:45.476476+00:00 skip COMPLETE path alinikkhahiyan/research-path2-realexpt0
+2026-11-23T08:03:45.490811+00:00 sleeping poll interval
+2026-11-23T08:15:40.473654+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> UNKNOWN
+2026-11-23T08:27:25.128678+00:00 primary status UNKNOWN for alinikkhah2001/research-path3-realexpt1
+2026-11-23T08:27:25.150223+00:00 sleeping poll interval
+2026-11-23T08:29:38.432833+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T08:29:39.791637+00:00 sleeping poll interval
+2026-11-23T09:15:13.377223+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:15:15.415190+00:00 sleeping poll interval
+2026-11-23T09:16:46.883941+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:16:48.400848+00:00 sleeping poll interval
+2026-11-23T09:18:20.023893+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:18:21.311698+00:00 sleeping poll interval
+2026-11-23T09:19:52.889452+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:19:54.510252+00:00 sleeping poll interval
+2026-11-23T09:21:26.145000+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:21:27.753600+00:00 sleeping poll interval
+2026-11-23T09:22:59.288281+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:23:00.598640+00:00 sleeping poll interval
+2026-11-23T09:24:31.982618+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:24:33.385662+00:00 sleeping poll interval
+2026-11-23T09:26:04.765658+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:26:06.188114+00:00 sleeping poll interval
+2026-11-23T09:27:37.694741+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:27:38.960060+00:00 sleeping poll interval
+2026-11-23T09:29:10.687046+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:29:11.972451+00:00 sleeping poll interval
+2026-11-23T09:30:43.532155+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:30:45.074611+00:00 sleeping poll interval
+2026-11-23T09:32:16.621585+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:32:18.097201+00:00 sleeping poll interval
+2026-11-23T09:33:48.693574+00:00 primary OAuth refreshed
+2026-11-23T09:33:50.125953+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:33:51.397657+00:00 sleeping poll interval
+2026-11-23T09:35:23.172211+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:35:24.741710+00:00 sleeping poll interval
+2026-11-23T09:36:56.310519+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:36:57.831748+00:00 sleeping poll interval
+2026-11-23T09:38:29.403372+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:38:31.168347+00:00 sleeping poll interval
+2026-11-23T09:40:02.782479+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:40:04.274158+00:00 sleeping poll interval
+2026-11-23T09:41:35.687702+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:41:36.986848+00:00 sleeping poll interval
+2026-11-23T09:43:08.480586+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:43:10.210944+00:00 sleeping poll interval
+2026-11-23T09:44:41.812487+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:44:43.241835+00:00 sleeping poll interval
+2026-11-23T09:46:14.576068+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:46:15.748757+00:00 sleeping poll interval
+2026-11-23T09:47:47.129182+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:47:48.347482+00:00 sleeping poll interval
+2026-11-23T09:49:19.671868+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:49:20.931720+00:00 sleeping poll interval
+2026-11-23T09:50:52.726026+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:50:54.263525+00:00 sleeping poll interval
+2026-11-23T09:52:25.804337+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:52:27.077589+00:00 sleeping poll interval
+2026-11-23T09:53:58.595907+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:53:59.880027+00:00 sleeping poll interval
+2026-11-23T09:55:31.386839+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:55:32.676551+00:00 sleeping poll interval
+2026-11-23T09:57:04.298582+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:57:05.657661+00:00 sleeping poll interval
+2026-11-23T09:58:36.991193+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T09:58:38.264386+00:00 sleeping poll interval
+2026-11-23T10:00:10.141870+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:00:11.434000+00:00 sleeping poll interval
+2026-11-23T10:01:43.076403+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:01:44.541693+00:00 sleeping poll interval
+2026-11-23T10:03:15.896590+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:03:17.167633+00:00 sleeping poll interval
+2026-11-23T10:04:48.709295+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:04:49.955805+00:00 sleeping poll interval
+2026-11-23T10:06:21.732255+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:06:23.086829+00:00 sleeping poll interval
+2026-11-23T10:07:54.644372+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:07:55.842969+00:00 sleeping poll interval
+2026-11-23T10:09:27.580001+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:09:29.175254+00:00 sleeping poll interval
+2026-11-23T10:11:00.559292+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:11:01.858947+00:00 sleeping poll interval
+2026-11-23T10:12:33.382486+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:12:34.689299+00:00 sleeping poll interval
+2026-11-23T10:14:06.239290+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:14:07.546987+00:00 sleeping poll interval
+2026-11-23T10:15:41.135306+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:15:53.807986+00:00 sleeping poll interval
+2026-11-23T10:17:25.458582+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:17:26.727561+00:00 sleeping poll interval
+2026-11-23T10:18:58.280458+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:18:59.839705+00:00 sleeping poll interval
+2026-11-23T10:20:31.273970+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:20:32.626798+00:00 sleeping poll interval
+2026-11-23T10:22:04.668092+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:22:06.067081+00:00 sleeping poll interval
+2026-11-23T10:23:38.113963+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:23:39.616564+00:00 sleeping poll interval
+2026-11-23T10:25:10.944706+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:25:12.192517+00:00 sleeping poll interval
+2026-11-23T10:26:43.930769+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:26:45.442616+00:00 sleeping poll interval
+2026-11-23T10:28:17.051229+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:28:18.311022+00:00 sleeping poll interval
+2026-11-23T10:29:49.853251+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:29:51.642424+00:00 sleeping poll interval
+2026-11-23T10:31:23.157998+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:31:24.429785+00:00 sleeping poll interval
+2026-11-23T10:32:56.153537+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:32:57.462181+00:00 sleeping poll interval
+2026-11-23T10:34:28.849975+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:34:30.046656+00:00 sleeping poll interval
+2026-11-23T10:36:01.690357+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:36:03.080141+00:00 sleeping poll interval
+2026-11-23T10:37:34.789924+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:37:36.281844+00:00 sleeping poll interval
+2026-11-23T10:39:07.727398+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:39:09.052847+00:00 sleeping poll interval
+2026-11-23T10:40:40.400428+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:40:41.920489+00:00 sleeping poll interval
+2026-11-23T10:42:13.271722+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:42:14.610582+00:00 sleeping poll interval
+2026-11-23T10:43:45.989206+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:43:47.199619+00:00 sleeping poll interval
+2026-11-23T10:45:18.781008+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:45:20.056655+00:00 sleeping poll interval
+2026-11-23T10:46:51.677034+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:46:53.081160+00:00 sleeping poll interval
+2026-11-23T10:48:24.653793+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:48:25.945258+00:00 sleeping poll interval
+2026-11-23T10:49:57.491305+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:49:58.710942+00:00 sleeping poll interval
+2026-11-23T10:51:30.232532+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:51:31.847382+00:00 sleeping poll interval
+2026-11-23T10:53:03.350587+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:53:04.752414+00:00 sleeping poll interval
+2026-11-23T10:54:36.163563+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:54:37.699693+00:00 sleeping poll interval
+2026-11-23T10:56:09.236033+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:56:10.622494+00:00 sleeping poll interval
+2026-11-23T10:57:42.210873+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:57:43.525272+00:00 sleeping poll interval
+2026-11-23T10:59:15.021042+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T10:59:16.336512+00:00 sleeping poll interval
+2026-11-23T11:00:47.934296+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:00:49.415782+00:00 sleeping poll interval
+2026-11-23T11:02:21.148155+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:02:22.812820+00:00 sleeping poll interval
+2026-11-23T11:03:53.407535+00:00 primary OAuth refreshed
+2026-11-23T11:03:55.001528+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:03:56.320089+00:00 sleeping poll interval
+2026-11-23T11:05:27.833603+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:05:29.358849+00:00 sleeping poll interval
+2026-11-23T11:07:00.804587+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:07:02.159298+00:00 sleeping poll interval
+2026-11-23T11:08:33.883646+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:08:35.305737+00:00 sleeping poll interval
+2026-11-23T11:10:06.830967+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:10:08.337603+00:00 sleeping poll interval
+2026-11-23T11:11:40.080189+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:11:41.671063+00:00 sleeping poll interval
+2026-11-23T11:13:13.122900+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:13:14.492676+00:00 sleeping poll interval
+2026-11-23T11:14:46.237823+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:14:47.699702+00:00 sleeping poll interval
+2026-11-23T11:16:19.306721+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:16:21.156989+00:00 sleeping poll interval
+2026-11-23T11:17:53.139525+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:17:55.024918+00:00 sleeping poll interval
+2026-11-23T11:19:26.615155+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:19:27.911815+00:00 sleeping poll interval
+2026-11-23T11:20:59.554217+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:21:01.155770+00:00 sleeping poll interval
+2026-11-23T11:22:32.551700+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:22:33.945901+00:00 sleeping poll interval
+2026-11-23T11:24:05.560494+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:24:06.862529+00:00 sleeping poll interval
+2026-11-23T11:25:38.338697+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:25:39.530087+00:00 sleeping poll interval
+2026-11-23T11:27:10.992030+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:27:12.376260+00:00 sleeping poll interval
+2026-11-23T11:28:44.051284+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:28:45.387275+00:00 sleeping poll interval
+2026-11-23T11:30:16.893511+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:30:18.347560+00:00 sleeping poll interval
+2026-11-23T11:31:50.009143+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:31:51.475679+00:00 sleeping poll interval
+2026-11-23T11:33:23.009815+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:33:24.395035+00:00 sleeping poll interval
+2026-11-23T11:34:56.110246+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:34:57.815723+00:00 sleeping poll interval
+2026-11-23T11:36:29.382683+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:36:30.742081+00:00 sleeping poll interval
+2026-11-23T11:38:02.427015+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:38:04.072681+00:00 sleeping poll interval
+2026-11-23T11:39:35.769484+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:39:37.336520+00:00 sleeping poll interval
+2026-11-23T11:41:08.800407+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:41:10.160854+00:00 sleeping poll interval
+2026-11-23T11:42:41.933849+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:42:43.454391+00:00 sleeping poll interval
+2026-11-23T11:44:15.329527+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:44:16.790175+00:00 sleeping poll interval
+2026-11-23T11:45:48.717423+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:45:50.309029+00:00 sleeping poll interval
+2026-11-23T11:57:50.388826+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:57:52.360554+00:00 sleeping poll interval
+2026-11-23T11:59:23.235862+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T11:59:24.573713+00:00 sleeping poll interval
+2026-11-23T12:00:56.045075+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:00:57.489162+00:00 sleeping poll interval
+2026-11-23T12:02:28.829398+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:02:30.173298+00:00 sleeping poll interval
+2026-11-23T12:04:01.656857+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:04:03.076238+00:00 sleeping poll interval
+2026-11-23T12:05:34.807281+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:05:36.542886+00:00 sleeping poll interval
+2026-11-23T12:07:07.906968+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:07:09.255717+00:00 sleeping poll interval
+2026-11-23T12:09:11.729005+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> UNKNOWN
+2026-11-23T12:09:44.158766+00:00 primary status UNKNOWN for alinikkhah2001/research-path3-realexpt1
+2026-11-23T12:09:44.185123+00:00 sleeping poll interval
+2026-11-23T12:14:14.222707+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> UNKNOWN
+2026-11-23T12:14:15.640443+00:00 sleeping poll interval
+2026-11-23T12:15:46.780105+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:15:47.873474+00:00 sleeping poll interval
+2026-11-23T12:17:19.049166+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:17:20.083997+00:00 sleeping poll interval
+2026-11-23T12:18:51.208169+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:18:52.338496+00:00 sleeping poll interval
+2026-11-23T12:20:23.467836+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:20:24.609248+00:00 sleeping poll interval
+2026-11-23T12:21:55.875302+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:21:56.930877+00:00 sleeping poll interval
+2026-11-23T12:23:28.182912+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:23:29.237526+00:00 sleeping poll interval
+2026-11-23T12:25:00.362450+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:25:01.417164+00:00 sleeping poll interval
+2026-11-23T12:26:32.496163+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:26:33.557888+00:00 sleeping poll interval
+2026-11-23T12:28:04.741932+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:28:05.796220+00:00 sleeping poll interval
+2026-11-23T12:29:36.994815+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:29:38.178799+00:00 sleeping poll interval
+2026-11-23T12:31:09.379180+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:31:10.543949+00:00 sleeping poll interval
+2026-11-23T12:32:41.902703+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:32:43.046334+00:00 sleeping poll interval
+2026-11-23T12:34:13.994437+00:00 primary OAuth refresh failed (non-fatal): HTTP Error 403: Forbidden
+2026-11-23T12:34:15.142954+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:34:16.355139+00:00 sleeping poll interval
+2026-11-23T12:35:47.655425+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:35:48.758849+00:00 sleeping poll interval
+2026-11-23T12:37:19.928915+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:37:21.075484+00:00 sleeping poll interval
+2026-11-23T12:38:52.324051+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:38:53.390660+00:00 sleeping poll interval
+2026-11-23T12:40:24.554391+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:40:25.683658+00:00 sleeping poll interval
+2026-11-23T12:41:56.838721+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:41:57.970784+00:00 sleeping poll interval
+2026-11-23T12:43:29.270899+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:43:30.378097+00:00 sleeping poll interval
+2026-11-23T12:45:01.554995+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:45:02.681245+00:00 sleeping poll interval
+2026-11-23T12:46:33.895228+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:46:35.179175+00:00 sleeping poll interval
+2026-11-23T12:48:06.483904+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:48:07.666054+00:00 sleeping poll interval
+2026-11-23T12:49:38.916488+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:49:40.161861+00:00 sleeping poll interval
+2026-11-23T12:51:11.538167+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:51:12.714844+00:00 sleeping poll interval
+2026-11-23T12:52:43.917747+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:52:45.012009+00:00 sleeping poll interval
+2026-11-23T12:54:16.209079+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:54:17.461896+00:00 sleeping poll interval
+2026-11-23T12:55:48.695109+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:55:49.901797+00:00 sleeping poll interval
+2026-11-23T12:57:21.136866+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:57:22.381632+00:00 sleeping poll interval
+2026-11-23T12:58:53.720772+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T12:58:54.988608+00:00 sleeping poll interval
+2026-11-23T13:00:26.395089+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:00:27.626982+00:00 sleeping poll interval
+2026-11-23T13:01:58.837401+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:01:59.899121+00:00 sleeping poll interval
+2026-11-23T13:03:31.095867+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:03:32.208998+00:00 sleeping poll interval
+2026-11-23T13:05:03.526223+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:05:04.678131+00:00 sleeping poll interval
+2026-11-23T13:06:35.877652+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:06:36.959040+00:00 sleeping poll interval
+2026-11-23T13:08:08.175694+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:08:09.344310+00:00 sleeping poll interval
+2026-11-23T13:09:40.733928+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:09:42.146686+00:00 sleeping poll interval
+2026-11-23T13:11:13.444265+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:11:14.633992+00:00 sleeping poll interval
+2026-11-23T13:12:45.853317+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:12:46.936948+00:00 sleeping poll interval
+2026-11-23T13:14:18.248583+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:14:19.309230+00:00 sleeping poll interval
+2026-11-23T13:15:50.530524+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:15:51.666205+00:00 sleeping poll interval
+2026-11-23T13:17:23.006326+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:17:24.281109+00:00 sleeping poll interval
+2026-11-23T13:18:55.597941+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:18:56.683593+00:00 sleeping poll interval
+2026-11-23T13:20:27.949517+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:20:29.031244+00:00 sleeping poll interval
+2026-11-23T13:22:00.353943+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:22:01.591524+00:00 sleeping poll interval
+2026-11-23T13:23:32.768423+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:23:33.929269+00:00 sleeping poll interval
+2026-11-23T13:25:05.205864+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:25:06.306114+00:00 sleeping poll interval
+2026-11-23T13:26:37.470119+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:26:38.592991+00:00 sleeping poll interval
+2026-11-23T13:28:09.885456+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:28:11.042335+00:00 sleeping poll interval
+2026-11-23T13:29:42.270852+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:29:43.380796+00:00 sleeping poll interval
+2026-11-23T13:31:14.638536+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:31:15.711070+00:00 sleeping poll interval
+2026-11-23T13:32:46.903532+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:32:48.018539+00:00 sleeping poll interval
+2026-11-23T13:34:19.343642+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:34:20.470779+00:00 sleeping poll interval
+2026-11-23T13:35:51.812314+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:35:52.968836+00:00 sleeping poll interval
+2026-11-23T13:37:24.183332+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:37:25.269270+00:00 sleeping poll interval
+2026-11-23T13:38:56.554248+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:38:57.625550+00:00 sleeping poll interval
+2026-11-23T13:40:28.804051+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:40:29.874746+00:00 sleeping poll interval
+2026-11-23T13:42:01.113422+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:42:02.191894+00:00 sleeping poll interval
+2026-11-23T13:43:33.386161+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:43:34.468538+00:00 sleeping poll interval
+2026-11-23T13:45:05.697768+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:45:06.776448+00:00 sleeping poll interval
+2026-11-23T13:46:37.959080+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:46:39.025220+00:00 sleeping poll interval
+2026-11-23T13:48:10.346803+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:48:11.442312+00:00 sleeping poll interval
+2026-11-23T13:49:42.699052+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:49:43.905220+00:00 sleeping poll interval
+2026-11-23T13:51:15.156820+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:51:16.410006+00:00 sleeping poll interval
+2026-11-23T13:52:47.756461+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:52:49.031926+00:00 sleeping poll interval
+2026-11-23T13:54:20.404701+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:54:21.486449+00:00 sleeping poll interval
+2026-11-23T13:55:52.708514+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:55:53.910622+00:00 sleeping poll interval
+2026-11-23T13:57:25.109613+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:57:26.250317+00:00 sleeping poll interval
+2026-11-23T13:58:57.467450+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T13:58:58.663833+00:00 sleeping poll interval
+2026-11-23T14:00:29.983105+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:00:31.083138+00:00 sleeping poll interval
+2026-11-23T14:02:02.278477+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:02:03.366460+00:00 sleeping poll interval
+2026-11-23T14:03:34.709441+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:03:35.769549+00:00 sleeping poll interval
+2026-11-23T14:05:06.799439+00:00 primary OAuth refresh failed (non-fatal): HTTP Error 403: Forbidden
+2026-11-23T14:05:07.990856+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:05:09.189826+00:00 sleeping poll interval
+2026-11-23T14:06:40.604289+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:06:41.750264+00:00 sleeping poll interval
+2026-11-23T14:08:13.023719+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:08:14.272064+00:00 sleeping poll interval
+2026-11-23T14:09:45.451619+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:09:46.637351+00:00 sleeping poll interval
+2026-11-23T14:11:17.825032+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:11:18.856260+00:00 sleeping poll interval
+2026-11-23T14:12:50.101121+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:12:51.203507+00:00 sleeping poll interval
+2026-11-23T14:14:22.661496+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:14:23.823450+00:00 sleeping poll interval
+2026-11-23T14:15:55.001311+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:15:56.087517+00:00 sleeping poll interval
+2026-11-23T14:17:27.340434+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:17:28.496438+00:00 sleeping poll interval
+2026-11-23T14:18:59.626362+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:19:00.729923+00:00 sleeping poll interval
+2026-11-23T14:20:31.808655+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:20:32.843980+00:00 sleeping poll interval
+2026-11-23T14:22:04.039834+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:22:05.055707+00:00 sleeping poll interval
+2026-11-23T14:23:36.292519+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:23:37.429954+00:00 sleeping poll interval
+2026-11-23T14:25:08.514752+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:25:09.579157+00:00 sleeping poll interval
+2026-11-23T14:26:40.929444+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:26:42.005880+00:00 sleeping poll interval
+2026-11-23T14:28:13.160047+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:28:14.223352+00:00 sleeping poll interval
+2026-11-23T14:29:45.423669+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:29:46.476303+00:00 sleeping poll interval
+2026-11-23T14:31:17.597742+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:31:18.635411+00:00 sleeping poll interval
+2026-11-23T14:32:49.821909+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:32:51.037083+00:00 sleeping poll interval
+2026-11-23T14:34:22.189775+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:34:23.278729+00:00 sleeping poll interval
+2026-11-23T14:35:54.440825+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:35:55.548725+00:00 sleeping poll interval
+2026-11-23T14:37:26.651453+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:37:27.700719+00:00 sleeping poll interval
+2026-11-23T14:38:58.879446+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:39:00.016661+00:00 sleeping poll interval
+2026-11-23T14:40:31.163906+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:40:32.254335+00:00 sleeping poll interval
+2026-11-23T14:42:03.428302+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:42:04.432496+00:00 sleeping poll interval
+2026-11-23T14:43:35.510741+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:43:36.592885+00:00 sleeping poll interval
+2026-11-23T14:45:07.688002+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:45:08.728868+00:00 sleeping poll interval
+2026-11-23T14:46:39.874926+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:46:40.910165+00:00 sleeping poll interval
+2026-11-23T14:48:12.136348+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:48:13.226001+00:00 sleeping poll interval
+2026-11-23T14:49:44.408035+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:49:45.443420+00:00 sleeping poll interval
+2026-11-23T14:51:16.597459+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:51:17.667034+00:00 sleeping poll interval
+2026-11-23T14:52:48.871056+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:52:49.972295+00:00 sleeping poll interval
+2026-11-23T14:54:21.209354+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:54:22.319855+00:00 sleeping poll interval
+2026-11-23T14:55:53.523762+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:55:54.686032+00:00 sleeping poll interval
+2026-11-23T14:57:25.864563+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:57:26.899701+00:00 sleeping poll interval
+2026-11-23T14:58:58.107763+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T14:58:59.159394+00:00 sleeping poll interval
+2026-11-23T15:00:30.295661+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:00:31.312821+00:00 sleeping poll interval
+2026-11-23T15:02:02.473286+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:02:03.596404+00:00 sleeping poll interval
+2026-11-23T15:03:34.944817+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:03:36.172371+00:00 sleeping poll interval
+2026-11-23T15:05:07.293810+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:05:08.374485+00:00 sleeping poll interval
+2026-11-23T15:06:39.491183+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:06:40.548670+00:00 sleeping poll interval
+2026-11-23T15:08:11.734075+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:08:12.806313+00:00 sleeping poll interval
+2026-11-23T15:09:43.950139+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:09:44.983518+00:00 sleeping poll interval
+2026-11-23T15:11:16.206072+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:11:17.301426+00:00 sleeping poll interval
+2026-11-23T15:12:48.403541+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:12:49.470285+00:00 sleeping poll interval
+2026-11-23T15:14:20.610180+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:14:21.748418+00:00 sleeping poll interval
+2026-11-23T15:15:52.868904+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:15:53.902432+00:00 sleeping poll interval
+2026-11-23T15:17:25.096075+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:17:26.167819+00:00 sleeping poll interval
+2026-11-23T15:18:57.373516+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:18:58.873929+00:00 sleeping poll interval
+2026-11-23T15:20:30.109780+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:20:31.235628+00:00 sleeping poll interval
+2026-11-23T15:22:02.394038+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:22:03.506212+00:00 sleeping poll interval
+2026-11-23T15:23:34.698208+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:23:35.763729+00:00 sleeping poll interval
+2026-11-23T15:25:06.961408+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:25:08.009432+00:00 sleeping poll interval
+2026-11-23T15:26:39.253869+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:26:40.286376+00:00 sleeping poll interval
+2026-11-23T15:28:11.490602+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:28:12.581798+00:00 sleeping poll interval
+2026-11-23T15:29:43.943731+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:29:45.099130+00:00 sleeping poll interval
+2026-11-23T15:31:16.375458+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:31:17.536263+00:00 sleeping poll interval
+2026-11-23T15:32:48.710795+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:32:49.809624+00:00 sleeping poll interval
+2026-11-23T15:34:20.985712+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:34:22.126371+00:00 sleeping poll interval
+2026-11-23T15:35:53.114834+00:00 primary OAuth refresh failed (non-fatal): HTTP Error 403: Forbidden
+2026-11-23T15:35:54.309989+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:35:55.526430+00:00 sleeping poll interval
+2026-11-23T15:37:26.716287+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:37:27.802591+00:00 sleeping poll interval
+2026-11-23T15:39:00.389965+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:39:02.138125+00:00 sleeping poll interval
+2026-11-23T15:40:33.929490+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:40:35.543439+00:00 sleeping poll interval
+2026-11-23T15:42:07.335355+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:42:08.945336+00:00 sleeping poll interval
+2026-11-23T15:43:41.038515+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:43:42.990520+00:00 sleeping poll interval
+2026-11-23T15:45:14.848369+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:45:16.485769+00:00 sleeping poll interval
+2026-11-23T15:46:48.314038+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:46:49.953001+00:00 sleeping poll interval
+2026-11-23T15:48:21.725985+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:48:23.359701+00:00 sleeping poll interval
+2026-11-23T15:49:55.153009+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:50:12.179557+00:00 primary status UNKNOWN for alinikkhah2001/research-path3-realexpt1
+2026-11-23T15:50:12.205651+00:00 sleeping poll interval
+2026-11-23T15:51:43.975904+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:51:45.669342+00:00 sleeping poll interval
+2026-11-23T15:53:17.563429+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:53:19.140890+00:00 sleeping poll interval
+2026-11-23T15:54:50.849279+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:54:52.519522+00:00 sleeping poll interval
+2026-11-23T15:56:24.346440+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:56:25.944068+00:00 sleeping poll interval
+2026-11-23T15:57:57.693817+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:57:59.115465+00:00 sleeping poll interval
+2026-11-23T15:59:30.786766+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T15:59:32.255765+00:00 sleeping poll interval
+2026-11-23T16:01:03.825012+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:01:05.171587+00:00 sleeping poll interval
+2026-11-23T16:02:37.435366+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:02:39.040614+00:00 sleeping poll interval
+2026-11-23T16:04:10.823698+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:04:12.273204+00:00 sleeping poll interval
+2026-11-23T16:05:43.874689+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:05:45.167868+00:00 sleeping poll interval
+2026-11-23T16:07:16.965149+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:07:18.364961+00:00 sleeping poll interval
+2026-11-23T16:08:50.211193+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:08:51.803147+00:00 sleeping poll interval
+2026-11-23T16:10:23.300459+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:10:24.609260+00:00 sleeping poll interval
+2026-11-23T16:11:56.356032+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:11:57.938589+00:00 sleeping poll interval
+2026-11-23T16:13:29.661436+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:13:31.131652+00:00 sleeping poll interval
+2026-11-23T16:15:02.674170+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:15:04.081709+00:00 sleeping poll interval
+2026-11-23T16:16:35.757027+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:16:37.173996+00:00 sleeping poll interval
+2026-11-23T16:18:08.838974+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:18:10.174393+00:00 sleeping poll interval
+2026-11-23T16:19:42.277787+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:19:43.696419+00:00 sleeping poll interval
+2026-11-23T16:21:15.292132+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:21:16.794627+00:00 sleeping poll interval
+2026-11-23T16:22:48.559642+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:22:50.032273+00:00 sleeping poll interval
+2026-11-23T16:24:21.433609+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:24:22.655063+00:00 sleeping poll interval
+2026-11-23T16:25:54.366014+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> QUEUED
+2026-11-23T16:25:55.604034+00:00 sleeping poll interval
+2026-11-23T16:45:24.085718+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> UNKNOWN
+2026-11-23T17:03:53.902956+00:00 primary status UNKNOWN for alinikkhah2001/research-path3-realexpt1
+2026-11-23T17:03:53.926740+00:00 sleeping poll interval
+2026-11-23T17:42:33.462961+00:00 primary OAuth refreshed
+2026-11-23T17:42:43.476494+00:00 active primary path alinikkhah2001/research-path3-realexpt1 -> COMPLETE
+2026-11-23T17:43:41.310147+00:00 download path alinikkhah2001/research-path3-realexpt1 exit=0
+2026-11-23T17:43:44.145377+00:00 adopt in-flight path alinikkhah2001/research-path5-realexpt0 status=QUEUED
+2026-11-23T17:43:44.168039+00:00 sleeping poll interval
+2026-11-23T17:45:16.440220+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T17:45:18.490971+00:00 sleeping poll interval
+2026-11-23T17:46:50.710546+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T17:46:52.543428+00:00 sleeping poll interval
+2026-11-23T17:48:24.704857+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T17:48:26.910628+00:00 sleeping poll interval
+2026-11-23T17:49:58.881811+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T17:50:00.761033+00:00 sleeping poll interval
+2026-11-23T17:51:33.329148+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T17:51:35.663283+00:00 sleeping poll interval
+2026-11-23T17:53:07.671810+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T17:53:09.563837+00:00 sleeping poll interval
+2026-11-23T17:54:41.617359+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T17:54:43.406485+00:00 sleeping poll interval
+2026-11-23T17:56:15.312205+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T17:56:17.104162+00:00 sleeping poll interval
+2026-11-23T17:57:48.917346+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T17:57:50.764738+00:00 sleeping poll interval
+2026-11-23T17:59:22.690255+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T17:59:24.681535+00:00 sleeping poll interval
+2026-11-23T18:00:56.561924+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:00:58.248307+00:00 sleeping poll interval
+2026-11-23T18:02:30.407888+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:02:31.973775+00:00 sleeping poll interval
+2026-11-23T18:04:03.917881+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:04:05.686006+00:00 sleeping poll interval
+2026-11-23T18:05:37.555855+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:05:39.199850+00:00 sleeping poll interval
+2026-11-23T18:07:10.983079+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:07:12.749367+00:00 sleeping poll interval
+2026-11-23T18:08:44.671112+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:08:46.626795+00:00 sleeping poll interval
+2026-11-23T18:10:18.556460+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:10:20.503926+00:00 sleeping poll interval
+2026-11-23T18:11:52.212455+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:11:53.726037+00:00 sleeping poll interval
+2026-11-23T18:13:25.677717+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:13:27.516991+00:00 sleeping poll interval
+2026-11-23T18:15:00.023050+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:15:02.039822+00:00 sleeping poll interval
+2026-11-23T18:16:33.703883+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> QUEUED
+2026-11-23T18:16:35.167313+00:00 sleeping poll interval
+2026-11-23T20:05:58.370717+00:00 primary OAuth refresh failed (non-fatal): <urlopen error [Errno 8] nodename nor servname provided, or not known>
+2026-11-23T20:33:40.123790+00:00 active primary path alinikkhah2001/research-path5-realexpt0 -> UNKNOWN
+2026-11-23T20:46:49.803763+00:00 primary status UNKNOWN for alinikkhah2001/research-path5-realexpt0
+2026-11-23T20:46:49.853150+00:00 sleeping poll interval
+2026-11-23T20:48:19.888424+00:00 stopped at deadline; done_trials=[0, 1, 2, 3, 4, 5, 6, 7, 8] selection=True paths=['alinikkhah2001/research-path3-realexpt1', 'alinikkhahiyan/research-path4-realexpt0', 'alinikkhahiyan/research-path2-realexpt0', 'alinikkhah2001/research-path5-realexpt0']
+2026-11-27T18:02:00.176537+00:00 monitor window hours=12 deadline=2026-11-28T06:02:00.176377+00:00
+2026-11-27T18:02:00.187604+00:00 start overnight orchestrator until 2026-11-28T06:02:00.176377+00:00 pending=[]
+2026-11-27T18:02:00.828269+00:00 primary OAuth refreshed
+2026-11-27T18:02:02.551158+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-27T18:02:02.551772+00:00 bootstrap trial0 already local
+2026-11-27T18:02:02.552130+00:00 bootstrap trial1 already local
+2026-11-27T18:02:02.552471+00:00 bootstrap trial2 already local
+2026-11-27T18:02:02.552801+00:00 bootstrap trial3 already local
+2026-11-27T18:02:02.553137+00:00 bootstrap trial4 already local
+2026-11-27T18:02:02.553467+00:00 bootstrap trial5 already local
+2026-11-27T18:02:02.553793+00:00 bootstrap trial6 already local
+2026-11-27T18:02:02.554132+00:00 bootstrap trial7 already local
+2026-11-27T18:02:02.554476+00:00 bootstrap trial8 already local
+2026-11-27T18:02:02.638230+00:00 selection exit=0 n_roots=9
+2026-11-27T18:02:02.638416+00:00 selection written /Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/selection.json
+2026-11-27T18:02:04.137719+00:00 skip COMPLETE path alinikkhah2001/research-path3-realexpt1
+2026-11-27T18:02:05.659122+00:00 adopt in-flight path alinikkhah2001/research-path5-realexpt0 status=RUNNING
+2026-11-27T18:02:07.574112+00:00 skip COMPLETE path alinikkhahiyan/research-path4-realexpt0
+2026-11-27T18:02:09.303770+00:00 skip COMPLETE path alinikkhahiyan/research-path2-realexpt0
+2026-11-27T18:03:36.180300+00:00 monitor window hours=12 deadline=2026-11-28T06:03:36.180121+00:00
+2026-11-27T18:03:36.190381+00:00 start overnight orchestrator until 2026-11-28T06:03:36.180121+00:00 pending=[]
+2026-11-27T18:03:36.794884+00:00 primary OAuth refreshed
+2026-11-27T18:03:38.311967+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-27T18:03:38.312573+00:00 bootstrap trial0 already local
+2026-11-27T18:03:38.312879+00:00 bootstrap trial1 already local
+2026-11-27T18:03:38.313194+00:00 bootstrap trial2 already local
+2026-11-27T18:03:38.313478+00:00 bootstrap trial3 already local
+2026-11-27T18:03:38.313811+00:00 bootstrap trial4 already local
+2026-11-27T18:03:38.314333+00:00 bootstrap trial5 already local
+2026-11-27T18:03:38.314779+00:00 bootstrap trial6 already local
+2026-11-27T18:03:38.315201+00:00 bootstrap trial7 already local
+2026-11-27T18:03:38.315529+00:00 bootstrap trial8 already local
+2026-11-27T18:03:38.401585+00:00 selection exit=0 n_roots=9
+2026-11-27T18:03:38.401752+00:00 selection written /Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/selection.json
+2026-11-27T18:03:39.924696+00:00 skip COMPLETE path alinikkhah2001/research-path3-realexpt1
+2026-11-27T18:03:41.459381+00:00 adopt in-flight path alinikkhah2001/research-path5-realexpt0 status=RUNNING
+2026-11-27T18:03:42.967025+00:00 skip COMPLETE path alinikkhahiyan/research-path4-realexpt0
+2026-11-27T18:03:44.544534+00:00 skip COMPLETE path alinikkhahiyan/research-path2-realexpt0
+2026-11-27T18:03:46.129418+00:00 re-push path after ERROR alinikkhahiyan/research-path1-realexpt0
+2026-11-27T18:03:49.761626+00:00 push secondary alinikkhahiyan/research-path1-realexpt0 exit=0 :: Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5) Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/alinikkhahiyan/research-path1-realexpt0 [kaggle_as] account=secondary 
+2026-11-27T18:03:49.762068+00:00 started path alinikkhahiyan/research-path1-realexpt0
+2026-11-27T18:03:49.778481+00:00 sleeping poll interval
+2026-11-27T18:05:01.497817+00:00 monitor window hours=12 deadline=2026-11-28T06:05:01.497590+00:00
+2026-11-27T18:05:01.510676+00:00 start overnight orchestrator until 2026-11-28T06:05:01.497590+00:00 pending=[]
+2026-11-27T18:05:02.192191+00:00 primary OAuth refreshed
+2026-11-27T18:05:03.910737+00:00 accounts enabled tonight: ('primary', 'secondary')
+2026-11-27T18:05:03.911290+00:00 bootstrap trial0 already local
+2026-11-27T18:05:03.911592+00:00 bootstrap trial1 already local
+2026-11-27T18:05:03.911891+00:00 bootstrap trial2 already local
+2026-11-27T18:05:03.912174+00:00 bootstrap trial3 already local
+2026-11-27T18:05:03.912468+00:00 bootstrap trial4 already local
+2026-11-27T18:05:03.912814+00:00 bootstrap trial5 already local
+2026-11-27T18:05:03.913180+00:00 bootstrap trial6 already local
+2026-11-27T18:05:03.913521+00:00 bootstrap trial7 already local
+2026-11-27T18:05:03.913839+00:00 bootstrap trial8 already local
+2026-11-27T18:05:03.995845+00:00 selection exit=0 n_roots=9
+2026-11-27T18:05:03.995995+00:00 selection written /Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_trials/selection.json
+2026-11-27T18:05:05.834997+00:00 skip COMPLETE path alinikkhah2001/research-path3-realexpt1
+2026-11-27T18:05:45.153744+00:00 download path alinikkhah2001/research-path5-realexpt0 exit=0
+2026-11-27T18:05:45.229350+00:00 skip COMPLETE path alinikkhah2001/research-path5-realexpt0
+2026-11-27T18:05:46.859965+00:00 skip COMPLETE path alinikkhahiyan/research-path4-realexpt0
+2026-11-27T18:05:48.362655+00:00 skip COMPLETE path alinikkhahiyan/research-path2-realexpt0
+2026-11-27T18:05:48.380528+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:05:48.380599+00:00 sleeping poll interval
+2026-11-27T18:07:18.446415+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:07:18.446740+00:00 sleeping poll interval
+2026-11-27T18:08:48.492713+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:08:48.493092+00:00 sleeping poll interval
+2026-11-27T18:10:18.565587+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:10:18.565825+00:00 sleeping poll interval
+2026-11-27T18:11:48.663610+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:11:48.664001+00:00 sleeping poll interval
+2026-11-27T18:13:18.724080+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:13:18.724413+00:00 sleeping poll interval
+2026-11-27T18:14:48.787397+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:14:48.787642+00:00 sleeping poll interval
+2026-11-27T18:16:18.853938+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:16:18.854232+00:00 sleeping poll interval
+2026-11-27T18:17:48.898341+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:17:48.898682+00:00 sleeping poll interval
+2026-11-27T18:19:18.981242+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:19:18.981662+00:00 sleeping poll interval
+2026-11-27T18:20:49.033633+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:20:49.033953+00:00 sleeping poll interval
+2026-11-27T18:22:19.096603+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:22:19.096903+00:00 sleeping poll interval
+2026-11-27T18:23:49.163910+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T18:23:49.164155+00:00 sleeping poll interval
+2026-11-27T19:05:37.850669+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:05:37.850969+00:00 sleeping poll interval
+2026-11-27T19:07:07.887633+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:07:07.887896+00:00 sleeping poll interval
+2026-11-27T19:08:37.944487+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:08:37.944573+00:00 sleeping poll interval
+2026-11-27T19:10:07.991346+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:10:07.991766+00:00 sleeping poll interval
+2026-11-27T19:11:38.036034+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:11:38.036335+00:00 sleeping poll interval
+2026-11-27T19:13:08.103469+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:13:08.103790+00:00 sleeping poll interval
+2026-11-27T19:14:38.171126+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:14:38.171402+00:00 sleeping poll interval
+2026-11-27T19:16:08.224302+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:16:08.224740+00:00 sleeping poll interval
+2026-11-27T19:17:38.276730+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:17:38.276871+00:00 sleeping poll interval
+2026-11-27T19:19:08.334707+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:19:08.335031+00:00 sleeping poll interval
+2026-11-27T19:20:38.389610+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:20:38.390015+00:00 sleeping poll interval
+2026-11-27T19:22:08.451808+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:22:08.452163+00:00 sleeping poll interval
+2026-11-27T19:23:38.503398+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:23:38.503749+00:00 sleeping poll interval
+2026-11-27T19:25:08.550736+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:25:08.551013+00:00 sleeping poll interval
+2026-11-27T19:26:38.599984+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:26:38.600288+00:00 sleeping poll interval
+2026-11-27T19:28:08.655269+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:28:08.655530+00:00 sleeping poll interval
+2026-11-27T19:29:38.713261+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:29:38.713668+00:00 sleeping poll interval
+2026-11-27T19:31:08.789441+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:31:08.789811+00:00 sleeping poll interval
+2026-11-27T19:32:38.764106+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:32:38.764608+00:00 sleeping poll interval
+2026-11-27T19:45:11.884835+00:00 primary OAuth refresh failed (non-fatal): <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>
+2026-11-27T19:45:11.940324+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:45:11.940443+00:00 sleeping poll interval
+2026-11-27T19:46:42.119891+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:46:42.120781+00:00 sleeping poll interval
+2026-11-27T19:48:12.173061+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:48:12.173400+00:00 sleeping poll interval
+2026-11-27T19:49:42.235508+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:49:42.235766+00:00 sleeping poll interval
+2026-11-27T19:51:12.275225+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:51:12.275543+00:00 sleeping poll interval
+2026-11-27T19:52:42.330649+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:52:42.330959+00:00 sleeping poll interval
+2026-11-27T19:54:12.383715+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:54:12.384023+00:00 sleeping poll interval
+2026-11-27T19:55:42.451514+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:55:42.451940+00:00 sleeping poll interval
+2026-11-27T19:57:12.521480+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:57:12.521783+00:00 sleeping poll interval
+2026-11-27T19:58:42.586630+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T19:58:42.586950+00:00 sleeping poll interval
+2026-11-27T20:00:12.655180+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T20:00:12.655516+00:00 sleeping poll interval
+2026-11-27T20:01:42.737436+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T20:01:42.737701+00:00 sleeping poll interval
+2026-11-27T20:03:12.802781+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T20:03:12.803070+00:00 sleeping poll interval
+2026-11-27T20:04:42.930425+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T20:04:42.932805+00:00 sleeping poll interval
+2026-11-27T20:06:12.984979+00:00 all mapper trials local, selection done, path queue empty — idle until deadline
+2026-11-27T20:06:12.985195+00:00 sleeping poll interval

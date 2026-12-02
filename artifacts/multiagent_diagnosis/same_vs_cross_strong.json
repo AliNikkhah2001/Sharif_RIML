@@ -1,0 +1,27 @@
+{
+  "schema": "same-vs-cross-strong-v1",
+  "ts": "2026-11-30T15:59:30.683757+00:00",
+  "same_prompt": {
+    "label": "same_prompt",
+    "identity": 0.04218413680791855,
+    "best": 0.0420796200633049,
+    "gap": 0.00010451674461364746,
+    "mean_cos_delta": 0.051153700798749924
+  },
+  "cross_prompt": {
+    "label": "cross_prompt",
+    "identity": 0.04145631566643715,
+    "best": 0.04129626229405403,
+    "gap": 0.00016005337238311768,
+    "mean_cos_delta": 0.05902678146958351
+  },
+  "single_prompt_leave_one": {
+    "label": "single_prompt_leave_one",
+    "identity": 0.040399886667728424,
+    "best": 0.039309218525886536,
+    "gap": 0.0010906681418418884,
+    "mean_cos_delta": 0.10750991106033325
+  },
+  "single_prompt_id": "texture_train:103",
+  "single_prompt_n": 4
+}

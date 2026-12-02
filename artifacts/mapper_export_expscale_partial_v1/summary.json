@@ -1,0 +1,6411 @@
+{
+  "schema": "mapper-partial-teacher-export-v1",
+  "not_a_promotion_export": true,
+  "held_out_vqa": false,
+  "reason": "exploratory expscale teacher stopped on cooperative_deadline; validation pairs are incomplete",
+  "manifest_sha256": "cad3973fe4cbbbf5bf19a5e9f37e367d5b504af2f1c649289a19214f64581c36",
+  "shard_count": 2,
+  "files": {
+    "train": "c303b6a858f61f7c2b254cd5a07ebf715819b621daf130721a6d5b42ec661794",
+    "validation": "761619d1a999be35c2b19a6c3b84f5297288a89d181dac684c593c80606fe7de"
+  },
+  "present": {
+    "train": 720,
+    "validation": 151
+  },
+  "missing_n": 29,
+  "missing": [
+    {
+      "prompt_id": "texture_val:72",
+      "seed": "13779132313886271016",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "seed": "7065311608851130424",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "seed": "5068752657595975436",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "seed": "7696197889497590924",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:27",
+      "seed": "4891016049911082936",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:221",
+      "seed": "9579161034759899867",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:23",
+      "seed": "16601139942263010268",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:85",
+      "seed": "5075943482802398895",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:85",
+      "seed": "11203038612748528466",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:85",
+      "seed": "12397359958336502406",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:85",
+      "seed": "2653969217787122967",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:54",
+      "seed": "16939791881627742173",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:54",
+      "seed": "16418327870649457231",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:54",
+      "seed": "7130894937837474508",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:54",
+      "seed": "14248312497963131985",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:65",
+      "seed": "17596251529237434701",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:65",
+      "seed": "10316713658293220598",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:65",
+      "seed": "11175998207179681933",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:65",
+      "seed": "12938951739871145525",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:267",
+      "seed": "4545080408951636931",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:267",
+      "seed": "13675660076111297830",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:267",
+      "seed": "9074198683289308870",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:9",
+      "seed": "12107113274539706723",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:9",
+      "seed": "7691141367649860649",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:9",
+      "seed": "18214163408404591272",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:9",
+      "seed": "5354157054694057444",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "seed": "479092668981207169",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "seed": "14381272379166073388",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "seed": "15675251923443808248",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    }
+  ],
+  "metrics": {
+    "train": {
+      "n": 720,
+      "shapes": {
+        "initial_latent": [
+          720,
+          4,
+          64,
+          64
+        ],
+        "prompt_embedding": [
+          720,
+          1024
+        ],
+        "optimized_latent": [
+          720,
+          4,
+          64,
+          64
+        ]
+      },
+      "identity_mse": 0.04198114946484566,
+      "by_category": {
+        "color": {
+          "n": 240,
+          "identity_mse": 0.04273005947470665
+        },
+        "shape": {
+          "n": 240,
+          "identity_mse": 0.04244210198521614
+        },
+        "texture": {
+          "n": 240,
+          "identity_mse": 0.040771279484033585
+        }
+      },
+      "within_prompt_delta_cosine": {
+        "n": 1080,
+        "mean": 0.008508270606398582
+      },
+      "across_prompt_delta_cosine": {
+        "n": 16110,
+        "mean": 0.0009971698746085167
+      }
+    },
+    "validation": {
+      "n": 151,
+      "shapes": {
+        "initial_latent": [
+          151,
+          4,
+          64,
+          64
+        ],
+        "prompt_embedding": [
+          151,
+          1024
+        ],
+        "optimized_latent": [
+          151,
+          4,
+          64,
+          64
+        ]
+      },
+      "identity_mse": 0.04110501706600189,
+      "by_category": {
+        "color": {
+          "n": 60,
+          "identity_mse": 0.04154152795672417
+        },
+        "shape": {
+          "n": 60,
+          "identity_mse": 0.042445119470357895
+        },
+        "texture": {
+          "n": 31,
+          "identity_mse": 0.03766642138361931
+        }
+      },
+      "within_prompt_delta_cosine": {
+        "n": 219,
+        "mean": 0.009592195972800255
+      },
+      "across_prompt_delta_cosine": {
+        "n": 780,
+        "mean": -0.0006228870479390025
+      }
+    }
+  },
+  "rows": [
+    {
+      "prompt_id": "texture_train:461",
+      "seed": "7923283062256932804",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:461",
+      "seed": "10611056119750985867",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:461",
+      "seed": "12890791519888300765",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:461",
+      "seed": "14281045017303528240",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:504",
+      "seed": "14238797352978644418",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:504",
+      "seed": "6711597505532924610",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:504",
+      "seed": "17502841782979449507",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:504",
+      "seed": "11254598862106111053",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:264",
+      "seed": "12716502744498851509",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:264",
+      "seed": "7676688275790876695",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:264",
+      "seed": "15737597272465907453",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:264",
+      "seed": "5391371189061077298",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:275",
+      "seed": "5558880599586198997",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:275",
+      "seed": "11926454561704200696",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:275",
+      "seed": "13700195374269530228",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:275",
+      "seed": "7268605341482321600",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:52",
+      "seed": "10685565070897880713",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:52",
+      "seed": "14423081834842494545",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:52",
+      "seed": "3960511387364064833",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:52",
+      "seed": "14450327186159863377",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:223",
+      "seed": "8316363871063230778",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:223",
+      "seed": "8587707962698441945",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:223",
+      "seed": "14485553305346239031",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:223",
+      "seed": "4676152556192741432",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:146",
+      "seed": "7007835789300508580",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:146",
+      "seed": "5865829299800311131",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:146",
+      "seed": "715455719909732025",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:146",
+      "seed": "671351889623317740",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:117",
+      "seed": "5175608067903075910",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:117",
+      "seed": "12188787227572482512",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:117",
+      "seed": "3451138180667123354",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:117",
+      "seed": "3828743283658255340",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:150",
+      "seed": "7705838695462972863",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:150",
+      "seed": "9679619874818034534",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:150",
+      "seed": "8976810122396953089",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:150",
+      "seed": "12894724949031168084",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:365",
+      "seed": "11148036600668598837",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:365",
+      "seed": "12805057399224795030",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:365",
+      "seed": "7040643455874583435",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:365",
+      "seed": "8770216275918661056",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:239",
+      "seed": "12370048035876104079",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:239",
+      "seed": "10057029533242824524",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:239",
+      "seed": "14259564232775535825",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:239",
+      "seed": "17633098161214043682",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:114",
+      "seed": "697317035134897385",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:114",
+      "seed": "16146699376139799468",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:114",
+      "seed": "17822774784644425028",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:114",
+      "seed": "8500620372541104666",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:402",
+      "seed": "3786670852074983487",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:402",
+      "seed": "7954632815404121185",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:402",
+      "seed": "15381122375926578146",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:402",
+      "seed": "14026162955200841286",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:231",
+      "seed": "17778452695083930642",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:231",
+      "seed": "11205185812813102013",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:231",
+      "seed": "15564713555102977341",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:231",
+      "seed": "7258982717908872793",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:349",
+      "seed": "5033595335828190160",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:349",
+      "seed": "11191571981543384858",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:349",
+      "seed": "3183924804301911938",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:349",
+      "seed": "10745606543201467445",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:95",
+      "seed": "4504331480505285820",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:95",
+      "seed": "13516008719283968963",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:95",
+      "seed": "11020927646721993351",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:95",
+      "seed": "7188858361490736023",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:425",
+      "seed": "3802829185122225171",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:425",
+      "seed": "4028800706355257619",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:425",
+      "seed": "9533910185258657043",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:425",
+      "seed": "13939051773199085571",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:544",
+      "seed": "16011325501088750324",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:544",
+      "seed": "3403653989955636153",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:544",
+      "seed": "12587338668988703372",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:544",
+      "seed": "6077964547533004762",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:418",
+      "seed": "13414030959871019073",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:418",
+      "seed": "211219292384646961",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:418",
+      "seed": "17506219048032521213",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:418",
+      "seed": "13499982768423317214",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:292",
+      "seed": "12066234252972538129",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:292",
+      "seed": "13013435256580738257",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:292",
+      "seed": "10427721063740610111",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:292",
+      "seed": "707013723862237656",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:160",
+      "seed": "5548010751984143521",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:160",
+      "seed": "2190130570989736157",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:160",
+      "seed": "4890654019328679158",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:160",
+      "seed": "3333492723468710636",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:90",
+      "seed": "14341562843375711878",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:90",
+      "seed": "6507421932856041563",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:90",
+      "seed": "13737963834898015199",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:90",
+      "seed": "3994010921248766423",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:230",
+      "seed": "18138768128423570000",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:230",
+      "seed": "17856531046052943995",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:230",
+      "seed": "3258923745090862102",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:230",
+      "seed": "10870934843257013052",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:175",
+      "seed": "2388101817814088314",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:175",
+      "seed": "18142830190308474261",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:175",
+      "seed": "13435016211999526329",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:175",
+      "seed": "495779380979902058",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:122",
+      "seed": "13079706371676916592",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:122",
+      "seed": "5822900651124469783",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:122",
+      "seed": "5873768166905779922",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:122",
+      "seed": "7163522003866895879",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:560",
+      "seed": "13500696544562496124",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:560",
+      "seed": "17028032992967211192",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:560",
+      "seed": "8696531379285323273",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:560",
+      "seed": "352435936191742817",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:201",
+      "seed": "6648991367695650225",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:201",
+      "seed": "17582393603705696754",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:201",
+      "seed": "14148778161954314226",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:201",
+      "seed": "7559986391184517385",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:274",
+      "seed": "6219494386413012590",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:274",
+      "seed": "7922163344879068847",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:274",
+      "seed": "4005721339692805302",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:274",
+      "seed": "567473538354032763",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:47",
+      "seed": "8306883552534683571",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:47",
+      "seed": "10969063554864382444",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:47",
+      "seed": "159309698317696036",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:47",
+      "seed": "13737858908297036392",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:518",
+      "seed": "9469189986195968382",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:518",
+      "seed": "10542991008617845655",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:518",
+      "seed": "17876658798677371437",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:518",
+      "seed": "346160521388692502",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:605",
+      "seed": "5200512886631877233",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:605",
+      "seed": "1865222786505728406",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:605",
+      "seed": "10681286965279836490",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:605",
+      "seed": "14586162427799546535",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:217",
+      "seed": "17965509520397600946",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:217",
+      "seed": "8844616232740372742",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:217",
+      "seed": "5012671345998091223",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:217",
+      "seed": "17766247364360769720",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:604",
+      "seed": "17409802535534695150",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:604",
+      "seed": "13401238066920813687",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:604",
+      "seed": "16050305922791746326",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:604",
+      "seed": "11030639852137138149",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:221",
+      "seed": "17109480600490694223",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:221",
+      "seed": "844584832003760318",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:221",
+      "seed": "4939735377299050063",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:221",
+      "seed": "3254525881760642974",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:17",
+      "seed": "11214378778644047237",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:17",
+      "seed": "10525081727172666698",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:17",
+      "seed": "2946197548578140732",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:17",
+      "seed": "1769133683449865926",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:538",
+      "seed": "1174373904339397079",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:538",
+      "seed": "10046643502829689958",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:538",
+      "seed": "12423126033741938474",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:538",
+      "seed": "17382757487883463946",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:372",
+      "seed": "7630734501828018806",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:372",
+      "seed": "15594071482791654904",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:372",
+      "seed": "10875765016963853025",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:372",
+      "seed": "13253491940152732711",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:149",
+      "seed": "7730395432852567425",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:149",
+      "seed": "2540885354313602415",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:149",
+      "seed": "4443626292179289420",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:149",
+      "seed": "5063757557355543118",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:533",
+      "seed": "9611200079530314277",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:533",
+      "seed": "10194119009514538551",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:533",
+      "seed": "6144931267951310608",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:533",
+      "seed": "4427527269014624398",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:459",
+      "seed": "13228071371415002366",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:459",
+      "seed": "9786018745779247714",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:459",
+      "seed": "7094839078119969711",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:459",
+      "seed": "2673121090336533236",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:457",
+      "seed": "8109472049051024786",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:457",
+      "seed": "11882071443480730865",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:457",
+      "seed": "10230457492009810197",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:457",
+      "seed": "4627303546947384170",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:384",
+      "seed": "17148201441028615423",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:384",
+      "seed": "271877065306102496",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:384",
+      "seed": "4153554197344358664",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:384",
+      "seed": "8451920789657200284",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:640",
+      "seed": "11639934707973530827",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:640",
+      "seed": "13342265724250396572",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:640",
+      "seed": "9133469499036792732",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:640",
+      "seed": "10232699130648862245",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:216",
+      "seed": "1340559842705745264",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:216",
+      "seed": "423793839352662787",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:216",
+      "seed": "15882329399035060969",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:216",
+      "seed": "9175658445283224435",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:471",
+      "seed": "1307736502234972475",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:471",
+      "seed": "16091089713484030201",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:471",
+      "seed": "17027235424826368811",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:471",
+      "seed": "353489388232515590",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:105",
+      "seed": "7996257454131471030",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:105",
+      "seed": "2812309875006381905",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:105",
+      "seed": "10495223510692107994",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:105",
+      "seed": "9432098840596747014",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:346",
+      "seed": "16659940893448768402",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:346",
+      "seed": "750829813219210471",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:346",
+      "seed": "10191963648044654016",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:346",
+      "seed": "11269395997981995269",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:249",
+      "seed": "16550687844920324908",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:249",
+      "seed": "14280897574393087130",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:249",
+      "seed": "7073952217915956199",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:249",
+      "seed": "18045653394908268965",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:212",
+      "seed": "6270979307957350651",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:212",
+      "seed": "2485845433648711541",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:212",
+      "seed": "12342230213878541633",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:212",
+      "seed": "2628712937121730395",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:520",
+      "seed": "10348831884122747789",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:520",
+      "seed": "9051711734158328194",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:520",
+      "seed": "15752444456420768885",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:520",
+      "seed": "16674764521270479897",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:405",
+      "seed": "16526930014631206923",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:405",
+      "seed": "9596831006347174667",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:405",
+      "seed": "12529889713973835022",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:405",
+      "seed": "8673169249481512044",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:453",
+      "seed": "18050880973137369963",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:453",
+      "seed": "12667335778458612069",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:453",
+      "seed": "61864131330759271",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:453",
+      "seed": "6238681996565788120",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:446",
+      "seed": "1219518019112525477",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:446",
+      "seed": "2541398415597585536",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:446",
+      "seed": "7403791869485310384",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:446",
+      "seed": "24756488034188502",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:399",
+      "seed": "15216630418210002365",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:399",
+      "seed": "15650408523030739918",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:399",
+      "seed": "1605725103711439054",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:399",
+      "seed": "1896784156775760498",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:215",
+      "seed": "9578688656077481921",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:215",
+      "seed": "14576479223021392541",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:215",
+      "seed": "10685068478073837861",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:215",
+      "seed": "14923132556650901539",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:108",
+      "seed": "13551364887352474126",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:108",
+      "seed": "8129097663925172054",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:108",
+      "seed": "4025321969618661192",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:108",
+      "seed": "6093699007069893009",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:152",
+      "seed": "15256685799530849134",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:152",
+      "seed": "2498440972470825009",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:152",
+      "seed": "11764502522465434158",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:152",
+      "seed": "11772358774002800731",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:341",
+      "seed": "2267439998276675539",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:341",
+      "seed": "13151598219591260431",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:341",
+      "seed": "6145157013051093574",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:341",
+      "seed": "2737483117500817643",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:132",
+      "seed": "4134971502709626238",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:132",
+      "seed": "2335663153977508694",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:132",
+      "seed": "18132245615595709735",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:132",
+      "seed": "17945573536310564822",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:330",
+      "seed": "11259780548431891793",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:330",
+      "seed": "5327190022631548152",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:330",
+      "seed": "13209357996994126415",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:330",
+      "seed": "528636232540471186",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:167",
+      "seed": "7480956305543400179",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:167",
+      "seed": "2708379265844133253",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:167",
+      "seed": "708415558461504605",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:167",
+      "seed": "2766598841238806594",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:258",
+      "seed": "16004016246110663953",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:258",
+      "seed": "6976331906426398613",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:258",
+      "seed": "18313106930635827164",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:258",
+      "seed": "1131739494917194789",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:106",
+      "seed": "13645529397963257138",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:106",
+      "seed": "12409521733719549805",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:106",
+      "seed": "3140969175295252516",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:106",
+      "seed": "18238386319956630022",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:547",
+      "seed": "13813123587692220033",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:547",
+      "seed": "231468299682546041",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:547",
+      "seed": "13159081763202934243",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:547",
+      "seed": "6940937965872821408",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:247",
+      "seed": "2782114449060399633",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:247",
+      "seed": "629537635307105614",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:247",
+      "seed": "6337375900131517099",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:247",
+      "seed": "12241299531237130489",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:335",
+      "seed": "9680179169807460084",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:335",
+      "seed": "11527766106665021500",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:335",
+      "seed": "286657911461785119",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:335",
+      "seed": "17390105190103213106",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:343",
+      "seed": "9178536178521299484",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:343",
+      "seed": "10567243098797807459",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:343",
+      "seed": "18365826301491973105",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:343",
+      "seed": "15570515088167049550",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:200",
+      "seed": "10492847275427390998",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:200",
+      "seed": "7424141559284699719",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:200",
+      "seed": "16388733142121234539",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:200",
+      "seed": "17269467529307389404",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:274",
+      "seed": "14112759384803613087",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:274",
+      "seed": "14296813119462401211",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:274",
+      "seed": "361454478868110846",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:274",
+      "seed": "10660447503833989887",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:417",
+      "seed": "9397576671954293961",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:417",
+      "seed": "4462183777010967284",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:417",
+      "seed": "13647474767035944762",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:417",
+      "seed": "6734389275350856218",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:677",
+      "seed": "14744674761240157532",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:677",
+      "seed": "18335976933404513075",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:677",
+      "seed": "258958016413188037",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:677",
+      "seed": "5731565748347153834",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:49",
+      "seed": "11815121015856467972",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:49",
+      "seed": "15861377564750126682",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:49",
+      "seed": "2104268235326309365",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:49",
+      "seed": "711121519123199992",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:410",
+      "seed": "4443474038410620718",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:410",
+      "seed": "1949589407615879163",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:410",
+      "seed": "495393223439633913",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:410",
+      "seed": "3387538733300356413",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:245",
+      "seed": "12894069610787048205",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:245",
+      "seed": "8713588722638197573",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:245",
+      "seed": "4138194485724830585",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:245",
+      "seed": "14127490894901376443",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:483",
+      "seed": "11154730986352463281",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:483",
+      "seed": "18290933573468707341",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:483",
+      "seed": "4097087375845568769",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:483",
+      "seed": "9194956442826528750",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:612",
+      "seed": "10310763756947145018",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:612",
+      "seed": "7607885690071856354",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:612",
+      "seed": "4142078643314978930",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:612",
+      "seed": "8339352138282883418",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:412",
+      "seed": "4329777663271744569",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:412",
+      "seed": "8929767120149209832",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:412",
+      "seed": "7520920506152242171",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:412",
+      "seed": "16534924525228286964",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:251",
+      "seed": "12450342232626194804",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:251",
+      "seed": "15908543846152175921",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:251",
+      "seed": "9062936462204335346",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:251",
+      "seed": "3969171286233170219",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:551",
+      "seed": "7893202265156812955",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:551",
+      "seed": "9257587466476324236",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:551",
+      "seed": "10640223144871188027",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:551",
+      "seed": "17035118841783853459",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:103",
+      "seed": "15474605833428791066",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:103",
+      "seed": "6348347620101178837",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:103",
+      "seed": "11560379661051681027",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:103",
+      "seed": "1186049149364546191",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:338",
+      "seed": "10430730385832216173",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:338",
+      "seed": "13476461498851122197",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:338",
+      "seed": "17692481569740275266",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:338",
+      "seed": "12406818584946440263",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:227",
+      "seed": "17335193742799023073",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:227",
+      "seed": "6056844109306565486",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:227",
+      "seed": "4765968110197724858",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:227",
+      "seed": "12033140212912923661",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:525",
+      "seed": "9272273202044111522",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:525",
+      "seed": "17694429228810484647",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:525",
+      "seed": "1563455646573152234",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:525",
+      "seed": "11156503922164568097",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:317",
+      "seed": "481444070593610431",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:317",
+      "seed": "16685298274929753502",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:317",
+      "seed": "11095362118263463524",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:317",
+      "seed": "6218299320950892023",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:379",
+      "seed": "7959715057549276716",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:379",
+      "seed": "13282708709317971959",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:379",
+      "seed": "14224371875839036960",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:379",
+      "seed": "13159298521085567336",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:336",
+      "seed": "17615040920282090328",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:336",
+      "seed": "17121021005105480578",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:336",
+      "seed": "15793670355130779125",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:336",
+      "seed": "10552152627806162295",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:378",
+      "seed": "3645928074671036580",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:378",
+      "seed": "9810588124566562634",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:378",
+      "seed": "17811942987907137729",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:378",
+      "seed": "10651066172812360983",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:451",
+      "seed": "4078285295323725533",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:451",
+      "seed": "2111299199037195817",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:451",
+      "seed": "9369941883345238608",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:451",
+      "seed": "6074942074502703226",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:659",
+      "seed": "5456419514569650599",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:659",
+      "seed": "15077148116312996736",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:659",
+      "seed": "7194313756951008700",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:659",
+      "seed": "3827553163500475523",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:432",
+      "seed": "6249772232131567144",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:432",
+      "seed": "7296108120877045177",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:432",
+      "seed": "11256309299047928705",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:432",
+      "seed": "6507827848784676671",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:319",
+      "seed": "18301140932340974331",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:319",
+      "seed": "6117191028406089624",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:319",
+      "seed": "5524392312978545560",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:319",
+      "seed": "12252906120690441626",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:82",
+      "seed": "13121056586178106100",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:82",
+      "seed": "5679830794501540655",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:82",
+      "seed": "3729653298877845784",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:82",
+      "seed": "10487469177413362004",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:481",
+      "seed": "1702409428420204083",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:481",
+      "seed": "1172591208583518285",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:481",
+      "seed": "10985493986938145336",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:481",
+      "seed": "11735649395009768639",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:10",
+      "seed": "8456539262282021636",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:10",
+      "seed": "16440598045538445423",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:10",
+      "seed": "4728299864838822801",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:10",
+      "seed": "7521108201761372704",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:305",
+      "seed": "12981279663540465851",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:305",
+      "seed": "7960550414940199649",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:305",
+      "seed": "877803096990829620",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:305",
+      "seed": "11354573569367118565",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:210",
+      "seed": "3863270141302734863",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:210",
+      "seed": "1149048306314877797",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:210",
+      "seed": "9879171667773790754",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:210",
+      "seed": "16624755645868402296",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:48",
+      "seed": "889022379117872625",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:48",
+      "seed": "6941204526038206012",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:48",
+      "seed": "14999376530676476874",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:48",
+      "seed": "8126702809175509417",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:142",
+      "seed": "5690076453340876667",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:142",
+      "seed": "3064327381778215810",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:142",
+      "seed": "11365613070146856448",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:142",
+      "seed": "9495608148151588145",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:445",
+      "seed": "7718862522206219936",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:445",
+      "seed": "5505961980602279568",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:445",
+      "seed": "12403370869688352919",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:445",
+      "seed": "9880769560840197757",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:122",
+      "seed": "7996847655740722987",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:122",
+      "seed": "7317249682699560099",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:122",
+      "seed": "6643994304065765751",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:122",
+      "seed": "10800488965186244854",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:222",
+      "seed": "10023523958510645335",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:222",
+      "seed": "12871759710095549992",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:222",
+      "seed": "3702623859941062496",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:222",
+      "seed": "465471451528440100",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:410",
+      "seed": "12259153820143936835",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:410",
+      "seed": "11009473897158358155",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:410",
+      "seed": "17080874571048950830",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:410",
+      "seed": "17442435675331636440",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:81",
+      "seed": "4937901887913820239",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:81",
+      "seed": "18038775357546366490",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:81",
+      "seed": "4782015744927143785",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:81",
+      "seed": "17996669956309928500",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:355",
+      "seed": "2626451026666504670",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:355",
+      "seed": "8641456925375674243",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:355",
+      "seed": "6780221526355033826",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:355",
+      "seed": "8480538344789324449",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:318",
+      "seed": "16094977343507966598",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:318",
+      "seed": "7908007496033316521",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:318",
+      "seed": "1437836986378456675",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:318",
+      "seed": "7591804600753950299",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:513",
+      "seed": "10340195790278784150",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:513",
+      "seed": "16126178413351595021",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:513",
+      "seed": "12143168433555704496",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:513",
+      "seed": "14644668111663598798",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:392",
+      "seed": "17201017261188425998",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:392",
+      "seed": "4692938382501839608",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:392",
+      "seed": "15016458886734311133",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:392",
+      "seed": "6385933118131628924",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:19",
+      "seed": "1929854923095063417",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:19",
+      "seed": "8806402926628485093",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:19",
+      "seed": "13359436229177548614",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:19",
+      "seed": "5344266575155934526",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:45",
+      "seed": "12838462949523078272",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:45",
+      "seed": "4071823543100688261",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:45",
+      "seed": "1146615409659068075",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:45",
+      "seed": "12434223608286888966",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:87",
+      "seed": "12567956160740265223",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:87",
+      "seed": "11549161842645579100",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:87",
+      "seed": "18418983300915833767",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:87",
+      "seed": "8824808484559936445",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:179",
+      "seed": "11346445167127168734",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:179",
+      "seed": "17538211751695592845",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:179",
+      "seed": "14926279330008534641",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:179",
+      "seed": "1174021426520493221",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:233",
+      "seed": "17173927257822332572",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:233",
+      "seed": "3733641264094636954",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:233",
+      "seed": "8199410603438238414",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:233",
+      "seed": "13676768853199577874",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:679",
+      "seed": "16280203268482358112",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:679",
+      "seed": "17258806433925493033",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:679",
+      "seed": "1545441212765724438",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:679",
+      "seed": "15577220683178216652",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:359",
+      "seed": "599412444992516653",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:359",
+      "seed": "12123449171827025648",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:359",
+      "seed": "7935619755101949812",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:359",
+      "seed": "1529038975472677769",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:424",
+      "seed": "7085845428653934039",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:424",
+      "seed": "14297306577220402403",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:424",
+      "seed": "7337905405293032169",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:424",
+      "seed": "6408946176652476664",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:346",
+      "seed": "8791690534275007247",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:346",
+      "seed": "18375774152215212469",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:346",
+      "seed": "5265526698196224581",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:346",
+      "seed": "1344423115658315243",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:171",
+      "seed": "8131739409989691132",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:171",
+      "seed": "6488819692097806782",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:171",
+      "seed": "2210398426265677234",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:171",
+      "seed": "68887033162773042",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:299",
+      "seed": "16511531805123924584",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:299",
+      "seed": "7746156646999147513",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:299",
+      "seed": "12403768699357341074",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:299",
+      "seed": "2269962039358490842",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:432",
+      "seed": "290842571540010996",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:432",
+      "seed": "228828329586650593",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:432",
+      "seed": "15586426718147451409",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:432",
+      "seed": "1012582496902877064",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:63",
+      "seed": "6233116818373021193",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:63",
+      "seed": "5204749104419535371",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:63",
+      "seed": "13819534015702584518",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:63",
+      "seed": "552620852764045940",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:346",
+      "seed": "14578670176265313972",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:346",
+      "seed": "1666620643468016916",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:346",
+      "seed": "981672096709258772",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:346",
+      "seed": "13996309851045371729",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:221",
+      "seed": "11245635825688150677",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:221",
+      "seed": "9357370440712030393",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:221",
+      "seed": "5928025709132507482",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:221",
+      "seed": "7502473152682538796",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:208",
+      "seed": "7075886836293454777",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:208",
+      "seed": "12581944045896774659",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_train:208",
+      "seed": "5386924952299584165",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_train:208",
+      "seed": "9888016906823174951",
+      "split": "train",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:384",
+      "seed": "4548233293610194809",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:384",
+      "seed": "5463083036703207600",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:384",
+      "seed": "41860524324848015",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:384",
+      "seed": "17375544907368344258",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:205",
+      "seed": "14681243217968326138",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:205",
+      "seed": "6633976422491007617",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:205",
+      "seed": "16863739370338193847",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:205",
+      "seed": "4756448246348232650",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:222",
+      "seed": "10599242768052969812",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:222",
+      "seed": "9554730031536976377",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:222",
+      "seed": "13297795587599619197",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:222",
+      "seed": "8428154990592249499",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:371",
+      "seed": "17443559582077977090",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:371",
+      "seed": "14627378074620823908",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:371",
+      "seed": "10209800880525678880",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:371",
+      "seed": "13382448711932490495",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:428",
+      "seed": "7017210235199209717",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:428",
+      "seed": "10945091520800129330",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:428",
+      "seed": "11474698703039925637",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:428",
+      "seed": "4985396321320182424",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:480",
+      "seed": "4137777493331670575",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:480",
+      "seed": "12654930916079400459",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:480",
+      "seed": "14437686662478916956",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:480",
+      "seed": "17413364213992155860",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:223",
+      "seed": "11596149028625747067",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:223",
+      "seed": "3835372357210966525",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:223",
+      "seed": "17879519448474514775",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:223",
+      "seed": "11983675525076017132",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:499",
+      "seed": "7106833933788319095",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:499",
+      "seed": "16411688764123153855",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:499",
+      "seed": "10872600724391326822",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:499",
+      "seed": "2377066922892727983",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:61",
+      "seed": "10353933371635010671",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:61",
+      "seed": "14959795845123416249",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:61",
+      "seed": "4264570110311318315",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:61",
+      "seed": "15276969871887542465",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:358",
+      "seed": "8040056234355325474",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:358",
+      "seed": "16672919724366337652",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:358",
+      "seed": "16883576315280181969",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:358",
+      "seed": "9316564754811438447",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:356",
+      "seed": "9121316886253077474",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:356",
+      "seed": "13327289544607879157",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:356",
+      "seed": "5415094662774234207",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:356",
+      "seed": "4300298858255477187",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:292",
+      "seed": "1739274079712240205",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:292",
+      "seed": "16340446550637801676",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:292",
+      "seed": "12082062493157198222",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:292",
+      "seed": "5904179265444767322",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:365",
+      "seed": "8202480799919564845",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:365",
+      "seed": "8412966463408452516",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:365",
+      "seed": "13598335061788003663",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:365",
+      "seed": "14400975039382110478",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:492",
+      "seed": "14886393073877918860",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:492",
+      "seed": "1491652387904567650",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:492",
+      "seed": "10664174775088942774",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:492",
+      "seed": "12884118667201592127",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_train:313",
+      "seed": "6047709127212911523",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:313",
+      "seed": "73622553746432559",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:313",
+      "seed": "167861064978374601",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_train:313",
+      "seed": "10980192075016292068",
+      "split": "train",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:558",
+      "seed": "5598121091276295899",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:558",
+      "seed": "11806275427696449108",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:558",
+      "seed": "12320062090629307414",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:558",
+      "seed": "2790396218117962987",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:518",
+      "seed": "5979892522331143939",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:518",
+      "seed": "16175391207729494584",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:518",
+      "seed": "3638739471262725158",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:518",
+      "seed": "5872167099011807294",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:276",
+      "seed": "6936462552459813717",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:276",
+      "seed": "5880222706127879043",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:276",
+      "seed": "289056180657933043",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:276",
+      "seed": "16822277243592986150",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:531",
+      "seed": "9932088533112865427",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:531",
+      "seed": "7607369043635642066",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:531",
+      "seed": "2991408425324637270",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:531",
+      "seed": "615016616134539348",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:469",
+      "seed": "9531673437155324755",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:469",
+      "seed": "18170417817955357091",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:469",
+      "seed": "11023054253601033266",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:469",
+      "seed": "8510753451554113900",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:398",
+      "seed": "16482682659934675714",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:398",
+      "seed": "16438547572339005036",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:398",
+      "seed": "14744500277694967477",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:398",
+      "seed": "17249434886765633628",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:434",
+      "seed": "17657379050866863198",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:434",
+      "seed": "1689238178979509099",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:434",
+      "seed": "4792964599996055413",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:434",
+      "seed": "426104123124204135",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:521",
+      "seed": "11797524268213535983",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:521",
+      "seed": "9509248417954675356",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:521",
+      "seed": "951125068273708646",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:521",
+      "seed": "7358260224093846333",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:453",
+      "seed": "8524815572081623803",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:453",
+      "seed": "2797421876207043836",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:453",
+      "seed": "2847186864051573331",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:453",
+      "seed": "4980583356030890957",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:421",
+      "seed": "10415701205691218193",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:421",
+      "seed": "8112885710112936580",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:421",
+      "seed": "10686804899533453875",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:421",
+      "seed": "18075234822764900196",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:553",
+      "seed": "13828702945675999696",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:553",
+      "seed": "10668119422736406075",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:553",
+      "seed": "2085782204167373063",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:553",
+      "seed": "7979570770189115363",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:414",
+      "seed": "4376486238090158535",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:414",
+      "seed": "14324262827040812746",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:414",
+      "seed": "15594798537082356629",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:414",
+      "seed": "10069297017116113165",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:552",
+      "seed": "7450418431189291659",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:552",
+      "seed": "11348250014749797335",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:552",
+      "seed": "18396605033202475238",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:552",
+      "seed": "3926262141284823131",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:365",
+      "seed": "9000052081796579361",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:365",
+      "seed": "11237673865638275265",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:365",
+      "seed": "14069979902372482040",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:365",
+      "seed": "1625417229785871916",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:666",
+      "seed": "10615109633969760266",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:666",
+      "seed": "11153430137172379981",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:666",
+      "seed": "10979651883171642391",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:666",
+      "seed": "17263773011937025639",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:485",
+      "seed": "10349773364680521133",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:485",
+      "seed": "2300957485089582553",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:485",
+      "seed": "7450144809492189808",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:485",
+      "seed": "1160666982995158974",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:375",
+      "seed": "1297339117226324992",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:375",
+      "seed": "7021494663916954437",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:375",
+      "seed": "3557324759243986877",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:375",
+      "seed": "14330812530547466650",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:367",
+      "seed": "8457845106330310774",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:367",
+      "seed": "9855446774829291540",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:367",
+      "seed": "2154489657098418647",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:367",
+      "seed": "14548384220984333558",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:452",
+      "seed": "10016460655618498129",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:452",
+      "seed": "16050428220649934970",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:452",
+      "seed": "7611735695878995484",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:452",
+      "seed": "8585480571842473513",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:482",
+      "seed": "1887496642808091646",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:482",
+      "seed": "14233458787826735609",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:482",
+      "seed": "8369349371907681697",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:482",
+      "seed": "16201941180714793802",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:347",
+      "seed": "16571089555138886851",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:347",
+      "seed": "11170043084984177467",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:347",
+      "seed": "16043163538781746448",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:347",
+      "seed": "1276403882922810697",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:487",
+      "seed": "7049364414223280559",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:487",
+      "seed": "13407943352674156918",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:487",
+      "seed": "18108683564887787477",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:487",
+      "seed": "4002521138611633187",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:675",
+      "seed": "12347832723025184308",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:675",
+      "seed": "10517371713911784863",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:675",
+      "seed": "9324177850298647455",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:675",
+      "seed": "2754239728366933861",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:514",
+      "seed": "1845974298067037747",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:514",
+      "seed": "992962571320441350",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:514",
+      "seed": "7178278411223737634",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:514",
+      "seed": "5522011586642489031",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:644",
+      "seed": "8597489385563415465",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:644",
+      "seed": "8087569869752668604",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:644",
+      "seed": "6010408424257188681",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:644",
+      "seed": "17978961783648429825",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:550",
+      "seed": "8835958210217476076",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:550",
+      "seed": "11997901777012615476",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:550",
+      "seed": "10909280343812899038",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:550",
+      "seed": "6479304749407430429",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:370",
+      "seed": "10642310212814812423",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:370",
+      "seed": "6471468411928048245",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:370",
+      "seed": "16175033956487723189",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:370",
+      "seed": "2405514717859033795",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:372",
+      "seed": "15148717523467292010",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:372",
+      "seed": "5107413003533595676",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:372",
+      "seed": "3019773714738754410",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:372",
+      "seed": "898168359754803353",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:509",
+      "seed": "4842242750884738475",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:509",
+      "seed": "862511903166968056",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:509",
+      "seed": "12704872770631294221",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:509",
+      "seed": "9343490612091403804",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:419",
+      "seed": "5067668970669604385",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:419",
+      "seed": "10612228130934557341",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:419",
+      "seed": "1948798372407486734",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:419",
+      "seed": "2866542567097717758",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:467",
+      "seed": "16924584208314236975",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:467",
+      "seed": "16243124679991152707",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:467",
+      "seed": "314628870338062184",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:467",
+      "seed": "8803867942593438396",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:477",
+      "seed": "15292698905503275139",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:477",
+      "seed": "14689987068108860961",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:477",
+      "seed": "3106757774833744515",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:477",
+      "seed": "10744339717746569754",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:490",
+      "seed": "16298450592879153693",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:490",
+      "seed": "2536326421886737436",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:490",
+      "seed": "3771322558066798112",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:490",
+      "seed": "6026871406337928138",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:501",
+      "seed": "16199988841401441148",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:501",
+      "seed": "8096916761898882269",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:501",
+      "seed": "14862169350438721333",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:501",
+      "seed": "18403978574498579566",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:363",
+      "seed": "16865929497153485158",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:363",
+      "seed": "16240245779184326483",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:363",
+      "seed": "928890446110959777",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:363",
+      "seed": "9753236885979150441",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:539",
+      "seed": "16360165928207604768",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:539",
+      "seed": "10944162937600611682",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:539",
+      "seed": "5053459360175647098",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:539",
+      "seed": "9693468690552072368",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:83",
+      "seed": "12885461445558047481",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:83",
+      "seed": "655952326767912575",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:83",
+      "seed": "9010127816813159416",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:83",
+      "seed": "16552265886691484234",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:466",
+      "seed": "4872045750281214479",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:466",
+      "seed": "139179288136470531",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:466",
+      "seed": "16441467166355164708",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:466",
+      "seed": "10237114407300484701",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:410",
+      "seed": "12835030236174369469",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:410",
+      "seed": "16037939639887391805",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:410",
+      "seed": "3939518276445124651",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:410",
+      "seed": "10434057376498441999",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:401",
+      "seed": "5329523132695475149",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:401",
+      "seed": "15189056761902271907",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:401",
+      "seed": "16726006825493888721",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:401",
+      "seed": "12344410690436875538",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:404",
+      "seed": "9667352513703760153",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:404",
+      "seed": "16552737934239577202",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:404",
+      "seed": "269425443013164912",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:404",
+      "seed": "8504353843757527843",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:440",
+      "seed": "11752651283603601764",
+      "split": "train",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_train:440",
+      "seed": "6379303449387155457",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:440",
+      "seed": "10036611389159677173",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_train:440",
+      "seed": "18084823771907077615",
+      "split": "train",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:225",
+      "seed": "908495271287022681",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:225",
+      "seed": "9450681982397024734",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:225",
+      "seed": "4474588538535326639",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:225",
+      "seed": "9289915608051380325",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:27",
+      "seed": "1537605716237050172",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:27",
+      "seed": "5855831599166609305",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:27",
+      "seed": "4571399358637217708",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:200",
+      "seed": "9110240190465455689",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:200",
+      "seed": "2504088670892403984",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:200",
+      "seed": "14312982649419235845",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:200",
+      "seed": "2794521714505272279",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:184",
+      "seed": "14091945886449657227",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:184",
+      "seed": "15273350138423402212",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:184",
+      "seed": "5907303979283401662",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:184",
+      "seed": "17161022874709886070",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:71",
+      "seed": "3548484445606194529",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:71",
+      "seed": "12415115029324019439",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:71",
+      "seed": "17248898912163820472",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:71",
+      "seed": "15224258476840384889",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:149",
+      "seed": "9493351702367230197",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:149",
+      "seed": "12808142308670420774",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:149",
+      "seed": "4065228943992686142",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:149",
+      "seed": "16598793007670532134",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:210",
+      "seed": "1459109668581952954",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:210",
+      "seed": "7626818563195885614",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:210",
+      "seed": "18125690643730678615",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:210",
+      "seed": "9981077253030832442",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:164",
+      "seed": "1953327396310459885",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:164",
+      "seed": "6829837779441547965",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:164",
+      "seed": "6253709453572658436",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:164",
+      "seed": "902923835480859111",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:158",
+      "seed": "17033416447015356105",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:158",
+      "seed": "11397725734829448977",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:158",
+      "seed": "3200811688241611693",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:158",
+      "seed": "6801538014885987325",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:146",
+      "seed": "4238949377529280940",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:146",
+      "seed": "3357801553083804639",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:146",
+      "seed": "2581269427018172483",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:146",
+      "seed": "1926624137757875890",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:214",
+      "seed": "1140252931913164197",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:214",
+      "seed": "11661139568398966702",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:214",
+      "seed": "16683547794876661664",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:214",
+      "seed": "6800940770198550931",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:221",
+      "seed": "6743654428063797260",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:221",
+      "seed": "3743312204512996660",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:221",
+      "seed": "989184130859600181",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:23",
+      "seed": "5644828542742845969",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:23",
+      "seed": "10023941484594804459",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:23",
+      "seed": "7812828892768859650",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:63",
+      "seed": "4433477447154819594",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:63",
+      "seed": "11258949393248045276",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:63",
+      "seed": "13735133324766230401",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:63",
+      "seed": "7672569716921449879",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:68",
+      "seed": "17025113568799896863",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:68",
+      "seed": "11189505718779211825",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:68",
+      "seed": "16965574644283186957",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:68",
+      "seed": "8464884942234108224",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:209",
+      "seed": "13548316003109773953",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:209",
+      "seed": "17025208741592443480",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:209",
+      "seed": "11543634922320606730",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:209",
+      "seed": "12358967078904093703",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:299",
+      "seed": "18315943374110841653",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:299",
+      "seed": "9637682560473306376",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:299",
+      "seed": "17480481078642559522",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:299",
+      "seed": "5928985687121828931",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:227",
+      "seed": "4150341636729236103",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:227",
+      "seed": "1093424394238879638",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:227",
+      "seed": "15646091476022860390",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:227",
+      "seed": "12327996612356775336",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:200",
+      "seed": "4543090798340245099",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:200",
+      "seed": "10156454402856461969",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:200",
+      "seed": "5828670742720142664",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:200",
+      "seed": "4549204385783020871",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:215",
+      "seed": "18162305462314600102",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:215",
+      "seed": "12853125235934411453",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:215",
+      "seed": "9836352490900463562",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:215",
+      "seed": "3271326332329404344",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:21",
+      "seed": "5794534321862636711",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:21",
+      "seed": "9141326218524973119",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:21",
+      "seed": "10275075457993967045",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:21",
+      "seed": "5811390201278985860",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:176",
+      "seed": "12325195336591876603",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:176",
+      "seed": "18406391187254553961",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:176",
+      "seed": "504851062421335694",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:176",
+      "seed": "15131442916793256246",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:267",
+      "seed": "17613640482426986636",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:86",
+      "seed": "950971578646329541",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:86",
+      "seed": "8276987486204748616",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:86",
+      "seed": "1139293452765433581",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:86",
+      "seed": "11555410187959607737",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:189",
+      "seed": "5665793857013952697",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:189",
+      "seed": "14817490852731950908",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:189",
+      "seed": "7321836268889280037",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:189",
+      "seed": "18301302126054830019",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:147",
+      "seed": "17575936639882629149",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:147",
+      "seed": "4501519252771411217",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:147",
+      "seed": "7421926411187102114",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:147",
+      "seed": "17579066941667921879",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:12",
+      "seed": "14813046833887874227",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:12",
+      "seed": "2704536009441922231",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:12",
+      "seed": "2035199719400476273",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:12",
+      "seed": "533523737723868455",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:166",
+      "seed": "6707690820830033025",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:166",
+      "seed": "14092378983494625728",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:166",
+      "seed": "11653655110539375140",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:166",
+      "seed": "3173445130435079039",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:203",
+      "seed": "15699835711824176859",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:203",
+      "seed": "1835847580705575175",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:203",
+      "seed": "16122353460777444296",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "texture_val:203",
+      "seed": "15320313511795389112",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "seed": "74022904943108912",
+      "split": "validation",
+      "category": "texture",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:104",
+      "seed": "13574167835478375024",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:104",
+      "seed": "18439358077152529352",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:104",
+      "seed": "11427951424256192638",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:104",
+      "seed": "18365175028448351587",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:1",
+      "seed": "759798193704439776",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "shape_val:1",
+      "seed": "2833037203624875589",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:1",
+      "seed": "7953909496871946279",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "shape_val:1",
+      "seed": "8300311898742995985",
+      "split": "validation",
+      "category": "shape",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:20",
+      "seed": "982033016704302559",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:20",
+      "seed": "16422928523071076069",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:20",
+      "seed": "11285089221544460675",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:20",
+      "seed": "3086718989337815798",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:218",
+      "seed": "4455656272351692233",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:218",
+      "seed": "8681037824073383690",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:218",
+      "seed": "4428985013241414501",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:218",
+      "seed": "32908354464785148",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:227",
+      "seed": "4106794935402677305",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:227",
+      "seed": "10506300928369135524",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:227",
+      "seed": "12594980261435121705",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:227",
+      "seed": "5629838079429197984",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:205",
+      "seed": "2066500903604319327",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:205",
+      "seed": "12459352130028923403",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:205",
+      "seed": "13069641073917817650",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:205",
+      "seed": "16822756305352420534",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:169",
+      "seed": "13688476290789574048",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:169",
+      "seed": "2933518110295061015",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:169",
+      "seed": "216136564453939096",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:169",
+      "seed": "14024767778252309206",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:181",
+      "seed": "15557471954944263914",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:181",
+      "seed": "2111218177841873587",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:181",
+      "seed": "16506036306325379491",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:181",
+      "seed": "17863653065385147096",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:202",
+      "seed": "9348469521338399747",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:202",
+      "seed": "6982340202961021263",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:202",
+      "seed": "3663044989958736220",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 0
+    },
+    {
+      "prompt_id": "color_val:202",
+      "seed": "5407472166687232509",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:222",
+      "seed": "7937725610840547695",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:222",
+      "seed": "9871428976563442241",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:222",
+      "seed": "6148272873910711752",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    },
+    {
+      "prompt_id": "color_val:222",
+      "seed": "5857232237879906601",
+      "split": "validation",
+      "category": "color",
+      "shard_index": 1
+    }
+  ]
+}

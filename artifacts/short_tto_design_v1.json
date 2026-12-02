@@ -1,0 +1,21 @@
+{
+  "schema": "short-tto-design-v1",
+  "ts": "2026-11-30T07:11:43.843233+00:00",
+  "motivation": "Supervised MSE HyperNoise/MLP on ReNO pairs remains near identity; need reward-tilt/TTO path.",
+  "proposal": {
+    "name": "short_tto_laptop_6gb",
+    "steps": [
+      5,
+      10,
+      20
+    ],
+    "objective": "multi-reward ReNO-style grads on z0 (CLIP/HPS/ImageReward/PickScore subset)",
+    "amortization": "optional distill short-TTO deltas into ConvResidualHyperNoise after collecting (z0,e,z_tto)",
+    "eval_gate": {
+      "latent_mse_vs_identity": "must beat identity by >=5% relative OR mse<<0.03",
+      "vqa": "held-out VQA > random 0.6135 toward teacher 0.7427 before promote"
+    }
+  },
+  "blocker": "secondary Kaggle GPU weekly quota reached (30h); primary CLI auth failing",
+  "local_next": "implement short_tto_runner.py CPU/smoke with fake rewards; real rewards need GPU/SD"
+}

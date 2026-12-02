@@ -1,0 +1,2584 @@
+{
+  "schema": "synthetic-prompt-pool-v1",
+  "status": "CANDIDATE_SYNTHETIC_PROMPT_POOL_NOT_YET_TEACHER_DATA",
+  "mode": "template",
+  "selection_seed": "20261129",
+  "source": {
+    "repository": "https://github.com/Karine-Huang/T2I-CompBench",
+    "revision": "4aa404212eb5d06e5adbcd9cee696c750d0d25a5",
+    "files": {
+      "color_train": {
+        "path": "examples/dataset/color_train.txt",
+        "sha256": "db5d3287027d453f8c977f0c7315f8a01a770f02f61fa54ae19406762982393f",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/color_train.txt"
+      },
+      "color_val": {
+        "path": "examples/dataset/color_val.txt",
+        "sha256": "1634259756dbc77d13093d907d414480080ec9790a8c97ad09efaea7b2534f2d",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/color_val.txt"
+      },
+      "shape_train": {
+        "path": "examples/dataset/shape_train.txt",
+        "sha256": "451bdfccd330d4cf979d45664817be7959e89250b93d5c591cc562b858175a87",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/shape_train.txt"
+      },
+      "shape_val": {
+        "path": "examples/dataset/shape_val.txt",
+        "sha256": "37e1a276906c7ea9516cbd7ac8501be896006c0c17ca7344f260562834455bae",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/shape_val.txt"
+      },
+      "texture_train": {
+        "path": "examples/dataset/texture_train.txt",
+        "sha256": "4846315c5972f9e9cc82e4833099e8ec2c28b999ca77269512715f3f56bde54f",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/texture_train.txt"
+      },
+      "texture_val": {
+        "path": "examples/dataset/texture_val.txt",
+        "sha256": "fbb5363515b4a28009e360afaaaf389d2dd2289e50dbb0c6ef4ea0c7fe4f3d4f",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/texture_val.txt"
+      }
+    },
+    "license": "MIT; Copyright (c) 2023 HKU",
+    "license_url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/License.txt",
+    "license_sha256": "905b2fb8de6611b855171c41985efc7a36698016c083f1b39485a6f9e9d4ae00",
+    "license_text": "MIT License\r\n\r\nCopyright (c) 2023 HKU\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\r\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\r\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\r\nSOFTWARE."
+  },
+  "counts": {
+    "color": 120,
+    "shape": 120,
+    "texture": 120
+  },
+  "limitations": [
+    "Synthetic prompts are candidate training data only; not an approved held-out protocol.",
+    "Lexical dedup does not guarantee semantic novelty or quality.",
+    "API-generated prompts inherit provider/model bias and can hallucinate implausible object combinations."
+  ],
+  "prompts": [
+    {
+      "id": "template:color:0001",
+      "category": "color",
+      "prompt": "a yellow chair and a yellow apple",
+      "normalized_sha256": "3dd840ca5d10ebd7f057e9506c95255bb588265a2ad577d4b4319c47c686d0cd",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0002",
+      "category": "color",
+      "prompt": "a blue horse and a red car",
+      "normalized_sha256": "83830264e5fc2accd6afdf07d77abe7db0530e133fff6e119821703be046c77d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0003",
+      "category": "color",
+      "prompt": "a green jacket and a blue clock",
+      "normalized_sha256": "3bf90973a8b6780c2837d9c87045d8e71604fb1c863c0a5d81512b79fea31758",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0004",
+      "category": "color",
+      "prompt": "a green acorn and a silver plate",
+      "normalized_sha256": "21dbe100ba544d1e860221fc6a689e390f9f1f8b480a8f5fe11fea93af9da3ae",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0005",
+      "category": "color",
+      "prompt": "a brown bird and a green vase",
+      "normalized_sha256": "104f81f1df81e340b71aabb06ee0e1b4ad1e3c98544a46a0c699eda2d8a8c09f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0006",
+      "category": "color",
+      "prompt": "a gold backpack and a green train",
+      "normalized_sha256": "3fb9eb59840e44e91d9cd40a0b126269c3d8b4d1b0dfd2812008dc3f5f0ba0d0",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0007",
+      "category": "color",
+      "prompt": "a red chair and a yellow field",
+      "normalized_sha256": "f3908010380e16e8a74611d394bb8fee5818ce07fb27637f8ea1246df0d78ba2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0008",
+      "category": "color",
+      "prompt": "a green apple and a silver frame",
+      "normalized_sha256": "b7d91213957f51e39a6b7371454ae58610595a076fe6d2d900189a00242fc592",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0009",
+      "category": "color",
+      "prompt": "an orange cat and a black saddle",
+      "normalized_sha256": "9057808407529a21f8956b7ceb88abf17c7f46e860a1e3e19c52b790f45e4440",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0010",
+      "category": "color",
+      "prompt": "a yellow car and a brown moss",
+      "normalized_sha256": "5474724549f51ca08aba6ee6019f83a86e6e8e43152271ef6525cef715d21fac",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0011",
+      "category": "color",
+      "prompt": "a green apple and a yellow apple",
+      "normalized_sha256": "be204ed3f8da2b1398d863717bc75e68788e8f5e46df82d01f16828ba57e2c24",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0012",
+      "category": "color",
+      "prompt": "a gold cat and a black stove.",
+      "normalized_sha256": "1b38e5cb64699ab7865c7cb0d888dfaf4be7f0e6743685ae51eef237153db75d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0013",
+      "category": "color",
+      "prompt": "a red horse and a white lake",
+      "normalized_sha256": "089d376acf4a7da2293b556ac27228142a94c94be491e737925a28b46b8b41fa",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0014",
+      "category": "color",
+      "prompt": "a green bench and a green bowl",
+      "normalized_sha256": "36403c7e48254069723a472e58ac22baad9bf8e3aaf6014b304b59fb871810d2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0015",
+      "category": "color",
+      "prompt": "a blue backpack and a green flower",
+      "normalized_sha256": "79f3d6624d497bb2e93ffc2e0b895cea3560382e5f5d62b01e66474ba594d2ff",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0016",
+      "category": "color",
+      "prompt": "a red car and a green bowl",
+      "normalized_sha256": "a23d8b8059b3e180e657ffd6f08236b9602f158691769acad911e001dfd831e9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0017",
+      "category": "color",
+      "prompt": "a yellow sunflower and a red sheep",
+      "normalized_sha256": "a2fe9374d82fbcd4da83c3ede6e4ad436c4197a268548ddfbddbd7714cd1e001",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0018",
+      "category": "color",
+      "prompt": "a white refrigerator and a brown sheep",
+      "normalized_sha256": "5f908f2e5df55ba6030b9ab3f3e15e137c98cb8b3262cc8de3b41139b7711b89",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0019",
+      "category": "color",
+      "prompt": "a yellow chair and a white stove.",
+      "normalized_sha256": "c84824119965564d8c3e4eaa6a7fbf5afe58a60aba7affa375a9c4fed00603fa",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0020",
+      "category": "color",
+      "prompt": "a black candle and a green eraser",
+      "normalized_sha256": "bcf884797e4f7d4efe654d42a67bb8906de60b3059d0a300dfae9726048dbdf2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0021",
+      "category": "color",
+      "prompt": "a green bench and a red rose",
+      "normalized_sha256": "1c3102f9917103229a8c90c77587fa2a33119909fb62dfb21846d13a03807b58",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0022",
+      "category": "color",
+      "prompt": "a blue boat and a white mirror",
+      "normalized_sha256": "5ac04bda8f591889fbf944eb260f8d5c8b5acbd1496e05b4cae34fea09fb6273",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0023",
+      "category": "color",
+      "prompt": "a gold clock and a window at the far end",
+      "normalized_sha256": "5e1f123bcdaa79a7bb13007ccd6f30c277c7fb0f7fa65bd48705c7be290b28c1",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0024",
+      "category": "color",
+      "prompt": "a blue dog and a green vase",
+      "normalized_sha256": "eaef5c03cd8d467de5ef9875b4ae0aed3c47bc42b95d3f2915037a57003e5ac7",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0025",
+      "category": "color",
+      "prompt": "a red book and a black amplifier",
+      "normalized_sha256": "c32efcd17951b98fa6326fc47561c0c84099ed25d49715cd181e35dc4b1949da",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0026",
+      "category": "color",
+      "prompt": "a red orange and a pink sheep",
+      "normalized_sha256": "d8ac7f1070ea0cf0f940373e12259c652eb831518f7eae4de8dd6fa095b69b62",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0027",
+      "category": "color",
+      "prompt": "a brown frog and a red sunflower",
+      "normalized_sha256": "bdd04e25d306be8158fd49f5f6d19bb647c08244a1a80d784b7ef107a0ec7901",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0028",
+      "category": "color",
+      "prompt": "a blue whale and a green cucumber",
+      "normalized_sha256": "b3afb864971d2bb0493dce897a72416cb3c6ed9e87e15099ba0b98e39bef8079",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0029",
+      "category": "color",
+      "prompt": "a blue banana and a brown bear",
+      "normalized_sha256": "53bdafddffb83345b217313b1ddfff00dff95bfd61bbedf86fb1a9f323f242a5",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0030",
+      "category": "color",
+      "prompt": "a blue banana and a brown cow",
+      "normalized_sha256": "ac2124b8bebb31ed749b5a356dfd96cc6f2e4884866f9267525d52a26d4ff4f9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0031",
+      "category": "color",
+      "prompt": "a green bench and a red shower curtain.",
+      "normalized_sha256": "bb041031602e6f1bcd2a671146967007be417c3ba212f6f95fce105ded9f727b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0032",
+      "category": "color",
+      "prompt": "a black umbrella and a pink sink.",
+      "normalized_sha256": "9e54bb2770286782d9ba438e6facbfca031b49947caafa048a69841cac2f1fa1",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0033",
+      "category": "color",
+      "prompt": "a brown bird and a white sky",
+      "normalized_sha256": "f6f6a7ecd66e4a1cfac5932c9f9f2b8fcb1f0d035992fdc0001ff3da00c09759",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0034",
+      "category": "color",
+      "prompt": "a black suitcase and a brown table",
+      "normalized_sha256": "c76c9156296c8bef5d94282f92b7f8730c0ebab73d0de64971e4187ab426a6f7",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0035",
+      "category": "color",
+      "prompt": "a pristine white bath room with a pedestal sink, black and white tile and a red orange",
+      "normalized_sha256": "63ff1bf6393fb29deee7d9ed6bd0784debf0b128894e6e5c295c5e65f2f78973",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0036",
+      "category": "color",
+      "prompt": "a blue cylinder and a green bird",
+      "normalized_sha256": "41202b3302e04077519f5116a5f3a2f174238489d75ff912bf08764c12b38718",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0037",
+      "category": "color",
+      "prompt": "a black pen and a blue scarf",
+      "normalized_sha256": "e632b6abd094f82f74fcf8e7a457b9bf0e5cd1845133c736fc8b8c94dde3219f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0038",
+      "category": "color",
+      "prompt": "a yellow duck and a brown suitcase",
+      "normalized_sha256": "720be1e7624eb7d8589f7115b4956ffe3a17c47cd5010b9ee3d3e7d00542218f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0039",
+      "category": "color",
+      "prompt": "a blue bear and a red cup",
+      "normalized_sha256": "af71e50e207e7ddbf7c5553ed92dae9ed4266d2e55f8458c4d94ea8ab0ca8f34",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0040",
+      "category": "color",
+      "prompt": "a yellow leaf and a brown dog",
+      "normalized_sha256": "8cd55397c2ea83abead1972086fd389906a6a79f5819e68609a287a34c512b10",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0041",
+      "category": "color",
+      "prompt": "a green banana and a yellow highlighter",
+      "normalized_sha256": "04bf1cb1a162a847ac7cb6c2be0dc661b0b7bcb26b1545be05a82758e9f7ac5d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0042",
+      "category": "color",
+      "prompt": "a black pen and a blue suitcase",
+      "normalized_sha256": "7eec5f49088620f5c96873d43697eb88e364e97c15233ee030bc7e07df411afb",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0043",
+      "category": "color",
+      "prompt": "a blue backpack and a blue suitcase",
+      "normalized_sha256": "070e2ec85c0db6e30f6efdedca6109145149bf14bb71684e6d8de59d880c5a82",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0044",
+      "category": "color",
+      "prompt": "a brown dog and a black counter.",
+      "normalized_sha256": "3789775ab23809f900e0cf0e4436b708653701b16d5c478a469eafcfec852e3b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0045",
+      "category": "color",
+      "prompt": "a red apple and a red orange",
+      "normalized_sha256": "4b6cb909c5651db2f9eb75c448b1e70c200ed10ec0263adc6ac413a595948964",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0046",
+      "category": "color",
+      "prompt": "a blue boat and a green giraffe",
+      "normalized_sha256": "03621c79a99e23ec9d6ccf18b7bad564c6141d21b8f82798acf0406d54649f24",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0047",
+      "category": "color",
+      "prompt": "a red sunflower and a yellow sheep",
+      "normalized_sha256": "38b2e187fca2ce4cb8c6158f77b985a99a9663ee1d715565714521c1b1fe7446",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0048",
+      "category": "color",
+      "prompt": "a yellow lemon and a green clock",
+      "normalized_sha256": "02ffdf722aa58972140c20bf694a61d09f05bff2cdc5e9d830fdb167f65cdbd2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0049",
+      "category": "color",
+      "prompt": "a yellow daffodil and a red giraffe",
+      "normalized_sha256": "0bc0f9586ca2df674c95e322b55c1c1dc4a67ecdc41a8ab8859466449f4516a6",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0050",
+      "category": "color",
+      "prompt": "a blue boat and a red horse",
+      "normalized_sha256": "fea81fd1fb33f82a1e67195427a1ae95be53511044b9e50b010ffe6de109561e",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0051",
+      "category": "color",
+      "prompt": "a black camera and a black ink",
+      "normalized_sha256": "557698bcd53f3b3500d45fac5c8d19a7515866d83ca77ca1594f6b2d3daaaeb2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0052",
+      "category": "color",
+      "prompt": "a red giraffe and a red clock",
+      "normalized_sha256": "de5a3fea25de3152a3573270d12dfae539a3a0fe6562a417e6beda2a4433644e",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0053",
+      "category": "color",
+      "prompt": "a brown cat and a brown belt",
+      "normalized_sha256": "0bac0e2af58cdaff84f346153cf9def156fbb826778a32129689f35cbd4ca323",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0054",
+      "category": "color",
+      "prompt": "a brown dog and a red giraffe",
+      "normalized_sha256": "e5e9bad233982ab79c7bd5b89cbf590d91e067da3c227d1c934a32461b8decff",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0055",
+      "category": "color",
+      "prompt": "a blue suitcase and a red bowl",
+      "normalized_sha256": "650ba24170df89a01492b526c427f161fd1a34a62904e6c6f59372319715fcb6",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0056",
+      "category": "color",
+      "prompt": "a black umbrella and a red cow",
+      "normalized_sha256": "c93732bc3c27261e0918ff234b61022468f36bf18d0ba2bdd16fbc01b8472f8f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0057",
+      "category": "color",
+      "prompt": "a blue boat and a yellow sky",
+      "normalized_sha256": "4fdc95fed00874e4b389d07523caada0327b10a343bcaf39b14614486283b033",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0058",
+      "category": "color",
+      "prompt": "a green apple and a black stove",
+      "normalized_sha256": "22dc96929147ab686dfa119efb61f276228607cd778273fab5fe876b61102d35",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0059",
+      "category": "color",
+      "prompt": "a bathroom with beige tile and a blue vase",
+      "normalized_sha256": "92ca46aef7d0515655a434c9bf2ea9ec51233ae853041b275b843a167bf47c85",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0060",
+      "category": "color",
+      "prompt": "a blue apple and a black notebook",
+      "normalized_sha256": "84007ad380c237a78902d843b1815e77b19d1a4d10415fe44397af4380ace49a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0061",
+      "category": "color",
+      "prompt": "a brown bird and a brown sheep",
+      "normalized_sha256": "ef3c11b33839ad3b8168cf6e65d3292fe8b3c46795e56c06ac947434335806bc",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0062",
+      "category": "color",
+      "prompt": "a red bench and a red pepper",
+      "normalized_sha256": "0e7cf14dae4fed586aab74c74e8b8e9bc7cbe6043ade727943905499ae35b129",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0063",
+      "category": "color",
+      "prompt": "a blue frog and a silver band",
+      "normalized_sha256": "662a4a1553306f6af88f26b86c21e77c09fea4197b99f39fa621541387c115f9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0064",
+      "category": "color",
+      "prompt": "a white mug and a white sky",
+      "normalized_sha256": "f07423413b65893cbb298b2219f359882c3293b19103d090039ed8ada1ac15e4",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0065",
+      "category": "color",
+      "prompt": "a red apple and a black tire",
+      "normalized_sha256": "3935eeffa66b9dddef61af84f6db24163b491e20559b9ce578e9f025391afa54",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0066",
+      "category": "color",
+      "prompt": "a brown bird and a brown car",
+      "normalized_sha256": "e748b091fb5952fd205352f50ad4e7917798fd32d6d1f764959d6bbfd5280375",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0067",
+      "category": "color",
+      "prompt": "a red boat and an orange broccoli",
+      "normalized_sha256": "f6b1a9709ae8c3ea5058da90ba1f883bb257fac02eb9677e4a76aa17e2f607ed",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0068",
+      "category": "color",
+      "prompt": "a brown cup and a blue cup",
+      "normalized_sha256": "f794ced69d46f826da9156739c4687b3a9826562ab2877830988cab9c61de4e3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0069",
+      "category": "color",
+      "prompt": "a yellow lemon and a brown giraffe",
+      "normalized_sha256": "9cbef62ef20dad13abc37505229765c9bf1e2bbeb847ff218769206794141fc1",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0070",
+      "category": "color",
+      "prompt": "a brown banana and a green orange",
+      "normalized_sha256": "519f9cc6b7dd76e95a947b6134ac2e7093708fa2058a1b85abe80402177c1be0",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0071",
+      "category": "color",
+      "prompt": "a green apple and a blue suitcase",
+      "normalized_sha256": "b7854e5ae8f8491a8e536b914276fad2d914a9c139504844c0cbfc55d9571873",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0072",
+      "category": "color",
+      "prompt": "a brown cow and a red eraser",
+      "normalized_sha256": "6b5bee3331ce6dfe15883938498fd26a8f721d40f7843ba3d3f907643eaba417",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0073",
+      "category": "color",
+      "prompt": "a white mug and a red tire",
+      "normalized_sha256": "26c37ee82c540061dc8a3e34bb152b974cd781ebbd4302aee631e261603b5aaf",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0074",
+      "category": "color",
+      "prompt": "a blue boat and a black shirt",
+      "normalized_sha256": "0a69ce179fa7e0c38b67ae78e10b0a09ee28f07cc50e672fe4183572e78f1049",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0075",
+      "category": "color",
+      "prompt": "a white dove and a yellow note",
+      "normalized_sha256": "26bb59f9153fa58f290492fc5bda30334ae3a3a41e1e35f25d30eed7573d0243",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0076",
+      "category": "color",
+      "prompt": "a brown dog and a green vase",
+      "normalized_sha256": "62209c361ab6b2e41b12a3a88269289c5383aeb88fed45e383092da5e6e2e581",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0077",
+      "category": "color",
+      "prompt": "a brown snake and a yellow flower",
+      "normalized_sha256": "2bd05c10d030047594019c258be0ac3d0bf81449d07b91b912ebf6667bd039ba",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0078",
+      "category": "color",
+      "prompt": "a blue cup and a brown cat",
+      "normalized_sha256": "514cb34217d4045f1ba0de9e58932b81f6094520ddef514f92eab0cb41d22f76",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0079",
+      "category": "color",
+      "prompt": "a red book and a pink blush",
+      "normalized_sha256": "5c34c0b87b14cd7722402735a4b3470558c28b803b17fefdda3612dcbc57b2f4",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0080",
+      "category": "color",
+      "prompt": "a pink bathroom with a mirror and a red dog",
+      "normalized_sha256": "c0ec50a020b3a55c2ed54534ceff9d1c4cd658138b89fa2383d93ac2b0377c72",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0081",
+      "category": "color",
+      "prompt": "a green bench and a red motorcycle",
+      "normalized_sha256": "272e43c388452a8295eb1c362e4f742fd0d15ca7bdc9297d6ed49d565b8f3898",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0082",
+      "category": "color",
+      "prompt": "a gold cake and a red grape",
+      "normalized_sha256": "82f08c79d5b651a595530d40003d8cf2162591a4a765c334d76fa6550d2c1553",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0083",
+      "category": "color",
+      "prompt": "a kitchen with black cabinets and a green suitcase",
+      "normalized_sha256": "9e8b299de06592b4d780206a849f78ed598e90551bed40fe6282d501f6b4eba8",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0084",
+      "category": "color",
+      "prompt": "a green banana and a white sky",
+      "normalized_sha256": "fc0e4fafc7a8c3b08109af3eb04e2b9ab29322c196606899dceb7c2c7fa7b476",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0085",
+      "category": "color",
+      "prompt": "a white bat and a brown horse",
+      "normalized_sha256": "cae167a6df27b666855b469236ba1577dee7c8243db2794f8388d61159c838eb",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0086",
+      "category": "color",
+      "prompt": "a blue bicycle and a green dog",
+      "normalized_sha256": "c4b68eddec1e2b48e628e736a197e1c7e4972c5e4b7b01b77400747d8ff799cf",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0087",
+      "category": "color",
+      "prompt": "a gray cloud and a blue train",
+      "normalized_sha256": "7f260967be17bdb81987ba3fba8e221a59b0d638f850251c275c3b712fc78500",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0088",
+      "category": "color",
+      "prompt": "a brown book and a white stove.",
+      "normalized_sha256": "602456f8e8ac4abc582161c60b0af2433675fb401dd14cdc8869247bdf3f9bdb",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0089",
+      "category": "color",
+      "prompt": "a blue apple and a green sheep",
+      "normalized_sha256": "7dfdc7c93124f590cc6e30693ee8db8d8916d4b6abd63c75405be62fe8b8f7d7",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0090",
+      "category": "color",
+      "prompt": "a yellow apple and a red orange",
+      "normalized_sha256": "d21bc0a245f3449650fcbce8f72253a99cc2fbe891d7f3abe3c21926b18a0ad5",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0091",
+      "category": "color",
+      "prompt": "a blue car and a green bush",
+      "normalized_sha256": "ce27f27c5fb10934f2f638908bd2dc5bfba8daa5ef933afc98a13b79ed558c3c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0092",
+      "category": "color",
+      "prompt": "a blue cake and a blue horse",
+      "normalized_sha256": "5e323db572432927a79e0b4d1b858aeb2833ce98742e90d7ffd7acc8debf4071",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0093",
+      "category": "color",
+      "prompt": "a red book and a green suitcase",
+      "normalized_sha256": "cef37e4b2bff29fba3eb1e20530abfabec751c286e05c7c8bc6c26a2e2e90657",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0094",
+      "category": "color",
+      "prompt": "a black coat and a white line",
+      "normalized_sha256": "ef7f4bf469af22f1bd3e2bd7ded94ac78cc8be2dca0dbd9a73223b6dee81fa8e",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0095",
+      "category": "color",
+      "prompt": "a pristine white bath room with a pedestal sink, black and white tile and a blue suitcase",
+      "normalized_sha256": "e6151870f25dfffbd6931ce60b8b44077cbaca22d292d32b16257f6a5b0298f2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0096",
+      "category": "color",
+      "prompt": "a green bench and a pink sheep",
+      "normalized_sha256": "b11eb7f1fe160f70a2e4c1cb9228f394b8852327bee8f641fe878148aea7f5e7",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0097",
+      "category": "color",
+      "prompt": "a blue bird and a blue vase",
+      "normalized_sha256": "4d3209693490bda13b2cd060b2ca418dcf58fba38b059c0c457b705921600646",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0098",
+      "category": "color",
+      "prompt": "a brown bird and a brown lizard",
+      "normalized_sha256": "1a68fc3f69741d99ffa4a87482808355044e38166140936ba1aeb1f6be94079d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0099",
+      "category": "color",
+      "prompt": "a white cloud and a red tulip",
+      "normalized_sha256": "5afbc17bb95c8e2afc2738adf604e12e3eb31ef3550dab1dc664e4cc66c2a622",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0100",
+      "category": "color",
+      "prompt": "a green apple and a green sheep",
+      "normalized_sha256": "f3cd24e0521bed7219f8af794c42281983a42755af6b40c697597b53f2fc1f52",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0101",
+      "category": "color",
+      "prompt": "a brown book and a red cucumber",
+      "normalized_sha256": "719b7eb4bc44f4adbf4349115155c4271886cab599d655640d9c84389ab9a006",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0102",
+      "category": "color",
+      "prompt": "a green apple and a black cat",
+      "normalized_sha256": "375e39605da68090346b0ea48df5aa3b384c31e079a6bdfff3391904bd49bceb",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0103",
+      "category": "color",
+      "prompt": "a yellow banana and a brown orange",
+      "normalized_sha256": "4f9764fcd4ab0fb6e0c5706b9760f35ba6750b19aed68f99685c536831da0602",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0104",
+      "category": "color",
+      "prompt": "a red apple and a purple straw",
+      "normalized_sha256": "b98eb364c47048385d4bf97d98df288911390505baa64d7960ea4553d155d19d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0105",
+      "category": "color",
+      "prompt": "a green marker and a green bush",
+      "normalized_sha256": "1bb0239790655bba5fb75a089e750b2d38acd6730ff228caca66677c859f4da4",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0106",
+      "category": "color",
+      "prompt": "a red school bus and a red orange",
+      "normalized_sha256": "0309b5da8833707d7c27fbbf70502e77f6d44ce96b1073ca885225d7be855f79",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0107",
+      "category": "color",
+      "prompt": "a gold watch and a brown chair",
+      "normalized_sha256": "e27e0f702bb318be6bae12837760bb11cc1c25d04b9f7115e5c75876f5c80c7b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0108",
+      "category": "color",
+      "prompt": "a red car and a blue vase",
+      "normalized_sha256": "30397fba05e136f80ceef4234148c48c9099ae50cf459f8e4b00420c7c8d23b7",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0109",
+      "category": "color",
+      "prompt": "a brown boat and a red cube",
+      "normalized_sha256": "8140a8d8f225d3d1cf6e0ba4f3bbb9e59b677e3536565b9e7523a6e30f41c2c0",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0110",
+      "category": "color",
+      "prompt": "a red apple and a brown horse",
+      "normalized_sha256": "e93df81322825a00ab74c372e8c8420d165a381c1a44e0f6967084af8371f1da",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0111",
+      "category": "color",
+      "prompt": "a blue bench and a silver fork",
+      "normalized_sha256": "3d602b0c798703130018b5e0502a6123a1973ed4a5f34ec2de4ec022ea5c5114",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0112",
+      "category": "color",
+      "prompt": "a pink banana and a window at the far end",
+      "normalized_sha256": "f1ee553fffab8e1f1dfa8f9d4f100854e61f7f942b34aa2556f599aa9021423f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0113",
+      "category": "color",
+      "prompt": "a green bench and a yellow banana",
+      "normalized_sha256": "545ae5ca557044e05ed07379c4c897e9258304bbd6d59f41168f8fc0f1d03c1d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0114",
+      "category": "color",
+      "prompt": "a green leaf and a white paw",
+      "normalized_sha256": "53da6d56ee10dff818da5320aa4a28199e227e73afec2f83a95ef9935e0825aa",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0115",
+      "category": "color",
+      "prompt": "a red apple and a brown train",
+      "normalized_sha256": "2f519d059362c356df96caea8a40e0ccec580dde934ab76d8a424f6a1bdb6c4c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0116",
+      "category": "color",
+      "prompt": "a black cat and a red cucumber",
+      "normalized_sha256": "fa7c0a1414a30ee2fb72d72fba991f9b87e76f205915d732dc01499b22bf1b34",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0117",
+      "category": "color",
+      "prompt": "a blue bench and a red suitcase",
+      "normalized_sha256": "dfefec7574bf10be1cf215252494f857c06f7ae1f7579998cf3fdaaac347e2c3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0118",
+      "category": "color",
+      "prompt": "a pink rose and a yellow highlighter",
+      "normalized_sha256": "2c1c5ebc8bfe066d6193e1cd4d0ffc33df91919f79c3e2b0c2b60a73deb9598a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0119",
+      "category": "color",
+      "prompt": "a brown dog and a black motorcycle",
+      "normalized_sha256": "c61602c67ca09e8fa640cff8483aebccdcf0abe59316d10959a11922617ec699",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:color:0120",
+      "category": "color",
+      "prompt": "a blue banana and a white tub.",
+      "normalized_sha256": "a87d8190493000f2a8a2c71252ae8978692b4635f72ca09662519179b3b6c70f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0001",
+      "category": "shape",
+      "prompt": "a pentagonal caution sign and a conical Santa hat",
+      "normalized_sha256": "5874cba2a13db0276250cb6dda3063e5974c048af8000b5d6b692a44dd1bed72",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0002",
+      "category": "shape",
+      "prompt": "a diamond necklace and a square ottoman",
+      "normalized_sha256": "4643ab8f002af01e922171cf01c34111723494a2a0371ae519c03e5bf59a9aa4",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0003",
+      "category": "shape",
+      "prompt": "a cubic tissue box and a short grass",
+      "normalized_sha256": "b70cd77f2dca91bf41169d1640946efb652f0685203b192bb6ab99add8a63bda",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0004",
+      "category": "shape",
+      "prompt": "an oblong eggplant and a short string",
+      "normalized_sha256": "61e159ccc5bb1bffc641e71ebfa8f712bce8b98808154a73c5d64e9f4caa5022",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0005",
+      "category": "shape",
+      "prompt": "a big elephant and a conical party hat",
+      "normalized_sha256": "58b4079c004590d6684251f0c9c42de1eb59055c8b1d5a1ddfc0f728b7daf82c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0006",
+      "category": "shape",
+      "prompt": "an oblong cucumber and a pyramidal monument",
+      "normalized_sha256": "cd3dcdab969a0d250138faf6e7672d9d63567072f7d0fda1157915c878b9496f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0007",
+      "category": "shape",
+      "prompt": "a long snake and a teardrop pear",
+      "normalized_sha256": "cc8aa4e77d1dd7abe910a59e7193748f0f46ea5fcfa1b4c7e964078d58dc2d74",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0008",
+      "category": "shape",
+      "prompt": "a pyramidal crystal and a pyramidal paperweight",
+      "normalized_sha256": "6fafb9aebcfd1e69bd1fd96c436f7e07dcd4071ccfb4d7528cc4706c844edcd0",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0009",
+      "category": "shape",
+      "prompt": "a tall skyscraper and a rectangular makeup palette",
+      "normalized_sha256": "c9e706e4ec580f52e69f02cbadbc4998ed21483c929128aacfbf02860e5773a6",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0010",
+      "category": "shape",
+      "prompt": "a tall oak tree and a pyramidal clock",
+      "normalized_sha256": "b0848237d2c4cfa816f54c27d9277ef7ec05f15663291a603abe3d6581371e6b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0011",
+      "category": "shape",
+      "prompt": "a tall redwood tree and a conical tie clip",
+      "normalized_sha256": "e8a7b43c8e32417197cfc1d819ff74e1cf41957fce7755f0ef17f5f6585c41a3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0012",
+      "category": "shape",
+      "prompt": "a round bagel and a small mouse",
+      "normalized_sha256": "6c61b9bfaf10f44005da300d23e891c98c6202fae861d3c9f7aac99ace1555bf",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0013",
+      "category": "shape",
+      "prompt": "a small button and a pyramidal pyramid",
+      "normalized_sha256": "cb9eea01120f1232305b98d2bf18cbe2aabfdb4157fbbc170f1866d737145e2f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0014",
+      "category": "shape",
+      "prompt": "a pentagonal post-it note and a pyramidal photo frame",
+      "normalized_sha256": "6fc745262f678b5b5a85dc86fe4661b02cfe5465ad73314fe83aa911f91631ec",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0015",
+      "category": "shape",
+      "prompt": "a diamond ring and a rectangular chocolate bar",
+      "normalized_sha256": "9345784bfba47ce57268b239beda23598fecd464af2d461999a2c11a4f5d8d47",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0016",
+      "category": "shape",
+      "prompt": "a cubic block and a triangular hill",
+      "normalized_sha256": "db72f65ff9622ab7701f267ffa17a1feed8bdc0933f0633ebbf9dc0be0cddbac",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0017",
+      "category": "shape",
+      "prompt": "a cubic die and a conical corner flag",
+      "normalized_sha256": "eafe865643431cdd8f4767eba58933cfa58fcf0ca96ba3d8d4c0b339c373537d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0018",
+      "category": "shape",
+      "prompt": "a teardrop earring and a short penguin",
+      "normalized_sha256": "4116590d808352d78a444d4aadb12e8959cb38b8095f737e69ec79191718d814",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0019",
+      "category": "shape",
+      "prompt": "a tall palm tree and a conical hat",
+      "normalized_sha256": "c43ac1d374e1e14b97f9455410cc042e6e70193d3004aec742906603f4dab32a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0020",
+      "category": "shape",
+      "prompt": "a tall skyscraper and a cylindrical tube of toothpaste",
+      "normalized_sha256": "d4dc0c1cb4198315a4ce377a1173954934237ca20b2928f175b2073817f23d7b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0021",
+      "category": "shape",
+      "prompt": "a diamond gemstone and a pyramidal gemstone",
+      "normalized_sha256": "820750fbd31b5fc2be7df331ad93a57a49713913fa6c9f39d6fa24e1963b7cd1",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0022",
+      "category": "shape",
+      "prompt": "a teardrop pendant and a conical basketball net",
+      "normalized_sha256": "c5969c0df0b1a425183fa1caae93be37df2cf9119773107326d8b777ea0acfd9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0023",
+      "category": "shape",
+      "prompt": "a triangular slice of lemon and a pyramidal monument",
+      "normalized_sha256": "bdb904c9c05d7c9d6628d785fcfbd86513aa10e4a22dc67115bf4678d19ec42c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0024",
+      "category": "shape",
+      "prompt": "an oblong eggplant and a pyramidal paperweight",
+      "normalized_sha256": "e244b8251c7073d58edeb88c9e2cc20e1d3e7f7a1843454677cae4da4de1d9bf",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0025",
+      "category": "shape",
+      "prompt": "a pentagonal pencil sharpener and a conical party horn",
+      "normalized_sha256": "e0b70a779450fadb54edfba58816d617fe7729bb12115a69754ea8b6911c7011",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0026",
+      "category": "shape",
+      "prompt": "a spherical soccer ball and a pyramidal bookend",
+      "normalized_sha256": "b6dc47aaf305023b9355f20ad3c28fabb1cd872a47882f69df1b04a181779e15",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0027",
+      "category": "shape",
+      "prompt": "a small acorn and a small rabbit",
+      "normalized_sha256": "2f85caa441742f4490047c088280e08c378a9086bb91d02214238759c2c1e00b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0028",
+      "category": "shape",
+      "prompt": "an oval mirror and a conical basketball hoop",
+      "normalized_sha256": "eb6e680cf1ea4d2a0dbe96d2babc3ce2483a0e21ca457abcc6db0748e0887e60",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0029",
+      "category": "shape",
+      "prompt": "an oval mirror and a diamond bracelet",
+      "normalized_sha256": "f7c508fa1741ffc32f7b3fea3a6d3ad047b73f92633a4dcff1f976245d545e78",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0030",
+      "category": "shape",
+      "prompt": "a spherical beach ball and a square shower stall",
+      "normalized_sha256": "7fcd63b3926d8422cf51ff0e99baaa17968eaaba58435864c1e34b5abaef1b10",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0031",
+      "category": "shape",
+      "prompt": "a round bagel and a cylindrical marker",
+      "normalized_sha256": "151e3279f6ced125a89b35131729206461832530c6512a045e3a3cf9914709cf",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0032",
+      "category": "shape",
+      "prompt": "a pentagonal clock and a pyramidal candle holder",
+      "normalized_sha256": "f458bf5da68a9b5c3b9ed4997af78088edff9adf5a67df79cf681e06a30f3e76",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0033",
+      "category": "shape",
+      "prompt": "a circular plate and a circular hot air balloon floated in the sky.",
+      "normalized_sha256": "bf8cb874e27fd8ec8bc1ceee6beb9207b8e69ab94b101c5039d330335d21ce6a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0034",
+      "category": "shape",
+      "prompt": "a round cupcake and a teardrop plum",
+      "normalized_sha256": "79bca881d9e159aa446bf780c5e501f7f2e48ff9a5fd677bd174f5e80aa5174a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0035",
+      "category": "shape",
+      "prompt": "an oval rug and a long pencil",
+      "normalized_sha256": "5a54c3464ca26cac8abc82166065bdf0b78420625c08b5ec6ca9f8230cab697a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0036",
+      "category": "shape",
+      "prompt": "a spherical snowball and a square showerhead",
+      "normalized_sha256": "45b4757848e6b9b45218faad6327e83f855d428079757f5a30445db947d03b5f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0037",
+      "category": "shape",
+      "prompt": "a pyramidal tea box and a spherical coin purse",
+      "normalized_sha256": "b7f251628f8cd443ca6afd815ed67d5cace2be7c8acc952c06dbd040438fe2e2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0038",
+      "category": "shape",
+      "prompt": "a pyramidal tomb and a small tree",
+      "normalized_sha256": "9eee0f0da250ae2cdcde47c6b4a5ce259fe3aa3efc1eab476193bdedb53a4de3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0039",
+      "category": "shape",
+      "prompt": "a cubic box and a small rabbit",
+      "normalized_sha256": "439a2000efde1ab529e1bb0c7d9dc0a1f2fa859b0299e446b111076448794c11",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0040",
+      "category": "shape",
+      "prompt": "a spherical volleyball and a square clock",
+      "normalized_sha256": "b147c69491ace19e5d81d3557c1e620ae31f019d56fa67aec2dbbed219155838",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0041",
+      "category": "shape",
+      "prompt": "a long ladder and a conical rocket ship",
+      "normalized_sha256": "b4b17552191e605060ea7a2aee6ebc1771371d64ccc326d77943ac7f63713af1",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0042",
+      "category": "shape",
+      "prompt": "a tall giraffe and a cylindrical salt dispenser",
+      "normalized_sha256": "d40214a06eef23372fbc1e602ead3a890d1afa74e22b1ceed3360c7b28581d7f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0043",
+      "category": "shape",
+      "prompt": "a cubic block and a diamond snowflake ornament",
+      "normalized_sha256": "fcb75c9ddbaf595cc88f1c96526ce346f66283a7932c75052d1e358d9b9ae736",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0044",
+      "category": "shape",
+      "prompt": "a circular rug and a triangular shelf bracket",
+      "normalized_sha256": "8f72e4dbdceddab86f76eae6f36f9416da918b012ce5c4ef8af8d79b93fb78b4",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0045",
+      "category": "shape",
+      "prompt": "a pentagonal keychain and a long pretzel",
+      "normalized_sha256": "87442f16649a2cd01b74c2d0775a418fff5565c4d54b87f0b4daa9cc0d6ce40b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0046",
+      "category": "shape",
+      "prompt": "an oval mirror and a crescent moon",
+      "normalized_sha256": "5d77ab982b23d8e386df5c50476ed0f95fae1ac868dd5d578580660f8b7a6c6b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0047",
+      "category": "shape",
+      "prompt": "an oblong carrot and a conical lamp",
+      "normalized_sha256": "704b88ada3074b2222ed191ca766cb4f26669eda787e0caf28ad7e43ad33dcac",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0048",
+      "category": "shape",
+      "prompt": "a cubic dice and a rectangular frame.",
+      "normalized_sha256": "17aa108651335f5e443fd81badcace1189556d88fcb05434346605de0c9c20ea",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0049",
+      "category": "shape",
+      "prompt": "a pentagonal puzzle piece and a triangular magic book",
+      "normalized_sha256": "00510fe69ac8393de49715a21f7db351303f21e4840a9eaf2ff779d47a11c564",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0050",
+      "category": "shape",
+      "prompt": "a spherical basketball and a short grass",
+      "normalized_sha256": "f581dc11115372c7784a87620ff7a8a5257e2e9b1f23ca2c44d5a4787972dd4c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0051",
+      "category": "shape",
+      "prompt": "a spherical globe and a teardrop apricot",
+      "normalized_sha256": "8bf1eb441e41a61ed64a9c66831417a575a311029d3ddc8e986d4c993a2f7305",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0052",
+      "category": "shape",
+      "prompt": "a triangular slice of cake and a diamond mouse pad",
+      "normalized_sha256": "e4fa5dd65847f62733e11abb5f2faa4b09ae68bdce908a06dd72568e3845d994",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0053",
+      "category": "shape",
+      "prompt": "a triangular slice of quiche and a cylindrical pencil holder",
+      "normalized_sha256": "864b462b31267af51430220ef8e536a04338fa40969e70373cae0ed4bb442cf9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0054",
+      "category": "shape",
+      "prompt": "a tall tree and a short cactus",
+      "normalized_sha256": "632d8abfd61cd316fed640d1ecfb1aaa7be867febcdfc226a249e5e909026100",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0055",
+      "category": "shape",
+      "prompt": "an oblong carrot and a square pizza cutter",
+      "normalized_sha256": "04001ed96b957acac0dd7a38737a9c13728eb4844327a2c5b29b4e4052586e5c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0056",
+      "category": "shape",
+      "prompt": "a tall redwood tree and a big pie",
+      "normalized_sha256": "69faa95e90f3b82936ccfdc1ef57479f3d1d285b479c5f13c6418a29628ffd47",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0057",
+      "category": "shape",
+      "prompt": "a diamond bracelet and a teardrop pen holder",
+      "normalized_sha256": "ba28a80d96561215789b458124d20c0c3c3190767dd5d441aeb5274a41aec133",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0058",
+      "category": "shape",
+      "prompt": "a spherical ball and a spherical necklace",
+      "normalized_sha256": "c03011617545bd217b336806f32ced175e51f7df29491790531a33b2f6f93d40",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0059",
+      "category": "shape",
+      "prompt": "a teardrop pendant and a teardrop chocolate truffle",
+      "normalized_sha256": "57833810e0377e7de37537d277c5528e2b988f607a4962617b800167c760c41c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0060",
+      "category": "shape",
+      "prompt": "a circular mirror and a pyramidal paper clip holder",
+      "normalized_sha256": "d9d53f807c1ff534f9e8e4354571e000410f82423ef2c79c8418d5e300018722",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0061",
+      "category": "shape",
+      "prompt": "an oval table and a triangular air vent",
+      "normalized_sha256": "14fd9ff75314d189701603eab92b50b6afa38caf3ce27a74e1a580d8ea67fd67",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0062",
+      "category": "shape",
+      "prompt": "a long bridge and a pyramidal caution sign",
+      "normalized_sha256": "494ac29b8809c08032aa8aba2c00ab867897f95af0eca84d2160b443b93ed734",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0063",
+      "category": "shape",
+      "prompt": "a teardrop pendant and a conical pencil sharpener",
+      "normalized_sha256": "773671887e9cb6f76eba28d99d2694aaea5b15eecae7bbee6e5fd79477a195e1",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0064",
+      "category": "shape",
+      "prompt": "a tall giraffe and a spherical book",
+      "normalized_sha256": "0a6581c789cd3eee42ee97a6f50a9ccb8723980cbac72febf35efe6888b57f82",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0065",
+      "category": "shape",
+      "prompt": "a big elephant and a teardrop melon",
+      "normalized_sha256": "36cb2e30190c8952775b2262b01407875a302e040e1b13c5367d3fed9398ec6f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0066",
+      "category": "shape",
+      "prompt": "a pentagonal postbox and a conical party hat",
+      "normalized_sha256": "58b6e6322bf774854781d8672352b039d426df7f1e9773b7d1985b7b55177621",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0067",
+      "category": "shape",
+      "prompt": "a triangular sign and a rectangular piece of lasagna",
+      "normalized_sha256": "ab4f4019a8c06a280947f563c03c9e930ce4341cb29cdf22b590e620d290852b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0068",
+      "category": "shape",
+      "prompt": "an oblong sweet potato and a rectangular slice of bread",
+      "normalized_sha256": "f88f43536ef04e763ad4c32c69e07f16faebd438aa6e546ca6f0274d49c8f742",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0069",
+      "category": "shape",
+      "prompt": "a triangular pizza slice and a conical snowman nose",
+      "normalized_sha256": "96365640feb2e172473a785d591d87c59d33d05886522aa366dab31bc75550b3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0070",
+      "category": "shape",
+      "prompt": "a tall skyscraper and a triangular bookmark",
+      "normalized_sha256": "39c2c1ec28fb46c2e404fb5ad3224ebd46e62e287f239940b47f1e22786842ff",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0071",
+      "category": "shape",
+      "prompt": "a diamond engagement ring and a short jockey.",
+      "normalized_sha256": "7a2f63caffc861166cfea85762539d7178aeb57d779f1a48338a7e262d3a8404",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0072",
+      "category": "shape",
+      "prompt": "a long scarf and a teardrop laptop case",
+      "normalized_sha256": "db312e6af164241dfe0fc813d32e543f1aed74dcd0d5085ed9c5e0249eb5486a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0073",
+      "category": "shape",
+      "prompt": "a diamond engagement ring and a rectangular toaster",
+      "normalized_sha256": "5f9b8958863b2bb4b3b87bb41fe1259679110de0166699f1b47ac483da7fcad9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0074",
+      "category": "shape",
+      "prompt": "a tall redwood tree and a conical bookstand",
+      "normalized_sha256": "00d2025b0a887fd9332278e815d511336076ed80d90bf4632babdd21987bc80c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0075",
+      "category": "shape",
+      "prompt": "a pentagonal picture frame and a big pie",
+      "normalized_sha256": "3552b47cf7f70dcd6386894bd23a6d4d8281f9253bcb7a1d20fc6f75247a7e9d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0076",
+      "category": "shape",
+      "prompt": "a spherical snowball and a round pendant",
+      "normalized_sha256": "b2cebf7c1f84f1731c6bdce2a7673b77b10552edb6963285a5066ab842e3b42a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0077",
+      "category": "shape",
+      "prompt": "an oval mirror and a teardrop cherry",
+      "normalized_sha256": "03c40db3461d88855ca62d5230d161453f7d331f0238dfde8401e87d48d921d0",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0078",
+      "category": "shape",
+      "prompt": "a short pencil sharpener and a rectangular shower curtain",
+      "normalized_sha256": "ae771bfc3e147cd376385a434ab82f62ed6a3b5e33a5261bac33a7920d9ad254",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0079",
+      "category": "shape",
+      "prompt": "a big lion and a square slice of bread",
+      "normalized_sha256": "2edb423d944366105a8080331c52ea55c494fbad3933bfa7e8dbfea310e3f2a2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0080",
+      "category": "shape",
+      "prompt": "a pentagonal warning sign and a cylindrical pencil holder",
+      "normalized_sha256": "6ffc4e197fdb8dd465e8d5de118f9e138cbf45296e0f99cf7db37ba1dd964b0d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0081",
+      "category": "shape",
+      "prompt": "an oval picture frame and a pyramidal crystal",
+      "normalized_sha256": "bea7e4704bf1a375a81bd0ab11923e538c38fd96636c640a628e592626af4ff8",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0082",
+      "category": "shape",
+      "prompt": "a small globe and a pyramidal bookshelf",
+      "normalized_sha256": "5da5d81ed6c6d6e2962f782d68d43394b7fceb59a2b3cc65eb40ba9b237dc1ee",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0083",
+      "category": "shape",
+      "prompt": "a spherical bowling ball and a pyramidal candle holder",
+      "normalized_sha256": "f243559bcc146abc94cd2e47a585386f109024db6a8aa3a3d5744fcb468dd2d7",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0084",
+      "category": "shape",
+      "prompt": "a circular rug and a rectangular gift tag",
+      "normalized_sha256": "75f634adc92acef78e3821681d13f0f40aa10e13fcdb0cdba94c05a2776cc97a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0085",
+      "category": "shape",
+      "prompt": "a pentagonal road sign and a crescent moon",
+      "normalized_sha256": "281bdc53237faed4851f1bf3890c2c3aa31186759820249fb6c25c825704bdbe",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0086",
+      "category": "shape",
+      "prompt": "a conical party hat and a pyramidal ring box",
+      "normalized_sha256": "e2b0023125021fb6e1d4644eac74015c297d23290e0c55e7d004884e0a75f719",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0087",
+      "category": "shape",
+      "prompt": "a spherical beach ball and a pyramidal paperweight",
+      "normalized_sha256": "5b2c5d47acf3528fdce89f242aca3f457b662a7bec2afab612826dc4c9f017f9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0088",
+      "category": "shape",
+      "prompt": "an oblong watermelon and a rectangular granola bar",
+      "normalized_sha256": "fc639bc49deccf803ad7d31b91e7836660e4d9c7c255cfa4b5de23d181cee1fe",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0089",
+      "category": "shape",
+      "prompt": "a circular pizza and a round wristwatch",
+      "normalized_sha256": "2efe8cdcc40c254ec753ac1ab946e2c41725f8c33d419213c48a7833ade20520",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0090",
+      "category": "shape",
+      "prompt": "a diamond brooch and a conical necklace charm",
+      "normalized_sha256": "e235974ebcf56ea73e1c6f50e5cf17c48d9a973fd47b3f5c37691c9a4ff15093",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0091",
+      "category": "shape",
+      "prompt": "a pentagonal toolbox and a conical paper clip",
+      "normalized_sha256": "4f4b49cd04bd720d26ef286e8d00aad92bdf0e6775709e7ad142d31593e13907",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0092",
+      "category": "shape",
+      "prompt": "a spherical beach ball and a short shrub",
+      "normalized_sha256": "1fd479a0d18738944857629c29eb22c898e440c3e6ae78b981f1a5d47ee8edda",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0093",
+      "category": "shape",
+      "prompt": "an oblong eggplant and a cylindrical pencil sharpener",
+      "normalized_sha256": "44344ee075ae86d7f8f9170493850124d37634259a2fdba15fe30c5e63a333b9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0094",
+      "category": "shape",
+      "prompt": "a pentagonal street sign and a square ottoman",
+      "normalized_sha256": "e2042b5dcd47b3cc8ee95eca97d1b033727b51a63837af0637f2ef48a6528def",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0095",
+      "category": "shape",
+      "prompt": "a spherical volleyball and a small antelope",
+      "normalized_sha256": "4e9938c01ae645e3f071c17ae49a1cec078db00a7785bf280d8729f8f5c18563",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0096",
+      "category": "shape",
+      "prompt": "an oval picture frame and a spherical book",
+      "normalized_sha256": "5326396121b54795d2420b1c8205342ea4dcb2a3ba2a5e85337154e25c5960eb",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0097",
+      "category": "shape",
+      "prompt": "a round clock and a crescent croissant",
+      "normalized_sha256": "127b3382c4038e707e02f3a0314355edb71275dcf218a9cd392e079dcf1bbae2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0098",
+      "category": "shape",
+      "prompt": "a triangular slice of watermelon and a short blade of grass",
+      "normalized_sha256": "23a139a5b941924a6b5732595b523ce7639486ad04d7b3574afe3c024de0c630",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0099",
+      "category": "shape",
+      "prompt": "a big tiger and a round watch",
+      "normalized_sha256": "4f299cbc0f2a1f50a3b70851acb28a5de791a49e6780abde88444dd47f70cf16",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0100",
+      "category": "shape",
+      "prompt": "a rectangular book and a spherical jewelry box",
+      "normalized_sha256": "626b3d10ceb69c1156d07744ecfb84f200cdbf6664fb417970541b582bf56551",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0101",
+      "category": "shape",
+      "prompt": "a pyramidal tea box and a teardrop pencil eraser",
+      "normalized_sha256": "a2b9642fc39af5e553d19328240ae7fd63eafc63d833720692c8d5e1836e74b8",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0102",
+      "category": "shape",
+      "prompt": "a spherical balloon and a teardrop mango",
+      "normalized_sha256": "3ef634e00124b66f426d8cf44cdf83ba1f651e267f35472c9196435a44987a00",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0103",
+      "category": "shape",
+      "prompt": "a tall lighthouse and a cylindrical pencil",
+      "normalized_sha256": "f63ad27350a07cdacaf5581e8476834517c0d087f9165f2e8cc54d6560cf3f14",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0104",
+      "category": "shape",
+      "prompt": "a cubic ice cube and a short stool",
+      "normalized_sha256": "a204371f71cf084d288af0717f242f89146ae75fe05f4441f808863cb5f1bfd6",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0105",
+      "category": "shape",
+      "prompt": "a spherical snowball and a round toaster pastry",
+      "normalized_sha256": "4b75fd2ada10ad186a0478f98446138bd95c2344aae2d6adfafe60871350d7a4",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0106",
+      "category": "shape",
+      "prompt": "a pyramidal crystal and a pyramidal sculpture",
+      "normalized_sha256": "1f2c9721947ce3c55c8b8b9a03eaee7a5eefa21efb63b0f165c404e454a78c66",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0107",
+      "category": "shape",
+      "prompt": "a pentagonal stop sign and a cylindrical water bottle",
+      "normalized_sha256": "fed4416faa2db741927d1debff0d30313281659ec5758d7e4d252f7416159dba",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0108",
+      "category": "shape",
+      "prompt": "a conical wizard hat and a conical goal post",
+      "normalized_sha256": "ddc31b8abeb332e4c7fa32a40317ceaa0047fce3f643e6dce146a1bacc7a510c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0109",
+      "category": "shape",
+      "prompt": "a big elephant and a spherical game board",
+      "normalized_sha256": "f11d68d79af7652ba33c622bbcef6894de8e4de618799bb159a30b07aa64f9ef",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0110",
+      "category": "shape",
+      "prompt": "a diamond brooch and a triangular end table",
+      "normalized_sha256": "ce36ca45b9567e1de41217728ba237aa9a5f797fb1bc57b6895a47d853125030",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0111",
+      "category": "shape",
+      "prompt": "a cubic Rubik's cube and a short bungalow",
+      "normalized_sha256": "d986844ce8206e0684db05dfe24adbb77cbba2dd5e2854ba5bba3f238ecc0697",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0112",
+      "category": "shape",
+      "prompt": "an oblong sweet potato and a spherical piñata",
+      "normalized_sha256": "b9f0e5e9eb7bbbe790ef690a6dfa908a57fa659066d93574c26aad936389b6ee",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0113",
+      "category": "shape",
+      "prompt": "a cubic block and a rectangular jewelry appraisal",
+      "normalized_sha256": "36cdb04d576fbb271753198577408d27389b3940d49f47f56e28a100eef16c3f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0114",
+      "category": "shape",
+      "prompt": "a pentagonal picture frame and a triangular wall art",
+      "normalized_sha256": "17e25d5e0888081ece9fa14dd140558f4d13a575cbeb0aa09aaca021f9f6236d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0115",
+      "category": "shape",
+      "prompt": "a spherical pendant and a cylindrical soda can",
+      "normalized_sha256": "9eca38e626a8d0778fc343a0a8f08f713df613262603adbf89407f7746e75ad3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0116",
+      "category": "shape",
+      "prompt": "a pentagonal caution sign and a round brooch",
+      "normalized_sha256": "36acd4fcbd6e8442ad4729bff8195a238bad7b3191131a3afc56d20b1857ea60",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0117",
+      "category": "shape",
+      "prompt": "a round basketball and a pentagonal lamp base",
+      "normalized_sha256": "2f7d31dfb0cf7d58080df91ac7e34337bfbdafe30cc0252a885b33844e293097",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0118",
+      "category": "shape",
+      "prompt": "a round bagel and a teardrop tissue packet",
+      "normalized_sha256": "5960ee2dcea19b4dcae894b872ed7e0f7701468e933ab46d56c085c9f70cf06b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0119",
+      "category": "shape",
+      "prompt": "a teardrop earring and a small car",
+      "normalized_sha256": "af5f2ba8a1fe69e4d51ff48d59dbf99eff8e97acda79f5ffddcbf8ba08786a22",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:shape:0120",
+      "category": "shape",
+      "prompt": "a tall redwood tree and a teardrop kiwi",
+      "normalized_sha256": "bcef26c12739090d260ec91467e7a602733f61267cb537130847a4077a37b414",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0001",
+      "category": "texture",
+      "prompt": "a wooden spoon and a plastic cutlery",
+      "normalized_sha256": "0774699c9fc775fb305a79af6fa75850e58ae998b0463eaf1f05459fa0be729c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0002",
+      "category": "texture",
+      "prompt": "a rubber ball and a wooden table",
+      "normalized_sha256": "141f8bd1ef64041db24da8cbff3b9ede2fa9a72f9f170ab6fd5af2de3aa0ebd7",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0003",
+      "category": "texture",
+      "prompt": "a fabric curtain and a fabric hat",
+      "normalized_sha256": "a4fbe0c2dd163f923feaa0ea9da2fe67998bea0624840c973df33a70027b78d4",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0004",
+      "category": "texture",
+      "prompt": "a wooden toy and a glass bottle",
+      "normalized_sha256": "d0358411bb7c9dd4ac57350aa133320288c99daf4665177e2ac5540e55a7d0f2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0005",
+      "category": "texture",
+      "prompt": "a fabric pants and a wooden desk",
+      "normalized_sha256": "6a78268eb7f5831fb793789c3d6a1485f79f8f6fea468d1e0e9a0b6d852c19c6",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0006",
+      "category": "texture",
+      "prompt": "a metallic jewelry and a leather jacket",
+      "normalized_sha256": "12dafba62063e196650595a0e27b109c6758867abcc9c02200b2278dcc763e61",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0007",
+      "category": "texture",
+      "prompt": "a rubber ball and a wooden spoon",
+      "normalized_sha256": "22442209cfa0d83a41e65523e52fa4d395f6bbc24a5416e9a7dbb7de28b9f1f5",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0008",
+      "category": "texture",
+      "prompt": "a metallic fork and a leather shoes",
+      "normalized_sha256": "a74dc80f763f9227cef0100dfe1b0867b72de9efc8ec0a8778141b1520716ed2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0009",
+      "category": "texture",
+      "prompt": "a plastic toy and a leather jacket",
+      "normalized_sha256": "12db84e06af132c56a90c29340efa2809af198f3c169aba9470da241e8dab207",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0010",
+      "category": "texture",
+      "prompt": "a rubber tire and a leather wallet",
+      "normalized_sha256": "81ae9705fca23d8494eb1cc371c7530c76d2175cf24402cd99d4e5690c98215a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0011",
+      "category": "texture",
+      "prompt": "a rubber band and a glass mirror",
+      "normalized_sha256": "bf281258bae23234b623b2f3acb538e8d288810073ae8dc9972d893891e35957",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0012",
+      "category": "texture",
+      "prompt": "a leather bag and a fluffy teddy bear lay on the fabric rug.",
+      "normalized_sha256": "323942ab7f9f60d6cb4081572e7ee1965891f948aa86e3710f2b12df4c18b9e3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0013",
+      "category": "texture",
+      "prompt": "a metallic knife and a fluffy sweater",
+      "normalized_sha256": "0526b22fdb1666a9787695b7133a63e210c46edc97de4f50f86a0fbcc3c6aed3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0014",
+      "category": "texture",
+      "prompt": "a rubber band and a fabric sweater",
+      "normalized_sha256": "f23261fab582f999607f058f289290aac98a893f151ae4b6f47e0ac4a0a3ccdd",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0015",
+      "category": "texture",
+      "prompt": "a metallic key and a metallic door knob",
+      "normalized_sha256": "f375c8f25576f196ba6fa9ee909fc3bf2f2b2d4a9ff2973031d9a1cea2384f27",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0016",
+      "category": "texture",
+      "prompt": "a metallic jewelry and a leather shoes",
+      "normalized_sha256": "fbee1e24ca21b0371236f482e2af6911278422620946cdd5b36b79433dd64d32",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0017",
+      "category": "texture",
+      "prompt": "a wooden jewelry box and a leather hat",
+      "normalized_sha256": "31dee0fe923dae5c0e69221eb0395a137290fdc359582b5e7e2f14d073d6b01c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0018",
+      "category": "texture",
+      "prompt": "a fabric shirt and a leather jacket",
+      "normalized_sha256": "becb7c66dd409f5446a0f7ef6974e6b32ad18f441cb3c72d74ad049862d11322",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0019",
+      "category": "texture",
+      "prompt": "a metallic spoon and a glass cup",
+      "normalized_sha256": "8cdf2d99960a1218cf42aa988e13ad70e9cfa6b6872e9129e5264036c63834c9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0020",
+      "category": "texture",
+      "prompt": "a plastic toy and a leather sofa",
+      "normalized_sha256": "250036634aa989a2e79a7ce55c78b8eb7bfa5adfaa43e447d1e427116bb462d6",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0021",
+      "category": "texture",
+      "prompt": "a rubber ball and a leather bag",
+      "normalized_sha256": "618a22a84416ce6e25a38e68410e770a709331aa35927c413049aa2a8eb93f7e",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0022",
+      "category": "texture",
+      "prompt": "a plastic chair and a glass cup",
+      "normalized_sha256": "4622e6a485c177badcc754374b3e2dccc6b375015c6d4c3271eefa3bab433792",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0023",
+      "category": "texture",
+      "prompt": "a leather belt and a metallic desk lamp",
+      "normalized_sha256": "91fd4c3037bfeac00aa92b784d69a90a67aef5f876b58d9ffa9d5afb5b36e9d2",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0024",
+      "category": "texture",
+      "prompt": "a plastic bottle and a metallic pen lie on the desk.",
+      "normalized_sha256": "484a38c4ad70d2ba924b5afdd44d707aa528b8252ab3c8d76091c7742f66b230",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0025",
+      "category": "texture",
+      "prompt": "a rubber eraser and a wooden jewelry box",
+      "normalized_sha256": "32b91a4be86a0bdae95fdcc5ee00cd82a753b3faf5997137ba148123c5610fad",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0026",
+      "category": "texture",
+      "prompt": "a rubber band and a fabric pants",
+      "normalized_sha256": "6b9c032a3e138a557be5aacf33ab78f3170da322a41e92240eba3b25b327b8b3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0027",
+      "category": "texture",
+      "prompt": "a fabric pants and a glass mirror",
+      "normalized_sha256": "3398a74b633c7c2a01dc6322af2dafd1d62675092df154b6e4ff7c50b72ee578",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0028",
+      "category": "texture",
+      "prompt": "a fabric shirt and a fabric pants",
+      "normalized_sha256": "84fbcfcd2905a1e4ad0081dad449a3b6f61dc529ee17503c9d9af775857bcf8f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0029",
+      "category": "texture",
+      "prompt": "a fabric shirt and a wooden picture frame",
+      "normalized_sha256": "b321a19ca3f27f0ab96b2b34d3546e66a2492251e14ee077c4b425982b1530ca",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0030",
+      "category": "texture",
+      "prompt": "a plastic cutlery and a leather bag",
+      "normalized_sha256": "84d33c96bbccf4b0b9b9350a4d3c4d987150bfbff8278e00cf0ae1bb85376abf",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0031",
+      "category": "texture",
+      "prompt": "a metallic fork and a fluffy sweater",
+      "normalized_sha256": "62f0d7aaad65cf1a793b9e9630831eb6afa8925d59de34f272fa07c552820f21",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0032",
+      "category": "texture",
+      "prompt": "a fabric curtain and a leather shoes",
+      "normalized_sha256": "e4f3caff81d387036b911d33aac49e5a4433cd6bfa42166fc0597c43b5f20e2d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0033",
+      "category": "texture",
+      "prompt": "a plastic bag and a metallic knife",
+      "normalized_sha256": "e53b8bbc9e4527ca4af3ce6b9fc906fe3d82bbdf946c923e6251ebdc913d0e57",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0034",
+      "category": "texture",
+      "prompt": "a plastic bag and a wooden knife",
+      "normalized_sha256": "425bf390a4f5381db414bddf43b70c9c64ff51f99c64363dbe0d8a4b730f9439",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0035",
+      "category": "texture",
+      "prompt": "a wooden fork and a leather chair",
+      "normalized_sha256": "585fd59577668968dded471704efe1c9b7a996a5b7b0d18b0ee89966b0b57d6b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0036",
+      "category": "texture",
+      "prompt": "a rubber ball and a wooden knife",
+      "normalized_sha256": "5a93ecdbd72317399203d35dd29d5be76f73a342555a48bfa998986036a442fc",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0037",
+      "category": "texture",
+      "prompt": "a wooden table and a fabric dress",
+      "normalized_sha256": "95c5838669989421568105c59e76546035bdba9d986a172abd3d848ddcb7066f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0038",
+      "category": "texture",
+      "prompt": "a wooden floor and a leather belt",
+      "normalized_sha256": "4de9fa44274ec6ae8b2ccf3613ec30b28585be8e16d1f2748b10660baacf3149",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0039",
+      "category": "texture",
+      "prompt": "a fabric shirt and a fabric hat",
+      "normalized_sha256": "2c6c46583af71b148f2787f44177090a7e531951db2e3bbbdb1e969bf93eae2a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0040",
+      "category": "texture",
+      "prompt": "a wooden picture frame and a wooden picture frame",
+      "normalized_sha256": "6581d61f4695499c2523b009a85c98b3e1249321abdc6a37dc8c2876293c13df",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0041",
+      "category": "texture",
+      "prompt": "a rubber tire and a fluffy teddy bear",
+      "normalized_sha256": "03c442eb3c68c1523ab4d2d1fef46082746e42803a233ccabdab9647e6a75bf8",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0042",
+      "category": "texture",
+      "prompt": "a wooden table and a glass bottle",
+      "normalized_sha256": "11c693aa96cdeef7f923c8fcb074ea7b8bbbb7485aea96a1e9645c8d11e56ad6",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0043",
+      "category": "texture",
+      "prompt": "a wooden spoon and a metallic desk lamp",
+      "normalized_sha256": "5697c9d8ecec84aa32abf7639b44a112dd3884c4908948632e762efb69ab2c10",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0044",
+      "category": "texture",
+      "prompt": "a plastic cutlery and a fluffy sweater",
+      "normalized_sha256": "ea6e85b3e831e3900494b829705ed7ea083c32654f0cb33cb39ad056c03143b3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0045",
+      "category": "texture",
+      "prompt": "a plastic phone case and a leather jacket",
+      "normalized_sha256": "ddb153d48a2ce81a2dbe06b6afcb3b280b0f755bb5428c2b86d617d014f3b354",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0046",
+      "category": "texture",
+      "prompt": "a plastic bottle and a fabric rug",
+      "normalized_sha256": "399f0ab9577d4b2684fce65d7320bf749a95edbdcf4081c99516897aeb378bc7",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0047",
+      "category": "texture",
+      "prompt": "a fabric bag and a fluffy sweater",
+      "normalized_sha256": "92a401a33ac23a52de8d25787391df77dadc315aa856ea0e174789ccef7d9693",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0048",
+      "category": "texture",
+      "prompt": "a wooden spoon and a leather chair",
+      "normalized_sha256": "288e48a279728769f5d30393abd083b78d836a48226b35f271c8bcf95d778c61",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0049",
+      "category": "texture",
+      "prompt": "a wooden door and a wooden desk",
+      "normalized_sha256": "a60bd46b6ce31fbee6bb0116c893b78f5dfd61b3f0078110d600e5b8f6cab9d3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0050",
+      "category": "texture",
+      "prompt": "a fabric towel and a fluffy teddy bear",
+      "normalized_sha256": "65fb01caeef54b90bc570f5da4bf59416421772e5a5a1b92820c533c0a080e01",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0051",
+      "category": "texture",
+      "prompt": "a wooden chair and a fabric dress",
+      "normalized_sha256": "da497a26f15aeb9c357668631557b07ee3c3a533a4d592474b6b8fd532186966",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0052",
+      "category": "texture",
+      "prompt": "a rubber eraser and a fabric dress",
+      "normalized_sha256": "3266a5e32b15325c8031f07f9aa39abc99901cbfb3bcf1d63e619bad647a322c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0053",
+      "category": "texture",
+      "prompt": "a fabric bag and a wooden spoon",
+      "normalized_sha256": "9c41a776bc2c8bb544b4e1c7643be0014625a391f810a621978da11cbf6f71ba",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0054",
+      "category": "texture",
+      "prompt": "a metallic watch and a leather hat",
+      "normalized_sha256": "513d5f7de1f3d44899aae35e9d54e2fcab257e87ef43558f35b3949449f021ba",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0055",
+      "category": "texture",
+      "prompt": "a wooden chair and a glass table",
+      "normalized_sha256": "2e7adb9f8922685888f292f009c85f92ef8860e046ae9dc8458ea3d10ff52b6a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0056",
+      "category": "texture",
+      "prompt": "a wooden floor and a glass table",
+      "normalized_sha256": "b06c6d4b876b03bef5e66480f732d0bdec75c326cc325e4b47fbd3316b90930c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0057",
+      "category": "texture",
+      "prompt": "a fabric dress and a glass cup",
+      "normalized_sha256": "a8ef22043d826fa8e1c15da7947ad0a388f1cfdc10ff4deb0e560de7f92224f5",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0058",
+      "category": "texture",
+      "prompt": "a fabric shirt and a glass vase",
+      "normalized_sha256": "fc2e198b710283981d811582c73cc02bf3ad247a209a351ac5c68f0a4a782734",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0059",
+      "category": "texture",
+      "prompt": "a rubber tire and a metallic watch",
+      "normalized_sha256": "a0ab32c0d46994677c53af431d381472892576acffafd2d2a6aabb192fd9241c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0060",
+      "category": "texture",
+      "prompt": "a plastic bag and a glass mirror",
+      "normalized_sha256": "e1a7a282f64415d66deac5ecf4dbdbb913596c0b0fa3a9cf9af9998d2401f064",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0061",
+      "category": "texture",
+      "prompt": "a plastic container and a wooden door",
+      "normalized_sha256": "0868f5ff2b08f4d57171ffa8928dc6cfa7666d0671066ecf0ebc8f6160637750",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0062",
+      "category": "texture",
+      "prompt": "a rubber ball and a glass table",
+      "normalized_sha256": "4909c6d466102d284f99c79ef2aa466e0cbd5032ce042d7bed68e71bd3264a92",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0063",
+      "category": "texture",
+      "prompt": "a rubber eraser and a fluffy towel",
+      "normalized_sha256": "85022a89b2be4309ba2a93681d42d7cac5508a5a6a145bb9fb95b5f430ca9368",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0064",
+      "category": "texture",
+      "prompt": "a wooden toy and a leather-bound book sit on the armchair.",
+      "normalized_sha256": "d1dbaec78a739898b505914cd8d6c1f3449e3ae05b82e3ad7a00c2a6a0159dfe",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0065",
+      "category": "texture",
+      "prompt": "a fabric dress and a fluffy pillow",
+      "normalized_sha256": "628a7eae0bdfb949eacbe7de1d070b05df53b403a4eaaf02097dced99ea5174d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0066",
+      "category": "texture",
+      "prompt": "a rubber tire and a glass jar",
+      "normalized_sha256": "37aba8b810d1958a82e55ef4e3019dec976aa68b570292f82427466e5226d973",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0067",
+      "category": "texture",
+      "prompt": "a rubber eraser and a fluffy pillow",
+      "normalized_sha256": "4ecd0ac5840480775320ffba83964c5cf46d28f1258733b479e31c2366ae744b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0068",
+      "category": "texture",
+      "prompt": "a metallic keychain and a leather belt",
+      "normalized_sha256": "6f57fd8c53ce695d057dfbc5dcda75c657d34b5c3137dbe443cf942fd5903095",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0069",
+      "category": "texture",
+      "prompt": "a metallic fork and a wooden door",
+      "normalized_sha256": "323e9876934c44979fcb6e2103bcb952872ac0383fca11b590250b68ba7022eb",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0070",
+      "category": "texture",
+      "prompt": "a plastic container and a leather hat",
+      "normalized_sha256": "97044254432d45e18f0296bfd7ffb642e2d3aa175a580430f61f314585f3b42e",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0071",
+      "category": "texture",
+      "prompt": "a fluffy teddy bear and a glass table",
+      "normalized_sha256": "f5ccd2a6e7eaaa67aacd6fa910ea8f64b98076735685ceb224d464ec3720ffd6",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0072",
+      "category": "texture",
+      "prompt": "a wooden toy and a leather shoes",
+      "normalized_sha256": "f77a4ca341af52467933cfa0c452a2830d636b230d06f56ef4ab832ee6ded75d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0073",
+      "category": "texture",
+      "prompt": "a leather bag and a leather jacket",
+      "normalized_sha256": "328ea5c26e6e4c2bdf62a7d2d9fdfcef46564f281514ef394097a782b7ec697a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0074",
+      "category": "texture",
+      "prompt": "a metallic car and a metallic key",
+      "normalized_sha256": "afb7db1e4c4dca32b70fd1e921a7aa77f41211aa880c75786867cec313e06361",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0075",
+      "category": "texture",
+      "prompt": "a plastic container and a fabric pillow",
+      "normalized_sha256": "067f299a6578d9f4b9c89d193274bc817eda2b41f0bc6704f7ff4e57465187bf",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0076",
+      "category": "texture",
+      "prompt": "a plastic chair and a glass jar",
+      "normalized_sha256": "a17a6f03d82a2a08ae2629e2ffef90be623bda0ca7ed88b26e3c2286acea175c",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0077",
+      "category": "texture",
+      "prompt": "a fluffy cushion and a wooden door",
+      "normalized_sha256": "e3a54747cdc761ba8675d2c6431f0731a83619cd1010d3e33030760a27800777",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0078",
+      "category": "texture",
+      "prompt": "a fabric pants and a fabric bag",
+      "normalized_sha256": "125edee3f7d74acfbfc5a2bbc14977906c46bb3ef8cfeb2f02ee079b1670f9e3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0079",
+      "category": "texture",
+      "prompt": "a plastic chair and a metallic desk lamp",
+      "normalized_sha256": "7b79213d3fc5e01d06d5724e03abb2fe08a63714f5c12bc4517de181ea4823f6",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0080",
+      "category": "texture",
+      "prompt": "a plastic toy and a wooden desk",
+      "normalized_sha256": "44e1d4a2138f219b07964ca09da3bbd88cbec39170f73db5d31b9f53b205ffe4",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0081",
+      "category": "texture",
+      "prompt": "a fabric dress and a fabric sweater",
+      "normalized_sha256": "d651fd92b6fe7b0482dc49fbc2c77663fc84e8ee9f2cd9bdd579fe36fa6a4428",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0082",
+      "category": "texture",
+      "prompt": "a metallic car and a glass jar",
+      "normalized_sha256": "e96c2a43e6a96ffdcaa283d123c181fece6e52c44bd31d59b4dba97e1bf67685",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0083",
+      "category": "texture",
+      "prompt": "a metallic watch and a fluffy pillow",
+      "normalized_sha256": "e872162977094cbd094bb21a538f2dd6152103ed595dcae63877508018adf2f8",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0084",
+      "category": "texture",
+      "prompt": "a rubber tire and a fluffy blanket",
+      "normalized_sha256": "420a4d7597a26255035506070e8ed2a4add29d0aae6ef2aaf93c7ee77113ca2a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0085",
+      "category": "texture",
+      "prompt": "a plastic phone case and a glass bottle",
+      "normalized_sha256": "bd798b8457a17172c9bc8e9dd19c1cb35e7436677fad7760d873325d08087b55",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0086",
+      "category": "texture",
+      "prompt": "a rubber band and a leather hat",
+      "normalized_sha256": "33be77d2940e08c9c6edfe2c2f3de14d7ac48ae2e5803ad741be04d77162de9d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0087",
+      "category": "texture",
+      "prompt": "a wooden spoon and a fluffy blanket",
+      "normalized_sha256": "9d161a335c190e5752537c762866ec84dcd7840297d8c1e01b7374a224f52156",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0088",
+      "category": "texture",
+      "prompt": "a leather chair and a fabric dress",
+      "normalized_sha256": "fcaa361850cbf5879afcbb2897f2b94bacf1c709c35eda840857618a341ee984",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0089",
+      "category": "texture",
+      "prompt": "a metallic keychain and a fluffy sweater",
+      "normalized_sha256": "af41081f20d9eb9e9453584a9dd2ca8bf708e9d510a80b8ec948934bb9668355",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0090",
+      "category": "texture",
+      "prompt": "a fluffy rug and a wooden desk",
+      "normalized_sha256": "d722c172439a5df71f53ce10035283ee08cc67f5a53406045bc3100bd9bc3483",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0091",
+      "category": "texture",
+      "prompt": "a plastic plate and a fabric pants",
+      "normalized_sha256": "1e0fa8d9d1331766d5a59ece90d7a2c7af12d296df369f9387df96ac05f0810f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0092",
+      "category": "texture",
+      "prompt": "a metallic keychain and a wooden door",
+      "normalized_sha256": "71f13710136e5e18d510301b30a25dff6f089f871dba48386bbcf7e6d4e662e3",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0093",
+      "category": "texture",
+      "prompt": "a fabric hat and a wooden desk",
+      "normalized_sha256": "89f4493072d03007b40788cc21d5981e6577c75b794050b68cb204fd0d6d0e86",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0094",
+      "category": "texture",
+      "prompt": "a metallic desk lamp and a wooden jewelry box",
+      "normalized_sha256": "26b9707e4fd9f3d54d6e1e363a88e55e3a989e7e1c1fa39897dc0e1e9a692e5b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0095",
+      "category": "texture",
+      "prompt": "a metallic desk lamp and a glass mirror",
+      "normalized_sha256": "a4df03c521750b0dd2d30727b9d84185458e493951d68d906d8ef1d08e98a887",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0096",
+      "category": "texture",
+      "prompt": "a wooden desk and a wooden toy",
+      "normalized_sha256": "763c1b35c8d8370da5729c83f34045fbd16adb683c9bd057ce23e60a3816d2d7",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0097",
+      "category": "texture",
+      "prompt": "a wooden spoon and a fabric dress",
+      "normalized_sha256": "1d27c3a8bdcecb160a24cd096f1a9f04f87a57938f6c8f39bd1e4daedd8c2e31",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0098",
+      "category": "texture",
+      "prompt": "a metallic key and a wooden door",
+      "normalized_sha256": "77ab7e305b60140f75eb7009b8b13d8da39d10714461f7e6caa0a0e59e3ca5ec",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0099",
+      "category": "texture",
+      "prompt": "a plastic chair and a wooden floor",
+      "normalized_sha256": "41207a579e29a27d96c549cfb79faceabde3235c14095ec1280380fe0fa3355f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0100",
+      "category": "texture",
+      "prompt": "a rubber band and a plastic chair",
+      "normalized_sha256": "05097ea9b917de7ee6d9c0cc8473d34cf4c6472c13030fe88c276ff535f6f509",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0101",
+      "category": "texture",
+      "prompt": "a plastic container and a glass vase",
+      "normalized_sha256": "762b1192fd2e2e16300a7751aa249e3b560f224abb92d6cc7caf9a80d44b9440",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0102",
+      "category": "texture",
+      "prompt": "a fabric blanket and a glass bottle",
+      "normalized_sha256": "eacee964a7ce5d2335dd2d46b25a3a72f0adbcbc41447f27f8b8be0000f7752a",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0103",
+      "category": "texture",
+      "prompt": "a plastic toy and a glass mirror",
+      "normalized_sha256": "6f2fa8e79dea3219963d7404596d52dab3952d1648050013930192ee93179913",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0104",
+      "category": "texture",
+      "prompt": "a wooden door and a fluffy teddy bear lay on the fabric rug.",
+      "normalized_sha256": "ab11e84dc4ab8b7ed9225e91aa878e8d6e5e7947619a5b6cfecdafd158b711b9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0105",
+      "category": "texture",
+      "prompt": "a fluffy pillow and a wooden picture frame",
+      "normalized_sha256": "91e9aff13d43f4ce2679dd0067d3b44c7a8f9a89014e16800522163f7e8997bf",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0106",
+      "category": "texture",
+      "prompt": "a leather belt and a leather belt",
+      "normalized_sha256": "87b27308c7931e81e916b162c0ecae7d8658e4ffaa9d01e55cb015a5c6ec98e0",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0107",
+      "category": "texture",
+      "prompt": "a fluffy pillow and a fabric hat",
+      "normalized_sha256": "b8b103ddd36b0c12adab7033c28ff81c5c704138bdfaae0ce33e65a8e2e707bb",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0108",
+      "category": "texture",
+      "prompt": "a metallic key and a metallic jewelry",
+      "normalized_sha256": "6784c7102514e7975b322ae10ebae684cfbc3c15acd672872776a726b34029a6",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0109",
+      "category": "texture",
+      "prompt": "a plastic cutlery and a fabric pants",
+      "normalized_sha256": "d0a5a8f7312ef4f6477d3be08a867c7f3bfbcf967a2c5ad4cdd5993eaf08f2dd",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0110",
+      "category": "texture",
+      "prompt": "a fabric sweater and a leather jacket",
+      "normalized_sha256": "788070b1b84e9debfd3f964b8b4562048426699e6fb7e8643ba9f02c0a1d6aaa",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0111",
+      "category": "texture",
+      "prompt": "a fabric pillow and a metallic keychain",
+      "normalized_sha256": "8c1cbd06defeeab7c6fd4edb6f0b03a1ca20d6de01914a4c4507c50469db905b",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0112",
+      "category": "texture",
+      "prompt": "a plastic toy and a leather wallet",
+      "normalized_sha256": "aaa91bdd291679a997d54698de77d180e65851442ba59244eb028db060875d43",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0113",
+      "category": "texture",
+      "prompt": "a plastic container and a plastic container",
+      "normalized_sha256": "d88e8ebcb200db7590fc314e4fb21e4d03e3dc38c8814d59cbf1ce8c1dd85d46",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0114",
+      "category": "texture",
+      "prompt": "a leather chair and a leather shoes",
+      "normalized_sha256": "698bde80ad63e9c8d05d4a12bca52b67b9dee71f18445efcdbab9c130f1020aa",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0115",
+      "category": "texture",
+      "prompt": "a fabric blanket and a metallic watch",
+      "normalized_sha256": "9b828e92ab011eda70554956e4016d3ff47ae096474a8d743e4b09c87aa4a8a9",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0116",
+      "category": "texture",
+      "prompt": "a fabric rug and a glass mirror",
+      "normalized_sha256": "9ba3d9c5afbe19c1ae7f4e56968284563130dd8713c3708e9665fff496d924bf",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0117",
+      "category": "texture",
+      "prompt": "a plastic bag and a glass vase",
+      "normalized_sha256": "24fb6c90464421ec68b37524522f671c69995e5d81cd1e4491d942be1f3fc609",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0118",
+      "category": "texture",
+      "prompt": "a metallic car and a glass vase",
+      "normalized_sha256": "ebc2bc3a8eef04590a92e93ac1b96386d9256ca373021bfc394499121259350d",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0119",
+      "category": "texture",
+      "prompt": "a rubber eraser and a fabric shirt",
+      "normalized_sha256": "1d926cbd54c1ec64d5647ae0ea3ef3c06bf4f9698bb5a4c7c4448fb3e8e4ad9f",
+      "generator": "template-recombination"
+    },
+    {
+      "id": "template:texture:0120",
+      "category": "texture",
+      "prompt": "a fabric blanket and a metallic knife",
+      "normalized_sha256": "11a47b40fc635cdadcaf7acf574be991266e446614baae7658fe66a60ca31196",
+      "generator": "template-recombination"
+    }
+  ]
+}

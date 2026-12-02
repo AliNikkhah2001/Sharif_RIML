@@ -1,0 +1,120 @@
+{
+  "schema": "vqa-followup-report-v1",
+  "tag": "vqav4",
+  "steps": [
+    {
+      "step": "mounts",
+      "elapsed": 2.28165049399999,
+      "heldout": "/kaggle/input/notebooks/alinikkhah2001/heldout-eval-pipeline-heldoutv9/eval-pipeline-heldoutv9",
+      "compbench": "/kaggle/input/datasets/alinikkhah2001/t2i-compbench-blipvqa-4aa4042",
+      "ckpt": "/kaggle/input/datasets/alinikkhah2001/blip-vqa-capfilt-large-official",
+      "input_children": [
+        "datasets",
+        "notebooks"
+      ],
+      "notebook_children": [
+        "alinikkhah2001"
+      ]
+    },
+    {
+      "step": "compbench_verified",
+      "elapsed": 2.679192910000012
+    },
+    {
+      "step": "checkpoint",
+      "elapsed": 2.681495213000005,
+      "path": "/kaggle/input/datasets/alinikkhah2001/blip-vqa-capfilt-large-official/model_base_vqa_capfilt_large.pth",
+      "bytes": 1446244375
+    },
+    {
+      "step": "images_ready",
+      "elapsed": 4.762864817000008,
+      "n_records": 720,
+      "methods": [
+        "m1",
+        "m2",
+        "random",
+        "teacher"
+      ],
+      "pngs": 720
+    },
+    {
+      "step": "bert_ready",
+      "elapsed": 13.92676912799999,
+      "path": "/kaggle/working/vqa-followup-vqav4/staging/bert_tokenizer"
+    },
+    {
+      "step": "pip_eval_deps",
+      "elapsed": 40.56350522599999,
+      "code": 0,
+      "stderr_tail": "0, but you have huggingface-hub 0.36.2 which is incompatible.\ngradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.\nsentence-transformers 5.7.0 requires tokenizers>=0.19, but you have tokenizers 0.15.2 which is incompatible.\nsentence-transformers 5.7.0 requires transformers<6.0.0,>=4.41.0, but you have transformers 4.38.2 which is incompatible.\ndiffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"
+    },
+    {
+      "step": "spacy_model",
+      "elapsed": 55.643839826999994
+    },
+    {
+      "step": "transformers_version",
+      "elapsed": 60.888248242,
+      "error": "cannot import name 'XetAuthorizationError' from 'huggingface_hub.errors' (/usr/local/lib/python3.13/dist-packages/huggingface_hub/errors.py)"
+    },
+    {
+      "step": "evaluator_adapted",
+      "elapsed": 61.515109196,
+      "patch": {
+        "description": "Local checkpoint, explicit weights_only, disable checkpoint URL, local tokenizer, fail-closed gradient-checkpoint shim, transformers chunking import shim, log missing/unexpected keys; scoring unchanged but equivalence unverified.",
+        "files": {
+          "models/blip.py": {
+            "original_sha256": "118f1f96297af174d665fb75a62ce6f93c8451a8681458fff5a4240f444d27ea",
+            "modified_sha256": "b2808085a4f18ce0cba0c2c079d6a19260141ac707f1991857303941113f1c9b"
+          },
+          "models/blip_vqa.py": {
+            "original_sha256": "00d79b488ea5c675e2c16d0f57d61df6c402d601f0537676a8adb4f933036792",
+            "modified_sha256": "8d4b9bdb76d7184802b1f956e3a86a5cece4598a1e41cbfce28d336a60487bec"
+          },
+          "models/vit.py": {
+            "original_sha256": "c16ef04bd471dc4d6ea1cae57982891670949bd9117ad209750bc88622539454",
+            "modified_sha256": "0fd7d47c458e0d45b69d3dc54ebf4133ca0de7750f2c30a81f2a0b9cef81e287"
+          },
+          "models/med.py": {
+            "original_sha256": "faf785d868e0f758a27cc621c238a762e1c870328ac104e178d8c7f9db9b9159",
+            "modified_sha256": "ae2ab74c794281b56d41aa442f9a64bcb09e3cef871d2230cc4e81a32ee82a9b"
+          },
+          "configs/vqa.yaml": {
+            "original_sha256": "de17d2a8c819b5cf70108359c3a80533eb7ea8f22767aeca30bc42f27bb16830",
+            "modified_sha256": "f464815244b4d467c0e441a86050a4d309e14bd8ca11c0ec7b2b56053a8f08c8"
+          }
+        }
+      }
+    },
+    {
+      "step": "vqa_staged",
+      "elapsed": 62.977653884000006,
+      "n_runs": 12,
+      "runs": [
+        "color-m1",
+        "color-m2",
+        "color-random",
+        "color-teacher",
+        "shape-m1",
+        "shape-m2",
+        "shape-random",
+        "shape-teacher",
+        "texture-m1",
+        "texture-m2",
+        "texture-random",
+        "texture-teacher"
+      ]
+    },
+    {
+      "step": "heldout_extract_removed",
+      "elapsed": 63.06947180899999
+    }
+  ],
+  "errors": [
+    "BLIP_vqa failed: color-m1; see vqa-color-m1.log\n\n  0%|          | 0/8 [00:00<?, ?it/s]start VQA1/8!\nNumber of Processed Images: 60\n\n  0%|          | 0/8 [00:01<?, ?it/s]\nTraceback (most recent call last):\n  File \"/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP_vqa.py\", line 131, in <module>\n    main()\n    ~~~~^^\n  File \"/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP_vqa.py\", line 94, in main\n    answer_tmp = VQA_main(f\"{out_dir}/annotation{i + 1}{order}/\",\n                          f\"{out_dir}/annotation{i + 1}{order}/VQA/\")\n  File \"/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 200, in VQA_main\n    config = yaml.load(open(config, 'r'), Loader=yaml.Loader)\n  File \"/usr/local/lib/python3.13/dist-packages/ruamel/yaml/main.py\", line 1089, in load\n    error_deprecation('load', 'load', arg=_error_dep_arg, comment=_error_dep_comment)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/ruamel/yaml/main.py\", line 1043, in error_deprecation\n    raise AttributeError(s, name=None)\nAttributeError: \n\"load()\" has been removed, use\n\n  yaml = YAML(typ='rt')\n  yaml.load(...)\n\nand register any classes that you use, or check the tag attribute on the loaded data,\ninstead of file \"/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 200\n\n    config = yaml.load(open(config, 'r'), Loader=yaml.Loader)\n\n\n"
+  ],
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_24/1171665800.py\", line 229, in <cell line: 0>\n    raise RuntimeError('BLIP_vqa failed: ' + run_dir.name + '; see ' + log_path.name + '\\n' + tail[-1500:])\nRuntimeError: BLIP_vqa failed: color-m1; see vqa-color-m1.log\n\n  0%|          | 0/8 [00:00<?, ?it/s]start VQA1/8!\nNumber of Processed Images: 60\n\n  0%|          | 0/8 [00:01<?, ?it/s]\nTraceback (most recent call last):\n  File \"/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP_vqa.py\", line 131, in <module>\n    main()\n    ~~~~^^\n  File \"/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP_vqa.py\", line 94, in main\n    answer_tmp = VQA_main(f\"{out_dir}/annotation{i + 1}{order}/\",\n                          f\"{out_dir}/annotation{i + 1}{order}/VQA/\")\n  File \"/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 200, in VQA_main\n    config = yaml.load(open(config, 'r'), Loader=yaml.Loader)\n  File \"/usr/local/lib/python3.13/dist-packages/ruamel/yaml/main.py\", line 1089, in load\n    error_deprecation('load', 'load', arg=_error_dep_arg, comment=_error_dep_comment)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/ruamel/yaml/main.py\", line 1043, in error_deprecation\n    raise AttributeError(s, name=None)\nAttributeError: \n\"load()\" has been removed, use\n\n  yaml = YAML(typ='rt')\n  yaml.load(...)\n\nand register any classes that you use, or check the tag attribute on the loaded data,\ninstead of file \"/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 200\n\n    config = yaml.load(open(config, 'r'), Loader=yaml.Loader)\n\n\n\n",
+  "elapsed_seconds": 78.476977648
+}

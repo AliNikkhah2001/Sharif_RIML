@@ -1,0 +1,34 @@
+{
+  "best_checkpoint_sha256": "995cfb79cece57fad971526c047976c18e0c8242ced734fc4557771c0691714c",
+  "best_validation_mse": 1.2560337607954905e-14,
+  "elapsed_seconds_training": 0.022140250002848916,
+  "epochs": [
+    {
+      "epoch": 1,
+      "last_batch_loss": 0.014115716330707073,
+      "step": 1,
+      "validation": {
+        "high_mse": 7.140417159274813e-15,
+        "low_mse": 5.4199204486800904e-15,
+        "mse": 1.2560337607954905e-14,
+        "seconds": 0.0005957079993095249
+      }
+    }
+  ],
+  "identity_validation": {
+    "high_mse": 8.054899340118974e-16,
+    "low_mse": 0.010000001328686873,
+    "mse": 0.010000001328686873,
+    "seconds": 0.0003290410022600554
+  },
+  "label": "synthetic_fixture_not_research",
+  "peak_allocated_bytes": null,
+  "peak_reserved_bytes": null,
+  "status": "complete",
+  "train_correction_spectrum": {
+    "high_mse": 5.839512901006927e-16,
+    "low_mse": 0.01000000350177288,
+    "mse": 0.010000001639127731,
+    "seconds": 9.408399637322873e-05
+  }
+}

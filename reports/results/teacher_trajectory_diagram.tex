@@ -1,0 +1,24 @@
+% Conceptual ReNO teacher trajectory schematic (no measured numbers).
+\begin{center}
+\resizebox{0.88\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+  box/.style={draw,rounded corners=1.2pt,align=center,inner sep=3pt,minimum height=7mm},
+  neut/.style={box,fill=black!4},
+  opt/.style={box,fill=blue!8},
+  sel/.style={box,fill=green!12},
+  arr/.style={-{Latex[length=1.3mm]},semithick}]
+\node[neut] (z0) {$z_0\sim\mathcal N(0,I)$};
+\node[opt,right=10mm of z0] (upd) {SGD updates\\lr$=5$, mom.\ $0.9$, clip $0.1$};
+\node[neut,right=10mm of upd] (trace) {score 50 points\\49 updates};
+\node[sel,below=10mm of trace] (pick) {select $z^*=\arg\min_t\sum_r w_r\ell_r$\\(exclude radial term)};
+\node[neut,left=10mm of pick] (pair) {store $(p,z_0,z^*)$};
+\draw[arr] (z0) -- (upd);
+\draw[arr] (upd) -- (trace);
+\draw[arr] (trace) -- (pick);
+\draw[arr] (pick) -- (pair);
+\end{tikzpicture}}
+\par\vspace{0.25em}
+\parbox{0.95\linewidth}{\footnotesize Candidate teacher trajectory for fixed RNG policy $\rho$ (Eq.~\eqref{eq:teacher}).
+Weights: ImageReward $1.0$, HPSv2 $5.0$, PickScore $0.05$, CLIPScore $1.0$, $\lambda=0.01$.
+Schematic of the candidate CLI, not a verified reproduction.}
+\end{center}

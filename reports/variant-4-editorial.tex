@@ -1,0 +1,16 @@
+\documentclass[11pt,letterpaper]{article}
+\newcommand{\variantnumber}{4}
+\newcommand{\variantlabel}{Editorial research article}
+\newcommand{\pathconfig}{\texttt{configs/path4\_geometry.json}}
+\newcommand{\pathsource}{\texttt{src/path4\_geometry.py}}
+\usepackage{layout-common}
+\geometry{left=0.25in,right=0.25in,top=0.23in,bottom=0.23in,headheight=14pt,headsep=6pt,includeheadfoot}
+\definecolor{accent}{RGB}{83,41,34}
+\usepackage{titlesec}
+\titleformat{\section}{\large\scshape}{\thesection}{0.7em}{}[\vspace{0.2em}\titlerule]
+\titlespacing*{\section}{0pt}{2.5ex plus 0.5ex minus 0.2ex}{1.1ex plus 0.2ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus 0.4ex minus 0.2ex}{0.8ex plus 0.2ex}
+\begin{document}
+\begin{center}\reporttitle\end{center}
+\input{report-body}
+\end{document}

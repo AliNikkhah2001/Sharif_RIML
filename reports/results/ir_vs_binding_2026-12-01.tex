@@ -1,0 +1,193 @@
+\subsection*{ImageReward vs.\ CompBench binding (2026-12-01)}
+\label{sec:ir-vs-binding}
+\noindent\textit{Diagnostic / ablation only --- \textbf{not} sealed Equal-cat BLIP-VQA.
+Primary gate remains official T2I-CompBench Disentangled BLIP-VQA
+(random $0.6135$, teacher $0.7427$; \texttt{vqav9}).
+No new held-out BLIP score was produced in this campaign.
+IR-only MPS TTO is \textbf{not} full four-reward ReNO.}
+
+\paragraph{Executive discovery.}
+ImageReward-only short test-time optimization (TTO) on frozen SD-Turbo
+\textbf{almost always raises ImageReward}
+(v2: mean $\Delta\mathrm{IR}=+0.908$, $8/8$ improved;
+v3 partial: mean $\Delta\mathrm{IR}=+0.405$ over $7$ saved pairs, peaks $+0.83$--$+0.94$).
+Yet attribute/noun binding for CompBench-style prompts
+\textbf{frequently stays wrong or worsens} in ways BLIP-VQA cares about
+(missing nouns, lanterns-as-stoplights, color bleed, fused objects).
+Largest IR lifts are \textbf{not} the clearest binding wins;
+the clearest inspected binding win (wallet/window) has only $\Delta\mathrm{IR}=+0.17$.
+
+\paragraph{Aggregate table (measured artifacts).}
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Cohort & $n$ & Mean $\Delta$IR & Frac$\uparrow$ & Notes \\
+\midrule
+\texttt{short\_tto\_mps\_v2} & $8$ & $+0.908$ & $8/8$ & Complete; IR-only, $10$ steps \\
+\texttt{short\_tto\_mps\_v3} & $7/12$ & $+0.405$ & $7/7$ & Partial; IR-only, $7$ steps \\
+Smoke (\texttt{texture\_val:72}) & $1$ & $+0.426$ & $1/1$ & $3$ steps; bottle more legible \\
+Amortize holdout & $2$ val & --- & --- & Latent MSE \textbf{$-10.1\%$} vs identity \\
+Equal-cat BLIP-VQA & --- & --- & --- & Still $0.6135$ / $0.7427$ (no new run) \\
+Supervised HyperNoise/MSE & --- & --- & --- & Best ${\sim}0.0415$ $\approx$ identity \\
+\bottomrule
+\end{tabular}
+\par\vspace{0.25em}
+\parbox{0.95\linewidth}{\footnotesize
+Sources:
+\path{artifacts/short\_tto\_mps\_v2/summary.json},
+\path{artifacts/short\_tto\_mps\_v3/partial\_summary.json},
+\path{artifacts/amortize\_tto\_v2/summary.json}
+(identity val MSE $9.08\times10^{-5}\to9.99\times10^{-5}$;
+\texttt{beats\_identity: false}),
+\path{artifacts/kaggle\_vqa\_v9\_primary/vqa\_summary.json}.
+Amortize relative improvement $-0.101$.
+Manual binding pass rare (v2: ${\sim}1/8$ clear win).}
+\end{center}
+
+\paragraph{Binding failure modes (manual inspection).}
+\begin{center}\footnotesize
+\begin{tabular}{@{}llp{0.42\linewidth}@{}}
+\toprule
+Prompt & $\Delta$IR & Binding observation \\
+\midrule
+\texttt{color\_val:281} & $+1.95$ (v2) & Yellow \textbf{lanterns}/lamps, not many traffic signals \\
+\texttt{shape\_val:83} & $+2.30$ & Largest v2 $\Delta$; \textbf{no square tin} (round lids) \\
+\texttt{color\_val:136} & $+0.73$ & \textbf{No bird}; blue bleeds onto bear \\
+\texttt{shape\_val:181} & $+0.41$ & Snow mountain + pyramid; \textbf{no conical volcano} \\
+\texttt{color\_val:193} & $+0.83$ (v3) & Yellow on butterfly wing; \textbf{no distinct yellow leaf} \\
+\texttt{shape\_val:297} & $+0.94$ (v3) & Elephant + \textbf{calf}, not mouse \\
+\texttt{texture\_val:15} & $+0.17$ & \textbf{Clearest win}: wallet separates from window \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Qualitative gallery (identity $|$ IR-best).}
+\noindent\textit{All panels are real decoded PNGs from MPS IR-only TTO.
+$\Delta$IR values are logged ImageReward scores, not BLIP-VQA.}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/color_val_281_stoplights_v2_identity.png} &
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/color_val_281_stoplights_v2_best.png} \\
+Identity & IR-best ($\Delta=+1.95$) \\
+\end{tabular}
+\caption*{S8 \texttt{color\_val:281} --- ``Many stoplights flash yellow\ldots''
+Identity: street lamps. Best: one signal-like head + lamps; ``many stoplights'' still fails (lantern-class objects).}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/shape_val_83_cookie_tin_identity.png} &
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/shape_val_83_cookie_tin_best.png} \\
+Identity & IR-best ($\Delta=+2.30$) \\
+\end{tabular}
+\caption*{S11 \texttt{shape\_val:83} --- ``a round cookie and a square tin.''
+\textbf{Largest v2 $\Delta$IR}; square tin absent in both frames.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/color_val_136_bird_bear_identity.png} &
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/color_val_136_bird_bear_best.png} \\
+Identity & IR-best ($\Delta=+0.73$) \\
+\end{tabular}
+\caption*{S13 \texttt{color\_val:136} --- ``a brown bird and a blue bear.''
+No bird; blue bleeds onto bear/cub (amortize holdout stem).}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/shape_val_181_mountain_volcano_identity.png} &
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/shape_val_181_mountain_volcano_best.png} \\
+Identity & IR-best ($\Delta=+0.41$) \\
+\end{tabular}
+\caption*{S9 \texttt{shape\_val:181} --- ``a pyramidal mountain and a conical volcano.''
+Mountain/pyramid scene; no separate volcano.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/texture_val_15_wallet_window_identity.png} &
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/texture_val_15_wallet_window_best.png} \\
+Identity & IR-best ($\Delta=+0.17$) \\
+\end{tabular}
+\caption*{S10 \texttt{texture\_val:15} --- ``a leather wallet and a glass window.''
+\textbf{Clearest binding win} in v2 (wallet separates); small $\Delta$IR --- IR underweights explicit separation.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/color_val_193_leaf_butterfly_identity.png} &
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/color_val_193_leaf_butterfly_best.png} \\
+Identity & IR-best ($\Delta=+0.83$) \\
+\end{tabular}
+\caption*{S1 \texttt{color\_val:193} (v3) --- ``a yellow leaf and a green butterfly.''
+Yellow concentrates on butterfly wing; no distinct yellow leaf.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/shape_val_297_elephant_mouse_identity.png} &
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/shape_val_297_elephant_mouse_best.png} \\
+Identity & IR-best ($\Delta=+0.94$) \\
+\end{tabular}
+\caption*{V3-07 \texttt{shape\_val:297} --- elephant + mouse prompt.
+Both frames: elephant + calf; no distinct mouse. Large IR lift without CompBench noun.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering\footnotesize
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/texture_val_72_tire_bottle_identity.png} &
+\includegraphics[width=0.46\linewidth]{figures/ir_vs_binding/texture_val_72_tire_bottle_best.png} \\
+Identity & IR-best ($\Delta=+0.43$) \\
+\end{tabular}
+\caption*{S15 smoke \texttt{texture\_val:72} --- tire + plastic bottle ($3$ IR steps).
+Bottle/jar more legible after TTO (pixels move); does \textbf{not} imply VQA $>0.6135$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{Teacher vs.\ identity (exploratory, joint ReNO teacher decode).}
+\noindent\textit{Not IR-only TTO; exploratory val pairs from
+\path{artifacts/expscale\_identity\_teacher\_gate\_2026-12-01/}.
+Not a sealed VQA split.}
+\begin{center}\footnotesize
+\begin{tabular}{@{}c@{}}
+\includegraphics[width=0.95\linewidth]{figures/ir_vs_binding/expscale_identity_vs_teacher_grid.png} \\[0.2em]
+\parbox{0.95\linewidth}{S16--S18 grid: identity vs full ReNO teacher decode.
+Pixel MSE examples: cylinder/cube $0.142$, golf/tee $0.092$, belt/bottle $0.064$.
+Teacher can add missing objects (e.g., blue cube) with color leak ---
+composition change differs from IR-only aesthetic TTO.}
+\end{tabular}
+\end{center}
+
+\paragraph{Joint-teacher M1 decode (partial export val, not Equal-cat).}
+\noindent\textit{CPU decode of exploratory joint teachers; grids in
+\path{artifacts/teacher\_joint\_m1\_partial\_2026-12-01/decode/}.
+Latent MSE best ${\sim}+0.4\%$ vs identity; pixels stay near z0.}
+\begin{center}\footnotesize
+Read verdict (z0 / M1-w16 / teacher z*):
+\texttt{color\_val:205} bird+canary --- color bleed on z0/M1; z* splits two hues but still chimera-like;
+\texttt{color\_val:21} elephant+suitcase --- red leak on elephant in z0/M1; z* binds colors but style shifts;
+\texttt{color\_val:146} green bus+yellow tree --- tree stays green on z0/M1; z* shows yellow foliage.
+M1 does not visually amortize teacher binding on these seeds.
+\end{center}
+
+\paragraph{Open gaps and Dec~5 next step.}
+\begin{itemize}\setlength{\itemsep}{0.12em}\footnotesize
+\item v3 incomplete ($7/12$ PNG pairs); HPS/CLIP/PickScore/joint \textbf{not} logged on MPS IR runs.
+\item \textbf{No} BLIP-VQA on these frames; Equal-cat gate unchanged ($0.6135$ / $0.7427$).
+\item Amortizing IR-TTO latents on $8$ pairs fails holdout identity ($-10.1\%$ relative MSE).
+\item Dec~5 path: joint ${\sim}50$-pt / multi-reward ReNO teacher screen on GPU
+  (\textbf{not} IR-only); notebook readiness in
+  \path{artifacts/dec5\_kernel\_push\_ready\_2026-12-01.json}.
+\item Protocol record: \path{artifacts/ir\_only\_vs\_reno\_protocol\_2026-12-01.json}.
+\end{itemize}

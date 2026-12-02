@@ -1,0 +1,23 @@
+{
+  "schema": "m2-multisample-val-probe-v1",
+  "ts": "2026-12-02T09:19:13.962283+00:00",
+  "ckpt": "artifacts/teacher_joint_m2_partial_2026-12-01/m2_w32_ld16_zinit_last.pt",
+  "export": "artifacts/mapper_export_expscale_partial_v1",
+  "n_val": 64,
+  "k": 8,
+  "device": "cpu",
+  "held_out_vqa": false,
+  "not_a_promotion": true,
+  "oracle_selector": "latent_mse_to_teacher_zstar",
+  "identity_mse": 0.040736593306064606,
+  "prior_mean_mse": 0.04065569490194321,
+  "mean_of_k_mse": 0.040656801698787604,
+  "best_of_k_oracle_mse": 0.040639749211550225,
+  "rel_vs_identity": {
+    "prior_mean": 0.0019858902661199036,
+    "mean_of_k": 0.001958720668601498,
+    "best_of_k_oracle": 0.002377324333106755
+  },
+  "note": "Oracle best-of-K uses teacher z* MSE as selector \u2014 not BLIP-VQA, not reward. If best-of-K still \u2248 identity, CVAE prior does not cover useful residuals on this export. Equal-cat bar remains 0.6135.",
+  "wall_sec": 4.380133152008057
+}

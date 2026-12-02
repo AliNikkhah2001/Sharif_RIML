@@ -1,0 +1,18 @@
+{
+  "schema": "amortize-tto-union-config-v1",
+  "code_version": "amortize-tto-union-v1",
+  "ts": "2026-12-01T10:48:19.704615+00:00",
+  "sources": {
+    "v2": "artifacts/short_tto_mps_v2/images",
+    "v3": "artifacts/short_tto_mps_v3/images"
+  },
+  "wait_for": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/short_tto_mps_v3/summary.json",
+  "out": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/amortize_tto_union",
+  "dedupe": "prompt_id; keep v3 only when latent MSE is strictly larger; ties keep v2",
+  "split_order": "canonical 15-gate order, then last n//4 via amortize_tto_targets.split_records",
+  "device": "cpu",
+  "clears_random_0_6135": false,
+  "equal_cat_random": 0.6135,
+  "v2_holdout_relative_improvement": -0.10117638931752301,
+  "expectation": "Control fit on ImageReward short-TTO latents. v2 holdout was -10.1% versus identity. This union is not a path to Equal-cat BLIP-VQA."
+}

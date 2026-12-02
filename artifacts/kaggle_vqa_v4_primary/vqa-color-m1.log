@@ -1,0 +1,29 @@
+  0%|          | 0/8 [00:00<?, ?it/s]start VQA1/8!
+Number of Processed Images: 60
+  0%|          | 0/8 [00:01<?, ?it/s]
+Traceback (most recent call last):
+  File "/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP_vqa.py", line 131, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP_vqa.py", line 94, in main
+    answer_tmp = VQA_main(f"{out_dir}/annotation{i + 1}{order}/",
+                          f"{out_dir}/annotation{i + 1}{order}/VQA/")
+  File "/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP/train_vqa_func.py", line 200, in VQA_main
+    config = yaml.load(open(config, 'r'), Loader=yaml.Loader)
+  File "/usr/local/lib/python3.13/dist-packages/ruamel/yaml/main.py", line 1089, in load
+    error_deprecation('load', 'load', arg=_error_dep_arg, comment=_error_dep_comment)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/ruamel/yaml/main.py", line 1043, in error_deprecation
+    raise AttributeError(s, name=None)
+AttributeError: 
+"load()" has been removed, use
+
+  yaml = YAML(typ='rt')
+  yaml.load(...)
+
+and register any classes that you use, or check the tag attribute on the loaded data,
+instead of file "/kaggle/working/vqa-followup-vqav4/BLIPvqa_eval/BLIP/train_vqa_func.py", line 200
+
+    config = yaml.load(open(config, 'r'), Loader=yaml.Loader)
+
+

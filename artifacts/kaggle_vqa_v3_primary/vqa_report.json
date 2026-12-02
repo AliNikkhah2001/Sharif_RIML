@@ -1,0 +1,114 @@
+{
+  "schema": "vqa-followup-report-v1",
+  "tag": "vqav3",
+  "steps": [
+    {
+      "step": "mounts",
+      "elapsed": 2.1111256730000036,
+      "heldout": "/kaggle/input/notebooks/alinikkhah2001/heldout-eval-pipeline-heldoutv9/eval-pipeline-heldoutv9",
+      "compbench": "/kaggle/input/datasets/alinikkhah2001/t2i-compbench-blipvqa-4aa4042",
+      "ckpt": "/kaggle/input/datasets/alinikkhah2001/blip-vqa-capfilt-large-official",
+      "input_children": [
+        "datasets",
+        "notebooks"
+      ],
+      "notebook_children": [
+        "alinikkhah2001"
+      ]
+    },
+    {
+      "step": "compbench_verified",
+      "elapsed": 2.307784072000004
+    },
+    {
+      "step": "checkpoint",
+      "elapsed": 2.3100014569999985,
+      "path": "/kaggle/input/datasets/alinikkhah2001/blip-vqa-capfilt-large-official/model_base_vqa_capfilt_large.pth",
+      "bytes": 1446244375
+    },
+    {
+      "step": "images_ready",
+      "elapsed": 4.066498156000023,
+      "n_records": 720,
+      "methods": [
+        "m1",
+        "m2",
+        "random",
+        "teacher"
+      ],
+      "pngs": 720
+    },
+    {
+      "step": "bert_ready",
+      "elapsed": 13.196276079000029,
+      "path": "/kaggle/working/vqa-followup-vqav3/staging/bert_tokenizer"
+    },
+    {
+      "step": "pip_eval_deps",
+      "elapsed": 24.334976565000034,
+      "code": 0
+    },
+    {
+      "step": "spacy_model",
+      "elapsed": 48.325211155000034
+    },
+    {
+      "step": "evaluator_adapted",
+      "elapsed": 48.68238212900002,
+      "patch": {
+        "description": "Local checkpoint, explicit weights_only, disable checkpoint URL, local tokenizer, fail-closed gradient-checkpoint shim, transformers chunking import shim, log missing/unexpected keys; scoring unchanged but equivalence unverified.",
+        "files": {
+          "models/blip.py": {
+            "original_sha256": "118f1f96297af174d665fb75a62ce6f93c8451a8681458fff5a4240f444d27ea",
+            "modified_sha256": "9fe687ca5cae2cb30273cd07277d7afad143828016d979067d28dbf9b8cfcc6f"
+          },
+          "models/blip_vqa.py": {
+            "original_sha256": "00d79b488ea5c675e2c16d0f57d61df6c402d601f0537676a8adb4f933036792",
+            "modified_sha256": "8d4b9bdb76d7184802b1f956e3a86a5cece4598a1e41cbfce28d336a60487bec"
+          },
+          "models/vit.py": {
+            "original_sha256": "c16ef04bd471dc4d6ea1cae57982891670949bd9117ad209750bc88622539454",
+            "modified_sha256": "0fd7d47c458e0d45b69d3dc54ebf4133ca0de7750f2c30a81f2a0b9cef81e287"
+          },
+          "models/med.py": {
+            "original_sha256": "faf785d868e0f758a27cc621c238a762e1c870328ac104e178d8c7f9db9b9159",
+            "modified_sha256": "e3747b498ecec1fa5c28dd62c32e4add3a55ce5fa4f80f192229f7f01a276d44"
+          },
+          "configs/vqa.yaml": {
+            "original_sha256": "de17d2a8c819b5cf70108359c3a80533eb7ea8f22767aeca30bc42f27bb16830",
+            "modified_sha256": "f464815244b4d467c0e441a86050a4d309e14bd8ca11c0ec7b2b56053a8f08c8"
+          }
+        }
+      }
+    },
+    {
+      "step": "vqa_staged",
+      "elapsed": 50.206474851999985,
+      "n_runs": 12,
+      "runs": [
+        "color-m1",
+        "color-m2",
+        "color-random",
+        "color-teacher",
+        "shape-m1",
+        "shape-m2",
+        "shape-random",
+        "shape-teacher",
+        "texture-m1",
+        "texture-m2",
+        "texture-random",
+        "texture-teacher"
+      ]
+    },
+    {
+      "step": "heldout_extract_removed",
+      "elapsed": 50.29824593500001
+    }
+  ],
+  "errors": [
+    "BLIP_vqa failed: color-m1; see vqa-color-m1.log\nTraceback (most recent call last):\n  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/BLIP_vqa.py\", line 14, in <module>\n    from BLIP.train_vqa_func import VQA_main\n  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 30, in <module>\n    from models.blip_vqa import blip_vqa\n  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/models/blip_vqa.py\", line 2, in <module>\n    from models.med import BertConfig, BertModel, BertLMHeadModel\n  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/models/med.py\", line 39, in <module>\n    from transformers.modeling_utils import (\n    ...<3 lines>...\n    )\nImportError: cannot import name 'find_pruneable_heads_and_indices' from 'transformers.modeling_utils' (/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py)\n"
+  ],
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_23/1133416650.py\", line 221, in <cell line: 0>\n    raise RuntimeError('BLIP_vqa failed: ' + run_dir.name + '; see ' + log_path.name + '\\n' + tail[-1500:])\nRuntimeError: BLIP_vqa failed: color-m1; see vqa-color-m1.log\nTraceback (most recent call last):\n  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/BLIP_vqa.py\", line 14, in <module>\n    from BLIP.train_vqa_func import VQA_main\n  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 30, in <module>\n    from models.blip_vqa import blip_vqa\n  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/models/blip_vqa.py\", line 2, in <module>\n    from models.med import BertConfig, BertModel, BertLMHeadModel\n  File \"/kaggle/working/vqa-followup-vqav3/BLIPvqa_eval/models/med.py\", line 39, in <module>\n    from transformers.modeling_utils import (\n    ...<3 lines>...\n    )\nImportError: cannot import name 'find_pruneable_heads_and_indices' from 'transformers.modeling_utils' (/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py)\n\n",
+  "elapsed_seconds": 83.39641466199998
+}

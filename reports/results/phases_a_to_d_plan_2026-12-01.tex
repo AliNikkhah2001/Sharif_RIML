@@ -1,0 +1,194 @@
+\subsection*{Research execution steps: Phases A--D}
+\label{sec:phases-a-d}
+\providecommand{\tbd}{\textsc{tbd}}
+\providecommand{\pendingdash}{---}
+\noindent\textit{Authoritative forward protocol after the 2026-12-01 IR-vs-binding
+falsifications (\S\ref{sec:ir-vs-binding}).
+This subsection is the committed research order --- not a results dump.}
+\textsc{TBD} cells and em-dashes (\pendingdash) are \textbf{empty post-run slots}:
+fill only from landed artifacts. Do not invent BLIP/VQA, galleries, or metrics.
+
+\paragraph{Pipeline (strict order).}
+\begin{center}\footnotesize
+\begin{tabular}{@{}c@{\,}c@{\,}c@{\,}c@{\,}c@{\,}c@{\,}c@{}}
+A gate & $\to$ & B teacher & $\to$ & C sealed VQA & $\to$ & D amortize \\
+\end{tabular}
+\end{center}
+{\footnotesize
+\noindent\textbf{A} joint four-reward short ReNO noun screen
+$\to$ \textbf{B} full joint $(z_0,e(p),z^*)$ dataset
+$\to$ \textbf{C} sealed Equal-cat Disentangled BLIP-VQA
+$\to$ \textbf{D} true HyperNoise reward-tilt (M1$\to$M2$\to$M3), then re-score.
+Do not enter B without A pass (or documented override);
+do not enter D until A--C show joint teachers buy binding/VQA.}
+
+\paragraph{Already measured (context only; not Phase A--D outcomes).}
+\begin{itemize}\setlength{\itemsep}{0.08em}\footnotesize
+\item Supervised MSE-to-$z^*$ residual / misnamed ``HyperNoise'' stays near identity
+  (${\sim}0.0415$; promote MSE~$\ll 0.03$ unmet).
+\item IR-only short TTO: mean $\Delta$IR $+0.91$ (v2) with recurring CompBench-style
+  binding failures (\S\ref{sec:ir-vs-binding}); $\Delta$IR is \textbf{not} a pass.
+\item Bottleneck residual MLP train/val diagnostic: train MSE ${\sim}{+}64\%$ vs identity
+  by ep\,8; val never beats identity (last $-1.2\%$); memorization, not sealed BLIP
+  (\S\ref{sec:bottleneck-mlp-train-val}).
+\item Amortizing IR-TTO latents worsens holdout MSE ($-10.1\%$ relative vs identity).
+\item Sealed Equal-cat Disentangled BLIP-VQA baselines remain
+  random $0.6135$ / teacher $0.7427$ (\texttt{vqav9});
+  \textbf{no new sealed BLIP} is claimed in this plan section.
+\item Noun-min BoN clear feat / gate-noun proxy lifts
+  (\S\ref{sec:enhancement-campaign-bon}) are inference diagnostics only ---
+  they do \textbf{not} fill Phase A--D result slots.
+\end{itemize}
+
+% ---------- Phase A ----------
+\subsubsection*{Phase A --- Joint four-reward short ReNO gate (binding screen)}
+\label{sec:phase-a}
+\noindent{\footnotesize\textit{Goal:} cheap GPU screen that joint (not IR-only) ReNO
+can fix CompBench-style noun binding before paying for 1{,}440 teachers.}
+
+\paragraph{Setup (fixed).}
+\begin{itemize}\setlength{\itemsep}{0.06em}\footnotesize
+\item Generator: frozen SD-Turbo FP16; \textbf{1-step}; guidance $0$; $512\times512$.
+\item Teacher: joint ReNO, $50$ scoring points / $49$ SGD updates
+  (lr~$=5$, momentum $0.9$, Nesterov, grad-norm clip $0.1$).
+\item Rewards: HPS$\times 5$ $+$ ImageReward$\times 1$ $+$ CLIP$\times 1$ $+$ PickScore$\times 0.05$.
+\item Saved latent: \textbf{joint weighted-loss argmin}
+  --- \emph{not} the ImageReward-only trajectory index.
+\item Screen: $15$ \texttt{vqav9} gate prompts $\times$ $1$ seed.
+\item Notebooks: \path{notebooks/kaggle\_short\_reno\_gate},
+  \path{notebooks/colab\_short\_reno\_gate}.
+\item Budget: ${\sim}0.3$--$1$ GPU-h.
+\end{itemize}
+
+\paragraph{Pass rule (binding, not IR).}
+Noun Read must hold on the four hard prompts below
+(bird present; square tin; conical volcano; stoplights$\neq$lanterns).
+$\Delta$IR alone does \textbf{not} pass Phase~A.
+Fifteen gate images are \textbf{not} an Equal-cat mean.
+
+{\footnotesize
+\noindent\begin{tabular}{@{}p{0.55\linewidth}p{0.38\linewidth}@{}}
+\toprule
+Post-run slot & Status \\
+\midrule
+$n_{\mathrm{ok}}$ completed / $15$ & \pendingdash\ /\ \tbd \\
+Noun Read ledger (table below) & empty until PNGs \\
+\texttt{joint\_best} vs \texttt{ir\_best} index & \pendingdash \\
+Wall time (GPU-h) & \pendingdash \\
+Phase A verdict (pass / fail / override) & \pendingdash \\
+\bottomrule
+\end{tabular}\par}
+
+\vspace{0.3em}
+{\footnotesize
+\noindent\begin{tabular}{@{}llp{0.22\linewidth}@{}}
+\toprule
+Prompt & Noun gate & Pass? \\
+\midrule
+\texttt{color\_val:136} & bird present & \pendingdash \\
+\texttt{shape\_val:83} & square tin & \pendingdash \\
+\texttt{shape\_val:181} & conical volcano & \pendingdash \\
+\texttt{color\_val:281} & stoplights $\neq$ lanterns & \pendingdash \\
+\bottomrule
+\end{tabular}\par
+\noindent{\footnotesize\label{tab:phase-a-noun}
+Phase~A noun Read ledger --- empty until gate PNGs land.}\par}
+
+% ---------- Phase B ----------
+\subsubsection*{Phase B --- Full joint teacher dataset}
+\label{sec:phase-b}
+\noindent{\footnotesize\textit{Goal:} build the amortizable joint teacher corpus
+with the same objective that passed (or overrode) Phase~A.}
+
+\paragraph{Protocol.}
+\begin{itemize}\setlength{\itemsep}{0.06em}\footnotesize
+\item Prompts: T2I-CompBench Color / Shape / Texture.
+\item Scale: $120$ prompts $\times$ $12$ seeds $=1{,}440$ pairs;
+  prompt-disjoint $90/15/15$ split.
+\item Teacher: \textbf{same} $50$-point joint four-reward ReNO as Phase~A
+  (joint weighted-loss argmin; not IR-only).
+\item Gate: proceed \textbf{only after} Phase~A noun gate passes,
+  or an explicitly documented override naming who/why.
+\item Budget: ${\sim}30$--$45$ GPU-h.
+\end{itemize}
+
+{\footnotesize
+\noindent\begin{tabular}{@{}p{0.55\linewidth}p{0.38\linewidth}@{}}
+\toprule
+Post-run slot & Status \\
+\midrule
+$n_{\mathrm{pairs}}$ landed / $1{,}440$ & \pendingdash\ /\ \tbd \\
+Mean optimization seconds / pair & \pendingdash \\
+Identity validation MSE of export & \pendingdash \\
+\bottomrule
+\end{tabular}\par}
+
+% ---------- Phase C ----------
+\subsubsection*{Phase C --- Sealed Equal-cat Disentangled BLIP-VQA}
+\label{sec:phase-c}
+\noindent{\footnotesize\textit{Goal:} sealed promote gate on official CompBench
+Disentangled BLIP-VQA --- the only alignment metric that can promote.}
+
+\paragraph{Protocol.}
+\begin{itemize}\setlength{\itemsep}{0.06em}\footnotesize
+\item Evaluator: official CompBench \textbf{Disentangled BLIP-VQA} only.
+\item Forbidden as promote gate: CLIP similarity; VLM API scores;
+  Phase~A's fifteen images as Equal-cat.
+\item Bar: Equal-cat $\ge 0.6435$ ($=$ random $0.6135+0.03$).
+\item Teacher reference: $0.7427$ from \texttt{vqav9} (kept as context).
+\item Table below may keep measured random/teacher baselines;
+  \textbf{Mapper} and \textbf{Recovery\%} stay empty until Phase~D re-score.
+\item \textbf{No Phase~C mapper numbers are filled here.}
+\end{itemize}
+
+{\footnotesize
+\noindent\begin{tabular}{@{}lcc@{}}
+\toprule
+Method & Equal-cat & Recovery\% \\
+\midrule
+Random (\texttt{vqav9}) & $0.6135$ & --- \\
+Teacher (\texttt{vqav9}) & $0.7427$ & $100$ (ref.) \\
+Mapper (post Phase~D) & \pendingdash & \pendingdash \\
+Bar ($\ge 0.6435$) & target & --- \\
+\bottomrule
+\end{tabular}\par
+\noindent{\footnotesize\label{tab:phase-c-vqa}
+Phase~C sealed Equal-cat: baselines only;
+mapper / Recovery pending --- not invented.}\par}
+
+% ---------- Phase D ----------
+\subsubsection*{Phase D --- Amortize / true HyperNoise reward-tilt}
+\label{sec:phase-d}
+\noindent{\footnotesize\textit{Goal:} replace $49$-step teacher cost with a prompt-conditioned
+mapper trained on joint teachers --- prefer true reward-tilt over MSE-to-$z^*$.}
+
+\paragraph{Entry and training rules.}
+\begin{itemize}\setlength{\itemsep}{0.06em}\footnotesize
+\item Enter \textbf{only after} Phases~A--C show that joint teachers buy
+  binding / sealed VQA.
+\item Train on joint $(z_0,e(p),z^*)$ --- \textbf{not} MSE-to-IR-TTO
+  (that holdout was $-10.1\%$ relative vs identity).
+\item Prefer \textbf{true} reward-tilt amortization (HyperNoise semantics)
+  over supervised MSE-to-$z^*$.
+\item Mapper order: M1 residual $\to$ M2 CVAE $\to$ M3 conditional diffusion.
+\item After training: re-run sealed Disentangled BLIP-VQA on the mapper;
+  report latency vs the $49$-step teacher.
+\end{itemize}
+
+{\footnotesize
+\noindent\begin{tabular}{@{}p{0.55\linewidth}p{0.38\linewidth}@{}}
+\toprule
+Post-run slot & Status \\
+\midrule
+Validation MSE (mapper) & \pendingdash \\
+Equal-cat BLIP-VQA (mapper) & \pendingdash \\
+Latency vs $49$-step teacher & \pendingdash \\
+\bottomrule
+\end{tabular}\par}
+
+\paragraph{Honesty fence.}
+Phases~A--D commit compute order and acceptance rules only.
+Empty slots must stay empty until artifacts land.
+Do not promote on IR lift, validation MSE alone,
+or fifteen gate images as Equal-cat.
+No Phase~A--D numeric outcome is claimed in this document yet.

@@ -1,0 +1,17 @@
+% AUTO from artifacts/kaggle_vqa_v9_primary/vqa_summary.json
+% Official CompBench Disentangled BLIP-VQA means (compatibility-adapted evaluator).
+\begin{center}\footnotesize\begin{tabular}{lrrrr}
+\toprule
+Category & Random & Teacher & M1 & M2 \\
+\midrule
+color & 0.6975 & 0.7561 & 0.6947 & 0.6929 \\
+shape & 0.6198 & 0.7088 & 0.6131 & 0.6025 \\
+texture & 0.5232 & 0.7633 & 0.4593 & 0.4691 \\
+\bottomrule
+\end{tabular}
+\par\vspace{0.3em}\parbox{0.95\linewidth}{\footnotesize Source: \path{artifacts/kaggle\_vqa\_v9\_primary/vqa\_summary.json}. n\_records=720; M3 excluded if soft-failed. Do not invent recovery without a predeclared teacher-gain gate.}
+\end{center}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/measured/heldout_vqa_by_category.pdf}\\[0.25em]
+\parbox{0.95\linewidth}{\footnotesize Same audited category$\times$method means (compatibility-adapted Disentangled BLIP-VQA).}
+\end{center}

@@ -1,0 +1,28 @@
+{
+  "pair_id": "e5e177f2dcdf62cbde163e826363a2991c34f7f7b7aa7c48018a576fa7a3f4a2",
+  "path": "artifacts/teacher_test_180_v1/pairs/e5e177f2dcdf62cbde163e826363a2991c34f7f7b7aa7c48018a576fa7a3f4a2/image.png",
+  "prompt": "a brown log and a green moss",
+  "prompt_id": "color_val:220",
+  "seed": "5698976088129421594",
+  "split": "test",
+  "category": "color",
+  "best_index": 49,
+  "weighted_reward_loss": 48.21875,
+  "losses": {
+    "CLIP": 43.59375,
+    "HPS": 0.6689453125,
+    "ImageReward": 0.9306640625,
+    "PickScore": 7.0625
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 2,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/002_color_e5e177f2dc.png"
+}

@@ -1,0 +1,33 @@
+{
+  "shard0": {
+    "exists": true,
+    "root": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_fresh12_outputs/shard0/extracted/teacher-fresh11-shard-0-of-2/dataset",
+    "n_records": 633,
+    "status": "complete",
+    "present": 633,
+    "missing": 0
+  },
+  "shard1": {
+    "exists": true,
+    "root": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/kaggle_fresh15_shard1/teacher-fresh14-shard-1-of-2/dataset",
+    "n_records": 627,
+    "status": "complete",
+    "present": 627,
+    "missing": 0
+  },
+  "merged": {
+    "exists": true,
+    "root": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/teacher_merged_1260_v1",
+    "n_records": 1260,
+    "status": "complete",
+    "present": 1260,
+    "missing": 0
+  },
+  "export": {
+    "exists": true,
+    "root": "/Users/alinikkhah/Documents/RIML/Intro/artifacts/mapper_real_export_v1",
+    "train_pairs": 1080,
+    "validation_pairs": 180,
+    "text_dim": 1024
+  }
+}

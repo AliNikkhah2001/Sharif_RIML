@@ -1,0 +1,29 @@
+{
+  "files": {
+    "train": "cda45c85c378a306998a6fcfec29fd3766e83fb68b851f980e8be671d07c0a4b",
+    "validation": "77d6ddefa74ef65348c249d3856db5fc426304ad93790b12c9be346ff6645813"
+  },
+  "prompts": [
+    {
+      "group_id": "ga",
+      "id": "a",
+      "noise_seeds": [
+        "1",
+        "2"
+      ],
+      "split": "train",
+      "text": "red cube"
+    },
+    {
+      "group_id": "gb",
+      "id": "b",
+      "noise_seeds": [
+        "3",
+        "4"
+      ],
+      "split": "validation",
+      "text": "blue tree"
+    }
+  ],
+  "schema": "mapper-synthetic-fixture-v1"
+}

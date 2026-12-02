@@ -1,0 +1,35 @@
+{
+  "schema": "same-vs-cross-prompt-v1",
+  "ts": "2026-11-30T15:55:52.541856+00:00",
+  "n_rows": 807,
+  "n_multi_seed_prompts": 256,
+  "same_prompt": {
+    "label": "same_prompt_held_seed",
+    "n_train": 408,
+    "n_val": 256,
+    "identity": 0.04218413680791855,
+    "best": 0.04218413680791855,
+    "gap": 0.0
+  },
+  "cross_prompt": {
+    "label": "cross_prompt",
+    "n_train": 527,
+    "n_val": 137,
+    "identity": 0.04145631566643715,
+    "best": 0.04145631566643715,
+    "gap": 0.0
+  },
+  "shuffled_control": {
+    "label": "cross_prompt_shuffled_train_y",
+    "n_train": 527,
+    "n_val": 137,
+    "identity": 0.04145631566643715,
+    "best": 0.04145631566643715,
+    "gap": 0.0
+  },
+  "interpretation": {
+    "if_same_gap_gt_cross": "memorization/transfer issue",
+    "if_both_near_zero_gap": "target nearly unpredictable / identity-optimal",
+    "if_same_still_far_from_0_03": "even oracle in-prompt amortization insufficient for promote gate"
+  }
+}

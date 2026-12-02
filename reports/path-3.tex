@@ -1,0 +1,45 @@
+\section{Research path: adaptive refinement}
+\label{sec:path}
+\textbf{Proposed only; no results.} Every statement below is a hypothesis. Alignment at a fixed average cost is \textbf{TBD/BLOCKED}.
+
+\textbf{Hypothesis.} Allocating additional mapper passes to difficult inputs improves alignment at a fixed average inference cost. Adaptive computation time studies input-dependent compute in RNNs \cite{act}. Denoising early-exit methods (e.g.\ AdaDiff) stop \emph{denoiser depth} from prediction uncertainty \cite{adadiff}; that is a different object from a residual noise-mapper pass.
+
+\begin{center}
+\resizebox{0.55\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\tiny\mdseries, node distance=2.8mm and 3.2mm,
+  box/.style={draw,rounded corners=1.5pt,align=center,inner sep=2pt,minimum height=6mm,font=\sffamily\tiny\mdseries},
+  arr/.style={-{Latex[length=1.3mm]},semithick}]
+\node[box] (z0) {$z_0=z$};
+\node[box,right=of z0,fill=accent!12] (g) {$g_\theta$ update\\$z_{k+1}=z_k+\widehat\Delta_k$};
+\node[box,right=of g] (risk) {risk head\\$\widehat e$ (detached)};
+\node[box,below=of risk] (stop) {stop if $\widehat e<\tau$\\else continue ($\le K$)};
+\node[box,left=of stop] (out) {$\hat z^*$};
+\draw[arr] (z0) -- (g);
+\draw[arr] (g) -- (risk);
+\draw[arr] (risk) -- (stop);
+\draw[arr] (stop) -- (out);
+\draw[arr,dashed] (stop.east) to[bend left=25] node[right,font=\sffamily\tiny\mdseries]{hard cases} (g.east);
+\end{tikzpicture}}
+\par\smallskip
+\parbox{0.92\linewidth}{\footnotesize Figure~P3. Shared residual updates with a detached risk head that only chooses the number of passes. The stopping rule never sees $z^*$ or VQA.}
+\end{center}
+
+\textbf{Related work (why these baselines).}
+HyperNoise and LeNO amortize reward-aligned noise updates in one (or few) forward residual(s), without a detached multi-pass risk policy on stored ReNO pairs \cite{hypernoise,leno}. AdaDiff and related early-exit diffusion schedulers adapt \emph{sampling} compute \cite{adadiff,earlyexit}; Path~3 adapts \emph{mapper} passes against a fixed teacher target.
+PonderNet is the classical learned ``ponder'' mechanism \cite{pondernet}. A 2026-11-22 amortization survey found no paper that uses a detached risk head to choose a variable number of residual mapper passes imitating ReNO $\Delta$ \cite{lithyper}.
+
+\textbf{Method change.} \path{src/path3_refinement.py} fixes four shared updates, $z_0=z$ and $z_{k+1}=z_k+g_\theta(z_k,z,e(p),k)$, with intermediate supervision against the teacher. An auxiliary head predicts $\log(1+e)$ from a detached state. Checkpoint selection is minimum validation four-step latent MSE. Logged diagnostics (MSE, step counts, latency, risk calibration) are not VQA.
+
+\textbf{Parameter sweep.} \pathconfig: trials~$1$--$3$ use width~$16$, risk weight~$0.1$, batch~$8$, lr~$10^{-3}$, $20$~epochs, seeds $\{42,43,44\}$, thresholds $\{0,0.05,0.1,0.2,0.4,0.8,1.6,100\}$ under mean-step budget~$2$. Compare fixed $1/2/4$ passes, adaptive policies, and matched-histogram random policies. Trial~$0$ is synthetic only.
+
+\textbf{Acceptance evidence needed.} Promote a threshold only after official paired VQA \cite{compbench}, latent MSE, correction-norm drift, risk calibration, step histograms, mean/tail latency and peak memory, against identity, the teacher, one-pass M1, fixed passes and matched random allocation. If fixed or random matches adaptive at comparable cost, the practical hypothesis is weakened. Figures are \textbf{TBD/BLOCKED}.
+
+\textbf{Risks.} Predicted latent error may not track alignment. Later passes can degrade outputs. Do not confuse mapper passes with reward-gradient ReNO updates.
+
+\newcommand{\pathbibliography}{%
+\bibitem{act} Graves. \emph{Adaptive Computation Time for Recurrent Neural Networks}. 2016. \href{https://arxiv.org/abs/1603.08983}{arXiv:1603.08983}.
+\bibitem{adadiff} Tang et al. \emph{AdaDiff}. 2023. \href{https://arxiv.org/abs/2309.17074}{arXiv:2309.17074}.
+\bibitem{earlyexit} Moon et al. \emph{A Simple Early Exiting Framework for Accelerated Sampling in Diffusion Models}. 2024. \href{https://arxiv.org/abs/2408.05927}{arXiv:2408.05927}.
+\bibitem{pondernet} Banino et al. \emph{PonderNet}. 2021. \href{https://arxiv.org/abs/2107.05407}{arXiv:2107.05407}.
+\bibitem{leno} Kim, Kim and Ye. \emph{LeNO}. 2026. \href{https://arxiv.org/abs/2611.06255}{arXiv:2611.06255}.
+}

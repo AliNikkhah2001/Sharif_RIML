@@ -1,0 +1,88 @@
+{
+  "schema": "noun-min-bon-select-v2",
+  "ts": "2026-12-02T12:37:42.750927+00:00",
+  "n": 16,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.08132266998291016,
+  "frac_noun_min_improves": 1.0,
+  "mean_delta_noun_product": 0.027580397157520586,
+  "frac_noun_product_improves": 1.0,
+  "results": [
+    {
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "nouns": [
+        "brown bird",
+        "blue bear"
+      ],
+      "required": [
+        "bird"
+      ],
+      "n": 16,
+      "identity": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.27479174733161926,
+        "noun_min": 0.17114102840423584,
+        "noun_product": 0.04201916170449849,
+        "noun_sims": [
+          0.17114102840423584,
+          0.245523601770401
+        ]
+      },
+      "pick_ir": {
+        "k": 0,
+        "ir": null,
+        "clip_full": 0.27479174733161926,
+        "noun_min": 0.17114102840423584,
+        "noun_product": 0.04201916170449849,
+        "noun_sims": [
+          0.17114102840423584,
+          0.245523601770401
+        ]
+      },
+      "pick_noun_min": {
+        "k": 11,
+        "ir": null,
+        "clip_full": 0.3361205756664276,
+        "noun_min": 0.252463698387146,
+        "noun_product": 0.06478808945966819,
+        "noun_sims": [
+          0.25662338733673096,
+          0.252463698387146
+        ]
+      },
+      "pick_noun_product": {
+        "k": 12,
+        "ir": null,
+        "clip_full": 0.3602266311645508,
+        "noun_min": 0.23322007060050964,
+        "noun_product": 0.06959955886201907,
+        "noun_sims": [
+          0.23322007060050964,
+          0.2984286844730377
+        ]
+      },
+      "pick_clip": {
+        "k": 12,
+        "ir": null,
+        "clip_full": 0.3602266311645508,
+        "noun_min": 0.23322007060050964,
+        "noun_product": 0.06959955886201907,
+        "noun_sims": [
+          0.23322007060050964,
+          0.2984286844730377
+        ]
+      },
+      "delta_noun_min": 0.08132266998291016,
+      "delta_noun_product": 0.027580397157520586,
+      "delta_ir": null,
+      "grid": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_136/samples/color_val_136_grid.png",
+      "nounmin_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_136/samples/color_val_136_nounmin_best.png",
+      "nounprod_best_png": "artifacts/reports/noun_product_bon_hard_2026-12-02/per_prompt/color_val_136/samples/color_val_136_nounprod_best.png"
+    }
+  ],
+  "wall_sec": 20.312652111053467
+}

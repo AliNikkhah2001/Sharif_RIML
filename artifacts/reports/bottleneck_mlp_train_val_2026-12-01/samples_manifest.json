@@ -1,0 +1,70 @@
+{
+  "pairs": [
+    {
+      "split": "train",
+      "prompt_id": "color_train:365",
+      "seed": "9000052081796579361",
+      "prompt": "a gray elephant and a pink flamingo",
+      "category": "",
+      "grid": "artifacts/reports/bottleneck_mlp_train_val_2026-12-01/samples/train_color_train_365_90000520_grid.png",
+      "latent_mse_identity": 0.05041622743010521,
+      "latent_mse_mlp_best": 0.048746928572654724,
+      "latent_mse_mlp_last": 0.014408521354198456
+    },
+    {
+      "split": "train",
+      "prompt_id": "color_train:370",
+      "seed": "10642310212814812423",
+      "prompt": "a red bird and a blue cardinal",
+      "category": "",
+      "grid": "artifacts/reports/bottleneck_mlp_train_val_2026-12-01/samples/train_color_train_370_10642310_grid.png",
+      "latent_mse_identity": 0.05012098699808121,
+      "latent_mse_mlp_best": 0.046395786106586456,
+      "latent_mse_mlp_last": 0.010899416171014309
+    },
+    {
+      "split": "train",
+      "prompt_id": "color_train:490",
+      "seed": "16298450592879153693",
+      "prompt": "a black bear and a brown nose",
+      "category": "",
+      "grid": "artifacts/reports/bottleneck_mlp_train_val_2026-12-01/samples/train_color_train_490_16298450_grid.png",
+      "latent_mse_identity": 0.05902503803372383,
+      "latent_mse_mlp_best": 0.05473581701517105,
+      "latent_mse_mlp_last": 0.016874181106686592
+    },
+    {
+      "split": "eval",
+      "prompt_id": "color_val:146",
+      "seed": "4238949377529280940",
+      "prompt": "a green bus and a yellow tree",
+      "category": "",
+      "grid": "artifacts/reports/bottleneck_mlp_train_val_2026-12-01/samples/eval_color_val_146_42389493_grid.png",
+      "latent_mse_identity": 0.04147091507911682,
+      "latent_mse_mlp_best": 0.04157378897070885,
+      "latent_mse_mlp_last": 0.04183805361390114
+    },
+    {
+      "split": "eval",
+      "prompt_id": "color_val:205",
+      "seed": "2066500903604319327",
+      "prompt": "a blue bird and a yellow canary",
+      "category": "",
+      "grid": "artifacts/reports/bottleneck_mlp_train_val_2026-12-01/samples/eval_color_val_205_20665009_grid.png",
+      "latent_mse_identity": 0.04199273884296417,
+      "latent_mse_mlp_best": 0.04205987975001335,
+      "latent_mse_mlp_last": 0.042915116995573044
+    },
+    {
+      "split": "eval",
+      "prompt_id": "color_val:21",
+      "seed": "5794534321862636711",
+      "prompt": "a brown elephant and a red suitcase",
+      "category": "",
+      "grid": "artifacts/reports/bottleneck_mlp_train_val_2026-12-01/samples/eval_color_val_21_57945343_grid.png",
+      "latent_mse_identity": 0.03388068452477455,
+      "latent_mse_mlp_best": 0.03415973484516144,
+      "latent_mse_mlp_last": 0.03450092673301697
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schema": "vqa-followup-report-v1",
+  "tag": "vqav5",
+  "steps": [
+    {
+      "step": "mounts",
+      "elapsed": 2.4044510169999853,
+      "heldout": "/kaggle/input/notebooks/alinikkhah2001/heldout-eval-pipeline-heldoutv9/eval-pipeline-heldoutv9",
+      "compbench": "/kaggle/input/datasets/alinikkhah2001/t2i-compbench-blipvqa-4aa4042",
+      "ckpt": "/kaggle/input/datasets/alinikkhah2001/blip-vqa-capfilt-large-official",
+      "input_children": [
+        "datasets",
+        "notebooks"
+      ],
+      "notebook_children": [
+        "alinikkhah2001"
+      ]
+    },
+    {
+      "step": "compbench_verified",
+      "elapsed": 2.779274725999983
+    },
+    {
+      "step": "checkpoint",
+      "elapsed": 2.7812522689999923,
+      "path": "/kaggle/input/datasets/alinikkhah2001/blip-vqa-capfilt-large-official/model_base_vqa_capfilt_large.pth",
+      "bytes": 1446244375
+    },
+    {
+      "step": "images_ready",
+      "elapsed": 4.862473950000009,
+      "n_records": 720,
+      "methods": [
+        "m1",
+        "m2",
+        "random",
+        "teacher"
+      ],
+      "pngs": 720
+    },
+    {
+      "step": "bert_ready",
+      "elapsed": 16.890119838000004,
+      "path": "/kaggle/working/vqa-followup-vqav5/staging/bert_tokenizer"
+    },
+    {
+      "step": "pip_eval_deps",
+      "elapsed": 40.33405648299998,
+      "code": 0,
+      "stderr_tail": "0, but you have huggingface-hub 0.36.2 which is incompatible.\ngradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.\nsentence-transformers 5.7.0 requires tokenizers>=0.19, but you have tokenizers 0.15.2 which is incompatible.\nsentence-transformers 5.7.0 requires transformers<6.0.0,>=4.41.0, but you have transformers 4.38.2 which is incompatible.\ndiffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"
+    },
+    {
+      "step": "yaml_backend",
+      "elapsed": 43.68010080100001,
+      "module": "/usr/local/lib/python3.13/dist-packages/yaml/__init__.py"
+    },
+    {
+      "step": "spacy_model",
+      "elapsed": 59.03257843899999
+    },
+    {
+      "step": "transformers_version",
+      "elapsed": 64.570746936,
+      "error": "cannot import name 'XetAuthorizationError' from 'huggingface_hub.errors' (/usr/local/lib/python3.13/dist-packages/huggingface_hub/errors.py)"
+    },
+    {
+      "step": "evaluator_adapted",
+      "elapsed": 65.12061667,
+      "patch": {
+        "description": "Local checkpoint, explicit weights_only, disable checkpoint URL, local tokenizer, fail-closed gradient-checkpoint shim, transformers chunking import shim, log missing/unexpected keys; scoring unchanged but equivalence unverified.",
+        "files": {
+          "models/blip.py": {
+            "original_sha256": "118f1f96297af174d665fb75a62ce6f93c8451a8681458fff5a4240f444d27ea",
+            "modified_sha256": "48bf6636d3a6b80601135dbf2dd5d57dd3d18f4c9a83366b25b1e786ba782beb"
+          },
+          "models/blip_vqa.py": {
+            "original_sha256": "00d79b488ea5c675e2c16d0f57d61df6c402d601f0537676a8adb4f933036792",
+            "modified_sha256": "8d4b9bdb76d7184802b1f956e3a86a5cece4598a1e41cbfce28d336a60487bec"
+          },
+          "models/vit.py": {
+            "original_sha256": "c16ef04bd471dc4d6ea1cae57982891670949bd9117ad209750bc88622539454",
+            "modified_sha256": "0fd7d47c458e0d45b69d3dc54ebf4133ca0de7750f2c30a81f2a0b9cef81e287"
+          },
+          "models/med.py": {
+            "original_sha256": "faf785d868e0f758a27cc621c238a762e1c870328ac104e178d8c7f9db9b9159",
+            "modified_sha256": "ae2ab74c794281b56d41aa442f9a64bcb09e3cef871d2230cc4e81a32ee82a9b"
+          },
+          "configs/vqa.yaml": {
+            "original_sha256": "de17d2a8c819b5cf70108359c3a80533eb7ea8f22767aeca30bc42f27bb16830",
+            "modified_sha256": "f464815244b4d467c0e441a86050a4d309e14bd8ca11c0ec7b2b56053a8f08c8"
+          }
+        }
+      }
+    },
+    {
+      "step": "vqa_staged",
+      "elapsed": 66.70573467,
+      "n_runs": 12,
+      "runs": [
+        "color-m1",
+        "color-m2",
+        "color-random",
+        "color-teacher",
+        "shape-m1",
+        "shape-m2",
+        "shape-random",
+        "shape-teacher",
+        "texture-m1",
+        "texture-m2",
+        "texture-random",
+        "texture-teacher"
+      ]
+    },
+    {
+      "step": "heldout_extract_removed",
+      "elapsed": 66.80163815699999
+    }
+  ],
+  "errors": [
+    "BLIP_vqa failed: color-m1; see vqa-color-m1.log\nTraceback (most recent call last):\n  File \"/kaggle/working/vqa-followup-vqav5/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 12, in <module>\n    import ruamel_yaml as yaml\nModuleNotFoundError: No module named 'ruamel_yaml'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/kaggle/working/vqa-followup-vqav5/BLIPvqa_eval/BLIP_vqa.py\", line 14, in <module>\n    from BLIP.train_vqa_func import VQA_main\n  File \"/kaggle/working/vqa-followup-vqav5/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 14, in <module>\n    import ruamel.yaml as yaml\nModuleNotFoundError: No module named 'ruamel.yaml'\n"
+  ],
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_23/2430711910.py\", line 240, in <cell line: 0>\n    raise RuntimeError('BLIP_vqa failed: ' + run_dir.name + '; see ' + log_path.name + '\\n' + tail[-1500:])\nRuntimeError: BLIP_vqa failed: color-m1; see vqa-color-m1.log\nTraceback (most recent call last):\n  File \"/kaggle/working/vqa-followup-vqav5/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 12, in <module>\n    import ruamel_yaml as yaml\nModuleNotFoundError: No module named 'ruamel_yaml'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/kaggle/working/vqa-followup-vqav5/BLIPvqa_eval/BLIP_vqa.py\", line 14, in <module>\n    from BLIP.train_vqa_func import VQA_main\n  File \"/kaggle/working/vqa-followup-vqav5/BLIPvqa_eval/BLIP/train_vqa_func.py\", line 14, in <module>\n    import ruamel.yaml as yaml\nModuleNotFoundError: No module named 'ruamel.yaml'\n\n",
+  "elapsed_seconds": 70.44954637699999
+}

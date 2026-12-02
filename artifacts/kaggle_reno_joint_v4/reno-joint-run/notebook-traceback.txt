@@ -1,0 +1,61 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_22/1015150632.py", line 30, in <cell line: 0>
+    run(manifest, root / 'diagnostic', 'joint')
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/reno-joint-run/code/src/reno_kaggle_diagnostic.py", line 209, in run
+    pipe, generate, preprocess, scores = load_objects(config['checkout'], config['roots'], config['revisions'], config['hashes'])
+                                         ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/reno-joint-run/code/src/reno_kaggle_diagnostic.py", line 78, in load_objects
+    from rewards.utils import clip_img_transform
+  File "/tmp/reno-inputs-cdhm20m1/reno/rewards/__init__.py", line 1, in <module>
+    from .utils import clip_img_transform, get_reward_losses
+  File "/tmp/reno-inputs-cdhm20m1/reno/rewards/utils.py", line 11, in <module>
+    from rewards.hps import HPSLoss
+  File "/tmp/reno-inputs-cdhm20m1/reno/rewards/hps.py", line 3, in <module>
+    from hpsv2.src.open_clip import create_model, get_tokenizer
+  File "/usr/local/lib/python3.13/dist-packages/hpsv2/src/open_clip/__init__.py", line 1, in <module>
+    from .coca_model import CoCa
+  File "/usr/local/lib/python3.13/dist-packages/hpsv2/src/open_clip/coca_model.py", line 15, in <module>
+    from .model import CLIPTextCfg, CLIPVisionCfg, _build_vision_tower, _build_text_tower
+  File "/usr/local/lib/python3.13/dist-packages/hpsv2/src/open_clip/model.py", line 18, in <module>
+    from .timm_model import TimmModel
+  File "/usr/local/lib/python3.13/dist-packages/hpsv2/src/open_clip/timm_model.py", line 12, in <module>
+    import timm
+  File "/usr/local/lib/python3.13/dist-packages/timm/__init__.py", line 2, in <module>
+    from .models import create_model, list_models, is_model, list_modules, model_entrypoint, \
+        is_scriptable, is_exportable, set_scriptable, set_exportable, has_pretrained_cfg_key, is_pretrained_cfg_key, \
+        get_pretrained_cfg_value, is_model_pretrained
+  File "/usr/local/lib/python3.13/dist-packages/timm/models/__init__.py", line 1, in <module>
+    from .beit import *
+  File "/usr/local/lib/python3.13/dist-packages/timm/models/beit.py", line 49, in <module>
+    from timm.data import IMAGENET_DEFAULT_MEAN, IMAGENET_DEFAULT_STD
+  File "/usr/local/lib/python3.13/dist-packages/timm/data/__init__.py", line 5, in <module>
+    from .dataset import ImageDataset, IterableImageDataset, AugMixDataset
+  File "/usr/local/lib/python3.13/dist-packages/timm/data/dataset.py", line 12, in <module>
+    from .parsers import create_parser
+  File "/usr/local/lib/python3.13/dist-packages/timm/data/parsers/__init__.py", line 1, in <module>
+    from .parser_factory import create_parser
+  File "/usr/local/lib/python3.13/dist-packages/timm/data/parsers/parser_factory.py", line 3, in <module>
+    from .parser_image_folder import ParserImageFolder
+  File "/usr/local/lib/python3.13/dist-packages/timm/data/parsers/parser_image_folder.py", line 11, in <module>
+    from timm.utils.misc import natural_key
+  File "/usr/local/lib/python3.13/dist-packages/timm/utils/__init__.py", line 14, in <module>
+    from .summary import update_summary, get_outdir
+  File "/usr/local/lib/python3.13/dist-packages/timm/utils/summary.py", line 9, in <module>
+    import wandb
+  File "/usr/local/lib/python3.13/dist-packages/wandb/__init__.py", line 27, in <module>
+    from wandb import sdk as wandb_sdk
+  File "/usr/local/lib/python3.13/dist-packages/wandb/sdk/__init__.py", line 25, in <module>
+    from .artifacts.artifact import Artifact
+  File "/usr/local/lib/python3.13/dist-packages/wandb/sdk/artifacts/artifact.py", line 45, in <module>
+    from wandb import data_types, env, util
+  File "/usr/local/lib/python3.13/dist-packages/wandb/data_types.py", line 32, in <module>
+    from .sdk.data_types import _dtypes
+  File "/usr/local/lib/python3.13/dist-packages/wandb/sdk/data_types/_dtypes.py", line 393, in <module>
+    NumberType.types.append(np.float_)
+                            ^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/numpy/__init__.py", line 400, in __getattr__
+    raise AttributeError(
+    ...<3 lines>...
+    )
+AttributeError: `np.float_` was removed in the NumPy 2.0 release. Use `np.float64` instead.

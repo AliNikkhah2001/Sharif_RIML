@@ -1,0 +1,15 @@
+% Compatibility note for the pinned memsave Dropout bug (protocol, not a result).
+\paragraph{Pinned memsave Dropout compatibility.}
+The staged SD-Turbo path loads the UNet with \texttt{memsave=True}. A pinned
+\texttt{memsave\_torch.nn.Dropout.MemSaveDropout} implementation calls
+\texttt{F.dropout(..., train=self.train)}, where \texttt{self.train} is the
+\texttt{nn.Module.train} \emph{method}, not the boolean \texttt{self.training}.
+PyTorch then raises
+\texttt{TypeError: dropout(): argument 'train' must be bool, not method}
+on the first VAE decode (UNet alone is insufficient). Held-out generation
+therefore replaces every broken MemSaveDropout under the UNet, VAE and text
+encoder with \texttt{torch.nn.Dropout(p=..., inplace=...)} while preserving
+\texttt{p} and the module training flag
+(\path{src/reno\_kaggle\_diagnostic.py}: \texttt{\_replace\_broken\_memsave\_dropout},
+invoked from \path{src/heldout\_images.py}). This is a candidate compatibility
+patch for inference, not evidence of teacher numerical equivalence.

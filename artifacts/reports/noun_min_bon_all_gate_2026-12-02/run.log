@@ -1,0 +1,98 @@
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  40%|████      | 2/5 [00:03<00:05,  1.70s/it]Loading pipeline components...:  60%|██████    | 3/5 [00:10<00:07,  3.92s/it]Loading pipeline components...:  80%|████████  | 4/5 [00:11<00:02,  2.71s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:11<00:00,  2.24s/it]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+models_ready
+=== color_val:12 nouns=['red bear', 'brown book'] ===
+  k0: ir=None clip=0.354 noun_min=0.268 [0.2931351661682129, 0.26787659525871277]
+  k1: ir=None clip=0.340 noun_min=0.273 [0.2976219654083252, 0.2731846570968628]
+  k2: ir=None clip=0.332 noun_min=0.265 [0.2815883159637451, 0.2654237747192383]
+  k3: ir=None clip=0.359 noun_min=0.255 [0.28690680861473083, 0.2547418475151062]
+  k4: ir=None clip=0.347 noun_min=0.251 [0.2910514771938324, 0.25116586685180664]
+  k5: ir=None clip=0.328 noun_min=0.267 [0.27758049964904785, 0.26705044507980347]
+=== color_val:134 nouns=['yellow book', 'red vase'] ===
+  k0: ir=None clip=0.369 noun_min=0.287 [0.2865715026855469, 0.3322364091873169]
+  k1: ir=None clip=0.362 noun_min=0.284 [0.2841903269290924, 0.344508558511734]
+  k2: ir=None clip=0.354 noun_min=0.291 [0.2983248233795166, 0.29134851694107056]
+  k3: ir=None clip=0.368 noun_min=0.289 [0.28856170177459717, 0.32016539573669434]
+  k4: ir=None clip=0.338 noun_min=0.269 [0.26907268166542053, 0.3233858644962311]
+  k5: ir=None clip=0.355 noun_min=0.273 [0.2730981111526489, 0.32800406217575073]
+=== color_val:193 nouns=['yellow leaf', 'green butterfly'] ===
+  k0: ir=None clip=0.331 noun_min=0.244 [0.24373388290405273, 0.3147324025630951]
+  k1: ir=None clip=0.315 noun_min=0.239 [0.23857928812503815, 0.3089737594127655]
+  k2: ir=None clip=0.336 noun_min=0.252 [0.25215309858322144, 0.2977268695831299]
+  k3: ir=None clip=0.321 noun_min=0.251 [0.2514533996582031, 0.29934704303741455]
+  k4: ir=None clip=0.335 noun_min=0.255 [0.2551730275154114, 0.31909629702568054]
+  k5: ir=None clip=0.318 noun_min=0.240 [0.2400646209716797, 0.32243233919143677]
+=== color_val:281 nouns=['yellow stoplights', 'snow covered street'] ===
+  k0: ir=None clip=0.322 noun_min=0.257 [0.28352200984954834, 0.25668156147003174]
+  k1: ir=None clip=0.302 noun_min=0.254 [0.25384190678596497, 0.27766111493110657]
+  k2: ir=None clip=0.344 noun_min=0.277 [0.3027985095977783, 0.2774636745452881]
+  k3: ir=None clip=0.313 noun_min=0.277 [0.27651864290237427, 0.29283276200294495]
+  k4: ir=None clip=0.324 noun_min=0.275 [0.27473118901252747, 0.2779354155063629]
+  k5: ir=None clip=0.290 noun_min=0.237 [0.2365918904542923, 0.30135494470596313]
+=== shape_val:297 nouns=['big elephant', 'small mouse'] ===
+  k0: ir=None clip=0.305 noun_min=0.207 [0.2798885703086853, 0.20709875226020813]
+  k1: ir=None clip=0.334 noun_min=0.250 [0.283290296792984, 0.24952085316181183]
+  k2: ir=None clip=0.320 noun_min=0.202 [0.27887555956840515, 0.202463299036026]
+  k3: ir=None clip=0.283 noun_min=0.190 [0.275296151638031, 0.18954312801361084]
+  k4: ir=None clip=0.315 noun_min=0.210 [0.2802664041519165, 0.21006514132022858]
+  k5: ir=None clip=0.308 noun_min=0.204 [0.27790361642837524, 0.20425546169281006]
+=== shape_val:91 nouns=['big tiger', 'small kitten'] ===
+  k0: ir=None clip=0.291 noun_min=0.215 [0.25824910402297974, 0.21497558057308197]
+  k1: ir=None clip=0.295 noun_min=0.219 [0.26408883929252625, 0.2190064787864685]
+  k2: ir=None clip=0.283 noun_min=0.203 [0.2640089988708496, 0.20259921252727509]
+  k3: ir=None clip=0.310 noun_min=0.227 [0.2671256363391876, 0.22677063941955566]
+  k4: ir=None clip=0.298 noun_min=0.218 [0.2735331654548645, 0.21822431683540344]
+  k5: ir=None clip=0.295 noun_min=0.217 [0.27079686522483826, 0.2167731076478958]
+=== shape_val:96 nouns=['big elephant', 'small cricket'] ===
+  k0: ir=None clip=0.313 noun_min=0.153 [0.2815038561820984, 0.1532212346792221]
+  k1: ir=None clip=0.313 noun_min=0.162 [0.2736852169036865, 0.1617322713136673]
+  k2: ir=None clip=0.289 noun_min=0.142 [0.2765190601348877, 0.14245501160621643]
+  k3: ir=None clip=0.315 noun_min=0.170 [0.29108476638793945, 0.17034222185611725]
+  k4: ir=None clip=0.292 noun_min=0.153 [0.2830731272697449, 0.15306423604488373]
+  k5: ir=None clip=0.286 noun_min=0.152 [0.2883034944534302, 0.15180693566799164]
+=== texture_val:132 nouns=['rubber tire', 'fluffy rug'] ===
+  k0: ir=None clip=0.286 noun_min=0.207 [0.2805081009864807, 0.20704549551010132]
+  k1: ir=None clip=0.309 noun_min=0.248 [0.2480487823486328, 0.2939789891242981]
+  k2: ir=None clip=0.285 noun_min=0.205 [0.2850666344165802, 0.20541363954544067]
+  k3: ir=None clip=0.268 noun_min=0.163 [0.28048449754714966, 0.16273361444473267]
+  k4: ir=None clip=0.289 noun_min=0.245 [0.2589000463485718, 0.24463623762130737]
+  k5: ir=None clip=0.301 noun_min=0.226 [0.2791174054145813, 0.22614729404449463]
+=== texture_val:15 nouns=['leather wallet', 'glass window'] ===
+  k0: ir=None clip=0.310 noun_min=0.164 [0.3100230097770691, 0.1643964946269989]
+  k1: ir=None clip=0.342 noun_min=0.238 [0.311420738697052, 0.23834428191184998]
+  k2: ir=None clip=0.336 noun_min=0.222 [0.30874693393707275, 0.22163453698158264]
+  k3: ir=None clip=0.325 noun_min=0.218 [0.3038075566291809, 0.21783319115638733]
+  k4: ir=None clip=0.337 noun_min=0.198 [0.3161238133907318, 0.19822144508361816]
+  k5: ir=None clip=0.339 noun_min=0.230 [0.3061278462409973, 0.22996655106544495]
+=== texture_val:207 nouns=['metallic bracelet', 'fabric jacket'] ===
+  k0: ir=None clip=0.330 noun_min=0.211 [0.30241650342941284, 0.21119889616966248]
+  k1: ir=None clip=0.339 noun_min=0.217 [0.29821133613586426, 0.21725016832351685]
+  k2: ir=None clip=0.302 noun_min=0.211 [0.2629104256629944, 0.21053726971149445]
+  k3: ir=None clip=0.316 noun_min=0.201 [0.28728795051574707, 0.201456680893898]
+  k4: ir=None clip=0.334 noun_min=0.242 [0.2858025133609772, 0.24209509789943695]
+  k5: ir=None clip=0.312 noun_min=0.208 [0.2902809977531433, 0.20806115865707397]
+=== texture_val:30 nouns=['plastic container', 'glass jar'] ===
+  k0: ir=None clip=0.305 noun_min=0.265 [0.2652992010116577, 0.2824257016181946]
+  k1: ir=None clip=0.336 noun_min=0.289 [0.2892565429210663, 0.3007703721523285]
+  k2: ir=None clip=0.330 noun_min=0.277 [0.2768458425998688, 0.31817686557769775]
+  k3: ir=None clip=0.323 noun_min=0.276 [0.2764689326286316, 0.2958541512489319]
+  k4: ir=None clip=0.326 noun_min=0.269 [0.2694915533065796, 0.3101341128349304]
+  k5: ir=None clip=0.333 noun_min=0.293 [0.2926728427410126, 0.32153868675231934]
+=== texture_val:72 nouns=['rubber tire', 'plastic bottle'] ===
+  k0: ir=None clip=0.326 noun_min=0.210 [0.30654624104499817, 0.2103620171546936]
+  k1: ir=None clip=0.307 noun_min=0.191 [0.2827128767967224, 0.1905856430530548]
+  k2: ir=None clip=0.336 noun_min=0.258 [0.26516127586364746, 0.2583277225494385]
+  k3: ir=None clip=0.323 noun_min=0.215 [0.29935407638549805, 0.2154439240694046]
+  k4: ir=None clip=0.322 noun_min=0.204 [0.29770922660827637, 0.2038579285144806]
+  k5: ir=None clip=0.314 noun_min=0.208 [0.2870079576969147, 0.2079159915447235]
+{
+  "schema": "noun-min-bon-select-v1",
+  "ts": "2026-12-02T12:14:20.217112+00:00",
+  "n": 6,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.027902591973543167,
+  "frac_noun_min_improves": 1.0,
+  "wall_sec": 629.3610849380493
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "teacher-joint-m2-partial-v1",
+  "ts": "2026-12-01T15:30:27.066855+00:00",
+  "smoke": true,
+  "not_equal_cat_blip": true,
+  "export": "artifacts/mapper_export_expscale_partial_v1",
+  "identity_val_mse_full_export": 0.04110501706600189,
+  "identity_val_mse_used": 0.04110501706600189,
+  "n_train": 256,
+  "n_val": 151,
+  "not_a_promotion": true,
+  "trials": [
+    {
+      "label": "m2_w32_ld16_zinit",
+      "identity_val_mse": 0.04110501706600189,
+      "best_val_mse": 0.0410319680868819,
+      "best_epoch": 4,
+      "relative_improvement_vs_identity": 0.0017771304900007366,
+      "epochs": 4,
+      "device": "cpu",
+      "wall_sec": 32.06181788444519,
+      "checkpoint": "artifacts/teacher_joint_m2_partial_2026-12-01/m2_w32_ld16_zinit_last.pt",
+      "eval_prior_mean": true,
+      "model_config": {
+        "kind": "m2",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 32,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.001,
+        "kl_warmup_steps": 100,
+        "token_dim": 0,
+        "attention_heads": 1,
+        "routing_blocks": 0,
+        "no_prompt": false,
+        "depth": 2,
+        "cosine_weight": 0.0,
+        "zero_init_output": true
+      },
+      "training_config": {
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "history_tail": [
+        {
+          "epoch": 1,
+          "step": 32,
+          "val_mse": 0.041049329278734614,
+          "train_loss_last": 1.0217126607894897,
+          "reconstruction": 1.0217037200927734,
+          "kl": 0.02789376676082611
+        },
+        {
+          "epoch": 2,
+          "step": 64,
+          "val_mse": 0.04104304498824801,
+          "train_loss_last": 1.073578953742981,
+          "reconstruction": 1.0735770463943481,
+          "kl": 0.003035943955183029
+        },
+        {
+          "epoch": 3,
+          "step": 96,
+          "val_mse": 0.0410681176535511,
+          "train_loss_last": 1.0259826183319092,
+          "reconstruction": 1.025974988937378,
+          "kl": 0.007922135293483734
+        },
+        {
+          "epoch": 4,
+          "step": 128,
+          "val_mse": 0.0410319680868819,
+          "train_loss_last": 0.9000284075737,
+          "reconstruction": 0.9000251293182373,
+          "kl": 0.0032979920506477356
+        }
+      ]
+    },
+    {
+      "label": "m2_w32_ld16_beta01",
+      "identity_val_mse": 0.04110501706600189,
+      "best_val_mse": 0.041025970365984224,
+      "best_epoch": 4,
+      "relative_improvement_vs_identity": 0.0019230426273937234,
+      "epochs": 4,
+      "device": "cpu",
+      "wall_sec": 36.92369103431702,
+      "checkpoint": "artifacts/teacher_joint_m2_partial_2026-12-01/m2_w32_ld16_beta01_last.pt",
+      "eval_prior_mean": true,
+      "model_config": {
+        "kind": "m2",
+        "channels": 4,
+        "text_dim": 1024,
+        "width": 32,
+        "latent_dim": 16,
+        "diffusion_steps": 100,
+        "beta_kl": 0.01,
+        "kl_warmup_steps": 100,
+        "token_dim": 0,
+        "attention_heads": 1,
+        "routing_blocks": 0,
+        "no_prompt": false,
+        "depth": 2,
+        "cosine_weight": 0.0,
+        "zero_init_output": true
+      },
+      "training_config": {
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "seed": 42
+      },
+      "history_tail": [
+        {
+          "epoch": 1,
+          "step": 32,
+          "val_mse": 0.041049341858463845,
+          "train_loss_last": 1.0217143297195435,
+          "reconstruction": 1.0217108726501465,
+          "kl": 0.0010791420936584473
+        },
+        {
+          "epoch": 2,
+          "step": 64,
+          "val_mse": 0.04104523643283761,
+          "train_loss_last": 1.0737160444259644,
+          "reconstruction": 1.0737147331237793,
+          "kl": 0.00020286068320274353
+        },
+        {
+          "epoch": 3,
+          "step": 96,
+          "val_mse": 0.04106553493929522,
+          "train_loss_last": 1.0266896486282349,
+          "reconstruction": 1.0266882181167603,
+          "kl": 0.00014948472380638123
+        },
+        {
+          "epoch": 4,
+          "step": 128,
+          "val_mse": 0.041025970365984224,
+          "train_loss_last": 0.8994644284248352,
+          "reconstruction": 0.8994630575180054,
+          "kl": 0.00013871490955352783
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "path-decision-v1",
+  "ts": "2026-11-30T23:58:00Z",
+  "verdict": "abandon_supervised_mse_mapper; pursue_reward_TTO_then_amortize",
+  "evidence": {
+    "supervised_mse": {
+      "merged_v3_n_train": 2407,
+      "merged_v3_n_val": 520,
+      "identity_val_mse": 0.04175,
+      "hypernoise_best_val_mse": 0.04155,
+      "gap_to_identity": 0.00020,
+      "promote_gate_mse_lt_0_03": false,
+      "note": "Adding expscale-0 (+426) does not change the identity asymptote."
+    },
+    "short_tto_mps_v2": {
+      "reward": "ImageReward-only ablation (not full ReNO)",
+      "n_prompts": 8,
+      "steps": 10,
+      "mean_identity_IR": 0.644,
+      "mean_best_IR": 1.552,
+      "mean_delta_IR": 0.908,
+      "frac_improved": 1.0,
+      "ladder_mean_delta": {"5": 0.587, "10": 0.908},
+      "distinguishable_reward_lift_ge_0_05": true,
+      "artifact": "artifacts/short_tto_mps_v2/summary.json"
+    },
+    "amortize_tto_v2_heldout": {
+      "n_pairs": 8,
+      "n_train": 6,
+      "n_val": 2,
+      "identity_val_mse": 9.08e-05,
+      "best_val_mse": 1.00e-04,
+      "beats_identity": false,
+      "note": "TTO displacements are tiny in latent MSE; residual amortizer does not yet beat identity on held-out pairs. Need more pairs and/or reward-tilt training, not MSE-to-z*."
+    }
+  },
+  "next": [
+    "Finish short_tto_mps_v2 (8 prompts x 10 steps) for multi-prompt frac_improved",
+    "Amortize residual mapper on (z0, z_best_TTO) pairs",
+    "When Kaggle GPU quota returns (2026-12-05): full ReNO multi-reward TTO / true HyperNoise reward-tilt"
+  ]
+}

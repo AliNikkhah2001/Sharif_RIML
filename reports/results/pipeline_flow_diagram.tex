@@ -1,0 +1,28 @@
+% End-to-end study pipeline schematic (operational status, not Main Results).
+\begin{center}
+\resizebox{0.96\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+  box/.style={draw,rounded corners=1.2pt,align=center,inner sep=3pt,minimum height=7mm},
+  done/.style={box,fill=green!12},
+  run/.style={box,fill=yellow!18},
+  pend/.style={box,fill=red!8},
+  arr/.style={-{Latex[length=1.3mm]},semithick}]
+\node[done] (tv) {teacher train/val\\1{,}260 pairs};
+\node[done,right=8mm of tv] (exp) {mapper export\\1{,}080/180};
+\node[done,right=8mm of exp] (sel) {M1--M3 selection\\val latent MSE};
+\node[done,below=8mm of tv] (tt) {teacher test\\180 pairs};
+\node[done,right=8mm of tt] (hoimg) {held-out images\\720 PNG (M3 skip)};
+\node[done,right=8mm of hoimg] (ho) {BLIP-VQA\\vqav9};
+\node[done,right=8mm of ho] (mr) {Main Results\\VQA table};
+\draw[arr] (tv) -- (exp);
+\draw[arr] (exp) -- (sel);
+\draw[arr] (sel) |- (hoimg);
+\draw[arr] (tt) -- (hoimg);
+\draw[arr] (hoimg) -- (ho);
+\draw[arr] (ho) -- (mr);
+\end{tikzpicture}}
+\par\vspace{0.25em}
+\parbox{0.95\linewidth}{\footnotesize Operational pipeline status schematic.
+Green: artifacts present including audited \path{vqa\_summary.json} (vqav9). Recovery\\% remains gated.
+Not a scientific result figure.}
+\end{center}

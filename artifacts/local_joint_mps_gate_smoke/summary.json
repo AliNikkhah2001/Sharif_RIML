@@ -1,0 +1,31 @@
+{
+  "schema": "local-joint-mps-gate-smoke-v1",
+  "ts": "2026-12-01T16:31:53.817680+00:00",
+  "device": "mps",
+  "dtype_attempts": [
+    "float32",
+    "float16"
+  ],
+  "n_points_attempts": [
+    10,
+    5
+  ],
+  "n_ok": 0,
+  "phase_a_equivalent": false,
+  "held_out_vqa": false,
+  "clears_random_0_6135": false,
+  "outcome": "blocked",
+  "failures": [
+    {
+      "dtype": "float32",
+      "n_points": 10,
+      "error": "MPS OOM ~20.05 GiB during joint trajectory"
+    },
+    {
+      "dtype": "float16",
+      "n_points": 5,
+      "error": "hung/thrash >30min after stack_ready with no trajectory progress; killed"
+    }
+  ],
+  "note": "Local joint four-reward TTO on MPS is not a viable Phase A substitute. Prefer Colab Pro CUDA or Kaggle after 2026-12-05 (or earlier if Colab Pro linked for +15 GPU-h/week)."
+}

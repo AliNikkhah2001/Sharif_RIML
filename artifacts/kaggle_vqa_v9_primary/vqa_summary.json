@@ -1,0 +1,98 @@
+{
+  "schema": "vqa-followup-summary-v1",
+  "methods": [
+    "random",
+    "teacher",
+    "m1",
+    "m2"
+  ],
+  "np_num": 8,
+  "audited": {
+    "color-m1": {
+      "official_mean": 0.6946716666666665,
+      "n_rows": 60,
+      "seconds": 168.863138844
+    },
+    "color-m2": {
+      "official_mean": 0.6929316666666667,
+      "n_rows": 60,
+      "seconds": 135.12781117699996
+    },
+    "color-random": {
+      "official_mean": 0.6975283333333334,
+      "n_rows": 60,
+      "seconds": 136.04950462199997
+    },
+    "color-teacher": {
+      "official_mean": 0.7560699999999998,
+      "n_rows": 60,
+      "seconds": 136.36305615700007
+    },
+    "shape-m1": {
+      "official_mean": 0.6130683333333333,
+      "n_rows": 60,
+      "seconds": 137.05449762299986
+    },
+    "shape-m2": {
+      "official_mean": 0.6024533333333331,
+      "n_rows": 60,
+      "seconds": 138.0611307040001
+    },
+    "shape-random": {
+      "official_mean": 0.6198316666666667,
+      "n_rows": 60,
+      "seconds": 136.841604706
+    },
+    "shape-teacher": {
+      "official_mean": 0.70879,
+      "n_rows": 60,
+      "seconds": 136.60909692099995
+    },
+    "texture-m1": {
+      "official_mean": 0.4592633333333333,
+      "n_rows": 60,
+      "seconds": 136.8372428780001
+    },
+    "texture-m2": {
+      "official_mean": 0.4690550000000001,
+      "n_rows": 60,
+      "seconds": 136.9815138099998
+    },
+    "texture-random": {
+      "official_mean": 0.5231683333333333,
+      "n_rows": 60,
+      "seconds": 136.897309381
+    },
+    "texture-teacher": {
+      "official_mean": 0.7632800000000002,
+      "n_rows": 60,
+      "seconds": 136.68419617299992
+    }
+  },
+  "by_category_method": {
+    "color": {
+      "m1": 0.6946716666666665,
+      "m2": 0.6929316666666667,
+      "random": 0.6975283333333334,
+      "teacher": 0.7560699999999998
+    },
+    "shape": {
+      "m1": 0.6130683333333333,
+      "m2": 0.6024533333333331,
+      "random": 0.6198316666666667,
+      "teacher": 0.70879
+    },
+    "texture": {
+      "m1": 0.4592633333333333,
+      "m2": 0.4690550000000001,
+      "random": 0.5231683333333333,
+      "teacher": 0.7632800000000002
+    }
+  },
+  "n_records": 720,
+  "limitations": [
+    "Compatibility-adapted BLIP-VQA; official numerical equivalence unverified.",
+    "M3 excluded because generation soft-failed (nonfinite/invalid images).",
+    "Do not invent recovery without predeclared teacher-gain gate."
+  ]
+}

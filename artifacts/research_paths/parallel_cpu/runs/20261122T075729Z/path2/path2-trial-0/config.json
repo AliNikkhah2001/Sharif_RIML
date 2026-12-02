@@ -1,0 +1,49 @@
+{
+  "cublas_workspace_config": ":4096:8",
+  "cuda_runtime": null,
+  "data_hashes": {
+    "train": "50c9d2a6dfac47b2a7875d6327120cd96e632957cb3ec94de1d8c3acebe0b645",
+    "validation": "a51b3aa03602953076d0e037e39cea049e1da62b12770015ba131bb87bb00fe8"
+  },
+  "deterministic_algorithms": true,
+  "device": "cpu",
+  "gpu": null,
+  "gpu_total_bytes": null,
+  "limitation": "Hash and structural checks do not establish semantic disjointness, authenticity, or test custody.",
+  "parameter_count": 1278,
+  "provenance": {
+    "file_sha256": {
+      "train": "a1c1d47b9389ea03e176103d4f72e28ff2c04ea5505ee369c06df4b73e8a2f44",
+      "validation": "b79a79bab9fa9a40225776adb20a12abd2bd54557ec00535e7c21c88c3a25e72"
+    },
+    "kind": "synthetic_fixture_not_research",
+    "manifest_sha256": "0330295c3d9ffa2a09f1900bf272bdb906a8d9fce252301c46e38c6ea32a036d"
+  },
+  "python": "3.11.4",
+  "revision": "7676def8b3ec3af6657786e781fc6febda3d86cc",
+  "selection": "minimum validation full MSE, first epoch wins ties",
+  "source_sha256": {
+    "mapper_sweep.py": "2546dbe73c0cb6d88880ac46d0053d91942b3bf09b43ead9b2e268514144ad48",
+    "mapper_training.py": "baa905b1367b0f56a1f4479022bb2f2e269b29badceec5fbe91092fb213f2de4",
+    "path2_experiment.py": "c0f677b0a42d517f7c0c30d86ff30d6a4f26f07250b3182544f13bf38e210a30",
+    "production_mappers.py": "5f5745b1741cb3f0d69341f0a5fa4d4c6e81a40e4eddd30908eb7ecd2b0686f3",
+    "t2i_prompt_manifest.py": "cd5346d1fba539099d6a7e092a7a3c8e7647d0b8f6f009f79204f71490017798",
+    "teacher_dataset.py": "9928e83d8094060c904842a37db54035c9dee623c1815465410066d6f7f0d550"
+  },
+  "spec": {
+    "batch_size": 2,
+    "channels": 2,
+    "cutoff": 0.125,
+    "epochs": 1,
+    "high_weight": 1.0,
+    "kind": "single",
+    "learning_rate": 0.001,
+    "pool": 4,
+    "seed": 42,
+    "text_dim": 3,
+    "wall_seconds_cap": 120,
+    "weight_decay": 0.0,
+    "width": 4
+  },
+  "torch": "2.11.0"
+}

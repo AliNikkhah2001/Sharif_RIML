@@ -1,0 +1,31 @@
+device=mps dtype=torch.float32
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:01<00:00,  2.37it/s]Loading pipeline components...:  80%|████████  | 4/5 [00:04<00:01,  1.49s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:05<00:00,  1.15s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:05<00:00,  1.08s/it]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+pipeline_ready
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/raw/reno-staging/image_reward/ImageReward.pt
+checkpoint loaded
+
+=== [1/6] texture_val:72: a rubber tire and a plastic bottle ===
+    step 0/19 IR=1.4255 loss=0.5745 (164.8s)
+    step 1/19 IR=1.8338 loss=0.1662 (332.4s)
+    step 2/19 IR=1.8522 loss=0.1478 (281.7s)
+    step 3/19 IR=1.8774 loss=0.1226 (267.2s)
+    step 4/19 IR=1.8773 loss=0.1227 (265.8s)
+    step 5/19 IR=1.8296 loss=0.1704 (432.1s)
+    step 6/19 IR=1.8580 loss=0.1420 (268.6s)
+    step 7/19 IR=1.8812 loss=0.1188 (297.1s)
+    step 8/19 IR=1.8828 loss=0.1172 (409.1s)
+    step 9/19 IR=1.8256 loss=0.1744 (356.5s)
+    step 10/19 IR=1.8344 loss=0.1656 (300.1s)
+    step 11/19 IR=1.8039 loss=0.1961 (304.2s)
+    step 12/19 IR=1.8501 loss=0.1499 (297.8s)
+    step 13/19 IR=1.8117 loss=0.1883 (296.0s)
+    step 14/19 IR=1.8205 loss=0.1795 (2815.6s)
+    step 15/19 IR=1.8205 loss=0.1795 (1873.5s)
+    step 16/19 IR=1.8796 loss=0.1204 (302.2s)
+    step 17/19 IR=1.8774 loss=0.1226 (289.5s)
+    step 18/19 IR=1.8497 loss=0.1503 (300.3s)
+    step 19/19 IR=1.8567 loss=0.1433 (200.3s)
+  IR score 1.4255 -> 1.8828 (Δ=0.4573) best_step=8
+
+=== [2/6] color_val:281: Many stoplights flash yellow on a snow covered street. ===

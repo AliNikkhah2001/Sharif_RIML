@@ -1,0 +1,38 @@
+{
+  "files": {
+    "train": "a1c1d47b9389ea03e176103d4f72e28ff2c04ea5505ee369c06df4b73e8a2f44",
+    "validation": "b79a79bab9fa9a40225776adb20a12abd2bd54557ec00535e7c21c88c3a25e72"
+  },
+  "prompts": [
+    {
+      "group_id": "a",
+      "id": "a",
+      "noise_seeds": [
+        "1",
+        "2"
+      ],
+      "split": "train",
+      "text": "red cube"
+    },
+    {
+      "group_id": "b",
+      "id": "b",
+      "noise_seeds": [
+        "3",
+        "4"
+      ],
+      "split": "validation",
+      "text": "blue tree"
+    },
+    {
+      "group_id": "c",
+      "id": "c",
+      "noise_seeds": [
+        "5"
+      ],
+      "split": "validation",
+      "text": "green hill"
+    }
+  ],
+  "schema": "mapper-synthetic-fixture-v1"
+}

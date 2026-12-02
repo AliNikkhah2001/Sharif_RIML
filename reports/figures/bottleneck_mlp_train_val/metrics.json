@@ -1,0 +1,79 @@
+{
+  "identity_train_mse": 0.04198114946484566,
+  "identity_val_mse": 0.04110501706600189,
+  "best": {
+    "val_mse": 0.04114725416069789,
+    "epoch": 1,
+    "train_mse": 0.03969292889038722
+  },
+  "last_train_mse": 0.015172865738471349,
+  "last_val_mse": 0.04160719281000807,
+  "history": [
+    {
+      "epoch": 1,
+      "train_batch_loss_mean": 0.04199834316968918,
+      "train_mse": 0.03969292889038722,
+      "val_mse": 0.04114725416069789,
+      "train_vs_identity_rel": 0.054505905713100086,
+      "val_vs_identity_rel": -0.0010275411059476017
+    },
+    {
+      "epoch": 2,
+      "train_batch_loss_mean": 0.03905212812953525,
+      "train_mse": 0.03323809885316425,
+      "val_mse": 0.04141994106848508,
+      "train_vs_identity_rel": 0.20826134403496263,
+      "val_vs_identity_rel": -0.007661449257581338
+    },
+    {
+      "epoch": 3,
+      "train_batch_loss_mean": 0.03419348059429063,
+      "train_mse": 0.028323786333203316,
+      "val_mse": 0.04140467043744018,
+      "train_vs_identity_rel": 0.32532132411188025,
+      "val_vs_identity_rel": -0.007289946406229111
+    },
+    {
+      "epoch": 4,
+      "train_batch_loss_mean": 0.03003242500126362,
+      "train_mse": 0.0241369708130757,
+      "val_mse": 0.04149512463058067,
+      "train_vs_identity_rel": 0.42505216934834966,
+      "val_vs_identity_rel": -0.009490509733942906
+    },
+    {
+      "epoch": 5,
+      "train_batch_loss_mean": 0.026118249239193068,
+      "train_mse": 0.02078030291530821,
+      "val_mse": 0.04153890759739655,
+      "train_vs_identity_rel": 0.505008719861058,
+      "val_vs_identity_rel": -0.010555658709445692
+    },
+    {
+      "epoch": 6,
+      "train_batch_loss_mean": 0.023199807107448577,
+      "train_mse": 0.01841322278810872,
+      "val_mse": 0.0415643516755262,
+      "train_vs_identity_rel": 0.5613930770636079,
+      "val_vs_identity_rel": -0.011174660474821262
+    },
+    {
+      "epoch": 7,
+      "train_batch_loss_mean": 0.02094559884733624,
+      "train_mse": 0.016542904327313104,
+      "val_mse": 0.04158862142373394,
+      "train_vs_identity_rel": 0.6059444646420207,
+      "val_vs_identity_rel": -0.011765093223426535
+    },
+    {
+      "epoch": 8,
+      "train_batch_loss_mean": 0.0191962827824884,
+      "train_mse": 0.015172865738471349,
+      "val_mse": 0.04160719281000807,
+      "train_vs_identity_rel": 0.6385790781842011,
+      "val_vs_identity_rel": -0.012216896618722682
+    }
+  ],
+  "wall_sec": 16.024710178375244,
+  "curve": "artifacts/reports/bottleneck_mlp_train_val_2026-12-01/training_curves.png"
+}

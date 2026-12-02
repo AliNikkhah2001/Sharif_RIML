@@ -1,0 +1,124 @@
+{
+  "schema": "short-reno-gate-warmstart-scores-schema-v1",
+  "scores_file_schema": "short-reno-gate-warmstart-scores-v1",
+  "measured_run": false,
+  "gpu_path_executed": false,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "phase_a_passed": null,
+  "reward_names": [
+    "HPS",
+    "ImageReward",
+    "CLIP",
+    "PickScore"
+  ],
+  "noun_gate_required_prompt_ids": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181"
+  ],
+  "attribute_slots": {
+    "color_val:12": [
+      "red bear",
+      "brown book"
+    ],
+    "color_val:134": [
+      "yellow book",
+      "red vase"
+    ],
+    "color_val:136": [
+      "brown bird",
+      "blue bear"
+    ],
+    "color_val:193": [
+      "yellow leaf",
+      "green butterfly"
+    ],
+    "color_val:281": [
+      "yellow stoplights",
+      "snow covered street"
+    ],
+    "shape_val:181": [
+      "pyramidal mountain",
+      "conical volcano"
+    ],
+    "shape_val:297": [
+      "big elephant",
+      "small mouse"
+    ],
+    "shape_val:83": [
+      "round cookie",
+      "square tin"
+    ],
+    "shape_val:91": [
+      "big tiger",
+      "small kitten"
+    ],
+    "shape_val:96": [
+      "big elephant",
+      "small cricket"
+    ],
+    "texture_val:132": [
+      "rubber tire",
+      "fluffy rug"
+    ],
+    "texture_val:15": [
+      "leather wallet",
+      "glass window"
+    ],
+    "texture_val:207": [
+      "metallic bracelet",
+      "fabric jacket"
+    ],
+    "texture_val:30": [
+      "plastic container",
+      "glass jar"
+    ],
+    "texture_val:72": [
+      "rubber tire",
+      "plastic bottle"
+    ]
+  },
+  "required_top_level": [
+    "schema",
+    "status",
+    "equal_cat_scored",
+    "clears_random_0_6135",
+    "phase_a_passed",
+    "n_ok",
+    "n_failed",
+    "reward_names",
+    "noun_gate",
+    "results",
+    "failures"
+  ],
+  "required_row_fields": [
+    "prompt_id",
+    "identity_losses",
+    "best_losses",
+    "component_deltas",
+    "identity_weighted_reward_loss",
+    "best_weighted_reward_loss",
+    "selection",
+    "joint_best_idx",
+    "ir_best_idx",
+    "z0_init",
+    "z0_batched_shape",
+    "noun_gate",
+    "phase_a_passed",
+    "equal_cat_scored",
+    "trace"
+  ],
+  "component_delta_definition": "best_loss minus identity_loss for HPS, ImageReward, CLIP, and PickScore. Negative means the loss fell. It does not set visual_pass.",
+  "null_rules": [
+    "phase_a_passed stays null in kernel output",
+    "noun_gate.visual_pass and visual_verdict stay null in kernel output",
+    "noun_gate.n_visually_passed stays null in kernel output",
+    "equal_cat_scored stays false",
+    "clears_random_0_6135 stays false",
+    "a component or weighted loss drop does not set visual_pass",
+    "best_index is the argmin of weighted_reward_loss (HPS*5 + ImageReward*1 + CLIP*1 + PickScore*0.05)",
+    "every result row logs joint_best_idx and ir_best_idx, including when the two indices are equal",
+    "ir_best_idx is the ImageReward-only argmin and is not the saved latent"
+  ]
+}

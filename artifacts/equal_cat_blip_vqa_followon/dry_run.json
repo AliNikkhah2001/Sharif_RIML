@@ -1,0 +1,75 @@
+{
+  "schema": "equal-cat-blip-vqa-dry-run-v1",
+  "ts": "2026-12-01T15:00:23.546695+00:00",
+  "ok": true,
+  "ran_vqa": false,
+  "clears_random_0_6135": false,
+  "n_images_scored": 0,
+  "torch_imported": true,
+  "torch_default_device": "cpu",
+  "torch_note": "Importing spaCy also imports torch when it is installed. This check does not allocate a tensor and does not call to('mps') or to('cuda').",
+  "blip_vqa_imported": false,
+  "checkpoint": {
+    "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth",
+    "torch_load_called": false,
+    "tensors_materialized": false,
+    "device": "none",
+    "mps_touched": false,
+    "cuda_touched": false,
+    "bytes": 1446244375,
+    "expected_bytes": 1446244375,
+    "size_ok": true,
+    "ok": true,
+    "reason": "load_path_ok",
+    "data_pkl_bytes": 170730,
+    "pickle_ops_scanned": 24,
+    "has_model_key": true,
+    "has_visual_encoder_cls_token": true,
+    "storage_marker_cpu": true,
+    "official_load_checkpoint_would_open": true
+  },
+  "spacy": {
+    "ok": true,
+    "reason": "en_core_web_sm_loaded",
+    "model": "en_core_web_sm",
+    "spacy_version": "3.8.18",
+    "model_version": "3.8.0",
+    "binding_prompt_chunks": [
+      {
+        "prompt_id": "color_val:136",
+        "text": "a brown bird and a blue bear",
+        "noun_chunks": [
+          "a brown bird",
+          "a blue bear"
+        ]
+      },
+      {
+        "prompt_id": "shape_val:83",
+        "text": "a round cookie and a square tin",
+        "noun_chunks": [
+          "a round cookie",
+          "a square tin"
+        ]
+      },
+      {
+        "prompt_id": "shape_val:181",
+        "text": "a pyramidal mountain and a conical volcano",
+        "noun_chunks": [
+          "a pyramidal mountain",
+          "a conical volcano"
+        ]
+      }
+    ],
+    "images_scored": 0
+  },
+  "vqa_yaml": {
+    "ok": true,
+    "path": "data/external/T2I-CompBench/BLIPvqa_eval/configs/vqa.yaml",
+    "pretrained_url": "https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth",
+    "url_count": 1,
+    "hashed_file_left_unedited": true,
+    "local_substitute": "data/external/blip/model_base_vqa_capfilt_large.pth"
+  },
+  "post_gate_score_command": "# Post-gate official BLIP-VQA. Do not run this until Phase A binds\n# (bird on color_val:136, square tin on shape_val:83, separate volcano on shape_val:181)\n# and the 12 manifest seeds have been decoded to 180 PNGs.\n# CUDA only. Do not run it on MPS, and do not run it while short_tto_mps_v3 is alive.\n# Do not edit the hashed checkout file configs/vqa.yaml. This copy is disposable.\n# <OUT> is a new absolute directory from src/t2i_blip_vqa_adapter.py prepare_run\n# (one category and one method). Repeat for color, shape, and texture.\n# Equal-cat is the mean of those three category means. It clears 0.6135 only if\n# that mean is above 0.6135. Fifteen Phase A images are not this mean.\nset -euo pipefail\nROOT=\"/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro\"\nWEIGHT=\"/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth\"\nSRC=\"$ROOT/data/external/T2I-CompBench/BLIPvqa_eval\"\nWORK=\"$(mktemp -d)/BLIPvqa_eval\"\ncp -R \"$SRC\" \"$WORK\"\npython3 -c 'from pathlib import Path; import sys; p=Path(sys.argv[1]); t=p.read_text(); old=sys.argv[2]; new=sys.argv[3];\nassert t.count(old)==1, \"pretrained URL missing\"; p.write_text(t.replace(old, new))' \\\n  \"$WORK/configs/vqa.yaml\" \\\n  'https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth' \\\n  \"$WEIGHT\"\ncd \"$WORK\" && python3 BLIP_vqa.py --out_dir \"<OUT>\" --np_num 8\n",
+  "dry_run_command": ".venv-tto/bin/python src/equal_cat_blip_vqa_followon.py --dry-run"
+}

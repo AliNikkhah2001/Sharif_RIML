@@ -1,0 +1,9 @@
+% FiLM conditioning identity used by all three mapper families.
+\paragraph{FiLM conditioning.}
+Given group-normalized features $h$ and a text embedding $e$, feature-wise linear modulation applies channel-wise scale and shift:
+\begin{equation}
+\operatorname{FiLM}(h,e)=(1+\gamma(e))\odot\operatorname{GN}(h)+\beta(e),
+\end{equation}
+with $\gamma(e),\beta(e)$ produced by linear maps of $e$ and broadcast over spatial locations.
+The additive $1$ keeps the initial scale near identity when $\gamma\approx 0$.
+All of M1--M3 share this pattern inside the multiresolution CNN backbone; only the correction head and training objective differ.

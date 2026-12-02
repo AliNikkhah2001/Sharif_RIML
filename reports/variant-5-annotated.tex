@@ -1,0 +1,15 @@
+\documentclass[10pt,letterpaper]{article}
+\newcommand{\variantnumber}{5}
+\newcommand{\variantlabel}{Annotated study notes}
+\newcommand{\pathconfig}{\texttt{configs/path5\_sweep.json}}
+\newcommand{\pathsource}{\texttt{src/path5\_experiment.py}}
+\usepackage{layout-common}
+\geometry{left=0.25in,right=0.53in,top=0.23in,bottom=0.23in,marginparwidth=0.32in,marginparsep=0.05in,headheight=14pt,headsep=6pt,includeheadfoot}
+\definecolor{accent}{RGB}{37,77,64}
+\usepackage{titlesec}
+\titleformat{\section}{\normalsize\bfseries\color{accent}}{\thesection}{0.55em}{}
+\begin{document}
+\reporttitle
+\marginpar{\footnotesize\raggedright\textbf{Reading guide}\\A working research plan. Evidence and final figures are pending.}
+\input{report-body}
+\end{document}

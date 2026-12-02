@@ -1,0 +1,68 @@
+{
+  "device": {
+    "assignment_14_gib_exceeded": true,
+    "cuda_runtime": "13.0",
+    "name": "Tesla T4",
+    "physical_vram_bytes": 15636037632,
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "uuid": "0fc650c1-ddba-c7ec-3dea-c2b9e375447d",
+    "visible_gpu_count": 1
+  },
+  "elapsed_seconds": 84.676643571,
+  "experiment": "exploratory_sd_turbo_baseline",
+  "generation_seconds": 4.54907662200003,
+  "image_sha256": "2af8794ee5251fdce26003081afbb9688b8c4ea437b383a2a8af3ffc074edb35",
+  "limitations": [
+    "Not ReNO teacher, mapper training, or benchmark evaluation.",
+    "GPU capacity above 14 GiB deviates from assignment.",
+    "Allocator peaks do not cover other processes."
+  ],
+  "model": "stabilityai/sd-turbo",
+  "model_load_seconds": 30.359713515000067,
+  "nvidia_smi_sample_after_generation": "GPU-0fc650c1-ddba-c7ec-3dea-c2b9e375447d, Tesla T4, 15360, 3845",
+  "peak_allocated_bytes": 3248735232,
+  "peak_reserved_bytes": 3886022656,
+  "prompt": "A red cube beside a blue sphere.",
+  "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "scheduler": {
+    "_class_name": "EulerDiscreteScheduler",
+    "_diffusers_version": "0.24.0.dev0",
+    "_use_default_values": [
+      "use_beta_sigmas",
+      "final_sigmas_type",
+      "use_exponential_sigmas",
+      "rescale_betas_zero_snr"
+    ],
+    "beta_end": 0.012,
+    "beta_schedule": "scaled_linear",
+    "beta_start": 0.00085,
+    "clip_sample": false,
+    "final_sigmas_type": "zero",
+    "interpolation_type": "linear",
+    "num_train_timesteps": 1000,
+    "prediction_type": "epsilon",
+    "rescale_betas_zero_snr": false,
+    "sample_max_value": 1.0,
+    "set_alpha_to_one": false,
+    "sigma_max": null,
+    "sigma_min": null,
+    "skip_prk_steps": true,
+    "steps_offset": 1,
+    "timestep_spacing": "trailing",
+    "timestep_type": "discrete",
+    "trained_betas": null,
+    "use_beta_sigmas": false,
+    "use_exponential_sigmas": false,
+    "use_karras_sigmas": false
+  },
+  "seed": 1729,
+  "setup_seconds": 17.30782058500006,
+  "status": "completed",
+  "versions": {
+    "diffusers": "0.32.2",
+    "huggingface_hub": "0.29.3",
+    "safetensors": "0.5.3",
+    "transformers": "4.49.0"
+  }
+}

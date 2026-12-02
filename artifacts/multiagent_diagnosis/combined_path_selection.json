@@ -1,0 +1,107 @@
+{
+  "schema": "multiagent-combined-path-selection-v1",
+  "ts": "2026-11-30T16:10:00+00:00",
+  "sources": [
+    "artifacts/multiagent_diagnosis/researcher_brief.md",
+    "artifacts/multiagent_diagnosis/researcher_findings.json",
+    "artifacts/multiagent_diagnosis/evaluator_report.md",
+    "artifacts/multiagent_diagnosis/evaluator_metrics.json",
+    "artifacts/multiagent_diagnosis/local_backoff_metrics.json",
+    "artifacts/multiagent_diagnosis/residual_pca_bounds.json",
+    "artifacts/multiagent_diagnosis/same_vs_cross_strong.json"
+  ],
+  "core_verdict": {
+    "supervised_mse_amortization_sufficient": false,
+    "more_data_alone_plausible_for_mse_0_03": false,
+    "why": [
+      "Best measured gap identity-best ≈ 2e-4 vs needed ≈ 1.16e-2 (~50×).",
+      "Inv-n asymptote gap ≈ 2–3e-4; 10× data still ~2e-4 (Evaluator B).",
+      "Even val→val memorization MSE ≈ 0.04107, not <0.03 (Evaluator C).",
+      "Sibling-seed mean Δ hurts (0.052 vs 0.041): Δ is seed/z-specific, not prompt offset.",
+      "Held-out VQA: M1/M2 < random while teacher wins (Researcher measured).",
+      "Our 'HyperNoise' code is supervised MSE to z*, not paper reward-tilt loss."
+    ]
+  },
+  "distinguishable_gain_definition": {
+    "mse_promote": 0.03,
+    "mse_relative_vs_identity_pct": 5.0,
+    "vqa_absolute_lift_vs_random": 0.03,
+    "vqa_random_baseline": 0.6135,
+    "vqa_teacher_reference": 0.7427
+  },
+  "ranked_paths": [
+    {
+      "rank": 1,
+      "id": "gpu_short_tto_reno",
+      "name": "GPU short ReNO / reward TTO ladder",
+      "mechanism": "5/10/20 reward-ascent steps on z at inference (ImageReward/HPS/PickScore mix)",
+      "why_distinguishable": "Teacher already +0.13 VQA vs random; Evaluator TTO proxy reaches MSE<0.03 in ~5 steps on real teacher targets; feedforward cannot.",
+      "expected_signal": "Equal-cat VQA ≥ random+0.03 at some step budget; Pareto vs full teacher latency",
+      "pass_fail_test": "If 10-step TTO VQA lift <0.03 on sealed holdout, demote; else adopt as primary interim path",
+      "code": ["https://github.com/ExplainableML/ReNO", "src/short_tto_runner.py"],
+      "papers": ["arXiv:2406.04312"],
+      "compute": "primary GPU when free / after Dec 5 secondary"
+    },
+    {
+      "rank": 2,
+      "id": "true_hypernoise_reward_tilt",
+      "name": "True HyperNoise reward-tilt LoRA (not MSE-to-z*)",
+      "mechanism": "Train f_φ with ½||f||² − r(g(z+f)); freeze SD-Turbo; no stored teacher latents required",
+      "why_distinguishable": "Published path recovers most ReNO GenEval gains; directly fixes objective mismatch hypothesis",
+      "expected_signal": "VQA toward teacher at 1 forward; latent MSE to our z* may stay mediocre (OK)",
+      "pass_fail_test": "Matched wall-time vs MSE-LoRA: reward student must beat MSE student on sealed VQA by ≥0.03",
+      "code": ["https://github.com/ExplainableML/HyperNoise"],
+      "papers": ["arXiv:2508.09968"],
+      "compute": "GPU training once quota available (~70k-prompt scale ideal; start CompBench-sized)"
+    },
+    {
+      "rank": 3,
+      "id": "objective_vs_architecture_ablation",
+      "name": "UNet-LoRA MSE vs UNet-LoRA reward (decisive ablation)",
+      "mechanism": "Same backbone; swap only loss",
+      "why_distinguishable": "Isolates architecture confound (FiLM capacity) from objective mismatch",
+      "expected_signal": "If both ~identity MSE and VQA≤random → need TTO/reward data regime; if reward wins VQA → objective was the bug",
+      "pass_fail_test": "Pre-register: cosine≥0.2 and VQA≥random+0.03 for 'architecture fixes MSE path' claim",
+      "code": ["HyperNoise adapters", "artifacts/mapper_export_merged_v2_dedup"],
+      "papers": ["arXiv:2508.09968"],
+      "compute": "single GPU ablation week"
+    },
+    {
+      "rank": 4,
+      "id": "leno_local_grpo",
+      "name": "LeNO / Local GRPO scalar-reward amortization",
+      "mechanism": "Learn residual transport from scalar rewards without storing z*",
+      "why_distinguishable": "Black-box reward amortization; alternative if HyperNoise LoRA heavy",
+      "expected_signal": "Reward↑ and/or VQA↑ at one correction step",
+      "pass_fail_test": "Must beat identity VQA by ≥0.03 on sealed set",
+      "code": [],
+      "papers": ["arXiv:2611.06255"],
+      "compute": "GPU; after short-TTO establishes reward headroom"
+    },
+    {
+      "rank": 5,
+      "id": "gate_recalibration_vqa_primary",
+      "name": "Promote-gate recalibration (process path)",
+      "mechanism": "Keep MSE≪0.03 as stretch diagnostic; primary promote = sealed VQA vs random/identity",
+      "why_distinguishable": "MSE gate miscalibrated vs natural ||z−z*||²≈0.0415; VQA already shows teacher value",
+      "expected_signal": "Stops false 'failure' on near-identity MSE when utility improves",
+      "pass_fail_test": "Document gate change in report; do not claim MSE success",
+      "code": ["reports/results/improvement_campaign_2026-11-30.tex"],
+      "papers": [],
+      "compute": "none"
+    }
+  ],
+  "deprecated_path": {
+    "id": "supervised_film_mse_scale",
+    "name": "More FiLM/ConvResidualHyperNoise MSE epochs or pair shards for MSE≪0.03",
+    "status": "backed_off",
+    "evidence": "Evaluator scale law + Researcher scale-up table + sibling-Δ failure"
+  },
+  "next_experiments_ordered": [
+    "Land expscale-0 when COMPLETE via DownloadKernelOutputZip (data for reward trainers, not FiLM-MSE hope)",
+    "GPU short-TTO ladder {5,10,20} on sealed prompts → VQA + reward curves",
+    "Port HyperNoise reward-tilt LoRA; run objective ablation vs MSE-LoRA",
+    "Update report gates: VQA primary; MSE diagnostic",
+    "Only if TTO shows headroom: LeNO / larger unique-prompt reward training"
+  ]
+}

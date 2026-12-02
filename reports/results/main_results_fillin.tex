@@ -1,0 +1,98 @@
+% Auto-generated from frozen artifacts. Do not hand-edit numbers; regenerate via artifacts/_prepare_report_measured.py.
+\subsection*{Measured training/selection status (not Main Results)}
+The following values are validation latent MSE used only for checkpoint selection. They are \textbf{not} official T2I-CompBench scores and must not be read as image-alignment results.
+
+\begin{center}\footnotesize\begin{tabular}{llr}
+\hline
+Kind & Selected trial & Val latent MSE \\
+\hline
+M1 & 2 & 0.041388252 \\
+M2 & 3 & 0.041364788 \\
+M3 & 7 & 1587.7354 \\
+\hline
+\end{tabular}\end{center}
+
+\begin{center}
+\includegraphics[width=0.72\linewidth]{figures/measured/mapper_selection_val_mse.pdf}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Frozen mapper selection by validation latent MSE (artifact \path{artifacts/kaggle_selection_bundle_v1/selection.json}). M3 is numerically inconsistent with M1/M2 and is flagged, not ranked by image quality.}
+\end{center}
+
+\subsection*{Research-path suites (val MSE only)}
+\begin{center}\footnotesize\begin{tabular}{rrrrl}
+\hline
+Path & Trials & Errors & Elapsed (s) & Val MSE min \\
+\hline
+2 & 21 & 0 & 1356 & 0.041379775 \\
+3 & 3 & 0 & 540 & 0.04141449 \\
+4 & 3 & 0 & 538 & 0.041392614 \\
+5 & 5 & 0 & 693 & 0.04222504 \\
+\hline
+\end{tabular}\end{center}
+
+Path acceptance still requires held-out official VQA against random/teacher/M1--M3; suite val MSE alone does not accept a path.
+
+Path-suite detail and plots: \path{results/path\_suite\_fillin.tex} (validation latent MSE only).
+
+\subsection*{Held-out Main Results (audited VQA present)}
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\small
+\textbf{Shared results: audited category VQA table filled from \path{vqa\_summary.json}; recovery still gated.}\\
+(1) Category BLIP-VQA means by method --- see table below\\
+(2) Equal-category overall mean + gated recovery~\eqref{eq:recovery} (withheld unless a positive teacher-gain gate is predeclared)\\
+(3) Latent MSE/cosine on the same test pairs --- filled\\
+(4) Latency/peak memory --- filled where measured\\
+(5) $\geq 12$ matched qualitative panels --- filled\\
+Compatibility-adapted evaluator; official numerical equivalence unverified. M3 omitted if soft-failed. Do not invent Recovery\%.
+}}
+
+\paragraph{VQA (official T2I-CompBench Disentangled BLIP-VQA).}
+\InputIfFileExists{results/auto/heldout_vqa_by_category.tex}{}{\textit{TBD/BLOCKED.}}
+\InputIfFileExists{results/auto/heldout_vqa_overall.tex}{}{}
+% SLOT dirs: artifacts/heldout_vqa/<category>-<method>/
+
+\paragraph{Latent MSE and correction cosine (held-out, original units).}
+\InputIfFileExists{results/auto/heldout_latent_mse_cosine.tex}{}{\textit{TBD/BLOCKED.}}
+
+\paragraph{Gated recovery (\%).}
+Requires same-metric $R_{\mathrm{mapper}}$, $R_{\mathrm{random}}$, $R_{\mathrm{teacher}}$ and a predeclared positive teacher-gain gate (gate value still TBD).
+\InputIfFileExists{results/auto/heldout_recovery.tex}{}{\textit{TBD/BLOCKED.}}
+
+\paragraph{FID.}
+Only if reference and protocol are defensible; else unavailable.
+\InputIfFileExists{results/auto/heldout_fid.tex}{}{\textit{TBD/BLOCKED.}}
+
+\paragraph{Latency and peak memory.}
+\InputIfFileExists{results/auto/heldout_latency_memory.tex}{}{\textit{TBD/BLOCKED.}}
+
+\paragraph{Qualitative panels (prespecified held-out images).}
+Protocol: \path{reports/QUALITATIVE_PANEL_PLAN.md}.
+\input{results/qualitative_panel_grid.tex}
+
+\subsection*{Improvement Campaign Status (2026-11-29)}
+\textbf{Current best reruns did not produce visible mapper gains.}
+Additional long-run Kaggle retraining with larger capacity confirmed the same early-epoch plateau and later overfitting:
+\begin{itemize}
+\item M1 width 128 depth 2 (150 epochs): best validation latent MSE 0.041412 at epoch 2, then degraded to 0.0577 by epoch 150.
+\item M1 width 256 depth 2 (120 epochs): best validation latent MSE 0.041455 at epoch 3, then degraded to about 0.059 by epoch 120.
+\item Identity baseline stayed 0.041521, so measured gains remained tiny (\(<0.3\%\) relative), with no held-out visual lift.
+\end{itemize}
+
+\textbf{Best available sample set (for qualitative comparison).}
+The prespecified held-out panel above remains the best auditable sample comparison currently available:
+teacher images are visibly distinct from random, while M1/M2 remain close to random on color/shape/texture panels. No near-perfect mapper samples are available yet from the completed reruns.
+
+\textbf{Root cause and enhancements made so far.}
+The observed failure mode is cross-prompt collapse of offline pairwise mapping: the model can fit a fixed prompt's seed family but does not transfer correction direction across unseen prompts.
+The following enhancements were attempted and did \emph{not} resolve this: larger width/depth, longer epochs, cosine-weighted residual loss, zero-init residual output, and category-specific training slices.
+This indicates that ``more epochs/capacity'' alone is insufficient under the current teacher export.
+A later multi-agent diagnosis (\S\ref{sec:multiagent-diagnosis}) further shows that scaling supervised FiLM-MSE pairs alone cannot reach MSE~$\ll 0.03$; next mainline work targets short TTO / true HyperNoise reward-tilt, with sealed VQA as the primary gate.
+
+\input{results/improvement_campaign_2026-11-30.tex}
+
+\paragraph{Teacher QA gallery (visual).}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/measured/teacher_qa_contact_sheet_120.png}\\[0.35em]
+\parbox{0.95\linewidth}{\footnotesize Stratified teacher gallery ($40$ color / $40$ shape / $40$ texture) from
+\path{artifacts/teacher\_test\_180\_v1} ranked by stored weighted reward loss; contact sheet and per-sample JSON under
+\path{artifacts/qa\_gallery\_v1/}. Manual visual reviews recorded in \path{artifacts/qa\_gallery\_v1/visual\_qa\_manual.json}.
+This validates teacher image quality, not mapper transfer.}
+\end{center}

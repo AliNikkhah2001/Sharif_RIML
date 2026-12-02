@@ -1,0 +1,48 @@
+[{"stream_name":"stderr","time":11.691923701,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.691974276,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.691981324,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.691985953,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.470033694,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.470066999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.470072012,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.470075954,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":33.55626695,"data":"Preserved output: /kaggle/working/teacher-secfresh1-shard-1-of-2.zip\n"}
+,{"stream_name":"stderr","time":37.005045299,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":37.005701307,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":37.005733267,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":37.005746938,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":37.005751181,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":37.005754904,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":37.005758324,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":37.005761541,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":37.005765105,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":37.005768289,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":37.005771554,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":37.005774914,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":37.005778274,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":37.005781507,"data":"ValueError                                Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":37.005784874,"data":"/tmp/ipykernel_23/168443181.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":37.005788359,"data":"    105         return str(p)\n"}
+,{"stream_name":"stderr","time":37.005791979,"data":"    106     if RESUME_MOUNT:\n"}
+,{"stream_name":"stderr","time":37.00579562,"data":"--\u003e 107         restored = restore_shard(RESUME_MOUNT, root / 'dataset', code / 'manifest.json',\n"}
+,{"stream_name":"stderr","time":37.005799687,"data":"    108                                  shard_index=SHARD_INDEX, shard_count=SHARD_COUNT, splits=SPLITS)\n"}
+,{"stream_name":"stderr","time":37.014875494,"data":"    109         print('Restored records:', restored, flush=True)\n"}
+,{"stream_name":"stderr","time":37.014889501,"data":"\n"}
+,{"stream_name":"stderr","time":37.014893942,"data":"/kaggle/working/teacher-secfresh1-shard-1-of-2/code/real_teacher_dataset.py in restore_shard(attachment, output, manifest_path, shard_index, shard_count, splits)\n"}
+,{"stream_name":"stderr","time":37.014898636,"data":"    333     dest = Path(output)\n"}
+,{"stream_name":"stderr","time":37.014902819,"data":"    334     if not source.is_dir():\n"}
+,{"stream_name":"stderr","time":37.014906702,"data":"--\u003e 335         raise ValueError('attachment must be a dataset directory')\n"}
+,{"stream_name":"stderr","time":37.01491142,"data":"    336     manifest_raw = Path(manifest_path).read_bytes()\n"}
+,{"stream_name":"stderr","time":37.014915496,"data":"    337     manifest = td._parse(manifest_raw)\n"}
+,{"stream_name":"stderr","time":37.014919475,"data":"\n"}
+,{"stream_name":"stderr","time":37.014923343,"data":"ValueError: attachment must be a dataset directory\n"}
+,{"stream_name":"stderr","time":37.014927308,"data":"\n"}
+,{"stream_name":"stderr","time":39.783546187,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":39.783578901,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":39.983519578,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":39.983544582,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":40.901372338,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":40.989362522,"data":"[NbConvertApp] Writing 468344 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":43.882252223,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":44.505197706,"data":"[NbConvertApp] Writing 772500 bytes to __results__.html\n"}
+]

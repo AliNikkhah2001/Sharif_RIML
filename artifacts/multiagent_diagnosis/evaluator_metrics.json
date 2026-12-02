@@ -1,0 +1,185 @@
+{
+  "schema": "evaluator-metrics-v1",
+  "ts": "2026-11-30T16:05:00+00:00",
+  "primary_export": "artifacts/mapper_export_merged_v2_dedup",
+  "diagnostics_script": "artifacts/multiagent_diagnosis/run_evaluator_diagnostics.py",
+  "diagnostics_elapsed_sec": 393.14,
+  "promote_gate": {
+    "val_mse_lt": 0.03,
+    "or_clear_vqa_win": true
+  },
+  "measured_hypernoise": {
+    "hypernoise_local_v1": {
+      "n_train": 1080,
+      "best_val_mse": 0.04137551039457321,
+      "identity_val_mse": 0.041520990431308746,
+      "gap": 0.00014548003673553467
+    },
+    "hypernoise_merged_v1": {
+      "n_train": 1352,
+      "best_val_mse": 0.04127943143248558,
+      "identity_val_mse": 0.04147818312048912,
+      "gap": 0.00019875168800354004
+    },
+    "hypernoise_merged_v2": {
+      "n_train": 2056,
+      "best_val_mse": 0.04143426567316055,
+      "identity_val_mse": 0.041652217507362366,
+      "gap": 0.00021795183420181274
+    },
+    "hypernoise_merged_v2_dedup": {
+      "n_train": 1714,
+      "best_val_mse": 0.04142099618911743,
+      "identity_val_mse": 0.04162290692329407,
+      "gap": 0.00020191073417663574
+    }
+  },
+  "A_residual_magnitude": {
+    "identity_floor_mean": 0.04162290692329407,
+    "identity_mse_p10": 0.03273316100239754,
+    "identity_mse_p50": 0.04158938676118851,
+    "identity_mse_p90": 0.050972212105989456,
+    "frac_identity_samples_below_0_03": 0.05099150165915489,
+    "r2_identity_vs_var_y": 0.9596825661674112,
+    "delta_rms_over_z_rms": 0.2039821296930313,
+    "snr_delta_vs_z_power": 0.04160870984196663,
+    "shuffle_z_mse_mean": 2.032294273376465,
+    "random_matched_delta_mse_mean": 0.08327896893024445
+  },
+  "B_scale_law": {
+    "need_gap_for_mse_0_03": 0.011622906923294068,
+    "subsample_gaps": {
+      "200": 3.138929605484009e-05,
+      "400": 9.443610906600952e-05,
+      "800": 0.00014203041791915894,
+      "1200": 0.00016727298498153687,
+      "1714": 0.00019074603915214539
+    },
+    "fit_inv_n_asymp_gap_historical": 0.000295981773369293,
+    "fit_inv_n_asymp_gap_subsample": 0.00019483802489985311,
+    "asymp_mse_historical": 0.041326925149924774,
+    "asymp_mse_subsample": 0.04142806889839421,
+    "predicted_gap_at_10x_n_historical": 0.0002870271476562534,
+    "predicted_gap_at_10x_n_subsample": 0.0001928391805940299,
+    "n_powerlaw_to_reach_0_03": null,
+    "more_data_alone_plausible_for_0_03": false
+  },
+  "C_oracle_capacity": {
+    "memorization_val_to_val_mse": 0.0410662442445755,
+    "memorization_gap": 0.0005566626787185669,
+    "memorization_hits_0_03": false,
+    "train_self_fit_n400_mse": 0.0407809354364872,
+    "train_self_fit_hits_0_03": false,
+    "frac_val_prompts_seen_in_train": 0.7215909090909091,
+    "overlap_prompt_gap": 0.00021425621525850147,
+    "heldout_prompt_gap": 0.00016110263823065907,
+    "in_prompt_sibling_mean_delta_mse": 0.05217198775239331,
+    "cross_global_mean_delta_mse": 0.04138641021266787,
+    "ridge_pca_recon_gap": -8.691102266311646e-05,
+    "idea_broken_in_prompt": false,
+    "transfer_is_bottleneck": true,
+    "note_sibling_delta": "Sibling-seed mean Δ hurts vs identity (0.052 vs 0.041): teacher Δ is seed/z-specific, not a shared prompt offset."
+  },
+  "D_noise_to_signal": {
+    "ckpt": "artifacts/hypernoise_merged_v2_dedup/best.pt",
+    "pred_val_mse": 0.04142099618911743,
+    "gap": 0.00020191073417663574,
+    "pred_over_true_delta_energy": 0.007202092237187579,
+    "cosine_mean": 0.07093362510204315,
+    "cosine_frac_positive": 0.8555240631103516,
+    "global_element_corr": 0.07124760746955872,
+    "per_prompt_r2_mean": 0.005218442458208029,
+    "per_prompt_r2_frac_positive": 0.7727272727272727
+  },
+  "E_distinguishable_gain": {
+    "mse": {
+      "bootstrap_se_identity_mean": 0.00042482296703383327,
+      "distinguishable_gap_min": 0.0012744689011014998,
+      "distinguishable_absolute_mse_max": 0.04034843802219257,
+      "relative_improvement_min": 0.030619411168234606,
+      "gap_needed_for_promote_0_03": 0.011622906923294068,
+      "all_measured_runs_distinguishable": false,
+      "best_measured_gap": 0.00021795183420181274
+    },
+    "vqa": {
+      "source": "artifacts/kaggle_vqa_v9_primary/vqa_summary.json",
+      "overall_random": 0.6135094444444444,
+      "overall_teacher": 0.7427133333333332,
+      "overall_m1": 0.5890011111111111,
+      "overall_m2": 0.5881466666666667,
+      "headroom_teacher_minus_random": 0.12920388888888878,
+      "practical_distinguishable_delta": 0.02,
+      "strong_win_halfway_to_teacher": 0.06460194444444439,
+      "conservative_3se_delta": 0.1088842518507414,
+      "m1_minus_random": -0.024508333333333354,
+      "m2_minus_random": -0.025362777777777734,
+      "mappers_beat_random": false
+    }
+  },
+  "F_tto_proxy_on_teacher_targets": {
+    "n": 64,
+    "identity_mse": 0.04141755402088165,
+    "steps5_mse": 0.007220117840915918,
+    "steps10_mse": 0.003622118616476655,
+    "steps40_mse": 0.00019224497373215854,
+    "hits_0_03_in_5_steps": true,
+    "proxy_note": "MSE to teacher y stand-in for reward ascent; not real VQA/reward"
+  },
+  "verdicts": {
+    "supervised_mse_mapper_sufficient_for_promote_gate": false,
+    "more_data_compute_alone_plausible_to_clear_gate": false,
+    "confidence": "high",
+    "primary_failure_mode": "identity_floor_plus_seed_specific_delta_not_amortizable_cross_prompt"
+  },
+  "ranked_next_experiments": [
+    {
+      "rank": 1,
+      "name": "short_TTO_real_reward",
+      "justification": "Proxy TTO on teacher targets hits MSE<0.03 in 5 steps; feedforward cannot. Tests whether reward ascent (not MSE-to-y) yields VQA win.",
+      "pass_fail": {
+        "pass": "held-out overall VQA >= random+0.02 (practical) or >= random+0.065 (strong); optional latent proxy MSE to teacher <<0.03 after TTO",
+        "fail": "VQA <= random within SE after budgeted steps, or latency/memory exceeds protocol"
+      },
+      "expected_distinguishable_delta": {
+        "mse_proxy": "identity 0.041 -> <0.01 (already shown on teacher-y proxy)",
+        "vqa": "+0.02 to +0.06 absolute vs random if reward correlates with teacher"
+      }
+    },
+    {
+      "rank": 2,
+      "name": "HyperNoise_as_optimizer_reward_tilt",
+      "justification": "Supervised MSE learns ~0.7% of delta energy near identity; reward-tilt trains the residual to ascend reward, matching HyperNoise intent.",
+      "pass_fail": {
+        "pass": "val reward / VQA beats identity/random by practical delta; residual energy not collapsed to ~0",
+        "fail": "collapses to identity on reward or worsens VQA like M1/M2"
+      },
+      "expected_distinguishable_delta": {
+        "vqa": "+0.02 practical floor; target halfway-to-teacher +0.065"
+      }
+    },
+    {
+      "rank": 3,
+      "name": "single_prompt_TTO_then_amortize_optimizer_state",
+      "justification": "Qualitative single-prompt OK; sibling mean-Δ fails — amortize optimization trajectory/meta-params, not Δy−z.",
+      "pass_fail": {
+        "pass": "cross-prompt transfer of learned optimizer/modulator beats identity on held-out prompts by distinguishable MSE gap (>=0.00127) AND VQA practical win",
+        "fail": "only memorizes train prompts; held-out gap ~0"
+      },
+      "expected_distinguishable_delta": {
+        "mse_gap": ">=0.00127 to count as distinguishable; still need VQA for promote"
+      }
+    },
+    {
+      "rank": 4,
+      "name": "stop_scaling_supervised_MSE_data",
+      "justification": "Asymp gap ~2e-4 vs need 1.16e-2; 10x data predicts gap~2e-4. Negative control / backoff.",
+      "pass_fail": {
+        "pass": "confirm plateau with one more 2x data bump (gap increase <1e-4)",
+        "fail": "unexpected gap >>0.001 would reopen supervised path (not predicted)"
+      },
+      "expected_distinguishable_delta": {
+        "mse_gap": "~0 (no promote)"
+      }
+    }
+  ]
+}

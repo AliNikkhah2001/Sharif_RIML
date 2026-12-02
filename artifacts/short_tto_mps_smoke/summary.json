@@ -1,0 +1,55 @@
+{
+  "schema": "short-tto-mps-v1",
+  "ts": "2026-11-30T20:25:01.728001+00:00",
+  "device": "mps",
+  "dtype": "torch.float32",
+  "n_prompts": 1,
+  "n_ok": 1,
+  "steps": 3,
+  "lr": 0.05,
+  "reward": "ImageReward-only (ablation)",
+  "elapsed_sec": 740.171895980835,
+  "mean_identity_score": 1.425472378730774,
+  "mean_best_score": 1.851845622062683,
+  "mean_delta_score": 0.4263732433319092,
+  "frac_improved": 1.0,
+  "distinguishable_reward_lift_ge_0_05": true,
+  "results": [
+    {
+      "ok": true,
+      "prompt_id": "texture_val:72",
+      "text": "a rubber tire and a plastic bottle",
+      "seed": 0,
+      "identity_reward_loss": 0.5745276212692261,
+      "best_reward_loss": 0.1481543779373169,
+      "identity_score": 1.425472378730774,
+      "best_score": 1.851845622062683,
+      "delta_score": 0.4263732433319092,
+      "best_step": 2,
+      "history": [
+        {
+          "step": 0,
+          "loss_total": -712.41357421875,
+          "loss_reward": 0.5745276212692261,
+          "image_reward_score_proxy": 1.425472378730774,
+          "latent_mse_to_z0": 0.0
+        },
+        {
+          "step": 1,
+          "loss_total": -712.8218383789062,
+          "loss_reward": 0.16624009609222412,
+          "image_reward_score_proxy": 1.8337599039077759,
+          "latent_mse_to_z0": 9.71079043665668e-06
+        },
+        {
+          "step": 2,
+          "loss_total": -712.8399047851562,
+          "loss_reward": 0.1481543779373169,
+          "image_reward_score_proxy": 1.851845622062683,
+          "latent_mse_to_z0": 2.4686774850124493e-05
+        }
+      ]
+    }
+  ],
+  "note": "Not full ReNO; MPS ImageReward ablation. Success signal is mean ImageReward score lift vs step0."
+}

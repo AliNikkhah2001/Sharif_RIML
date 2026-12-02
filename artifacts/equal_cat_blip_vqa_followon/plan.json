@@ -1,0 +1,352 @@
+{
+  "schema": "equal-cat-blip-vqa-followon-v1",
+  "ts": "2026-12-01T15:00:20.998662+00:00",
+  "ran_vqa": false,
+  "clears_random_0_6135": false,
+  "equal_cat_random": 0.6135,
+  "equal_cat_teacher": 0.7427,
+  "weights": {
+    "status": "size_ok_md5_not_recomputed",
+    "path": "data/external/blip/model_base_vqa_capfilt_large.pth",
+    "bytes": 1446244375,
+    "expected_bytes": 1446244375,
+    "expected_md5": "b9f70c47b9d18477a31fd65f5fa364a1",
+    "loaded": false
+  },
+  "official_script": "data/external/T2I-CompBench/BLIPvqa_eval/BLIP_vqa.py",
+  "official_script_device": "cuda",
+  "official_script_note": "BLIP_vqa.py builds the score tensor with device='cuda' and loads spaCy en_core_web_sm. Do not execute it in this process. Do not move it onto MPS while short_tto_mps_v3 is alive.",
+  "spacy_model": "en_core_web_sm",
+  "dry_run_command": ".venv-tto/bin/python src/equal_cat_blip_vqa_followon.py --dry-run",
+  "post_gate_score_command": "# Post-gate official BLIP-VQA. Do not run this until Phase A binds\n# (bird on color_val:136, square tin on shape_val:83, separate volcano on shape_val:181)\n# and the 12 manifest seeds have been decoded to 180 PNGs.\n# CUDA only. Do not run it on MPS, and do not run it while short_tto_mps_v3 is alive.\n# Do not edit the hashed checkout file configs/vqa.yaml. This copy is disposable.\n# <OUT> is a new absolute directory from src/t2i_blip_vqa_adapter.py prepare_run\n# (one category and one method). Repeat for color, shape, and texture.\n# Equal-cat is the mean of those three category means. It clears 0.6135 only if\n# that mean is above 0.6135. Fifteen Phase A images are not this mean.\nset -euo pipefail\nROOT=\"/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro\"\nWEIGHT=\"/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth\"\nSRC=\"$ROOT/data/external/T2I-CompBench/BLIPvqa_eval\"\nWORK=\"$(mktemp -d)/BLIPvqa_eval\"\ncp -R \"$SRC\" \"$WORK\"\npython3 -c 'from pathlib import Path; import sys; p=Path(sys.argv[1]); t=p.read_text(); old=sys.argv[2]; new=sys.argv[3];\nassert t.count(old)==1, \"pretrained URL missing\"; p.write_text(t.replace(old, new))' \\\n  \"$WORK/configs/vqa.yaml\" \\\n  'https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth' \\\n  \"$WEIGHT\"\ncd \"$WORK\" && python3 BLIP_vqa.py --out_dir \"<OUT>\" --np_num 8\n",
+  "adapter": "src/t2i_blip_vqa_adapter.py prepare_run then, on CUDA only, BLIP_vqa.py --np_num 8",
+  "equal_cat_definition": "For each category, average the 12 seed scores inside each prompt, then average the five prompt means. Equal-cat is the mean of the color, shape, and texture means. Promote only if that mean is above 0.6135 and the images were looked at.",
+  "phase_a_is_not_this_score": {
+    "images": "15 identity/best pairs from notebooks/kaggle_short_reno_gate",
+    "scores_json": "short_reno_gate/scores.json",
+    "why": "One seed per prompt is the binding screen. It is not 60 images per category."
+  },
+  "expand_to_12_seeds_only_after_phase_a_binds": {
+    "pass_rule": "Read Phase A identity vs best. Continue only if color_val:136 shows the bird, shape_val:83 shows a square tin, and shape_val:181 shows a separate volcano.",
+    "binding_nouns": {
+      "color_val:136": [
+        "bird"
+      ],
+      "shape_val:83": [
+        "square tin"
+      ],
+      "shape_val:181": [
+        "separate volcano"
+      ]
+    },
+    "latent_init": "For each noise_seeds entry, draw CPU float32 torch.randn([1, 4, 64, 64]) with Generator.manual_seed(int(seed)), then cast to CUDA float16. Pipeline generator seed stays 2718, guidance 0, one step, 512. Same joint n_points=50 trajectory as Phase A.",
+    "grid": "5 prompts x 12 seeds = 60 images in each of color, shape, texture",
+    "n_images": 180,
+    "seeds_per_prompt": 12,
+    "prompts": [
+      {
+        "prompt_id": "color_val:12",
+        "category": "color",
+        "text": "a red bear and a brown book",
+        "noise_seeds": [
+          "4113451926741929277",
+          "6105169861977115833",
+          "7475756495023575385",
+          "1436947249312274963",
+          "4306596889297774923",
+          "8841900549405159833",
+          "16154966456564507637",
+          "7678200873779047207",
+          "2641346004917767767",
+          "4297320226702673892",
+          "14771964496437225354",
+          "5258211298167291996"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "color_val:134",
+        "category": "color",
+        "text": "a yellow book and a red vase",
+        "noise_seeds": [
+          "2220522460819545215",
+          "947887030292701248",
+          "15063345242565713764",
+          "2067138592567607393",
+          "14667250806648569529",
+          "2200895491001816079",
+          "6883918690910244859",
+          "7056323392041313446",
+          "9284695333435362707",
+          "16481692678134152907",
+          "17521888832903184729",
+          "15780444386088370562"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "color_val:136",
+        "category": "color",
+        "text": "a brown bird and a blue bear",
+        "noise_seeds": [
+          "13772114936027667767",
+          "15740245934686104503",
+          "9156788511420928423",
+          "17765787781186782377",
+          "1340723501028996527",
+          "8481741068902672641",
+          "5210688948092379207",
+          "5360482348007083964",
+          "14367823311764694296",
+          "1299190342998808012",
+          "11926564835045900188",
+          "16843200654371113516"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "color_val:193",
+        "category": "color",
+        "text": "a yellow leaf and a green butterfly",
+        "noise_seeds": [
+          "3619393027938701215",
+          "11302120338395123099",
+          "12127977873668936734",
+          "10346281513702566183",
+          "18087745063627154518",
+          "7491525367726946033",
+          "5849447749962951629",
+          "11777532455708307506",
+          "15375706490631121376",
+          "14209301334062006876",
+          "574583325631935648",
+          "12677446668461407543"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "color_val:281",
+        "category": "color",
+        "text": "Many stoplights flash yellow on a snow covered street.",
+        "noise_seeds": [
+          "2318984988255908399",
+          "12194296001261321300",
+          "9202516230601991240",
+          "14028023612515318087",
+          "18191952378305662975",
+          "3343855998072562536",
+          "2477027290533483489",
+          "4195469802507885656",
+          "9715743941815464675",
+          "13944514603877341807",
+          "18385529698191465813",
+          "2848685024249370060"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "shape_val:181",
+        "category": "shape",
+        "text": "a pyramidal mountain and a conical volcano",
+        "noise_seeds": [
+          "13805332019049471319",
+          "7045315906102956879",
+          "3818308037212066999",
+          "5805177846959823236",
+          "9085010070324928104",
+          "16747800183161987813",
+          "15513168653182823643",
+          "8242446920304247445",
+          "3107787235215660872",
+          "8204947625802154713",
+          "1994148528446431299",
+          "8290874142837953144"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "shape_val:297",
+        "category": "shape",
+        "text": "The big elephant and the small mouse made an unlikely pair.",
+        "noise_seeds": [
+          "11235335601885002680",
+          "7804185222362002497",
+          "13938178725388546741",
+          "16707876945469497065",
+          "12315175270311107235",
+          "2718370632782782706",
+          "822178913178642142",
+          "12427261770017364023",
+          "18151740490321601508",
+          "1706814214791922314",
+          "7261746075725217670",
+          "8065791053124055231"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "shape_val:83",
+        "category": "shape",
+        "text": "a round cookie and a square tin",
+        "noise_seeds": [
+          "4986661243558244412",
+          "9873115244110371888",
+          "10633542025254238265",
+          "11037132425924166300",
+          "17063789451357192594",
+          "4192957525175836030",
+          "4723785863044252672",
+          "8334000638525472272",
+          "8424594195334036648",
+          "10669409538240092539",
+          "4562983585488263826",
+          "448755874086407754"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "shape_val:91",
+        "category": "shape",
+        "text": "a big tiger and a small kitten",
+        "noise_seeds": [
+          "11237539270802053987",
+          "47252939660623723",
+          "16628663574933876590",
+          "1379060108135433075",
+          "17981051138932734731",
+          "8611178084506098404",
+          "5223559338414153295",
+          "6281632003552152378",
+          "8203658702376162640",
+          "10093836942910539628",
+          "13125891335274250440",
+          "12393234318052428503"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "shape_val:96",
+        "category": "shape",
+        "text": "a big elephant and a small cricket",
+        "noise_seeds": [
+          "11947614572590811586",
+          "8230243814504466219",
+          "12419509537199723882",
+          "11473859145846044354",
+          "3185364850094415501",
+          "15851359778033632386",
+          "9013749689505290641",
+          "1966621474893964018",
+          "573685254171817016",
+          "7339292127188556720",
+          "10157586652880603281",
+          "10514031596623436586"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "texture_val:132",
+        "category": "texture",
+        "text": "a rubber tire and a fluffy rug",
+        "noise_seeds": [
+          "6380518657027783116",
+          "15915405293959951726",
+          "972714831326507134",
+          "2844492275046890532",
+          "3718037505699187115",
+          "3196147075432070584",
+          "9410696510007530552",
+          "16131666019741491433",
+          "9631014425694647631",
+          "888389355395001249",
+          "1602417295880349628",
+          "9130748181171946940"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "texture_val:15",
+        "category": "texture",
+        "text": "a leather wallet and a glass window",
+        "noise_seeds": [
+          "14076444337288445179",
+          "16898200159843491180",
+          "13321221790287551380",
+          "12296544757328751774",
+          "14226713036908774087",
+          "10596031757878153860",
+          "4961076596094446350",
+          "11456744583739437092",
+          "18299368814351454182",
+          "2429810597258527820",
+          "14051162398066084395",
+          "3294719037809568721"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "texture_val:207",
+        "category": "texture",
+        "text": "a metallic bracelet and a fabric jacket",
+        "noise_seeds": [
+          "7657328101497512052",
+          "2384091746768731095",
+          "1615991803306965178",
+          "6816101171127440004",
+          "3461491672456864275",
+          "17354618967867320073",
+          "9868863656504648726",
+          "9617360251891604724",
+          "12882446714556539993",
+          "18086307734484472758",
+          "1849225331771763495",
+          "12004211618217146706"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "texture_val:30",
+        "category": "texture",
+        "text": "a plastic container and a glass jar",
+        "noise_seeds": [
+          "9999509456349011373",
+          "16974446790181126088",
+          "16306447130921264087",
+          "4175458387342296925",
+          "15071520106681516361",
+          "7899309478329664412",
+          "18312810693241731243",
+          "11801420343160854160",
+          "9491821413142492677",
+          "2420512351354360097",
+          "9772542941368309871",
+          "15440021375190537388"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      },
+      {
+        "prompt_id": "texture_val:72",
+        "category": "texture",
+        "text": "a rubber tire and a plastic bottle",
+        "noise_seeds": [
+          "14003242685674049905",
+          "4507931897464186705",
+          "106453543759583339",
+          "16470489186290253751",
+          "4919186762004027332",
+          "349094407866504638",
+          "11654633943197241078",
+          "8036775422953046594",
+          "13568048314475167174",
+          "13510313169883497774",
+          "12080091612074382299",
+          "7937406016084700279"
+        ],
+        "phase_a_seed_is_not_one_of_these": true
+      }
+    ],
+    "flat_grid": "artifacts/equal_cat_blip_vqa_followon/seed_grid.json"
+  },
+  "do_not_score_phase_a_images_as_equal_cat": true,
+  "dry_run_ok": true
+}

@@ -1,0 +1,50 @@
+\section{Research path: multiscale frequency}
+\label{sec:path}
+\textbf{Proposed only; no results.} Every statement below is a hypothesis. Image alignment and end-to-end cost for this path are \textbf{TBD/BLOCKED}.
+
+\textbf{Hypothesis.} The teacher correction has exploitable spatial-frequency structure, so a coarse-plus-detail mapper can improve the alignment--cost trade-off. Fourier neural operators use spectral layers for PDEs \cite{fno}; FreSca scales frequency bands of a classifier-free-guidance residual at inference \cite{fresca}. The candidate is a fixed radial FFT mask plus convolutional heads---neither an FNO nor FreSca---and those literatures do not establish that teacher $\Delta$ is band-limited on this generator.
+
+\begin{center}
+\resizebox{0.58\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\tiny\mdseries, node distance=3mm and 3.5mm,
+  box/.style={draw,rounded corners=1.5pt,align=center,inner sep=2pt,minimum height=6.5mm,font=\sffamily\tiny\mdseries},
+  arr/.style={-{Latex[length=1.3mm]},semithick}]
+\node[box] (d) {teacher $\Delta$\\(or prediction)};
+\node[box,right=of d,fill=accent!12] (fft) {2D FFT\\radial cutoff $f_c$};
+\node[box,below left=5.5mm and 1.5mm of fft] (lo) {low band\\coarse CNN};
+\node[box,below right=5.5mm and 1.5mm of fft] (hi) {high band\\detail CNN};
+\node[box,below=10mm of fft] (sum) {$\widehat\Delta=\Delta_{\mathrm{lo}}+\Delta_{\mathrm{hi}}$};
+\node[box,right=7mm of sum,draw=black!40] (fr) {FreSca (contrast):\\scale CFG $\Delta\epsilon_t$};
+\draw[arr] (d) -- (fft);
+\draw[arr] (fft) -- (lo);
+\draw[arr] (fft) -- (hi);
+\draw[arr] (lo) -- (sum);
+\draw[arr] (hi) -- (sum);
+\end{tikzpicture}}
+\par\smallskip
+\parbox{0.92\linewidth}{\footnotesize Figure~P2. Path~2 splits a \emph{learned correction} with a fixed radial mask. FreSca instead rescales the CFG noise residual at sampling time \cite{fresca}; at guidance~$0$ that residual is absent for SD-Turbo \cite{sdturbo,litfresca}.}
+\end{center}
+
+\textbf{Related work (why these baselines).}
+FreSca applies gains $(l,h)$ to low/high Fourier masks of $\Delta\epsilon_t=\epsilon_{\mathrm{cond}}-\epsilon_{\mathrm{uncond}}$ (or of $\epsilon_t$ when there is no CFG) \cite{fresca}. It is an inference plugin on SDXL/SD3 and editors, not a trained coarse/detail mapper of ReNO $\Delta$, and its published recipe is not defined for one-step SD-Turbo at guidance~$0$ \cite{litfresca}.
+FreeU masks UNet skip features in the FFT \cite{freeu}; FreeInit remixes video initial noise in 3D frequency \cite{freeinit}; FlexiEdit and FreeDiff edit inversion latents or guidance in frequency \cite{flexiedit,freediff}. NoiseRefine is a learned one-step noise mapper that uses radial FFT bands only as post-hoc analysis \cite{noiserefine}. Golden Noise and HyperNoise learn noise maps without a Fourier split inside the network \cite{golden,hypernoise}.
+A 2026-11-22 search found no paper that trains fixed radial FFT masks inside an amortized $\Delta$ predictor on ReNO pairs \cite{litfresca}.
+
+\textbf{Method change.} \path{src/path2_experiment.py} compares \emph{single}, \emph{coarse}, and \emph{multiscale} heads on the unchanged teacher target. Bands use an orthonormal FFT with cutoff $0.125$ cycles per latent pixel. Loss $=$ low-band MSE $+\,w_{\mathrm{high}}\times$ high-band MSE on train-normalized corrections. The runner logs band MSE and the train-set spectrum; it does not compute image scores.
+
+\textbf{Parameter sweep.} \pathconfig\ lists $21$ candidate trials: seeds $\{42,43,44\}$, pool factors $\{4,2\}$, $w_{\mathrm{high}}\in\{1,2\}$ on multiscale. Shared: width~$16$, batch~$8$, lr~$10^{-3}$, $20$~epochs, wall~$1800$\,s. Selection: minimum full validation latent MSE per seed. No frequency change to the teacher.
+
+\textbf{Acceptance evidence needed.} Still \textbf{TBD/BLOCKED}: prompt-level official VQA \cite{compbench}, original-unit cosine, peak memory and end-to-end latency, against identity, the teacher and M1--M3, with measured parameter count. Fair FreSca-style controls (non-learned gains on an unconstrained mapper output) are diagnostics, not substitutes for that table \cite{litfresca}.
+
+\textbf{Risks.} Latent-grid frequency is not image semantics. Upsampling and boundary effects may hide detail. Shared teacher, evaluator, data-seal and budget gates remain prerequisites.
+
+\newcommand{\pathbibliography}{%
+\bibitem{fno} Li et al. \emph{Fourier Neural Operator}. ICLR, 2021. \href{https://arxiv.org/abs/2010.08895}{arXiv:2010.08895}.
+\bibitem{fresca} Huang et al. \emph{FreSca: Scaling in Frequency Space Enhances Diffusion Models}. 2025. \href{https://arxiv.org/abs/2504.02154}{arXiv:2504.02154}.
+\bibitem{freeu} Si et al. \emph{FreeU}. 2023. \href{https://arxiv.org/abs/2309.11497}{arXiv:2309.11497}.
+\bibitem{freeinit} Wu et al. \emph{FreeInit}. 2023. \href{https://arxiv.org/abs/2312.07537}{arXiv:2312.07537}.
+\bibitem{flexiedit} Koo et al. \emph{FlexiEdit}. 2024. \href{https://arxiv.org/abs/2407.17850}{arXiv:2407.17850}.
+\bibitem{freediff} FreeDiff frequency editing. 2024. \href{https://arxiv.org/abs/2404.11895}{arXiv:2404.11895}.
+\bibitem{noiserefine} Ahn et al. \emph{A Noise is Worth Diffusion Guidance}. 2024. \href{https://arxiv.org/abs/2412.03895}{arXiv:2412.03895}.
+\bibitem{litfresca} Path~2 / FreSca literature depth, 2026-11-22; \path{research/notes/lit_depth_fresca_path2.md}.
+}

@@ -1,0 +1,366 @@
+2026-11-30T23:58:36.617025+00:00 pairs=0
+2026-12-01T00:01:36.653041+00:00 pairs=0
+2026-12-01T00:04:36.912388+00:00 pairs=1
+2026-12-01T00:07:37.073744+00:00 pairs=1
+2026-12-01T00:10:37.256765+00:00 pairs=1
+2026-12-01T00:13:37.551522+00:00 pairs=1
+2026-12-01T00:16:37.687519+00:00 pairs=1
+2026-12-01T00:19:37.767203+00:00 pairs=1
+2026-12-01T00:22:37.863542+00:00 pairs=1
+2026-12-01T00:25:37.932235+00:00 pairs=1
+2026-12-01T00:28:38.001720+00:00 pairs=1
+2026-12-01T00:31:38.084963+00:00 pairs=1
+2026-12-01T00:34:38.167737+00:00 pairs=1
+2026-12-01T00:37:38.241951+00:00 pairs=1
+2026-12-01T00:40:38.341935+00:00 pairs=2
+training on 2 pairs
+{
+  "schema": "amortize-tto-targets-v1",
+  "ts": "2026-12-01T00:40:41.744891+00:00",
+  "n_pairs": 2,
+  "n_train": 2,
+  "n_val": 2,
+  "identity_val_mse": 0.00024264809326268733,
+  "best_val_mse": 0.00017871450108941644,
+  "best_epoch": 79,
+  "beats_identity": true,
+  "relative_improvement": 0.26348277175233065
+}
+2026-12-01T00:43:41.894165+00:00 pairs=2
+2026-12-01T00:46:41.971136+00:00 pairs=2
+2026-12-01T00:49:42.064658+00:00 pairs=2
+2026-12-01T00:52:42.139207+00:00 pairs=2
+2026-12-01T00:55:42.249849+00:00 pairs=2
+2026-12-01T00:58:14.180499+00:00 pairs=2
+training on 2 pairs
+{
+  "schema": "amortize-tto-targets-v1",
+  "code_version": "amortize-tto-targets-v2",
+  "ts": "2026-12-01T00:58:16.837608+00:00",
+  "device": "cpu",
+  "n_pairs": 2,
+  "n_train": 2,
+  "n_val": 2,
+  "split": "in_sample",
+  "in_sample": true,
+  "train_stems": [
+    "00",
+    "01"
+  ],
+  "val_stems": [
+    "00",
+    "01"
+  ],
+  "train_prompt_ids": [
+    "texture_val:132",
+    "color_val:281"
+  ],
+  "val_prompt_ids": [
+    "texture_val:132",
+    "color_val:281"
+  ],
+  "identity_val_mse": 0.00024264812236651778,
+  "best_val_mse": 0.00015960083692334592,
+  "best_epoch": 80,
+  "train_mse_at_best": 0.00015960083692334592,
+  "beats_identity": true,
+  "relative_improvement": 0.3422539792734505,
+  "early_stop_patience": null,
+  "epochs_ran": 80
+}
+2026-12-01T00:59:40.148079+00:00 pairs=2
+2026-12-01T01:02:40.254135+00:00 pairs=2
+2026-12-01T01:05:40.319043+00:00 pairs=2
+2026-12-01T01:08:40.371569+00:00 pairs=2
+2026-12-01T01:11:40.430862+00:00 pairs=2
+2026-12-01T01:14:40.510290+00:00 pairs=3
+training on 3 pairs
+{
+  "schema": "amortize-tto-targets-v1",
+  "code_version": "amortize-tto-targets-v2",
+  "ts": "2026-12-01T01:14:44.405278+00:00",
+  "device": "cpu",
+  "n_pairs": 3,
+  "n_train": 3,
+  "n_val": 3,
+  "split": "in_sample",
+  "in_sample": true,
+  "train_stems": [
+    "00",
+    "01",
+    "02"
+  ],
+  "val_stems": [
+    "00",
+    "01",
+    "02"
+  ],
+  "train_prompt_ids": [
+    "texture_val:132",
+    "color_val:281",
+    "shape_val:181"
+  ],
+  "val_prompt_ids": [
+    "texture_val:132",
+    "color_val:281",
+    "shape_val:181"
+  ],
+  "identity_val_mse": 0.0002472548803780228,
+  "best_val_mse": 0.00018203118816018105,
+  "best_epoch": 80,
+  "train_mse_at_best": 0.00018203118816018105,
+  "beats_identity": true,
+  "relative_improvement": 0.26379132382795684,
+  "early_stop_patience": null,
+  "epochs_ran": 80
+}
+2026-12-01T01:17:44.512492+00:00 pairs=3
+2026-12-01T01:20:44.628717+00:00 pairs=3
+2026-12-01T01:23:44.705499+00:00 pairs=3
+2026-12-01T01:26:44.774732+00:00 pairs=3
+2026-12-01T01:29:44.828095+00:00 pairs=3
+2026-12-01T01:32:44.893965+00:00 pairs=3
+2026-12-01T01:35:44.973463+00:00 pairs=3
+2026-12-01T01:38:45.084536+00:00 pairs=3
+2026-12-01T01:41:45.156007+00:00 pairs=3
+2026-12-01T01:44:45.231634+00:00 pairs=4
+training on 4 pairs
+{
+  "schema": "amortize-tto-targets-v1",
+  "code_version": "amortize-tto-targets-v2",
+  "ts": "2026-12-01T01:44:46.744596+00:00",
+  "device": "cpu",
+  "n_pairs": 4,
+  "n_train": 3,
+  "n_val": 1,
+  "split": "held_out_temporal",
+  "in_sample": false,
+  "train_stems": [
+    "00",
+    "01",
+    "02"
+  ],
+  "val_stems": [
+    "03"
+  ],
+  "train_prompt_ids": [
+    "texture_val:132",
+    "color_val:281",
+    "shape_val:181"
+  ],
+  "val_prompt_ids": [
+    "texture_val:15"
+  ],
+  "identity_val_mse": 0.00012438213161658496,
+  "best_val_mse": 0.0001334139087703079,
+  "best_epoch": 16,
+  "train_mse_at_best": 0.00023368770780507475,
+  "beats_identity": false,
+  "relative_improvement": -0.07261314013787698,
+  "early_stop_patience": 20,
+  "epochs_ran": 36
+}
+2026-12-01T01:47:46.826746+00:00 pairs=4
+2026-12-01T01:50:47.263296+00:00 pairs=4
+2026-12-01T01:53:47.377262+00:00 pairs=4
+2026-12-01T01:56:47.503810+00:00 pairs=4
+2026-12-01T01:59:47.556466+00:00 pairs=4
+2026-12-01T02:02:47.611810+00:00 pairs=4
+2026-12-01T02:05:47.652915+00:00 pairs=4
+2026-12-01T02:08:47.706558+00:00 pairs=4
+2026-12-01T02:11:47.929199+00:00 pairs=5
+training on 5 pairs
+{
+  "schema": "amortize-tto-targets-v1",
+  "code_version": "amortize-tto-targets-v2",
+  "ts": "2026-12-01T02:11:49.404248+00:00",
+  "device": "cpu",
+  "n_pairs": 5,
+  "n_train": 4,
+  "n_val": 1,
+  "split": "held_out_temporal",
+  "in_sample": false,
+  "train_stems": [
+    "00",
+    "01",
+    "02",
+    "03"
+  ],
+  "val_stems": [
+    "04"
+  ],
+  "train_prompt_ids": [
+    "texture_val:132",
+    "color_val:281",
+    "shape_val:181",
+    "texture_val:15"
+  ],
+  "val_prompt_ids": [
+    "shape_val:83"
+  ],
+  "identity_val_mse": 0.0001206213710247539,
+  "best_val_mse": 0.00012893846724182367,
+  "best_epoch": 10,
+  "train_mse_at_best": 0.00021459990239236504,
+  "beats_identity": false,
+  "relative_improvement": -0.06895209486022955,
+  "early_stop_patience": 20,
+  "epochs_ran": 30
+}
+2026-12-01T02:14:49.569425+00:00 pairs=5
+2026-12-01T02:17:50.095248+00:00 pairs=5
+2026-12-01T02:20:50.153618+00:00 pairs=5
+2026-12-01T02:23:50.506232+00:00 pairs=5
+2026-12-01T02:26:50.751867+00:00 pairs=5
+2026-12-01T02:29:50.884187+00:00 pairs=5
+2026-12-01T02:32:50.954177+00:00 pairs=5
+2026-12-01T02:35:51.004681+00:00 pairs=5
+2026-12-01T02:38:51.063345+00:00 pairs=5
+2026-12-01T02:41:51.121349+00:00 pairs=6
+training on 6 pairs
+{
+  "schema": "amortize-tto-targets-v1",
+  "code_version": "amortize-tto-targets-v2",
+  "ts": "2026-12-01T02:41:52.765540+00:00",
+  "device": "cpu",
+  "n_pairs": 6,
+  "n_train": 5,
+  "n_val": 1,
+  "split": "held_out_temporal",
+  "in_sample": false,
+  "train_stems": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04"
+  ],
+  "val_stems": [
+    "05"
+  ],
+  "train_prompt_ids": [
+    "texture_val:132",
+    "color_val:281",
+    "shape_val:181",
+    "texture_val:15",
+    "shape_val:83"
+  ],
+  "val_prompt_ids": [
+    "shape_val:91"
+  ],
+  "identity_val_mse": 0.00017752830171957612,
+  "best_val_mse": 0.00017895772180054337,
+  "best_epoch": 18,
+  "train_mse_at_best": 0.00019211994367651641,
+  "beats_identity": false,
+  "relative_improvement": -0.008051787050974897,
+  "early_stop_patience": 20,
+  "epochs_ran": 38
+}
+2026-12-01T02:44:52.854263+00:00 pairs=6
+2026-12-01T02:47:52.925101+00:00 pairs=6
+2026-12-01T02:50:53.077547+00:00 pairs=6
+2026-12-01T02:53:53.157085+00:00 pairs=6
+2026-12-01T02:56:53.297611+00:00 pairs=6
+2026-12-01T02:59:53.401277+00:00 pairs=6
+2026-12-01T03:02:53.500729+00:00 pairs=6
+2026-12-01T03:05:54.096401+00:00 pairs=6
+2026-12-01T03:08:54.182918+00:00 pairs=6
+2026-12-01T03:11:54.318940+00:00 pairs=7
+training on 7 pairs
+{
+  "schema": "amortize-tto-targets-v1",
+  "code_version": "amortize-tto-targets-v2",
+  "ts": "2026-12-01T03:11:55.714039+00:00",
+  "device": "cpu",
+  "n_pairs": 7,
+  "n_train": 6,
+  "n_val": 1,
+  "split": "held_out_temporal",
+  "in_sample": false,
+  "train_stems": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05"
+  ],
+  "val_stems": [
+    "06"
+  ],
+  "train_prompt_ids": [
+    "texture_val:132",
+    "color_val:281",
+    "shape_val:181",
+    "texture_val:15",
+    "shape_val:83",
+    "shape_val:91"
+  ],
+  "val_prompt_ids": [
+    "color_val:136"
+  ],
+  "identity_val_mse": 6.01665087742731e-05,
+  "best_val_mse": 6.91568129695952e-05,
+  "best_epoch": 9,
+  "train_mse_at_best": 0.00019641350081656128,
+  "beats_identity": false,
+  "relative_improvement": -0.14942373055167704,
+  "early_stop_patience": 20,
+  "epochs_ran": 29
+}
+2026-12-01T03:14:55.884889+00:00 pairs=7
+2026-12-01T03:17:55.981067+00:00 pairs=7
+2026-12-01T03:20:56.043576+00:00 pairs=7
+2026-12-01T03:23:56.127015+00:00 pairs=7
+2026-12-01T03:26:56.200616+00:00 pairs=7
+2026-12-01T03:29:56.272055+00:00 pairs=7
+2026-12-01T03:32:56.347860+00:00 pairs=7
+2026-12-01T03:35:56.443077+00:00 pairs=7
+2026-12-01T03:39:09.324543+00:00 pairs=7
+2026-12-01T03:42:09.350879+00:00 pairs=8
+training on 8 pairs
+{
+  "schema": "amortize-tto-targets-v1",
+  "code_version": "amortize-tto-targets-v2",
+  "ts": "2026-12-01T03:42:10.829127+00:00",
+  "device": "cpu",
+  "n_pairs": 8,
+  "n_train": 6,
+  "n_val": 2,
+  "split": "held_out_temporal",
+  "in_sample": false,
+  "train_stems": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05"
+  ],
+  "val_stems": [
+    "06",
+    "07"
+  ],
+  "train_prompt_ids": [
+    "texture_val:132",
+    "color_val:281",
+    "shape_val:181",
+    "texture_val:15",
+    "shape_val:83",
+    "shape_val:91"
+  ],
+  "val_prompt_ids": [
+    "color_val:136",
+    "texture_val:207"
+  ],
+  "identity_val_mse": 9.079134179046378e-05,
+  "best_val_mse": 9.997728193411604e-05,
+  "best_epoch": 22,
+  "train_mse_at_best": 0.0001897296606330201,
+  "beats_identity": false,
+  "relative_improvement": -0.10117638931752301,
+  "early_stop_patience": 20,
+  "epochs_ran": 42
+}
+tto_complete_and_amortized

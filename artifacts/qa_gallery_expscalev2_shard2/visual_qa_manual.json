@@ -1,0 +1,63 @@
+{
+  "schema": "expscalev2-shard2-manual-visual-qa-v1",
+  "ts": "2026-11-30T06:52:19.389906+00:00",
+  "n_pairs_complete": 362,
+  "n_gallery_selected": 120,
+  "n_reviewed": 6,
+  "verdicts": {
+    "FAIL_BINDING": 1,
+    "PASS_WITH_RESERVATION": 4,
+    "PASS": 1
+  },
+  "note": "Latent-MSE selection is not a visual quality proxy; eye review required (piano FAIL).",
+  "reviews": [
+    {
+      "gallery_index": 1,
+      "category": "color",
+      "prompt": "a black piano and a white stool",
+      "path": "artifacts/qa_gallery_expscalev2_shard2/selected/001_color_d8ba6121d1.png",
+      "verdict": "FAIL_BINDING",
+      "notes": "Malformed piano keys/legs; structure glitches; not high-quality despite low latent MSE."
+    },
+    {
+      "gallery_index": 2,
+      "category": "color",
+      "prompt": "a white coat and a black shirt",
+      "path": "artifacts/qa_gallery_expscalev2_shard2/selected/002_color_1b2272d453.png",
+      "verdict": "PASS_WITH_RESERVATION",
+      "notes": "White coat + black shirt clearly bound; hand/button artifacts; fashion-photo quality overall."
+    },
+    {
+      "gallery_index": 3,
+      "category": "color",
+      "prompt": "a red bear and a brown train",
+      "path": "artifacts/qa_gallery_expscalev2_shard2/selected/003_color_f144bdab35.png",
+      "verdict": "PASS_WITH_RESERVATION",
+      "notes": "Red/brown bear + trains present; surreal train faces/distortion; painterly style."
+    },
+    {
+      "gallery_index": 41,
+      "category": "shape",
+      "prompt": "a pentagonal badge and a pyramidal bookend",
+      "path": "artifacts/qa_gallery_expscalev2_shard2/selected/041_shape_f5ac6ed3ea.png",
+      "verdict": "PASS",
+      "notes": "Octagonal gold emblem with star + weathered pyramid; clear shape contrast, clean lighting."
+    },
+    {
+      "gallery_index": 42,
+      "category": "shape",
+      "prompt": "an oblong squash and a teardrop peach",
+      "path": "artifacts/qa_gallery_expscalev2_shard2/selected/042_shape_a94243b8b2.png",
+      "verdict": "PASS_WITH_RESERVATION",
+      "notes": "Oblong squash-like + teardrop/peach forms; strong shape cue; stylized cutaway + watermark artifact."
+    },
+    {
+      "gallery_index": 81,
+      "category": "texture",
+      "prompt": "a leather belt and a glass jar",
+      "path": "artifacts/qa_gallery_expscalev2_shard2/selected/081_texture_a07200ae83.png",
+      "verdict": "PASS_WITH_RESERVATION",
+      "notes": "Glass jar + leather belt textures readable; belt holes/buckle geometry show AI artifacts."
+    }
+  ]
+}

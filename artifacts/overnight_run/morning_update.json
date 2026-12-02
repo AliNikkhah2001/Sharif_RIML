@@ -1,0 +1,26 @@
+{
+  "schema": "morning-update-v1",
+  "updated_at": "2026-11-23T06:33:30.396894+00:00",
+  "overnight": "stalled on dual-account 403; process dead by morning",
+  "local_complete_trials": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "kaggle_complete_pending_download": [],
+  "pushed_now": [
+    "alinikkhah2001/mapper-export-trial-t7-m3w32-lr0p001",
+    "alinikkhahiyan/mapper-export-trial-t8-m3w32-lr0p0003"
+  ],
+  "selection": "pending until 7+8 downloaded if needed; m3 now has trial6 at least",
+  "next": [
+    "wait t7/t8 COMPLETE",
+    "download",
+    "run select_mapper_checkpoints",
+    "start path GPUs"
+  ]
+}

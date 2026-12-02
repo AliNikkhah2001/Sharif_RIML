@@ -1,0 +1,28 @@
+{
+  "pair_id": "45ab605b3c5c05cc66a928012fc661cf0a40f500a316ef5a6a4be548a01c4174",
+  "path": "artifacts/teacher_test_180_v1/pairs/45ab605b3c5c05cc66a928012fc661cf0a40f500a316ef5a6a4be548a01c4174/image.png",
+  "prompt": "rubber mat and a metallic bracelet",
+  "prompt_id": "texture_val:232",
+  "seed": "14372209287729459503",
+  "split": "test",
+  "category": "texture",
+  "best_index": 46,
+  "weighted_reward_loss": 46.6875,
+  "losses": {
+    "CLIP": 42.28125,
+    "HPS": 0.71484375,
+    "ImageReward": 0.44140625,
+    "PickScore": 7.28125
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 84,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/084_texture_45ab605b3c.png"
+}

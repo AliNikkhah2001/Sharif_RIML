@@ -1,0 +1,86 @@
+\subsection*{Improvement Campaign Status (2026-11-30)}
+\textbf{Supervised ReNO$\to$mapper MSE amortization failed the promote gate --- do not promote.}
+
+\paragraph{Measured collapse (artifacts only).}
+Identity floor on dedup validation: $\mathbb{E}\|y-z\|^2\approx 0.041623$.
+Best residual / ``HyperNoise'' val MSE stays near identity:
+local $0.041376$ (id.\ $0.041521$);
+merged v1 $0.041279$ (id.\ $0.041478$, $n_{\mathrm{train}}=1352$);
+merged v2 dedup $0.041421$ (id.\ $0.041623$, $n_{\mathrm{train}}=1714$;
+\texttt{promote\_gate\_mse\_lt\_0\_03: false}, \texttt{beats\_prior\_merged: false}).
+Gaps ${\sim}1.5$--$2.2\times 10^{-4}$ ($<0.5\%$ relative).
+Held-out equal-cat VQA: random $0.6135$, teacher $0.7427$, M1 $0.5890$, M2 $0.5881$
+(mappers \textbf{below} random). Gate MSE~$\ll 0.03$ \textbf{or} clear VQA win: unmet.
+
+\paragraph{More data alone cannot reach MSE~$\ll 0.03$.}
+Evaluator inv-$n$ / scale-law fits asymptote at gap ${\approx}2$--$3\times 10^{-4}$
+(asymp.\ MSE ${\approx}0.04133$--$0.04143$).
+Gap needed for MSE~$=0.03$ is ${\approx}1.16\times 10^{-2}$ (${\sim}50\times$ larger);
+$10\times$ data still predicts gap ${\sim}2\times 10^{-4}$; power-law solve is null.
+Even val$\to$val memorization remains ${\approx}0.041$; sibling-seed mean $\Delta$ hurts ($0.052$ vs $0.041$).
+Further FiLM / \texttt{ConvResidualHyperNoise} MSE scaling is \textbf{deprecated as the mainline}.
+
+\paragraph{Naming trap.}
+Local \path{src/hypernoise\_residual.py} is supervised MSE to stored $z^*$,
+\textbf{not} the HyperNoise paper reward-tilt loss $\tfrac12\|f\|^2-r(g(z+f))$
+(arXiv:2508.09968).
+
+\paragraph{Teacher scale / infra.}
+\texttt{expscale-1} recovered via \texttt{DownloadKernelOutputZip}
+(\texttt{HTML-403} on kernels-output CDN fixed; helper \path{src/kaggle\_kernel\_output\_zip.py}):
+$445$ unique new pairs; merged dedup export $n=2067$.
+Primary \texttt{expscale-0}: \textbf{COMPLETE} and landed ($426$ pairs;
+merged export v3 $n_{\mathrm{train}}=2407$, $n_{\mathrm{val}}=520$,
+identity val MSE $0.04175$; HyperNoise best $0.04155$ --- still no MSE gate).
+Secondary GPU quota $0$h until ${\sim}2026$-$12$-$05$.
+
+\paragraph{Measured short TTO reward lift (MPS, ImageReward ablation).}
+Live ReNO-style Adam on $z_0$ with SD-Turbo decode + ImageReward
+(\path{artifacts/short\_tto\_mps\_v2/summary.json}; independent rescore
+\path{artifacts/short\_tto\_mps\_v2/ir\_rescore.json}):
+$8/8$ prompts improved; mean IR $0.644\to 1.552$ ($\Delta=+0.908$;
+rescore mean $\Delta=+0.911$);
+ladder mean $\Delta$@$5{=}0.587$, @$10{=}0.908$.
+Distinguishable reward lift vs identity: \textbf{yes} ($\Delta\ge 0.05$).
+\texttt{short\_tto\_mps\_v3} partial ($7/12$ pairs): mean $\Delta$IR $+0.405$
+(\path{artifacts/short\_tto\_mps\_v3/partial\_summary.json}); peaks $+0.83$--$+0.94$.
+Secondary open\_clip attribute probe (not VQA): mean $\Delta=+0.0036$,
+$6/8$ improved (\path{artifacts/tto\_vqa\_stage\_v1/clip\_probe.json}) --- weak;
+do not treat as the equal-cat gate.
+\textbf{Not} sealed equal-cat BLIP-VQA (still $0.6135$/$0.7427$; no new BLIP run);
+\textbf{not} full multi-reward ReNO.
+\textbf{Binding diagnostic (2026-12-01):} IR rises while CompBench-style binding
+often fails (lanterns$\neq$stoplights, missing square tin / bird / volcano;
+clearest binding win wallet/window at only $+0.17$ IR) --- see
+\S\ref{sec:ir-vs-binding} and \path{artifacts/reports/ir\_vs\_binding\_findings\_2026-12-01.md}.
+\textbf{Bottleneck-MLP diagnostic (2026-12-01; report 2026-12-02):} train latent MSE
+${\sim}{+}64\%$ vs identity by ep\,8 while val never beats identity (last $-1.2\%$);
+complete-but-not-promote --- see \S\ref{sec:bottleneck-mlp-train-val}.
+
+\paragraph{Amortize status.}
+MSE-to-$z^*_{\mathrm{TTO}}$ residual on $8$ pairs fails held-out identity
+(\path{artifacts/amortize\_tto\_v2/summary.json}):
+val MSE $9.08\times10^{-5}\to9.99\times10^{-5}$ (\textbf{$-10.1\%$} relative;
+\texttt{beats\_identity: false}).
+Latent $\|\Delta z\|^2$ is ${\sim}10^{-4}$; reward landscape moves with tiny $z$ shifts.
+Path: Dec~5 joint multi-reward ReNO teacher / short GPU screen, then reward-tilt;
+do not return to supervised teacher-MSE mainline; do not promote IR-only.
+
+\paragraph{TTO proxy (earlier, not live reward/VQA).}
+Adam steps toward stored teacher $y$ on $64$ val pairs: identity $0.0414$;
+$5$ steps $0.0072$ (hits $<0.03$). Feedforward maps stay ${\sim}0.041$.
+
+\paragraph{Ranked next paths (distinguishable-gain order).}
+\begin{enumerate}\setlength{\itemsep}{0.15em}\footnotesize
+\item Sealed equal-cat BLIP-VQA on TTO best vs identity / random
+  (gate: $\ge$ random+$0.03$); GPU preferred.
+\item Grow short-TTO pair set + true HyperNoise reward-tilt LoRA
+  (not MSE-to-$z^*$).
+\item Full multi-reward ReNO TTO $\{5,10,20\}$ when Kaggle GPU returns.
+\item Promote-gate: VQA primary; MSE stretch diagnostic only.
+\end{enumerate}
+Diagnosis tables/figures: \S\ref{sec:multiagent-diagnosis}
+(\path{results/multiagent\_diagnosis\_2026-11-30.tex};
+bundle \path{artifacts/multiagent\_diagnosis/}).
+
+\input{results/campaign_status_diagram.tex}

@@ -1,0 +1,53 @@
+{
+  "categories": null,
+  "config": {
+    "batch_size": 4,
+    "channels": 2,
+    "epochs": 2,
+    "learning_rate": 0.001,
+    "max_mean_steps": 3.0,
+    "random_seed": 314,
+    "risk_weight": 0.1,
+    "seed": 42,
+    "text_dim": 3,
+    "thresholds": [
+      0.0,
+      0.1,
+      0.3,
+      1.0,
+      100.0
+    ],
+    "wall_seconds_cap": 180,
+    "width": 4
+  },
+  "cublas_workspace_config": ":4096:8",
+  "deterministic_algorithms": true,
+  "hardware": {
+    "cuda": null,
+    "device": "cpu",
+    "gpu": null,
+    "gpu_total_bytes": null,
+    "platform": "macOS-26.6.1-arm64-arm-64bit",
+    "python": "3.11.4",
+    "torch": "2.11.0"
+  },
+  "limitations": "teacher MSE is not VQA; validation tuning is optimistic; cooperative cap is not a hard stop",
+  "provenance": {
+    "fixture_seed": 9,
+    "kind": "synthetic_smoke_not_research"
+  },
+  "revision": "7676def8b3ec3af6657786e781fc6febda3d86cc",
+  "selection": "minimum validation four-step original-unit MSE; earliest epoch on ties",
+  "source_sha256": {
+    "mapper_sweep.py": "2546dbe73c0cb6d88880ac46d0053d91942b3bf09b43ead9b2e268514144ad48",
+    "mapper_training.py": "baa905b1367b0f56a1f4479022bb2f2e269b29badceec5fbe91092fb213f2de4",
+    "path3_refinement.py": "9e727d8bb435a9707e61efd3d21a5ebf9b3bd1e73deba109457ec147e5185f45",
+    "production_mappers.py": "5f5745b1741cb3f0d69341f0a5fa4d4c6e81a40e4eddd30908eb7ecd2b0686f3",
+    "research_checkpoint.py": "ffb2243c141259d9883bd2731d976f2be5fa371afe8745ffd66bcf0d7b69d178",
+    "t2i_prompt_manifest.py": "cd5346d1fba539099d6a7e092a7a3c8e7647d0b8f6f009f79204f71490017798",
+    "teacher_dataset.py": "9928e83d8094060c904842a37db54035c9dee623c1815465410066d6f7f0d550"
+  },
+  "train_hash": "47b2e898772a64fb684735f6972785f52d84395e6d0bc32069d608f093a5e529",
+  "train_scale": 0.06397599395166612,
+  "validation_hash": "0b19790c1ad88fc0c444638ec70a6dbf22622a859ea534c1242307795916ed76"
+}

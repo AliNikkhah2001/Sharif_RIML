@@ -1,0 +1,28 @@
+{
+  "pair_id": "9a8e427f7c52506aa01b93ffc1c3eb01c5d503f8a5c4392464acf51395251ece",
+  "path": "artifacts/teacher_test_180_v1/pairs/9a8e427f7c52506aa01b93ffc1c3eb01c5d503f8a5c4392464acf51395251ece/image.png",
+  "prompt": "a pentagonal postbox and a pyramidal obelisk",
+  "prompt_id": "shape_val:12",
+  "seed": "11617648759885509726",
+  "split": "test",
+  "category": "shape",
+  "best_index": 43,
+  "weighted_reward_loss": 53.75,
+  "losses": {
+    "CLIP": 49.375,
+    "HPS": 0.7099609375,
+    "ImageReward": 0.5,
+    "PickScore": 6.484375
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 67,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/067_shape_9a8e427f7c.png"
+}

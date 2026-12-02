@@ -1,0 +1,68 @@
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  40%|████      | 2/5 [00:01<00:02,  1.49it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:01<00:00,  2.20it/s]Loading pipeline components...:  80%|████████  | 4/5 [00:02<00:00,  1.21it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  1.69it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+sd_clip_ready
+k0: nmin=0.171 nprod=0.0420 [0.17114102840423584, 0.245523601770401]
+k1: nmin=0.212 nprod=0.0567 [0.2121376395225525, 0.26733657717704773]
+k2: nmin=0.204 nprod=0.0570 [0.2038758397102356, 0.27943164110183716]
+k3: nmin=0.216 nprod=0.0596 [0.21619442105293274, 0.27546900510787964]
+k4: nmin=0.175 nprod=0.0528 [0.1748783141374588, 0.30199724435806274]
+k5: nmin=0.195 nprod=0.0522 [0.194655641913414, 0.26812899112701416]
+k6: nmin=0.245 nprod=0.0606 [0.24699676036834717, 0.24534691870212555]
+k7: nmin=0.210 nprod=0.0554 [0.21019995212554932, 0.2636831998825073]
+k8: nmin=0.181 nprod=0.0459 [0.1809648722410202, 0.25348803400993347]
+k9: nmin=0.198 nprod=0.0596 [0.19786523282527924, 0.3011000156402588]
+k10: nmin=0.197 nprod=0.0483 [0.19739678502082825, 0.2446061372756958]
+k11: nmin=0.252 nprod=0.0648 [0.25662338733673096, 0.252463698387146]
+k12: nmin=0.233 nprod=0.0696 [0.23322007060050964, 0.2984286844730377]
+k13: nmin=0.182 nprod=0.0541 [0.1818302422761917, 0.2973141372203827]
+k14: nmin=0.191 nprod=0.0514 [0.190911203622818, 0.2692033648490906]
+k15: nmin=0.198 nprod=0.0477 [0.19782043993473053, 0.2412954717874527]
+k16: nmin=0.194 nprod=0.0506 [0.19434840977191925, 0.2603697180747986]
+k17: nmin=0.270 nprod=0.0746 [0.2699654698371887, 0.2764741778373718]
+k18: nmin=0.189 nprod=0.0582 [0.18909841775894165, 0.3078553080558777]
+k19: nmin=0.203 nprod=0.0526 [0.20284542441368103, 0.25935888290405273]
+k20: nmin=0.195 nprod=0.0493 [0.19470390677452087, 0.253277063369751]
+k21: nmin=0.196 nprod=0.0511 [0.19560927152633667, 0.2610529661178589]
+k22: nmin=0.243 nprod=0.0651 [0.26750242710113525, 0.2431849241256714]
+k23: nmin=0.214 nprod=0.0513 [0.21404993534088135, 0.2397717833518982]
+k24: nmin=0.214 nprod=0.0639 [0.21396523714065552, 0.29861384630203247]
+k25: nmin=0.180 nprod=0.0530 [0.17998100817203522, 0.29451167583465576]
+k26: nmin=0.253 nprod=0.0698 [0.2533195912837982, 0.27546221017837524]
+k27: nmin=0.181 nprod=0.0493 [0.18095146119594574, 0.27227893471717834]
+k28: nmin=0.177 nprod=0.0503 [0.17747050523757935, 0.28345170617103577]
+k29: nmin=0.204 nprod=0.0622 [0.20377688109874725, 0.30544936656951904]
+k30: nmin=0.196 nprod=0.0503 [0.19626793265342712, 0.2561047077178955]
+k31: nmin=0.222 nprod=0.0566 [0.22162902355194092, 0.25543755292892456]
+blip_shortlist=[17, 26, 12, 22, 11, 24, 29, 6]
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+  blip k17: prod=0.1247 [0.8696, 0.1434]
+  blip k26: prod=0.1106 [0.5088, 0.2173]
+  blip k12: prod=0.5432 [0.7091, 0.766]
+  blip k22: prod=0.0042 [0.9476, 0.0044]
+  blip k11: prod=0.0006 [0.9748, 0.0006]
+  blip k24: prod=0.8681 [0.9509, 0.9129]
+  blip k29: prod=0.0636 [0.0687, 0.9259]
+  blip k6: prod=0.0508 [0.954, 0.0533]
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T12:49:13.053920+00:00",
+  "prompt_id": "color_val:136",
+  "text": "a brown bird and a blue bear",
+  "slots": [
+    "brown bird",
+    "blue bear"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "delta_blip_vs_id": 0.86803251,
+  "not_equal_cat_blip": true,
+  "wall_sec": 54.07002878189087,
+  "grid": "artifacts/reports/blip_rerank_bird_bear_2026-12-02/samples/compare_grid.png"
+}
+blip_pick {'k': 24, 'noun_sims': [0.21396523714065552, 0.29861384630203247], 'noun_min': 0.21396523714065552, 'noun_product': 0.06389298243749764, 'blip_slots': [0.9509, 0.9129], 'blip_product': 0.86807661, 'path': 'artifacts/reports/blip_rerank_bird_bear_2026-12-02/samples/k24.png'}

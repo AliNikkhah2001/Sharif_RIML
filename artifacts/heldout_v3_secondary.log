@@ -1,0 +1,42 @@
+[kaggle_as] account=secondary
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+[{"stream_name":"stderr","time":8.542096429,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.542148,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.542152819,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.542155647,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.152632544,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.152662297,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.152666989,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.152670533,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":62.530740574,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":62.531292773,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":62.53131055,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":62.531317583,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":62.531322552,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":62.531327537,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":62.531331569,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":62.531335559,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":62.53133985,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":62.53134395,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":62.531347926,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":62.531352155,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":62.531356413,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":62.531360463,"data":"FileNotFoundError                         Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":62.531364739,"data":"/tmp/ipykernel_23/4000354813.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":62.531369635,"data":"     52     if teacher is None or not (teacher / 'manifest.json').exists():\n"}
+,{"stream_name":"stderr","time":62.531375594,"data":"     53         if teacher is None or not ((teacher / 'provenance.json').exists() or (teacher / 'records').exists()):\n"}
+,{"stream_name":"stderr","time":62.531380336,"data":"---\u003e 54             raise FileNotFoundError('teacher dataset mount not found')\n"}
+,{"stream_name":"stderr","time":62.53138454,"data":"     55     # Kaggle --dir-mode tar mounts directories as *.tar; expand for heldout_images.\n"}
+,{"stream_name":"stderr","time":62.531388747,"data":"     56     if teacher is not None and not (teacher / 'records').is_dir():\n"}
+,{"stream_name":"stderr","time":62.531401448,"data":"\n"}
+,{"stream_name":"stderr","time":62.531404915,"data":"FileNotFoundError: teacher dataset mount not found\n"}
+,{"stream_name":"stderr","time":62.531408288,"data":"\n"}
+,{"stream_name":"stderr","time":64.725690712,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":64.72572191,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":64.882889175,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":64.882925783,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":65.639082385,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":65.715074821,"data":"[NbConvertApp] Writing 431025 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":68.214031924,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":68.772613138,"data":"[NbConvertApp] Writing 756130 bytes to __results__.html\n"}
+]

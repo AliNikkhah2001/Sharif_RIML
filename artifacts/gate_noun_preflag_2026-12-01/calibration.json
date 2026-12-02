@@ -1,0 +1,35 @@
+{
+  "prompt_id": "color_val:193",
+  "auto_flag": "likely_fail",
+  "reasons": [
+    "nested_color:yellow_inside_green",
+    "nested_color:green_inside_yellow"
+  ],
+  "detail": {
+    "cannot_confirm_noun": true,
+    "color": {
+      "fractions": {
+        "yellow": 0.1968536376953125,
+        "green": 0.17425537109375
+      },
+      "nested": {
+        "yellow_inside_green": 0.8256724284939152,
+        "green_inside_yellow": 1.0
+      },
+      "reasons": [
+        "nested_color:yellow_inside_green",
+        "nested_color:green_inside_yellow"
+      ],
+      "likely_fail": true
+    }
+  },
+  "visual_pass": null,
+  "heuristic_is_not_a_visual_pass": true,
+  "equal_cat_scored": false,
+  "schema": "gate-noun-preflag-calibration-v1",
+  "image": "artifacts/short_tto_mps_v3/images/00_best.png",
+  "not_a_gate_score": true,
+  "not_blip": true,
+  "clears_random_0_6135": false,
+  "official_text_unchanged": true
+}

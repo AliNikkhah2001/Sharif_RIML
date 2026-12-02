@@ -1,0 +1,130 @@
+{
+  "schema": "tto-clip-attribute-probe-v1",
+  "ts": "2026-12-01T10:42:29.387998+00:00",
+  "held_out_vqa": false,
+  "not_sealed_blip_vqa": true,
+  "n": 8,
+  "mean_delta": 0.003613905981183052,
+  "frac_improved": 0.75,
+  "rows": [
+    {
+      "prompt_id": "texture_val:132",
+      "text": "a rubber tire and a fluffy rug",
+      "clip_identity": 0.27032986283302307,
+      "clip_best": 0.27930402755737305,
+      "delta": 0.008974164724349976,
+      "parts_identity": [
+        0.30814769864082336,
+        0.23251201212406158
+      ],
+      "parts_best": [
+        0.31670039892196655,
+        0.24190765619277954
+      ]
+    },
+    {
+      "prompt_id": "color_val:281",
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "clip_identity": 0.2862086296081543,
+      "clip_best": 0.2948429584503174,
+      "delta": 0.008634328842163086,
+      "parts_identity": [
+        0.2862086296081543
+      ],
+      "parts_best": [
+        0.2948429584503174
+      ]
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "text": "a pyramidal mountain and a conical volcano",
+      "clip_identity": 0.2857562005519867,
+      "clip_best": 0.299892395734787,
+      "delta": 0.014136195182800293,
+      "parts_identity": [
+        0.3026120662689209,
+        0.2689003348350525
+      ],
+      "parts_best": [
+        0.31364959478378296,
+        0.286135196685791
+      ]
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "text": "a leather wallet and a glass window",
+      "clip_identity": 0.277695894241333,
+      "clip_best": 0.26599735021591187,
+      "delta": -0.011698544025421143,
+      "parts_identity": [
+        0.27382799983024597,
+        0.28156378865242004
+      ],
+      "parts_best": [
+        0.26490309834480286,
+        0.2670915722846985
+      ]
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "text": "a round cookie and a square tin",
+      "clip_identity": 0.2512851357460022,
+      "clip_best": 0.25466421246528625,
+      "delta": 0.0033790767192840576,
+      "parts_identity": [
+        0.28455501794815063,
+        0.21801526844501495
+      ],
+      "parts_best": [
+        0.27573537826538086,
+        0.23359304666519165
+      ]
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "text": "a big tiger and a small kitten",
+      "clip_identity": 0.2563268542289734,
+      "clip_best": 0.24320842325687408,
+      "delta": -0.013118430972099304,
+      "parts_identity": [
+        0.2909345030784607,
+        0.2217191755771637
+      ],
+      "parts_best": [
+        0.29305726289749146,
+        0.1933595836162567
+      ]
+    },
+    {
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "clip_identity": 0.2558838129043579,
+      "clip_best": 0.2730783224105835,
+      "delta": 0.017194509506225586,
+      "parts_identity": [
+        0.19183135032653809,
+        0.31993624567985535
+      ],
+      "parts_best": [
+        0.22036540508270264,
+        0.32579120993614197
+      ]
+    },
+    {
+      "prompt_id": "texture_val:207",
+      "text": "a metallic bracelet and a fabric jacket",
+      "clip_identity": 0.268191397190094,
+      "clip_best": 0.26960134506225586,
+      "delta": 0.0014099478721618652,
+      "parts_identity": [
+        0.2847486734390259,
+        0.2516341507434845
+      ],
+      "parts_best": [
+        0.28074339032173157,
+        0.25845929980278015
+      ]
+    }
+  ],
+  "note": "open_clip ViT-B-32 cosine to noun-split attributes; secondary signal only."
+}

@@ -1,0 +1,28 @@
+{
+  "pair_id": "59d1f3040feacd1c507229de66ff900fab6f376f047981864a578b96b18f4bfd",
+  "path": "artifacts/teacher_test_180_v1/pairs/59d1f3040feacd1c507229de66ff900fab6f376f047981864a578b96b18f4bfd/image.png",
+  "prompt": "a red suitcase and a blue vase",
+  "prompt_id": "color_val:63",
+  "seed": "2373619732738869190",
+  "split": "test",
+  "category": "color",
+  "best_index": 49,
+  "weighted_reward_loss": 53.5625,
+  "losses": {
+    "CLIP": 49.5625,
+    "HPS": 0.689453125,
+    "ImageReward": 0.1787109375,
+    "PickScore": 7.71875
+  },
+  "image_width": 512,
+  "image_height": 512,
+  "image_mode": "RGB",
+  "checks": {
+    "exists": true,
+    "finite_size": true,
+    "rgb_compatible": true,
+    "prompt_pair_form": true
+  },
+  "gallery_index": 34,
+  "gallery_path": "artifacts/qa_gallery_v1/selected/034_color_59d1f3040f.png"
+}

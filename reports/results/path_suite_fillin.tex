@@ -1,0 +1,53 @@
+% path_suite_fillin.tex — Path 2–5 suite selection by validation latent MSE only.
+% Values below were read from suite_report.json on disk. Missing fields are TBD.
+% These are NOT held-out VQA / recovery / FID / latency rankings.
+
+\subsection*{Path suites 2--5: validation latent MSE selection (preliminary)}
+\noindent\textit{Status: measured suite complete; metric class = validation latent MSE only.}
+Source reports:
+\path{artifacts/kaggle_path2_suite_output/path-suite-2-suitev1/suite_report.json},
+\path{artifacts/kaggle_path3_suite_output/path-suite-3-suitev1/suite_report.json},
+\path{artifacts/kaggle_path4_suite_output/path-suite-4-suitev1/suite_report.json},
+\path{artifacts/kaggle_path5_suite_output/path-suite-5-suitev1/suite_report.json}.
+
+\InputIfFileExists{results/auto/path_suite_val_mse.tex}{}{%
+  \textit{TBD: run \texttt{make -C reports tables}.}%
+}
+
+\paragraph{Per-path notes (from JSON; no invented extras).}
+\begin{itemize}\setlength{\itemsep}{0.15em}\small
+\item \textbf{Path 2.} Mode \texttt{real}, device \texttt{cuda}, 21/21 trials complete, winner trial~8,
+  validation MSE $0.041379774610201515$, suite elapsed $\approx 1355.5$\,s, errors~$[]$.
+  Plot: \path{figures/measured/path2_validation_mse_by_trial.png}.
+\item \textbf{Path 3.} Mode \texttt{real}, device \texttt{cuda}, 3/3 trials complete, winner trial~3,
+  validation MSE $0.041414490474426725$, suite elapsed $\approx 539.8$\,s, errors~$[]$.
+  Plot: \path{figures/measured/path3_validation_mse_by_trial.png}.
+\item \textbf{Path 4.} Mode \texttt{real}, device \texttt{cuda}, 3/3 trials complete, winner trial~1,
+  validation MSE $0.04139261355998347$, suite elapsed $\approx 537.7$\,s, errors~$[]$.
+  Plots: \path{figures/measured/path4_validation_mse_by_trial.png},
+  \path{figures/measured/path4_trial_{0,1,2}_val_curve.png}.
+\item \textbf{Path 5.} Mode \texttt{real}, device \texttt{cuda}, 5/5 trials complete, winner trial~3,
+  validation MSE $0.04222503982859457$, suite elapsed $\approx 692.8$\,s, errors~$[]$.
+  Plot: \path{figures/measured/path5_validation_mse_by_trial.png}.
+  Suite selection field present; path-5 trial score keys also include
+  \texttt{path5\_val\_mse\_group\_mean} (winner matches suite \texttt{validation\_mse}).
+\end{itemize}
+
+\paragraph{Explicitly not supplied by path suites.}
+Held-out official VQA, gated recovery, FID, end-to-end latency comparisons, peak-memory tables,
+and qualitative image rankings: \textbf{TBD/BLOCKED} (see Main Results fill-in).
+
+\paragraph{Suite plots (measured; optional include).}
+\IfFileExists{figures/measured/path2_suite_val_mse.pdf}{%
+\begin{center}
+\includegraphics[width=0.48\linewidth]{figures/measured/path2_suite_val_mse.pdf}\hfill
+\includegraphics[width=0.48\linewidth]{figures/measured/path3_suite_val_mse.pdf}\\[0.35em]
+\includegraphics[width=0.48\linewidth]{figures/measured/path4_suite_val_mse.pdf}\hfill
+\includegraphics[width=0.48\linewidth]{figures/measured/path5_suite_val_mse.pdf}\\[0.25em]
+\parbox{0.95\linewidth}{\footnotesize Path~2--5 suite validation latent MSE
+(from suite reports / prepared PDFs under \path{figures/measured/}). Not held-out VQA.}
+\end{center}
+}{%
+\textit{Suite PDF plots TBD under \path{figures/measured/path*_suite_val_mse.pdf}; PNG symlinks
+\path{path*_validation_mse_by_trial.png} may still be present.}
+}

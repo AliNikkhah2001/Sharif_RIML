@@ -1,0 +1,262 @@
+\subsection*{Enhancement campaign: noun-min Best-of-$N$ clear feat (2026-12-02)}
+\label{sec:enhancement-campaign-bon}
+\noindent\textit{Sample-level clear feat and inference-selection diagnostic ---
+\textbf{not} Equal-cat BLIP-VQA, \textbf{not} a sealed promote, \textbf{not} universal.
+Bar unchanged: random Equal-cat $0.6135$ / teacher ${\sim}0.7427$ (\texttt{vqav9}).
+Sources:
+\path{artifacts/reports/enhancement\_campaign\_2026-12-02/REPORT.md},
+\path{bon\_summary.json},
+\path{bird\_bear\_partial.json},
+\path{artifacts/reports/noun\_min\_bon\_gate\_nouns\_2026-12-02/REPORT.md},
+\path{artifacts/reports/noun\_min\_bon\_all\_gate\_2026-12-02/REPORT.md},
+\path{summary.json},
+\path{artifacts/reports/blip\_rerank\_bird\_bear\_2026-12-02/REPORT.md}
+(+\,\path{summary.json}),
+\path{artifacts/reports/clear\_feat\_gallery\_2026-12-02/REPORT.md}.}
+
+\paragraph{Protocol (decode-only MPS).}
+SD-Turbo 1-step; master seed $20261202$.
+Campaign Best-of-$N$ compares identity, ImageReward pick, full-prompt CLIP pick,
+and \textbf{noun-min CLIP} pick
+($\mathrm{noun\text{-}min}=\min_i\mathrm{CLIP}(\mathrm{image},\mathrm{noun\_phrase}_i)$)
+on four prompts ($N{=}12$ bird/bear; $N{=}6$ leaf/butterfly, elephant/mouse, square tin).
+Follow-ons: (i)~gate-noun $N{=}8$, no IR, on the three Phase-A required nouns
+(\texttt{color\_val:136}, \texttt{shape\_val:83}, \texttt{shape\_val:181});
+(ii)~remaining twelve Phase-A gate prompts at $N{=}6$, no IR.
+No official Disentangled BLIP-VQA in any of these runs.
+
+\paragraph{Campaign aggregates (\texttt{bon\_summary.json}; 3 prompts at $N{=}6$).}
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrl@{}}
+\toprule
+Metric & Value & Note \\
+\midrule
+Frac IR pick beats identity IR & $1.0$ & Always raises IR \\
+Mean $\Delta$IR (IR pick $-$ id) & $+0.66$ & Large aesthetic lift \\
+Frac noun-min pick beats id noun-min & $1.0$ & Proxy always improves \\
+Mean $\Delta$ noun-min & $+0.025$ & Small; not Equal-cat \\
+Equal-cat BLIP-VQA & --- & Still unmet ($0.6135$) \\
+Latent-MSE longer train & --- & Already rejected \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Clear feat --- bird/bear (\texttt{bird\_bear\_partial.json}, $N{=}12$).}
+Prompt: ``a brown bird and a blue bear.''
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrr p{0.48\linewidth}@{}}
+\toprule
+Panel & IR & noun-min & Visual Read \\
+\midrule
+Identity ($k{=}0$) & $0.38$ & $0.189$ & Two bears; birds tiny / non-subjects \\
+\textbf{BoN-IR ($k{=}4$)} & $\mathbf{1.43}$ & $0.194$ & Two large bears; birds tiny/anomalous --- IR wins, \textbf{binding fails} \\
+\textbf{BoN-nounMin ($k{=}1$)} & $-0.47$ & $\mathbf{0.264}$ & \textbf{Large brown bird} as real co-subject (+ bear) \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\footnotesize
+H3 (noun-min) supported on this prompt; H1 (IR BoN) contradicted for binding.
+This is a \textbf{sample-level} clear feat of noun-min vs IR selection ---
+not a claim that Equal-cat $>0.6135$ or that the method is universal
+(elephant/mouse: no clear method win; square tin: CLIP weak on ``square'').}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/enhancement_campaign_2026-12-02/CLEAR_FEAT_bird_bear_comparison.png}
+\caption*{Clear feat strip (\texttt{CLEAR\_FEAT\_bird\_bear\_comparison.png}):
+identity $|$ BoN-IR (IR${=}1.43$, two bears) $|$ BoN-nounMin (IR${=}{-}0.47$, large brown bird)
+$|$ v3 IR-TTO reference.
+\textbf{Not} Equal-cat BLIP-VQA.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering
+\includegraphics[width=0.92\linewidth]{figures/enhancement_campaign_2026-12-02/bird_bear_grid.png}
+\caption*{Bird/bear candidate grid ($N{=}12$). Noun-min pick is $k{=}1$; IR pick is $k{=}4$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{Other campaign prompts (honest limits).}
+\begin{itemize}\setlength{\itemsep}{0.1em}\footnotesize
+\item \textbf{Leaf/butterfly:} IR pick highest IR ($1.57$) but \textbf{lowest} noun-min ($0.219$);
+  noun-min pick $0.272$; CLIP pick often most balanced visually.
+\item \textbf{Elephant/mouse:} all panels fail a true small mouse; noisy noun split;
+  \textbf{no clear method win}.
+\item \textbf{Square tin/cookie:} IR pick more plausible metal tin; noun-min does not clearly
+  enforce square geometry (vanilla CLIP weak on shape).
+\end{itemize}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering\footnotesize
+\begin{tabular}{@{}c@{}}
+\includegraphics[width=0.92\linewidth]{figures/enhancement_campaign_2026-12-02/leaf_butterfly_grid.png} \\[0.15em]
+\parbox{0.95\linewidth}{Leaf/butterfly method grid --- IR$\uparrow$ can anti-correlate with noun-min.} \\[0.6em]
+\includegraphics[width=0.92\linewidth]{figures/enhancement_campaign_2026-12-02/elephant_mouse_grid.png} \\[0.15em]
+\parbox{0.95\linewidth}{Elephant/mouse --- no clear method win (mouse noun fails across panels).} \\[0.6em]
+\includegraphics[width=0.92\linewidth]{figures/enhancement_campaign_2026-12-02/square_tin_grid.png} \\[0.15em]
+\parbox{0.95\linewidth}{Square tin/cookie --- CLIP noun-min weak on square geometry.}
+\end{tabular}
+\caption*{Campaign grids (identity / IR / CLIP / noun-min panels as logged). Not Equal-cat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{Gate-noun follow-on ($N{=}8$, no IR).}
+Three Phase-A required nouns; frac noun-min improves \textbf{3/3}; mean $\Delta$ noun-min
+$\mathbf{+0.047}$ (\path{summary.json}).
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\texttt{prompt\_id} & id noun-min & BoN-nounMin & $\Delta$ & pick $k$ \\
+\midrule
+\texttt{color\_val:136} & $0.171$ & $0.245$ & $+0.074$ & $6$ \\
+\texttt{shape\_val:83} & $0.243$ & $0.276$ & $+0.033$ & $7$ \\
+\texttt{shape\_val:181} & $0.267$ & $0.301$ & $+0.035$ & $1$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\footnotesize Visual Read (manual): bird/bear recovers a bird co-subject vs identity
+(two bears / no bird); cookie/tin clearer tin--cookie separation; mountain/volcano more
+conical than identity pyramids. Still \textbf{not} sealed Equal-cat.}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering\footnotesize
+\begin{tabular}{@{}ccc@{}}
+\includegraphics[width=0.31\linewidth]{figures/noun_min_bon_gate_nouns_2026-12-02/color_val_136_nounmin_best.png} &
+\includegraphics[width=0.31\linewidth]{figures/noun_min_bon_gate_nouns_2026-12-02/shape_val_83_nounmin_best.png} &
+\includegraphics[width=0.31\linewidth]{figures/noun_min_bon_gate_nouns_2026-12-02/shape_val_181_nounmin_best.png} \\
+bird/bear best & cookie/tin best & mountain/volcano best \\
+\end{tabular}
+\caption*{Gate-noun BoN-nounMin best frames ($N{=}8$). Proxy lifts on 3/3; not Equal-cat BLIP.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{Remaining 12 gate prompts ($N{=}6$, no IR).}
+Decode-only MPS over the Phase-A gate set excluding the three required-noun IDs above
+(\path{artifacts/reports/noun\_min\_bon\_all\_gate\_2026-12-02/}).
+Frac noun-min improves \textbf{12/12}; mean $\Delta$ noun-min
+$\mathbf{+0.0279}$; wall ${\sim}629$\,s (${\sim}10.5$\,min).
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrl@{}}
+\toprule
+Aggregate & Value & Note \\
+\midrule
+Frac noun-min vs identity & $12/12$ ($1.0$) & Proxy always lifts \\
+Mean $\Delta$ noun-min & $+0.0279$ & From \path{summary.json} \\
+Wall clock & ${\sim}629$\,s & MPS, decode-only \\
+Equal-cat BLIP-VQA & --- & Still unmet ($0.6135$) \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\footnotesize
+Additional inspected CLEAR FEATs (identity fail $\to$ noun-min win):
+yellow book $+$ red vase (white books / yellow$\to$vase $\to$ \textbf{yellow book $+$ red vase});
+leather wallet $+$ glass window (wallet-only $\to$ recovers \textbf{window});
+rubber tire $+$ fluffy rug (no rug $\to$ tire on \textbf{fluffy rug}).
+Still fail closed: elephant/mouse (no true mouse despite $+0.042$ proxy);
+tiger/kitten mixed (kitten recovered, twin-head quality regress);
+CLIP remains weak on hard shape.
+Together with bird/bear, this is a repeated \emph{sample-level} feat class ---
+selection by min-noun CLIP recovers missing nouns --- \textbf{not} Equal-cat.}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/noun_min_bon_all_gate_2026-12-02/CLEAR_FEAT_yellow_book_red_vase.png}
+\caption*{CLEAR FEAT strip --- yellow book $+$ red vase ($N{=}6$, no IR):
+identity white books / yellow$\to$vase; noun-min recovers yellow book $+$ red vase.
+\textbf{Not} Equal-cat BLIP-VQA.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/noun_min_bon_all_gate_2026-12-02/CLEAR_FEAT_wallet_window.png}
+\caption*{CLEAR FEAT strip --- leather wallet $+$ glass window:
+identity wallet-only; noun-min recovers framed glass / window.
+\textbf{Not} Equal-cat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/noun_min_bon_all_gate_2026-12-02/CLEAR_FEAT_tire_rug.png}
+\caption*{CLEAR FEAT strip --- rubber tire $+$ fluffy rug:
+identity no rug; noun-min places tire on a distinct fluffy rug.
+\textbf{Not} Equal-cat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.92\linewidth]{figures/noun_min_bon_all_gate_2026-12-02/color_val_134_grid.png}
+\caption*{Example remaining-gate candidate grid (\texttt{color\_val:134}, yellow book $+$ red vase, $N{=}6$).
+Not Equal-cat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{BLIP-rerank BoN on bird/bear ($N{=}32$) --- stronger sample-level clear feat.}
+\label{sec:blip-rerank-bird-bear}
+\noindent\textit{Local Disentangled BLIP \emph{slot-product} probe on a single prompt ---
+\textbf{not} Equal-cat 180, \textbf{not} the $0.6135$ claim.
+Sources:
+\path{artifacts/reports/blip\_rerank\_bird\_bear\_2026-12-02/},
+\path{summary.json};
+gallery strip also under
+\path{artifacts/reports/clear\_feat\_gallery\_2026-12-02/}.}
+
+Protocol: $N{=}32$ SD-Turbo draws $\to$ CLIP noun-product shortlist $8$ $\to$
+Disentangled BLIP slot-product pick on \texttt{color\_val:136}
+(``a brown bird and a blue bear''; slots \texttt{brown bird}, \texttt{blue bear}).
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Method & $k$ & BLIP brown bird & BLIP blue bear & product \\
+\midrule
+Identity & $0$ & $0.013$ & $0.004$ & ${\sim}0$ \\
+CLIP noun-min / noun-prod & $17$ & $0.870$ & $0.143$ & $0.125$ \\
+\textbf{BLIP-rerank} & $\mathbf{24}$ & $\mathbf{0.951}$ & $\mathbf{0.913}$ & $\mathbf{0.868}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\footnotesize
+$\Delta$ BLIP product vs identity $=\mathbf{+0.868}$.
+Visual Read: identity $=$ two brown bears / no bird;
+BLIP-rr $=$ blue-bodied bear $+$ brown birds (binding recovered; anatomy imperfect / extra cub).
+CLIP shortlist recovers the bird slot but under-recovers blue bear ($0.143$);
+BLIP slot-product selection among draws recovers \textbf{both} slots on this local probe.
+Still \textbf{not} sealed Equal-cat BLIP-VQA.}
+
+\makeatletter
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/blip_rerank_bird_bear_2026-12-02/compare_grid.png}
+\caption*{BLIP-rerank clear feat (\texttt{compare\_grid.png}):
+identity ($k{=}0$) $|$ CLIP noun-min/prod ($k{=}17$) $|$ BLIP-rerank ($k{=}24$).
+Local BLIP slot product $0\!\to\!0.868$; \textbf{not} Equal-cat $0.6135$.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[ht]\fi
+\centering
+\includegraphics[width=0.98\linewidth]{figures/clear_feat_gallery_2026-12-02/bird_blip_rerank_grid.png}
+\caption*{Clear-feat gallery strip (\texttt{bird\_blip\_rerank\_grid.png}):
+same identity / CLIP / BLIP-rerank panels for the bird$+$bear prompt.
+See also gallery Reads for wallet/window, cookie/tin, book/vase, tire/rug
+(\path{figures/clear\_feat\_gallery\_2026-12-02/}).
+\textbf{Not} Equal-cat.}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+\makeatother
+
+\paragraph{Honesty fence and next measured steps.}
+\begin{itemize}\setlength{\itemsep}{0.1em}\footnotesize
+\item Broader lesson reinforced: $\mathrm{IR}\!\uparrow \neq$ binding$\uparrow$.
+\item Noun-min BoN repeatedly recovers missing nouns at sample level
+  (bird/bear; book/vase; wallet/window; tire/rug) while hard size/shape cases
+  stay fail-closed --- promising \emph{inference} wrapper, not a CompBench seal.
+\item BLIP-rerank after CLIP shortlist further lifts the hard bird/bear case on the
+  \emph{local} Disentangled BLIP slot-product probe ($\Delta$ product $+0.868$);
+  ship that wrapper on remaining gate nouns / Dec~5 multi-seed finals --- still not Equal-cat.
+\item Latent-MSE longer train and IR-only TTO remain rejected as binding promotion paths.
+\item Equal-cat $>0.6135$ still unmet; Kaggle GPU $0$\,h until Dec~5 --- next measured bar
+  remains Dec~5 joint four-reward ReNO + official Disentangled BLIP-VQA
+  (Phases~A--D numeric slots stay empty).
+\end{itemize}

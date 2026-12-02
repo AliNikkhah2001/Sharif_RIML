@@ -1,0 +1,61 @@
+{
+  "schema": "report-rebuild-note-v1",
+  "ts": "2026-12-01T18:22:00+03:30",
+  "primary_variant": "variant-2-columns",
+  "pdf_path": "reports/variant-2-columns.pdf",
+  "pdf_abs_path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/reports/variant-2-columns.pdf",
+  "pages": 20,
+  "build_command": "make -C reports variant-2-columns.pdf",
+  "shared_body": "reports/report-body.tex",
+  "new_results_input": "reports/results/ir_vs_binding_2026-12-01.tex",
+  "synced_campaign_notes": [
+    "reports/results/improvement_campaign_2026-11-30.tex",
+    "reports/results/multiagent_diagnosis_2026-11-30.tex",
+    "artifacts/tto_reward_lift_sealed_note.json",
+    "artifacts/path_decision_tto_vs_mse_2026-11-30.json",
+    "artifacts/reports/ir_vs_binding_findings_2026-12-01.md"
+  ],
+  "held_out_vqa": false,
+  "equal_cat_blip_vqa": {
+    "random": 0.6135,
+    "teacher": 0.7427,
+    "new_sealed_run": false,
+    "source": "artifacts/kaggle_vqa_v9_primary/vqa_summary.json"
+  },
+  "ir_ablation_label": "ImageReward-only MPS TTO (diagnostic; not full ReNO)",
+  "samples_embedded": [
+    "figures/ir_vs_binding/color_val_281_stoplights_v2_{identity,best}.png",
+    "figures/ir_vs_binding/shape_val_83_cookie_tin_{identity,best}.png",
+    "figures/ir_vs_binding/color_val_136_bird_bear_{identity,best}.png",
+    "figures/ir_vs_binding/shape_val_181_mountain_volcano_{identity,best}.png",
+    "figures/ir_vs_binding/texture_val_15_wallet_window_{identity,best}.png",
+    "figures/ir_vs_binding/color_val_193_leaf_butterfly_{identity,best}.png",
+    "figures/ir_vs_binding/shape_val_297_elephant_mouse_{identity,best}.png",
+    "figures/ir_vs_binding/texture_val_72_tire_bottle_{identity,best}.png",
+    "figures/ir_vs_binding/expscale_identity_vs_teacher_grid.png"
+  ],
+  "sample_panels_count": 8,
+  "teacher_exploratory_grid": true,
+  "copied_but_not_inlined_pairs": [
+    "expscale_color_cylinder_cube_pair.png",
+    "expscale_shape_golf_tee_pair.png",
+    "expscale_texture_belt_bottle_pair.png"
+  ],
+  "key_numbers_reported": {
+    "short_tto_mps_v2_mean_delta_ir": 0.908,
+    "short_tto_mps_v2_frac_improved": "8/8",
+    "short_tto_mps_v3_partial_mean_delta_ir": 0.405,
+    "amortize_tto_v2_relative_mse": -0.101,
+    "supervised_hypernoise_mse_approx_identity": 0.0415
+  },
+  "fabricated_vqa_or_blip_scores": false,
+  "build_errors_fixed": [
+    "Removed stray closing brace at end of results/ir_vs_binding_2026-12-01.tex before successful rebuild"
+  ],
+  "optional_parity_rebuild": {
+    "variant": "variant-1-balanced",
+    "pdf_path": "reports/variant-1-balanced.pdf",
+    "pages": 32,
+    "rebuilt": true
+  }
+}

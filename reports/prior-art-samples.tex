@@ -1,0 +1,246 @@
+\section{Prior-art sample results (author-reported)}
+\label{sec:prior-art}
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\footnotesize
+\textbf{Not our experiment.} Numbers, page excerpts and qualitative panels below are transcribed or cropped from the cited papers and local arXiv PDFs under \path{research/literature/papers/}. They use each paper's model, split, hardware and metric. They are not held-out Disentangled BLIP-VQA on this project's sealed prompts, and they do not replace Section~\ref{sec:main-results}.}}
+
+\subsection{Shared amortization baselines}
+HyperNoise amortizes ReNO-style rewards with an online residual (optionally LoRA) and no stored $(z,z^*)$ pairs \cite{hypernoise,lithyper}. Golden Noise / NPNet instead regresses inversion-filtered noise pairs \cite{golden}. ReNO is the test-time teacher this study proposes to imitate \cite{reno}.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Author-reported GenEval means on SD-Turbo from HyperNoise Table~1 (four seeds, their hardware) \cite{hypernoise}. Sub-scores in the same block: two-object $0.51\!\to\!0.65$ (ReNO $0.84$), counting $0.38\!\to\!0.50$ (ReNO $0.60$), position $0.07\!\to\!0.14$ (ReNO $0.11$), attribution $0.14\!\to\!0.22$ (ReNO $0.36$).}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Method on SD-Turbo & Params (B) & Time (s) & GenEval mean \\
+\midrule
+SD-Turbo & 0.8 & 0.2 & 0.49 \\
++ HyperNoise & 1.1 & 0.3 & 0.57 \\
++ prompt optimization & 0.8 & 95.0 & 0.59 \\
++ best-of-$N$ & 0.8 & 10.0 & 0.60 \\
++ ReNO & 0.8 & 20.0 & 0.63 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{center}
+\begin{tikzpicture}[x=0.55cm,y=2.4cm,font=\sffamily\tiny\mdseries]
+  \foreach \x/\h/\lab in {0/0.49/{SD-T},1.6/0.57/{+HN},3.2/0.59/{+PO},4.8/0.60/{+BoN},6.4/0.63/{+ReNO}} {
+    \fill[accent!55] (\x,0) rectangle (\x+1.1,\h);
+    \node[above] at (\x+0.55,\h) {\h};
+    \node[below] at (\x+0.55,0) {\lab};
+  }
+  \draw[->] (-0.2,0) -- (8.0,0);
+  \draw[->] (-0.2,0) -- (-0.2,0.72);
+  \node[rotate=90,font=\sffamily\tiny\mdseries] at (-0.85,0.35) {GenEval mean};
+\end{tikzpicture}
+\par\smallskip
+\parbox{0.92\linewidth}{\footnotesize Figure~A1. Bar chart of the HyperNoise Table~1 GenEval means above (author numbers only).}
+\end{center}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Author-reported ReNO diversity on SD-Turbo across different seeds (PartiPrompts; similarity, lower read as more diverse in the paper) \cite{reno,litmix}. This is \emph{not} multimodality of one fixed $(p,z)$.}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Method & LPIPS sim.\ $\downarrow$ & DINOv2 sim.\ $\downarrow$ \\
+\midrule
+SD-Turbo & $0.382\pm0.043$ & $0.770\pm0.101$ \\
+SD-Turbo + ReNO & $0.246\pm0.046$ & $0.712\pm0.132$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{center}
+\includegraphics[width=0.62\linewidth]{figures/prior_art/reno_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~A2. Page excerpt from ReNO (arXiv:2406.04312): method / teaser context. Attribution: Eyring et al.; not our run.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.62\linewidth]{figures/prior_art/hypernoise_overview.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~A3. Page excerpt from Noise Hypernetworks (arXiv:2508.09968): overview of amortized residual noise. Attribution: Eyring et al.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.58\linewidth]{figures/prior_art/golden_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~A4. Page excerpt from Golden Noise / NPNet (arXiv:2411.09502): paired-noise learning schematic. Attribution: Zhou et al. Teacher is inversion+filter, not ReNO.}
+\end{center}
+
+\ifnum\variantnumber=1
+\subsection{Path~1 neighbors: binding and token-conditioned noise}
+Attend-and-Excite and InitNO edit or re-optimize \emph{generator} attention / initial Gaussian parameters at sampling time \cite{attend,initno}. They are contrast cases for mapper-side token routing, not drop-in SD-Turbo guidance-$0$ controls \cite{litpath1}.
+
+\begin{center}
+\includegraphics[width=0.60\linewidth]{figures/prior_art/attend_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P1-A. Attend-and-Excite page excerpt (arXiv:2301.13826): attention-based semantic guidance. Attribution: Chefer et al.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.60\linewidth]{figures/prior_art/initno_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P1-B. InitNO page excerpt (arXiv:2404.04650): initial-noise optimization with attention response/conflict. Attribution: Guo et al.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.55\linewidth]{figures/prior_art/initno_results.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P1-C. InitNO qualitative / results page excerpt (same PDF). Author panels; not CompBench BLIP-VQA on this split.}
+\end{center}
+\fi
+
+\ifnum\variantnumber=2
+\subsection{Path~2 neighbors: frequency-space controls}
+FreSca scales Fourier bands of a CFG residual (or noise) at inference; FreeU masks UNet skip features in the FFT \cite{fresca,freeu,litfresca}. Neither trains a coarse/detail mapper of ReNO $\Delta$.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{FreSca Table~2 on Marigold depth (AbsRel $\downarrow$, $\delta_1$ $\uparrow$; author scale) \cite{fresca,litfresca}. FreSca row is printed only with ensemble.}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Method & Ens. & DIODE & KITTI & ETH3D \\
+\midrule
+Marigold & no & 31.0 / 77.2 & 10.5 / 90.4 & 7.1 / 95.1 \\
+Marigold & yes & 30.8 / 77.3 & 9.9 / 91.6 & 6.5 / 96.0 \\
+Marigold+FreSca & yes & 30.2 / 77.8 & 9.8 / 91.7 & 6.4 / 95.9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{FreSca Table~3 editing numbers as printed \cite{fresca}. Absolute FID near 255 is not re-derived here.}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & FID-30k & CLIP-text (\%) & Success (\%) & Quality \\
+\midrule
+Edited-Friendly DDPM & 255.5 & 31.35 & 75.0 & 4.23 \\
++ FreSca & 253.4 & 31.54 & 80.0 & 4.18 \\
+LEdits++ & 255.3 & 31.08 & 72.5 & 4.08 \\
++ FreSca & 255.0 & 31.34 & 72.5 & 4.18 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{center}
+\includegraphics[width=0.58\linewidth]{figures/prior_art/fresca_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P2-A. FreSca method page excerpt (arXiv:2504.02154). Attribution: Huang et al.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.58\linewidth]{figures/prior_art/fresca_filter.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P2-B. FreSca frequency-filter illustration excerpt. Latent high frequencies can remain semantic where pixel high frequencies vanish.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.55\linewidth]{figures/prior_art/freeu_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P2-C. FreeU page excerpt (arXiv:2309.11497): skip-feature Fourier reweighting. Attribution: Si et al.}
+\end{center}
+\fi
+
+\ifnum\variantnumber=3
+\subsection{Path~3 neighbors: amortization and adaptive compute}
+HyperNoise / LeNO amortize reward-aligned noise in few residual forwards; AdaDiff-style methods adapt \emph{denoiser} steps, not mapper passes on stored ReNO $\Delta$ \cite{hypernoise,leno,adadiff,lithyper}.
+
+\begin{center}
+\includegraphics[width=0.58\linewidth]{figures/prior_art/hypernoise_results.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P3-A. HyperNoise results page excerpt (arXiv:2508.09968). Author GenEval / timing context; one residual forward at inference.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.58\linewidth]{figures/prior_art/leno_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P3-B. LeNO teaser/method page excerpt (arXiv:2611.06255). Scalar-reward residual transport; not a detached multi-pass risk head.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.55\linewidth]{figures/prior_art/leno_results.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P3-C. LeNO results page excerpt (same PDF). Author panels and tables; not our adaptive-pass protocol.}
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\tiny\mdseries, node distance=3mm and 4mm,
+  box/.style={draw,rounded corners=1.5pt,align=center,inner sep=2pt,minimum height=6mm}]
+\node[box] (a) {HyperNoise / LeNO\\1 residual forward};
+\node[box,right=of a,fill=accent!12] (b) {Path~3 proposal\\variable mapper passes};
+\node[box,right=of b] (c) {AdaDiff / early-exit\\adapt denoiser depth};
+\draw[-{Latex[length=1.2mm]},dashed] (a) -- node[above]{amortize reward} (b);
+\draw[-{Latex[length=1.2mm]},dashed] (c) -- node[above]{different object} (b);
+\end{tikzpicture}
+\par\smallskip
+\parbox{0.92\linewidth}{\footnotesize Figure~P3-D. Conceptual contrast: Path~3 adapts residual \emph{mapper} passes; early-exit diffusion adapts sampler depth.}
+\end{center}
+\fi
+
+\ifnum\variantnumber=4
+\subsection{Path~4 neighbors: initial-noise geometry}
+InitNO constrains $(\mu,\sigma)$ with attention losses and a large KL to $\mathcal N(0,I)$ \cite{initno}. ReNO's radial $K$ pulls toward the $\chi$ shell $\sqrt{d-1}$ \cite{reno}. Path~4 instead compares $\|z+\widehat\Delta\|_2$ to $\|z^*\|_2$ and may clip $\|\widehat\Delta\|_2$ \cite{litgeom}.
+
+\begin{center}
+\includegraphics[width=0.58\linewidth]{figures/prior_art/initno_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P4-A. InitNO method excerpt (arXiv:2404.04650). Attribution: Guo et al.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.55\linewidth]{figures/prior_art/initno_results.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P4-B. InitNO qualitative comparison page (includes Attend-and-Excite contrast in the authors' figure).}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.55\linewidth]{figures/prior_art/reno_results.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P4-C. ReNO results page excerpt (arXiv:2406.04312): reward-optimized noise examples / tables. Radial regularizer $K$ is a different target from Path~4's $\|z^*\|_2$ match.}
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\tiny\mdseries,x=1.15cm,y=1.15cm]
+\draw[thick] (0,0) circle (1.6);
+\node[font=\sffamily\tiny\mdseries] at (0,-2.05) {$\chi$ shell $\sqrt{d-1}$ (ReNO $K$)};
+\fill[accent!25] (0.55,0.35) circle (0.55);
+\draw[accent!70] (0.55,0.35) circle (0.55);
+\node[font=\sffamily\tiny\mdseries] at (0.55,0.35) {$\|\Delta\|$ ball};
+\fill[black] (0.2,0.1) circle (1.2pt) node[above right,font=\sffamily\tiny\mdseries] {$z$};
+\fill[black] (1.0,0.55) circle (1.2pt) node[above,font=\sffamily\tiny\mdseries] {$z^*$};
+\draw[->,semithick] (0.2,0.1) -- (1.0,0.55);
+\end{tikzpicture}
+\par\smallskip
+\parbox{0.92\linewidth}{\footnotesize Figure~P4-D. Schematic (ours): ReNO's shared $\chi$ shell vs.\ a local ball on $\|\widehat\Delta\|_2$ around a stored teacher correction.}
+\end{center}
+\fi
+
+\ifnum\variantnumber=5
+\subsection{Path~5 neighbors: stochastic noise heads and set diversity}
+LeNO and Noise Projection use a \emph{single} Gaussian correction / projection policy \cite{leno,noiseproj}. Noise Projection reports \emph{narrower} diversity (FID/IS) on SDXL---a caution for a diversity rationale \cite{litmix}. Set-level methods (CNO, MoNO, \ldots) diversify galleries of seeds, not modes of one $(p,z)$.
+
+\begin{center}
+\includegraphics[width=0.58\linewidth]{figures/prior_art/noiseproj_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P5-A. Noise Projection method excerpt (arXiv:2510.14526): $(\mu,\sigma)$ head with text-conditioned projection. Attribution: Tong et al.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.55\linewidth]{figures/prior_art/leno_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P5-B. LeNO excerpt (arXiv:2611.06255): single Gaussian action around a predicted residual mean.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.55\linewidth]{figures/prior_art/leno_results.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P5-C. LeNO results excerpt. Author metrics; not a $K$-component mixture imitating one ReNO $z^*$.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.55\linewidth]{figures/prior_art/golden_method.png}\\[0.35em]
+\parbox{0.92\linewidth}{\footnotesize Figure~P5-D. Golden Noise excerpt: supervised pair regression onto one target noise per example (inversion teacher).}
+\end{center}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{ReNO seed-diversity similarity (author-reported; lower read as more diverse) \cite{reno,litmix}. Do not cite as evidence that one start has multiple modes.}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Method & LPIPS sim.\ $\downarrow$ & DINOv2 sim.\ $\downarrow$ \\
+\midrule
+SD-Turbo & $0.382\pm0.043$ & $0.770\pm0.101$ \\
+SD-Turbo + ReNO & $0.246\pm0.046$ & $0.712\pm0.132$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\fi

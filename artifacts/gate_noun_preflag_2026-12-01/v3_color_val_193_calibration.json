@@ -1,0 +1,64 @@
+{
+  "schema": "gate-noun-preflag-calibration-v1",
+  "prompt_id": "color_val:193",
+  "official_text": "a yellow leaf and a green butterfly",
+  "not_a_gate_score": true,
+  "not_blip": true,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "note": "Short-TTO v3 pair. Heuristic only. Prior Read: yellow sits on the butterfly and there is no yellow leaf.",
+  "00_identity.png": {
+    "auto_flag": "likely_fail",
+    "reasons": [
+      "nested_color:yellow_inside_green",
+      "nested_color:green_inside_yellow"
+    ],
+    "detail": {
+      "cannot_confirm_noun": true,
+      "color": {
+        "fractions": {
+          "yellow": 0.1815948486328125,
+          "green": 0.16839599609375
+        },
+        "nested": {
+          "yellow_inside_green": 0.8764809679858835,
+          "green_inside_yellow": 1.0
+        },
+        "reasons": [
+          "nested_color:yellow_inside_green",
+          "nested_color:green_inside_yellow"
+        ],
+        "likely_fail": true
+      }
+    },
+    "visual_pass": null,
+    "image": "artifacts/short_tto_mps_v3/images/00_identity.png"
+  },
+  "00_best.png": {
+    "auto_flag": "likely_fail",
+    "reasons": [
+      "nested_color:yellow_inside_green",
+      "nested_color:green_inside_yellow"
+    ],
+    "detail": {
+      "cannot_confirm_noun": true,
+      "color": {
+        "fractions": {
+          "yellow": 0.1968536376953125,
+          "green": 0.17425537109375
+        },
+        "nested": {
+          "yellow_inside_green": 0.8256724284939152,
+          "green_inside_yellow": 1.0
+        },
+        "reasons": [
+          "nested_color:yellow_inside_green",
+          "nested_color:green_inside_yellow"
+        ],
+        "likely_fail": true
+      }
+    },
+    "visual_pass": null,
+    "image": "artifacts/short_tto_mps_v3/images/00_best.png"
+  }
+}

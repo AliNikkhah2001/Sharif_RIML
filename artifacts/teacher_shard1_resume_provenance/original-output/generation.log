@@ -1,0 +1,39 @@
+/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging
+/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\$'
+  strip = re.compile("([^-_a-zA-Z0-9!@#%&=,/'\";:~`\$\^\*\(\)\+\[\]\.\{\}\|\?\<\>\\]+|[^\s]+)")
+/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\['
+  ANSI_RE = re.compile('\033\[((?:\d|;)*)([a-zA-Z])')
+/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: "is not" with 'str' literal. Did you mean "!="?
+  if prompt[-1] is not ' ':
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  4.06it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  5.07it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00,  8.44it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00,  6.89it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+INFO:root:Loaded ViT-H-14 model config.
+INFO:root:Loading pretrained ViT-H-14 weights (/tmp/teacher-inputs-oy6axol7/laion_clip/open_clip_pytorch_model.bin).
+Traceback (most recent call last):
+  File "/kaggle/working/teacher-bounded2-shard-1-of-2/code/real_teacher_dataset.py", line 564, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/working/teacher-bounded2-shard-1-of-2/code/real_teacher_dataset.py", line 558, in main
+    run(args.manifest, args.source, args.inputs, args.output, splits=tuple(args.splits), mode=args.mode,
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        wall_seconds=args.wall_seconds, shard_index=args.shard_index, shard_count=args.shard_count,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        split_design=args.split_design)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/teacher-bounded2-shard-1-of-2/code/real_teacher_dataset.py", line 519, in run
+    result = run_trajectory(z, row['prompt'], generate, preprocess, scores, mode=mode, on_point=on_point)
+  File "/kaggle/working/teacher-bounded2-shard-1-of-2/code/reno_teacher.py", line 208, in run_trajectory
+    on_point({"row": {**row, "losses": dict(row["losses"])},
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              "updates": updates, "best_index": best_index,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              "current_latent_after_update": z.detach().cpu().clone(),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              "best_latent": best_z.clone(), "best_image": best_image.clone(),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              "initial_latent": initial.clone(), "initial_image": initial_image.clone()})
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/teacher-bounded2-shard-1-of-2/code/real_teacher_dataset.py", line 518, in on_point
+    raise TimeoutError('cooperative wall deadline reached after point')
+TimeoutError: cooperative wall deadline reached after point

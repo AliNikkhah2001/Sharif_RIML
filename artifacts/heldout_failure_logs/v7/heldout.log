@@ -1,0 +1,30 @@
+/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:01<00:07,  1.76s/it]Loading pipeline components...:  60%|██████    | 3/5 [00:02<00:01,  1.61it/s]
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+Loading weights:  63%|██████▎   | 234/372 [00:00<00:00, 2329.60it/s][ALoading weights: 100%|██████████| 372/372 [00:00<00:00, 2363.03it/s]
+Loading pipeline components...:  80%|████████  | 4/5 [00:02<00:00,  1.93it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  1.94it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+Generating 180 pairs, 8 methods each
+Generation pair 1/180
+  completed random (1/1440)
+  completed teacher (2/1440)
+  completed m1 (3/1440)
+  completed m2 (4/1440)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/kaggle/working/eval-pipeline-heldoutv7/code/src/heldout_images.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/working/eval-pipeline-heldoutv7/code/src/heldout_images.py", line 628, in main
+    run(a.dataset, a.export, a.selection, a.inputs, a.output, release_test=a.release_test,
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        mapper_seed=a.mapper_seed, vqa_source=a.vqa_source, resume_from=a.resume_from)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/eval-pipeline-heldoutv7/code/src/heldout_images.py", line 563, in run
+    generated = generate(records, models, pipe, output, mapper_seed=mapper_seed, device=device,
+                         resume_context=context, resume_from=resume_from)
+  File "/kaggle/working/eval-pipeline-heldoutv7/code/src/heldout_images.py", line 456, in generate
+    raise ValueError('invalid generated image tensor')
+ValueError: invalid generated image tensor

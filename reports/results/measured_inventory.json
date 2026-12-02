@@ -1,0 +1,155 @@
+{
+  "schema": "report-measured-inventory-v1",
+  "generated_utc": "2026-11-29T05:56:50.489170+00:00",
+  "policy": "Values below are from frozen artifacts only. Audited category VQA means are filled from vqav9; Recovery% remains gated.",
+  "mapper_selection": {
+    "artifact": "artifacts/kaggle_selection_bundle_v1/selection.json",
+    "rule": "min validation latent MSE per kind; first tie wins",
+    "selected": {
+      "m1": {
+        "trial_index": 2,
+        "validation_mse": 0.04138825218976486,
+        "checkpoint_sha256": "567fe5e63c3c3048fbb6968d0d26aac213a572af3c3e270a7c306a441c2335be"
+      },
+      "m2": {
+        "trial_index": 3,
+        "validation_mse": 0.04136478772076356,
+        "checkpoint_sha256": "c8e6abde1250db3bca071d2bdb8822df661fe169c07878f47ff08a125432e3c8"
+      },
+      "m3": {
+        "trial_index": 7,
+        "validation_mse": 1587.7353583560848,
+        "checkpoint_sha256": "9d44a3a18c3e3945286f9523c6fd95413bb0ca6c8ce4dc878c5fa2cf78ffa11f"
+      }
+    },
+    "supplies": "validation latent MSE for checkpoint freeze",
+    "does_not_supply": "image VQA, recovery, FID, latency, qualitative quality",
+    "figure": "reports/figures/measured/mapper_selection_val_mse.png"
+  },
+  "teacher_train_val": {
+    "artifact": "artifacts/teacher_merged_1260_v1",
+    "pairs": 1260,
+    "splits": [
+      "train",
+      "validation"
+    ],
+    "note": "No test records in this merge; test-only teacher generating separately"
+  },
+  "export": {
+    "artifact": "artifacts/mapper_real_export_v1",
+    "train_pairs": 1080,
+    "val_pairs": 180
+  },
+  "path_suites": [
+    {
+      "path": 2,
+      "n_trials": 21,
+      "n_errors": 0,
+      "elapsed_seconds": 1355.547412404,
+      "selection": {
+        "checkpoint_hints": {
+          "best.pt_sha256": "d61676fe71f6d0b6be0acfe44d66b0dfd038c992d392192fae4284a1cd48e9da",
+          "last.pt_sha256": "7e315afa2c6aab726dbfb3f9b25da27013df1af492fee4a1722053624a1750b4"
+        },
+        "rule": "min recorded validation latent MSE among completed suite trials; first trial on ties",
+        "trial": 8,
+        "validation_mse": 0.041379774610201515
+      },
+      "val_mse_min": 0.041379774610201515,
+      "val_mse_max": 0.04147804404298464,
+      "plot": "reports/figures/measured/path2_suite_val_mse.png",
+      "suite_report": "artifacts/kaggle_path2_suite_output/path-suite-2-suitev1/suite_report.json",
+      "copied_plots": [
+        "reports/figures/measured/path2_suite/validation_mse_by_trial.png"
+      ]
+    },
+    {
+      "path": 3,
+      "n_trials": 3,
+      "n_errors": 0,
+      "elapsed_seconds": 539.757009392,
+      "selection": {
+        "checkpoint_hints": {
+          "best.pt_sha256": "c575176eb8bed5febf954a46e7da1ad5afb921387bf8ff3addb730193ac6cc1c",
+          "last.pt_sha256": "839ba5fdea0761d7edee65c4416b5a108b97ab739e86d69c1a84d5f57b5ef0f8"
+        },
+        "rule": "min recorded validation latent MSE among completed suite trials; first trial on ties",
+        "trial": 3,
+        "validation_mse": 0.041414490474426725
+      },
+      "val_mse_min": 0.041414490474426725,
+      "val_mse_max": 0.041478896977813165,
+      "plot": "reports/figures/measured/path3_suite_val_mse.png",
+      "suite_report": "artifacts/kaggle_path3_suite_output/path-suite-3-suitev1/suite_report.json",
+      "copied_plots": [
+        "reports/figures/measured/path3_suite/validation_mse_by_trial.png"
+      ]
+    },
+    {
+      "path": 4,
+      "n_trials": 3,
+      "n_errors": 0,
+      "elapsed_seconds": 537.674883144,
+      "selection": {
+        "checkpoint_hints": {
+          "best.pt_sha256": "5a0d49f226342bd02895d486e3dc876b359b581bbd46b290d254773766156ed7",
+          "last.pt_sha256": "26a7080069a3a17353515590acefa88899de625d08aa300cc8dd759ff4e0cbd1",
+          "validation_sha256": "ce789e7ed915fd6dd46e9f4dd614b54fb66a9d212e1d68b6a89b4305d19c9932"
+        },
+        "rule": "min recorded validation latent MSE among completed suite trials; first trial on ties",
+        "trial": 1,
+        "validation_mse": 0.04139261355998347
+      },
+      "val_mse_min": 0.04139261355998347,
+      "val_mse_max": 0.0414508840928854,
+      "plot": "reports/figures/measured/path4_suite_val_mse.png",
+      "suite_report": "artifacts/kaggle_path4_suite_output/path-suite-4-suitev1/suite_report.json",
+      "copied_plots": [
+        "reports/figures/measured/path4_suite/trial_2_val_curve.png",
+        "reports/figures/measured/path4_suite/trial_1_val_curve.png",
+        "reports/figures/measured/path4_suite/validation_mse_by_trial.png",
+        "reports/figures/measured/path4_suite/trial_0_val_curve.png"
+      ]
+    },
+    {
+      "path": 5,
+      "n_trials": 5,
+      "n_errors": 0,
+      "elapsed_seconds": 692.755291136,
+      "selection": {
+        "checkpoint_hints": {
+          "last.pt_sha256": "3142572305e50044fad8c1d7b9f3b6bee2fb7b25b52be505a6cfaee083ae514e",
+          "path5_checkpoint_sha256": "0ccf23a506dd9b6ff4c82774c62a26169f0ff63bba241a75467ea4748ae33028",
+          "path5_model.pt_sha256": "0ccf23a506dd9b6ff4c82774c62a26169f0ff63bba241a75467ea4748ae33028"
+        },
+        "rule": "min recorded validation latent MSE among completed suite trials; first trial on ties",
+        "trial": 3,
+        "validation_mse": 0.04222503982859457
+      },
+      "val_mse_min": 0.04222503982859457,
+      "val_mse_max": 2758.404227701823,
+      "plot": "reports/figures/measured/path5_suite_val_mse.png",
+      "suite_report": "artifacts/kaggle_path5_suite_output/path-suite-5-suitev1/suite_report.json",
+      "copied_plots": [
+        "reports/figures/measured/path5_suite/validation_mse_by_trial.png"
+      ]
+    }
+  ],
+  "heldout_vqa": {
+    "artifact": "artifacts/kaggle_vqa_v9_primary/vqa_summary.json",
+    "present": true
+  },
+  "pending_for_main_results": [
+    "Recovery% (withheld: no positive teacher_gain_gate in vqa_summary.json)",
+    "FID only if reference/protocol defensible"
+  ],
+  "copied_suite_plots": [
+    "reports/figures/measured/path2_suite/validation_mse_by_trial.png",
+    "reports/figures/measured/path3_suite/validation_mse_by_trial.png",
+    "reports/figures/measured/path4_suite/trial_2_val_curve.png",
+    "reports/figures/measured/path4_suite/trial_1_val_curve.png",
+    "reports/figures/measured/path4_suite/validation_mse_by_trial.png",
+    "reports/figures/measured/path4_suite/trial_0_val_curve.png",
+    "reports/figures/measured/path5_suite/validation_mse_by_trial.png"
+  ]
+}

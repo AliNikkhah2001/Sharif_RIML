@@ -1,0 +1,62 @@
+{
+  "assignment_metrics": null,
+  "cuda_available": false,
+  "evidence_status": "NOT_EVIDENCE",
+  "fixture_sidecar": "artifacts/research_paths/parallel_cpu/runs/20261122T075935Z/synthetic-sidecar",
+  "main_results_claimed": false,
+  "paths": [
+    {
+      "evidence_status": "NOT_EVIDENCE",
+      "name": "semantic token routing",
+      "path": 1,
+      "pytest_ok": true,
+      "pytest_passed": 3,
+      "pytest_tests": 3,
+      "run_label": "SYNTHETIC",
+      "status": "smoke_pass"
+    },
+    {
+      "evidence_status": "NOT_EVIDENCE",
+      "name": "multiscale frequency residual",
+      "path": 2,
+      "pytest_ok": true,
+      "pytest_passed": 8,
+      "pytest_tests": 8,
+      "run_label": "SYNTHETIC",
+      "status": "smoke_pass"
+    },
+    {
+      "evidence_status": "NOT_EVIDENCE",
+      "name": "adaptive shared-residual refinement",
+      "path": 3,
+      "pytest_ok": true,
+      "pytest_passed": 6,
+      "pytest_tests": 6,
+      "run_label": "SMOKE",
+      "status": "smoke_pass"
+    },
+    {
+      "evidence_status": "NOT_EVIDENCE",
+      "name": "geometric trust region",
+      "path": 4,
+      "pytest_ok": true,
+      "pytest_passed": 21,
+      "pytest_tests": 21,
+      "run_label": "SYNTHETIC",
+      "status": "smoke_pass"
+    },
+    {
+      "evidence_status": "NOT_EVIDENCE",
+      "name": "diversity-aware mixture",
+      "path": 5,
+      "pytest_ok": true,
+      "pytest_passed": 18,
+      "pytest_tests": 18,
+      "run_label": "SYNTHETIC",
+      "status": "smoke_pass"
+    }
+  ],
+  "real_export_available": false,
+  "recorded_at": "2026-11-22T08:00:00.264326+00:00",
+  "run_directory": "artifacts/research_paths/parallel_cpu/runs/20261122T075935Z"
+}

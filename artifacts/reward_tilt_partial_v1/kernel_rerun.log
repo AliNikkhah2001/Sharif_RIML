@@ -1,0 +1,30 @@
+scanning 426 records under teacher-expscale-shard-0-of-2
+  200/426
+  400/426
+scanning 445 records under teacher-expscale-shard-1-of-2
+  200/445
+  400/445
+kernel init grad l1 8.701189e+01
+reward_weighted_kernel epoch 1 val_mse=0.157254 identity=0.041105
+reward_weighted_kernel epoch 2 val_mse=0.077601 identity=0.041105
+reward_weighted_kernel epoch 3 val_mse=0.068190 identity=0.041105
+reward_weighted_kernel epoch 4 val_mse=0.058315 identity=0.041105
+reward_weighted_kernel epoch 5 val_mse=0.052692 identity=0.041105
+reward_weighted_kernel epoch 6 val_mse=0.051028 identity=0.041105
+reward_weighted_kernel epoch 7 val_mse=0.054897 identity=0.041105
+reward_weighted_kernel epoch 8 val_mse=0.052572 identity=0.041105
+reward_weighted_kernel epoch 9 val_mse=0.053606 identity=0.041105
+reward_weighted_kernel epoch 10 val_mse=0.065087 identity=0.041105
+reward_weighted_kernel epoch 11 val_mse=0.055910 identity=0.041105
+reward_weighted_kernel epoch 12 val_mse=0.053402 identity=0.041105
+{
+  "kernel": 0.051028113812208176,
+  "identity": 0.04110502079129219,
+  "rel": -0.2414082958697377,
+  "slice": {
+    "n": 76,
+    "identity_mse": 0.04244859144091606,
+    "model_mse": 0.05310506746172905,
+    "relative_improvement": -0.2510442787164251
+  }
+}

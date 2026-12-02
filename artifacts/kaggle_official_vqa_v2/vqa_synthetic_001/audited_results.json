@@ -1,0 +1,47 @@
+{
+  "empty_extraction_count": 0,
+  "np_num": 8,
+  "official_mean": 0.3077,
+  "possibly_truncated_count": 0,
+  "provenance": {
+    "full_checkout_verified": false,
+    "model_checkpoint_version": "unverified",
+    "model_invocation": "unverified",
+    "repository": "https://github.com/Karine-Huang/T2I-CompBench",
+    "revision": "4aa404212eb5d06e5adbcd9cee696c750d0d25a5",
+    "spacy_model_version": "unverified",
+    "verified_files_sha256": {
+      "BLIPvqa_eval/BLIP/train_vqa_func.py": "6c908a4bbb296dcf7535a39822f79ad04751e5360bad31f82a7fff89511c904b",
+      "BLIPvqa_eval/BLIP_vqa.py": "ae9685431d20542cf7b3bf0883736c91fdf2bd648b23b8d38c3a4dbc8696a8a4",
+      "BLIPvqa_eval/configs/vqa.yaml": "e156aca60365aceccae0e0b7831ea5bfb2cda5802286baab342369c985ce74c2",
+      "BLIPvqa_eval/data/utils.py": "302e642338ac2174a70b152e734401bdce443712da7faad25e8b9c84587a6f8a",
+      "BLIPvqa_eval/data/vqa_dataset.py": "64b568579d1ae29b9c9071069be590c0c01a11341567755d6ac42dd889cc5197",
+      "BLIPvqa_eval/models/blip_vqa.py": "4e1ecea6b1adde183193b0a27b74c9d12827c6e0b0ef066bfd70a68e243a604f"
+    }
+  },
+  "rows": [
+    {
+      "category": "color",
+      "empty_extraction": false,
+      "group_id": "synthetic",
+      "image_id": "synthetic-baseline-image",
+      "method": "sd_turbo_baseline",
+      "official_answer": "0.3077",
+      "possibly_truncated": false,
+      "prompt_id": "synthetic-baseline",
+      "questions": [
+        "A red cube?",
+        "a blue sphere?",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "seed": "1729",
+      "value": 0.3077
+    }
+  ],
+  "verification_limit": "Output audit only; model invocation, checkpoint, spaCy and environment versions unverified."
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T12:49:13.053920+00:00",
+  "prompt_id": "color_val:136",
+  "text": "a brown bird and a blue bear",
+  "slots": [
+    "brown bird",
+    "blue bear"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.17114102840423584,
+      0.245523601770401
+    ],
+    "noun_min": 0.17114102840423584,
+    "noun_product": 0.04201916170449849,
+    "blip_slots": [
+      0.0126,
+      0.0035
+    ],
+    "blip_product": 4.41e-05,
+    "path": "artifacts/reports/blip_rerank_bird_bear_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 17,
+    "noun_sims": [
+      0.2699654698371887,
+      0.2764741778373718
+    ],
+    "noun_min": 0.2699654698371887,
+    "noun_product": 0.07463848131771655,
+    "blip_slots": [
+      0.8696,
+      0.1434
+    ],
+    "blip_product": 0.12470064,
+    "path": "artifacts/reports/blip_rerank_bird_bear_2026-12-02/samples/k17.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 17,
+    "noun_sims": [
+      0.2699654698371887,
+      0.2764741778373718
+    ],
+    "noun_min": 0.2699654698371887,
+    "noun_product": 0.07463848131771655,
+    "blip_slots": [
+      0.8696,
+      0.1434
+    ],
+    "blip_product": 0.12470064,
+    "path": "artifacts/reports/blip_rerank_bird_bear_2026-12-02/samples/k17.png"
+  },
+  "pick_blip_rerank": {
+    "k": 24,
+    "noun_sims": [
+      0.21396523714065552,
+      0.29861384630203247
+    ],
+    "noun_min": 0.21396523714065552,
+    "noun_product": 0.06389298243749764,
+    "blip_slots": [
+      0.9509,
+      0.9129
+    ],
+    "blip_product": 0.86807661,
+    "path": "artifacts/reports/blip_rerank_bird_bear_2026-12-02/samples/k24.png"
+  },
+  "delta_blip_vs_id": 0.86803251,
+  "not_equal_cat_blip": true,
+  "wall_sec": 54.07002878189087,
+  "grid": "artifacts/reports/blip_rerank_bird_bear_2026-12-02/samples/compare_grid.png"
+}

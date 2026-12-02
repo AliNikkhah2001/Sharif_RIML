@@ -1,0 +1,117 @@
+scanning 426 records under teacher-expscale-shard-0-of-2
+  200/426
+  400/426
+scanning 445 records under teacher-expscale-shard-1-of-2
+  200/445
+  400/445
+{
+  "train_mean_lift": 16.282812118530273,
+  "train_frac_positive": 1.0,
+  "val_mean_lift": 16.135347366333008,
+  "val_frac_positive": 1.0,
+  "train_lift_vs_latent_mse_corr": 0.15736955404281616,
+  "train_median_lift": 15.75,
+  "train_identity_mse_high_lift": 0.04320140928030014,
+  "train_identity_mse_low_lift": 0.040754083544015884,
+  "val_identity_mse_high_lift": 0.04244859144091606,
+  "val_identity_mse_low_lift": 0.039743538945913315
+}
+uniform_film epoch 1 val_mse=0.040998 identity=0.041105
+uniform_film epoch 2 val_mse=0.041017 identity=0.041105
+uniform_film epoch 3 val_mse=0.041015 identity=0.041105
+uniform_film epoch 4 val_mse=0.041047 identity=0.041105
+uniform_film epoch 5 val_mse=0.041042 identity=0.041105
+uniform_film epoch 6 val_mse=0.040987 identity=0.041105
+uniform_film epoch 7 val_mse=0.040999 identity=0.041105
+uniform_film epoch 8 val_mse=0.041006 identity=0.041105
+uniform_film epoch 9 val_mse=0.041033 identity=0.041105
+uniform_film epoch 10 val_mse=0.040997 identity=0.041105
+uniform_film epoch 11 val_mse=0.041022 identity=0.041105
+uniform_film epoch 12 val_mse=0.041011 identity=0.041105
+reward_weighted_film epoch 1 val_mse=0.041057 identity=0.041105
+reward_weighted_film epoch 2 val_mse=0.041037 identity=0.041105
+reward_weighted_film epoch 3 val_mse=0.041062 identity=0.041105
+reward_weighted_film epoch 4 val_mse=0.041034 identity=0.041105
+reward_weighted_film epoch 5 val_mse=0.040993 identity=0.041105
+reward_weighted_film epoch 6 val_mse=0.040986 identity=0.041105
+reward_weighted_film epoch 7 val_mse=0.040999 identity=0.041105
+reward_weighted_film epoch 8 val_mse=0.041021 identity=0.041105
+reward_weighted_film epoch 9 val_mse=0.041021 identity=0.041105
+reward_weighted_film epoch 10 val_mse=0.041010 identity=0.041105
+reward_weighted_film epoch 11 val_mse=0.041032 identity=0.041105
+reward_weighted_film epoch 12 val_mse=0.040993 identity=0.041105
+reward_weighted_kernel epoch 1 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 2 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 3 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 4 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 5 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 6 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 7 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 8 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 9 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 10 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 11 val_mse=0.041105 identity=0.041105
+reward_weighted_kernel epoch 12 val_mse=0.041105 identity=0.041105
+high_lift_film epoch 1 val_mse=0.041087 identity=0.041105
+high_lift_film epoch 2 val_mse=0.041101 identity=0.041105
+high_lift_film epoch 3 val_mse=0.041141 identity=0.041105
+high_lift_film epoch 4 val_mse=0.041102 identity=0.041105
+high_lift_film epoch 5 val_mse=0.041101 identity=0.041105
+high_lift_film epoch 6 val_mse=0.041089 identity=0.041105
+high_lift_film epoch 7 val_mse=0.041060 identity=0.041105
+high_lift_film epoch 8 val_mse=0.041074 identity=0.041105
+high_lift_film epoch 9 val_mse=0.041138 identity=0.041105
+high_lift_film epoch 10 val_mse=0.041096 identity=0.041105
+high_lift_film epoch 11 val_mse=0.041125 identity=0.041105
+high_lift_film epoch 12 val_mse=0.041152 identity=0.041105
+{
+  "schema": "reward-tilt-partial-v1",
+  "ts": "2026-12-01T00:11:49.468837+00:00",
+  "export": "artifacts/mapper_export_expscale_partial_v1",
+  "held_out_vqa": false,
+  "not_a_promotion": true,
+  "device": "cpu",
+  "epochs": 12,
+  "elapsed_sec": 280.97428584098816,
+  "lift_stats": {
+    "train_mean_lift": 16.282812118530273,
+    "train_frac_positive": 1.0,
+    "val_mean_lift": 16.135347366333008,
+    "val_frac_positive": 1.0,
+    "train_lift_vs_latent_mse_corr": 0.15736955404281616,
+    "train_median_lift": 15.75,
+    "train_identity_mse_high_lift": 0.04320140928030014,
+    "train_identity_mse_low_lift": 0.040754083544015884,
+    "val_identity_mse_high_lift": 0.04244859144091606,
+    "val_identity_mse_low_lift": 0.039743538945913315
+  },
+  "high_lift_val_slices": {
+    "high_lift_film_on_high_val": {
+      "n": 76,
+      "identity_mse": 0.04244859144091606,
+      "model_mse": 0.04233081266283989,
+      "relative_improvement": 0.0027746215852676157
+    },
+    "reward_weighted_film_on_high_val": {
+      "n": 76,
+      "identity_mse": 0.04244859144091606,
+      "model_mse": 0.042352307587862015,
+      "relative_improvement": 0.0022682461251526697
+    },
+    "reward_weighted_kernel_on_high_val": {
+      "n": 76,
+      "identity_mse": 0.04244859144091606,
+      "model_mse": 0.04244859144091606,
+      "relative_improvement": 0.0
+    }
+  },
+  "best_run": "reward_weighted_film",
+  "best_val_mse": 0.04098624363541603,
+  "identity_val_mse": 0.04110502079129219,
+  "promote_gate_mse_lt_0_03": false,
+  "note": "Exploratory validation latents only. Uniform FiLM is the control. Reward weight is relu(trace loss start - best) normalized to mean 1. Kernel residual generates 3x3 depthwise and 1x1 mix from the pooled text embedding."
+}
+uniform_film: best 0.040987 vs identity 0.041105 rel 0.2876%
+reward_weighted_film: best 0.040986 vs identity 0.041105 rel 0.2890%
+reward_weighted_kernel: best 0.041105 vs identity 0.041105 rel 0.0000%
+high_lift_film: best 0.041060 vs identity 0.041105 rel 0.1084%

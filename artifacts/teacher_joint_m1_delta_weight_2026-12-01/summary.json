@@ -1,0 +1,18 @@
+{
+  "schema": "teacher-joint-m1-delta-weight-probe-v1",
+  "ts": "2026-12-01T15:38:53.293574+00:00",
+  "not_a_promotion": true,
+  "trial": {
+    "label": "m1_delta_weight_w64_d2",
+    "fix": "per-sample weight = (||\u0394||/mean||\u0394||)^2, clamp 25, zero-init M1 w64 d2",
+    "identity_val_mse": 0.04110501706600189,
+    "best_val_mse": 0.04100397621003018,
+    "best_epoch": 3,
+    "relative_improvement_vs_identity": 0.0024581149257151156,
+    "epochs": 16,
+    "device": "cpu",
+    "wall_sec": 354.60322523117065,
+    "checkpoint": "artifacts/teacher_joint_m1_delta_weight_2026-12-01/m1_delta_weight_w64_d2_last.pt",
+    "residual_stats_path": "artifacts/teacher_residual_stats_2026-12-01/residual_stats.json"
+  }
+}

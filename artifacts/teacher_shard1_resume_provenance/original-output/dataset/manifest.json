@@ -1,0 +1,3478 @@
+{
+  "schema": "t2i-automated-bounded-design-v1",
+  "status": "AUTOMATED_BOUNDED_DESIGN_NOT_EXHAUSTIVE_REVIEW",
+  "source": {
+    "repository": "https://github.com/Karine-Huang/T2I-CompBench",
+    "revision": "4aa404212eb5d06e5adbcd9cee696c750d0d25a5",
+    "files": {
+      "color_train": {
+        "path": "examples/dataset/color_train.txt",
+        "sha256": "db5d3287027d453f8c977f0c7315f8a01a770f02f61fa54ae19406762982393f",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/color_train.txt"
+      },
+      "color_val": {
+        "path": "examples/dataset/color_val.txt",
+        "sha256": "1634259756dbc77d13093d907d414480080ec9790a8c97ad09efaea7b2534f2d",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/color_val.txt"
+      },
+      "shape_train": {
+        "path": "examples/dataset/shape_train.txt",
+        "sha256": "451bdfccd330d4cf979d45664817be7959e89250b93d5c591cc562b858175a87",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/shape_train.txt"
+      },
+      "shape_val": {
+        "path": "examples/dataset/shape_val.txt",
+        "sha256": "37e1a276906c7ea9516cbd7ac8501be896006c0c17ca7344f260562834455bae",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/shape_val.txt"
+      },
+      "texture_train": {
+        "path": "examples/dataset/texture_train.txt",
+        "sha256": "4846315c5972f9e9cc82e4833099e8ec2c28b999ca77269512715f3f56bde54f",
+        "line_count": 700,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/texture_train.txt"
+      },
+      "texture_val": {
+        "path": "examples/dataset/texture_val.txt",
+        "sha256": "fbb5363515b4a28009e360afaaaf389d2dd2289e50dbb0c6ef4ea0c7fe4f3d4f",
+        "line_count": 300,
+        "url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/examples/dataset/texture_val.txt"
+      }
+    },
+    "license": "MIT; Copyright (c) 2023 HKU",
+    "license_url": "https://github.com/Karine-Huang/T2I-CompBench/blob/4aa404212eb5d06e5adbcd9cee696c750d0d25a5/License.txt",
+    "license_sha256": "905b2fb8de6611b855171c41985efc7a36698016c083f1b39485a6f9e9d4ae00",
+    "license_text": "MIT License\r\n\r\nCopyright (c) 2023 HKU\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\r\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\r\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\r\nSOFTWARE."
+  },
+  "selection_seed": "2026",
+  "selection_attempt_limit": 300,
+  "semantic_model": {
+    "repository": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "files_sha256": {
+      "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+      "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7"
+    },
+    "threshold_cosine": 0.9,
+    "python": "3.11.4",
+    "numpy": "2.4.6",
+    "torch": "2.11.0",
+    "sentence_transformers": "3.4.1",
+    "device": "cpu",
+    "threads": 1,
+    "batch_size": 64
+  },
+  "counts": {
+    "train": {
+      "color": 30,
+      "shape": 30,
+      "texture": 30
+    },
+    "validation": {
+      "color": 5,
+      "shape": 5,
+      "texture": 5
+    },
+    "test": {
+      "color": 5,
+      "shape": 5,
+      "texture": 5
+    }
+  },
+  "prompts": [
+    {
+      "id": "color_train:192",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 192,
+      "text": "a red bird and a brown car",
+      "normalized_sha256": "f20743b2fec4271e169079350dc21a7dceb364e6e26080f5698326161ac68ce4",
+      "group_id": "169ec56e44c482529e69e6fbf5cfbcc71d5b28c5d7c1242bed8be7632b93901c",
+      "split": "train",
+      "noise_seeds": [
+        "8197933922811658509",
+        "834705256084865465",
+        "452949529541246584",
+        "10992706578025270149",
+        "7058810315966526371",
+        "6654755102988613016",
+        "7470652010063211833",
+        "3787720509969523817",
+        "8661117650539983574",
+        "17160997388604394509",
+        "5222080157650283374",
+        "734094551329915524"
+      ]
+    },
+    {
+      "id": "color_train:261",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 261,
+      "text": "a red car and a yellow train",
+      "normalized_sha256": "1a761d864d34b9ebf1846cad845cfa1f1b012fd1ff8b12d85daae3caee656ed2",
+      "group_id": "85167c175db3ff16868732043cba101ced33864704ea6b09e564d8bac0202ff3",
+      "split": "train",
+      "noise_seeds": [
+        "12550309045174839075",
+        "981543738708016512",
+        "13888090871357809432",
+        "15441775081755039868",
+        "13488892227264606480",
+        "3776247742967164413",
+        "1420281074469961710",
+        "16067363660468978607",
+        "9066761991321715296",
+        "678754876914877155",
+        "4816780263835378391",
+        "15193965766841960071"
+      ]
+    },
+    {
+      "id": "color_train:360",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 360,
+      "text": "a green duck and a yellow frog",
+      "normalized_sha256": "60282c879a39e11303fb68c42b69fe76f477367e5f5f53c0a4ff764974fb466b",
+      "group_id": "6ffad8d1cb2e343c06ddb05a25dc3d6e6138eb1931617f0b2abaeda8156f8f0e",
+      "split": "train",
+      "noise_seeds": [
+        "5806243926287548974",
+        "6601681875025123580",
+        "8924010045704024682",
+        "14624374459550956312",
+        "16338802190632576788",
+        "11841445279529808758",
+        "4182558506151564093",
+        "12177410106442439468",
+        "14328571374128671602",
+        "7213638192293164180",
+        "8934610641777982589",
+        "15675225275074996662"
+      ]
+    },
+    {
+      "id": "color_train:361",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 361,
+      "text": "a black shoe and a brown belt",
+      "normalized_sha256": "6370a744f0f9c5b462aab6ee7ebbaafe5c40ac699013f997c7b2bcf0e8393be3",
+      "group_id": "dcdca961438895ea9a4cc7a10e0ae5d2cdb7d14ebab1a0d332ee37ecb29c932b",
+      "split": "train",
+      "noise_seeds": [
+        "12276748405667033068",
+        "13004219419133431803",
+        "11612847571588378610",
+        "100409111207039023",
+        "3392470858339674957",
+        "4912405166196158937",
+        "2261691786465222790",
+        "16616519034435984567",
+        "12560259055897421628",
+        "9116364694717992388",
+        "5712955003755850897",
+        "2983344119227519988"
+      ]
+    },
+    {
+      "id": "color_train:364",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 364,
+      "text": "a black dress and a white tuxedo",
+      "normalized_sha256": "fa718d0c65561587444b242e021fb87a13549909fb796d3f150e5d302520bb59",
+      "group_id": "f6011e57c7846682866363e4c842bb14abd2621047ec993a367a0d79ce1e621b",
+      "split": "train",
+      "noise_seeds": [
+        "11310125579116087249",
+        "932423341056242987",
+        "17990306521979990174",
+        "8744000022744420739",
+        "2907837007121305205",
+        "1784023047372942352",
+        "6037119713114337613",
+        "13662320826767947061",
+        "10627718231847772364",
+        "4332990865808556613",
+        "10929690406668970341",
+        "2997401936759392040"
+      ]
+    },
+    {
+      "id": "color_train:366",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 366,
+      "text": "a pink elephant and a gray flamingo",
+      "normalized_sha256": "26b8705fe24735e4e1cb7774b7268f1dc4cd9af111e94735c014659d1c1dfa26",
+      "group_id": "b4d1f36f28a6c28b554568200e24c1d46a3514fa412e618f4556b0c3a72aa7f1",
+      "split": "train",
+      "noise_seeds": [
+        "16046253660150654109",
+        "6358731768701525648",
+        "12637173373353887265",
+        "11222558507066783413",
+        "10140007975092241495",
+        "9916370262441985217",
+        "15287119418968793227",
+        "8608887804528620656",
+        "14945402926980332133",
+        "9307234157428157888",
+        "8702401937021125813",
+        "9596512101903262418"
+      ]
+    },
+    {
+      "id": "color_train:367",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 367,
+      "text": "a yellow lemon and a green lime",
+      "normalized_sha256": "174923c29e611ca0220a9b9bef0f61e916adeba06f52d208d1edad785dbeab9c",
+      "group_id": "376677c2345dec44a630ed0429c5bc9b407cfd6c56c85865b0d509f0a766e586",
+      "split": "train",
+      "noise_seeds": [
+        "16783793717295563819",
+        "16690854849627535203",
+        "966885982352659101",
+        "16442927277862706084",
+        "2486489220642217639",
+        "8985099887153500017",
+        "11332292866441741070",
+        "11034379043665999628",
+        "13556519324978189701",
+        "15013609402233622992",
+        "8202165432120632722",
+        "16164859385050291146"
+      ]
+    },
+    {
+      "id": "color_train:371",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 371,
+      "text": "a orange pumpkin and a brown acorn",
+      "normalized_sha256": "01e9c834ec98508bb6f3952da2ec847a7e241bb9598578cc237c35110bf250b6",
+      "group_id": "459318ca28406535c148353bf95d88b7b036894f85466ef74d85ded64f04d43a",
+      "split": "train",
+      "noise_seeds": [
+        "9604411502944749272",
+        "17491838405606571194",
+        "17534067711500824576",
+        "3532989041037932613",
+        "9165365036800672215",
+        "14197545633035775834",
+        "3156946782951265902",
+        "2096176901911828279",
+        "7235284212100600435",
+        "6846762676953965862",
+        "11865921331340837074",
+        "8096718563088907629"
+      ]
+    },
+    {
+      "id": "color_train:394",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 394,
+      "text": "a white phone and a black charger",
+      "normalized_sha256": "1b70b64bab40dbff22c774426165a0c31b7e5af042e100e7a41b7c95906610f6",
+      "group_id": "6357c1a615321587a6ea17ce25c5880133b973aebd381c29d9e10d9c81fc751f",
+      "split": "train",
+      "noise_seeds": [
+        "9102685384866416149",
+        "5022079183108017133",
+        "13240647172852372805",
+        "14700163280998014372",
+        "8636935029727764681",
+        "13980344263845167342",
+        "15015872684283371631",
+        "212797897543879943",
+        "16557894796027742103",
+        "5435995298140928677",
+        "14994168688275507874",
+        "13318381280465047854"
+      ]
+    },
+    {
+      "id": "color_train:397",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 397,
+      "text": "a yellow highlighter and a pink note",
+      "normalized_sha256": "a83b098349700cc2c2f6d3ad94f7084e5302280abc1bd28a943b0fb56b00637c",
+      "group_id": "1b9cc27b0a9ffe5881bd798095f7b6ef6fdcf4980273df41ee84bca10a851a25",
+      "split": "train",
+      "noise_seeds": [
+        "15306977236125684151",
+        "16730446877504426641",
+        "4878144297709824369",
+        "14310837406287367283",
+        "12117568161136640159",
+        "14542354822019075945",
+        "13004343981395523101",
+        "8272295763205873790",
+        "321596252117993430",
+        "11752228931014416795",
+        "3110839582889297559",
+        "954243713747242612"
+      ]
+    },
+    {
+      "id": "color_train:409",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 409,
+      "text": "a white mug and a black saucer",
+      "normalized_sha256": "c838d028cd533b3899c1513b245275ee01446bba51a0035de06429b038f050f3",
+      "group_id": "c222709200b3d9e37406853324e1b9d105648f5114bae92a068331dfbfe971d7",
+      "split": "train",
+      "noise_seeds": [
+        "16842605937338471102",
+        "14616835855197357995",
+        "16737336473837735593",
+        "17110749292427526948",
+        "15543516930797787327",
+        "2830007453128895005",
+        "8028535997293739775",
+        "14769890410401461838",
+        "14604055665980287265",
+        "13248697601928589609",
+        "14245661599633865801",
+        "4270932134513063508"
+      ]
+    },
+    {
+      "id": "color_train:414",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 414,
+      "text": "a black dress and a pink purse",
+      "normalized_sha256": "37d137534fe9d5c65d267ff8eb6a58ef8fb09cb2339c8f67631f711886e11f44",
+      "group_id": "b9316ae9d7dc51ef3d09b0c236092df1033bf13b7814034c0e38f02d712705ed",
+      "split": "train",
+      "noise_seeds": [
+        "17357502189813410291",
+        "7327658373185346470",
+        "14761760832284756915",
+        "7237898970063972999",
+        "17474219729368113186",
+        "3262892949138886501",
+        "3615723309909539685",
+        "5110560892329129459",
+        "4388548621713673549",
+        "10796395369544410245",
+        "14911697322201654142",
+        "18092327648481490857"
+      ]
+    },
+    {
+      "id": "color_train:421",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 421,
+      "text": "a green marker and a yellow ruler",
+      "normalized_sha256": "01e6626742186e173a5e5164e98368cee5fd269f39374954ab186ceff3ad31f3",
+      "group_id": "269e24ee7668e1a107846c0105aa39deef4f46dd6333c77360f8bafb95289fb5",
+      "split": "train",
+      "noise_seeds": [
+        "11195361710608900772",
+        "8770696437392418005",
+        "16762257642320692265",
+        "11031734830663646770",
+        "12718966690864048050",
+        "4494603191366912748",
+        "3272039285203497080",
+        "17272751748383482513",
+        "16939056356125149618",
+        "14513741980081770554",
+        "17974366984319510211",
+        "12138455643026783883"
+      ]
+    },
+    {
+      "id": "color_train:445",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 445,
+      "text": "a red tomato and a green cucumber",
+      "normalized_sha256": "a39d65e8e610264b0bfc3a45e6cf805788324584f41bb2def3acfdefec6015fa",
+      "group_id": "db1760f6742926ca4f837a0a2ae40b9ecc0221c50a5a83e576b7d5791e1116f5",
+      "split": "train",
+      "noise_seeds": [
+        "7203159883361612409",
+        "966993573228675068",
+        "5282506250973365015",
+        "17193522003518174798",
+        "13049376460379025549",
+        "3359332269596979419",
+        "11105136323993426935",
+        "18139062716803023814",
+        "6307529603671755127",
+        "16318745977979020599",
+        "15377787887756765370",
+        "17850017974090430062"
+      ]
+    },
+    {
+      "id": "color_train:465",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 465,
+      "text": "a white piano and a black stool",
+      "normalized_sha256": "e1d6df6bcb9f71847cbeada8f492b6ebaf78d3c10fc3c01e3eb824c1e02556c8",
+      "group_id": "5e1216b4d9d605cccd4c05a4206c09fc1f904789328c1c0bd481befb45230aa3",
+      "split": "train",
+      "noise_seeds": [
+        "2929530366220391284",
+        "13734329776670156638",
+        "9496371453000060785",
+        "12069081882020684187",
+        "18214326737438308627",
+        "2628357898474844184",
+        "1919034103303974974",
+        "9939954129100357636",
+        "6900639351006796507",
+        "10860082283943471607",
+        "1559025704165121408",
+        "1784851479820193857"
+      ]
+    },
+    {
+      "id": "color_train:470",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 470,
+      "text": "a blue sun and a yellow sky",
+      "normalized_sha256": "eb1a29314b3a76a71850316bfb40751bfdddda9e0fda32730e22adceb7332a8f",
+      "group_id": "7935dccafe0c5914b7c698ee071c3acc784213ca2b88b809586ab6e5f76730fe",
+      "split": "train",
+      "noise_seeds": [
+        "14580084780714074857",
+        "7476859538997832532",
+        "9689050111019393245",
+        "8508483832140800034",
+        "4567184572422840747",
+        "18426950951492943832",
+        "5150028708536129008",
+        "487959425593693205",
+        "3084652655837115264",
+        "2916557290577503637",
+        "2561398262561528135",
+        "16610113219108453508"
+      ]
+    },
+    {
+      "id": "color_train:485",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 485,
+      "text": "a white dove and a black crow",
+      "normalized_sha256": "a2ff24ef537a51f0fca28d36fdc4db382f57c7c0378596d5ab5ce5c42404dc74",
+      "group_id": "475e3e71b0a27d09452b7166800e1eeda0dd30a48b6cbb4837bc231ca789a32e",
+      "split": "train",
+      "noise_seeds": [
+        "8276325545707890768",
+        "1535531201235886013",
+        "10647675520858641377",
+        "16793214509820809866",
+        "13813561037604220903",
+        "10205287257407334280",
+        "2110024294828654438",
+        "7884171866499535026",
+        "15224794533187955480",
+        "6531706199611700108",
+        "9773149791456952910",
+        "688683575067785211"
+      ]
+    },
+    {
+      "id": "color_train:487",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 487,
+      "text": "a blue whale and a green seaweed",
+      "normalized_sha256": "6b1758b5c5ecbead1b293a4885cd0bbcaafe6d626799382ad3cf16948654747f",
+      "group_id": "54136e383a59cac91a07ab52308f7d66d3b33180fd5ae65c3401cda0472bb8cc",
+      "split": "train",
+      "noise_seeds": [
+        "9010721278608010488",
+        "9275191815610581562",
+        "11188991998012493142",
+        "922584793711451692",
+        "5276257228132407336",
+        "8713535322687162594",
+        "11361727562927210979",
+        "2492209033667004055",
+        "8450310780109522695",
+        "6221883444286707536",
+        "453622012954330021",
+        "8569832516026421502"
+      ]
+    },
+    {
+      "id": "color_train:489",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 489,
+      "text": "a brown bear and a black nose",
+      "normalized_sha256": "db73fbdf26056b9fa6bd5e5c16b0b74dcb7d695347dedc9f7165923b8c56a06b",
+      "group_id": "c398f8d7afee520304819f92e8d0162d53eff516c930397fcb8cff469a8f7f27",
+      "split": "train",
+      "noise_seeds": [
+        "10253856710018406045",
+        "16771767642965847635",
+        "9310954482897051945",
+        "11208807581803788063",
+        "2688446216268145186",
+        "9887656479435020227",
+        "16176142955929269255",
+        "1879709794182508181",
+        "653868703672222693",
+        "14410118393454394916",
+        "8641033338700033925",
+        "10955774009179442391"
+      ]
+    },
+    {
+      "id": "color_train:499",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 499,
+      "text": "a green frog and a blue pond",
+      "normalized_sha256": "16eb5898a813e6b3c98e141a1e6000bc1beb79c7b5bcba3d735406d80b096ae4",
+      "group_id": "a70d7b3ea4c874a54d261002ff51885390f60b33bd1db4213e44cce68f5e3ed5",
+      "split": "train",
+      "noise_seeds": [
+        "9025389776435069408",
+        "469649234945566806",
+        "17523454900841538652",
+        "5702569961800631084",
+        "9483713937327051572",
+        "16063128099889556528",
+        "16511781441511462926",
+        "1911881582717902250",
+        "9874562312237776560",
+        "7125639681570272373",
+        "15473392404137911509",
+        "4044567247291708350"
+      ]
+    },
+    {
+      "id": "color_train:501",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 501,
+      "text": "a brown owl and a white snow",
+      "normalized_sha256": "192bebbe92d528de2fd71be9fdc3e91ba95004478425e4d2a653adac4ed83c30",
+      "group_id": "73620a9db1419ba48862c770a5fb3d8db7be94c73b8013cb61c695eecc738f83",
+      "split": "train",
+      "noise_seeds": [
+        "17640774046904337353",
+        "3922984739562172647",
+        "13683740990527520046",
+        "487704708364130809",
+        "16099098377255809213",
+        "16346690593562545219",
+        "2384043690254710268",
+        "5988637266413987867",
+        "3830937383237832281",
+        "17236651984474978302",
+        "657563942892577094",
+        "7978157989795354217"
+      ]
+    },
+    {
+      "id": "color_train:509",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 509,
+      "text": "a green leaf and a brown tree",
+      "normalized_sha256": "1c20b2e7927a2a4048b6771425e62fb7fa1442225e97e0ac6363b2f85cb98d70",
+      "group_id": "333a5b0bc68668b45f46908e65d3ebede4bb4d1ea86219d546a48e421c09f739",
+      "split": "train",
+      "noise_seeds": [
+        "15511556948200758129",
+        "3041404097399691128",
+        "7280495663491630855",
+        "10965973095655811686",
+        "9202770680655603405",
+        "14356471661908599480",
+        "4917752060000319332",
+        "3120050490283744079",
+        "7351940469131804803",
+        "1718070444470412648",
+        "4044830664814119065",
+        "8534914239336194161"
+      ]
+    },
+    {
+      "id": "color_train:518",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 518,
+      "text": "a yellow shirt and a blue tie",
+      "normalized_sha256": "45a4593046b9e6a67ad7bbc6fc0183515357c8cb46134f596c58f5f1029a2a51",
+      "group_id": "417629ff8bac09dc0a99ef977da3b46459c31bc62a5600d711df9df1b03d1590",
+      "split": "train",
+      "noise_seeds": [
+        "8506853518652505495",
+        "10711895669582056875",
+        "13911571992425620274",
+        "1362389200090325211",
+        "9720193592194447371",
+        "2350271359072207088",
+        "3196297935663742841",
+        "8410290557286630655",
+        "15957982882472993197",
+        "9000472775814194157",
+        "3610923445113251156",
+        "14942998832551908011"
+      ]
+    },
+    {
+      "id": "color_train:522",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 522,
+      "text": "a yellow grasshopper and a green butterfly",
+      "normalized_sha256": "72430f495466a24b3efc5fc0eca07724ed18d97dfad4a57db205b94c2667771f",
+      "group_id": "51d290fe4e3e16f26907908cc100cbc6101e233a96acf26001b1265ed3f313b0",
+      "split": "train",
+      "noise_seeds": [
+        "13902882644722074229",
+        "1078884040764977599",
+        "13106384771083994191",
+        "9930017065152755531",
+        "5868027617005294385",
+        "12563389880353789566",
+        "12344648115928136602",
+        "8272907114788420539",
+        "11782098156134655485",
+        "9344856404812868232",
+        "11321988287276419853",
+        "5292770422345513079"
+      ]
+    },
+    {
+      "id": "color_train:534",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 534,
+      "text": "a yellow frog and a green lily pad",
+      "normalized_sha256": "ef13c5a21cb4125efecc0486b3ee665f2ef1f91a64418e71e23e4a94095d2d29",
+      "group_id": "c590f16eb9d2c5a73a6ae057468ab1ab625016cd655b5f6ad4ea7bfc0696a02f",
+      "split": "train",
+      "noise_seeds": [
+        "16207296467203303638",
+        "13455772250619190494",
+        "15723649106969229111",
+        "16814570576138317943",
+        "17369221463950725290",
+        "4188891157877478534",
+        "8014818908424670013",
+        "15586674604866768548",
+        "10228493937975652905",
+        "9992015297294764173",
+        "4826301608067151446",
+        "17116164683287769671"
+      ]
+    },
+    {
+      "id": "color_train:551",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 551,
+      "text": "a brown bear and a green forest",
+      "normalized_sha256": "b85c0401ef12f7f8c03221d244445ce1cee676d60b211ccb5cf35367f9283c49",
+      "group_id": "50933fd8bcec0451555af41df2456ed7e5c34eab6bcf68326f4dab3b28c8a40b",
+      "split": "train",
+      "noise_seeds": [
+        "6089064078074386147",
+        "14204076139411531355",
+        "12568844248807878918",
+        "8970716152491989666",
+        "1664084813950319161",
+        "17835997425481804999",
+        "4344659805500924603",
+        "1559128569987784978",
+        "12005772701865425559",
+        "13355930250191588915",
+        "2042473589441392079",
+        "9158561583361797065"
+      ]
+    },
+    {
+      "id": "color_train:554",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 554,
+      "text": "a blue sun and a yellow ocean",
+      "normalized_sha256": "e013e1715dddb66707cd89d5c920fcb16f4f0c35150f5f32d29e4409e2a02d59",
+      "group_id": "ab4a89b1fdcb85e6448f033918c92423b8155f6d5a89126d2dfe7968dfa6dbbd",
+      "split": "train",
+      "noise_seeds": [
+        "2058093938305251211",
+        "5504513720768828861",
+        "4773487289485298118",
+        "2297982675185915591",
+        "5906508483003191262",
+        "12987177879461127793",
+        "7948107618694670577",
+        "8310809084533482180",
+        "4897749554419419057",
+        "7360317111153467501",
+        "731495223857557653",
+        "15488746784901213021"
+      ]
+    },
+    {
+      "id": "color_train:568",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 568,
+      "text": "Some red objects are floating in yellow liquid in a jar.",
+      "normalized_sha256": "d7c9ccbdeb2cce7aa9c6e2f66369f0869514e7f1d91263d782b4f8cd9bfe7f5d",
+      "group_id": "5871938b4075eb808190d26e730ca451c4c48afcdf7b4b74198b34f13239d666",
+      "split": "train",
+      "noise_seeds": [
+        "8964640204790915036",
+        "4798167940801689487",
+        "1860279822875722739",
+        "8760876748429579306",
+        "5754387052536691310",
+        "7312788398072270707",
+        "5364318779137476022",
+        "843718608463532608",
+        "1495558456907345581",
+        "8946664501000487394",
+        "10933772103440556490",
+        "18119649807598017558"
+      ]
+    },
+    {
+      "id": "color_train:643",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 643,
+      "text": "a man throwing a white piece of paper into a black seated toilet.",
+      "normalized_sha256": "7fd6325545b70149afc3dadd077381a701936bb678103f05adc7887c86581a98",
+      "group_id": "825ca1df26fd9f823c749dc2c853e4fe6b48583a18874f472cdfe68be367e5b2",
+      "split": "train",
+      "noise_seeds": [
+        "16979626862726191895",
+        "6398480585455424020",
+        "8417216986437312474",
+        "2452328221055848481",
+        "15857103453846246383",
+        "4754584276751378776",
+        "717295973450484600",
+        "15428443610762277167",
+        "7860333744523977208",
+        "12158639038971488647",
+        "9691768015007356741",
+        "4812486931737493970"
+      ]
+    },
+    {
+      "id": "color_train:9",
+      "category": "color",
+      "source_split": "train",
+      "source_file": "examples/dataset/color_train.txt",
+      "source_line": 9,
+      "text": "a red car and a brown elephant",
+      "normalized_sha256": "12e83697d71715fe9c3f217c0ee63e26f70219aa673b562def12a31f6f743c2b",
+      "group_id": "ef0f6b6d790de829f6fb7c581779cc461f20582602a6e08d45efa4ac16d8a265",
+      "split": "train",
+      "noise_seeds": [
+        "15682831938385923439",
+        "17967864698848286799",
+        "15552064939204176865",
+        "9344473883849340448",
+        "5505707704279050029",
+        "6468685164807533101",
+        "760446376692544600",
+        "1569914959818143570",
+        "17330185467113075956",
+        "3935308007982863495",
+        "6803222939589433251",
+        "10575904099025605557"
+      ]
+    },
+    {
+      "id": "shape_train:100",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 100,
+      "text": "an oblong sweet potato and a teardrop nectarine",
+      "normalized_sha256": "795d1f07bbec442c46587c47b096f847bc2a20682278824b34908d5eb79804c4",
+      "group_id": "d0d70e9d6384c520d35abb5880e0c1380b74c9b5b96b3e700b3898f118a98b38",
+      "split": "train",
+      "noise_seeds": [
+        "3470522758413660963",
+        "10269468415983933676",
+        "10143256246246910935",
+        "5047846926513537036",
+        "11483784528187739163",
+        "17309074981456171640",
+        "6801776037764493306",
+        "17751803052607930431",
+        "11327975046414391542",
+        "13633582128748947046",
+        "6367857602881077690",
+        "16407194814097820485"
+      ]
+    },
+    {
+      "id": "shape_train:114",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 114,
+      "text": "a cubic block and a cylindrical paperweight",
+      "normalized_sha256": "28b670f7f2fefb88c93cee12cfe82421c1925c3a68cff43e27273f296a026b8d",
+      "group_id": "29fba21c6770d14370c248a74e31e9509d806f56d792c3ea6370f41a99cec2ae",
+      "split": "train",
+      "noise_seeds": [
+        "9961620747074221055",
+        "6419823968506957266",
+        "1411082805291206034",
+        "4644975311810042865",
+        "5530627513992307985",
+        "10348435535869549541",
+        "4124980787871660070",
+        "4581510968386317834",
+        "7881644067152841574",
+        "4606258240960226498",
+        "6395086537904712405",
+        "9219055824270241534"
+      ]
+    },
+    {
+      "id": "shape_train:145",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 145,
+      "text": "an oval mirror and a rectangular makeup palette",
+      "normalized_sha256": "c20473e5d724730bb6bd69130ea52709bfd115520c6b1c9aaf9fc4f38fafc63a",
+      "group_id": "99f20bfe0c2f2ce1c790d434b761e6d61a2476b3efe2ccbd884208457bb1ac3e",
+      "split": "train",
+      "noise_seeds": [
+        "2400321937530204785",
+        "1193902589225644318",
+        "3117305100976449446",
+        "5099787511186052643",
+        "917842485412043067",
+        "4129306568449303176",
+        "7176568191878864178",
+        "16433488124789408317",
+        "15526722374091127012",
+        "12848346056846956788",
+        "6859112528392948877",
+        "6321585675391130131"
+      ]
+    },
+    {
+      "id": "shape_train:154",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 154,
+      "text": "a cubic block and a cylindrical candle",
+      "normalized_sha256": "0dc16f55b789129902591fa2a95eb51cd06ea62498911fc4535bbbd5d8c0e799",
+      "group_id": "814417b03bd865618ae918b7a1e3bc43a4a51b391a88b1e7fa77260309b856ce",
+      "split": "train",
+      "noise_seeds": [
+        "9785055923039453741",
+        "7889130435533131948",
+        "8988546157126484890",
+        "17106997056874068763",
+        "15193696447538126485",
+        "3913215331983594477",
+        "1229523109673199232",
+        "4275952689784523502",
+        "12010290437840892643",
+        "1259221341012185672",
+        "14623593972221801579",
+        "4737783954062068469"
+      ]
+    },
+    {
+      "id": "shape_train:175",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 175,
+      "text": "a cubic block and a cylindrical glue stick",
+      "normalized_sha256": "4e490e7b4479bc7e06f1d66f27a4595169a91b40de463872cbfbcd1254c9e309",
+      "group_id": "a349e634fefe1ba9671ba56d93855df17e29eab6b6a8ab89b1842fcfbeee06c4",
+      "split": "train",
+      "noise_seeds": [
+        "8580240930178560546",
+        "9470429633080723285",
+        "16085484944970897451",
+        "17936954823711834483",
+        "1896024291760785774",
+        "1954543962759089505",
+        "16391886857877029202",
+        "14326529519597679629",
+        "9204049518329399366",
+        "17183046279177032908",
+        "10674290227744967007",
+        "8058467950044813483"
+      ]
+    },
+    {
+      "id": "shape_train:18",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 18,
+      "text": "a diamond ring and a round watch",
+      "normalized_sha256": "660df17ed98eae54488b87231a029e1ea720bd1da55fdbc804d5e87d53b0ff83",
+      "group_id": "28b32ca97fd677851232b3c48f5cae9e25724857b23cadaebec647452e0209eb",
+      "split": "train",
+      "noise_seeds": [
+        "353283362895402360",
+        "9766787837676258097",
+        "10360691931409111731",
+        "1885622335026819251",
+        "7366947979500886773",
+        "17496252287061982918",
+        "11586790786229412496",
+        "2608873220640520187",
+        "11506988817654596987",
+        "3184396044524885986",
+        "3926594810222157627",
+        "5085749194313060796"
+      ]
+    },
+    {
+      "id": "shape_train:200",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 200,
+      "text": "a long scarf and a short tie",
+      "normalized_sha256": "0aeb5b36cc47e39a840c338b830c086a458f3aa4a23ce2472e1e56344454f515",
+      "group_id": "faba3e6527f190a4de2aa1fef9b76fa1fd7a8eeb06eb8637747c0812db0aa373",
+      "split": "train",
+      "noise_seeds": [
+        "5908404671985380959",
+        "532563172507772850",
+        "16831737563363164795",
+        "12018006994944749272",
+        "10124407420688346965",
+        "3081638669410908141",
+        "7390208639768514582",
+        "7581400571083257821",
+        "43290041983007703",
+        "2537186604242551161",
+        "17575227634103207276",
+        "6069892803266857212"
+      ]
+    },
+    {
+      "id": "shape_train:215",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 215,
+      "text": "a pyramidal trophy and a diamond medal",
+      "normalized_sha256": "c64d5c1575812fbfe9ff5beeb0200dac4703c9eb414a9e3083ace9472e38612f",
+      "group_id": "6f74a1572303c5adba6c3954888a5ec7becb8f57466e1b4139767f65b3860491",
+      "split": "train",
+      "noise_seeds": [
+        "16387193832805878953",
+        "17524223465504262816",
+        "2812779891785207388",
+        "14975074930965971470",
+        "8265269062807149377",
+        "8082344571740516616",
+        "293035032911153903",
+        "11236567787839059650",
+        "16537279315211311894",
+        "6644310182585101838",
+        "16508064051741968103",
+        "1625121026606516103"
+      ]
+    },
+    {
+      "id": "shape_train:22",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 22,
+      "text": "a big elephant and a small flea",
+      "normalized_sha256": "2be2576cd06e5a7a5cece6257061a4b195f6c28a4ddc7728cd164879f1008bf3",
+      "group_id": "c24a5d0763587cf99a63dc9702c164957722b04116e57a56db1bfbda88b39396",
+      "split": "train",
+      "noise_seeds": [
+        "17948544438216369443",
+        "2997585434000878642",
+        "7444988500780608038",
+        "1213303108270426293",
+        "5526461319792756717",
+        "9825493064920654262",
+        "9362179578486570275",
+        "4295604498789935870",
+        "4837015370391902084",
+        "6388237969578646756",
+        "7849566290389380618",
+        "1016766958511935959"
+      ]
+    },
+    {
+      "id": "shape_train:240",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 240,
+      "text": "a big elephant and a small hamster",
+      "normalized_sha256": "7aa4f37c635052bff806ac6057aec44f37ce8aad33aff6f86c16b33ab1f85497",
+      "group_id": "e10e50a5c8f35e48b2f94f39fa427bea483897b5ab0795dda4d9d76b45d4fac8",
+      "split": "train",
+      "noise_seeds": [
+        "10137403034576913138",
+        "8149082452230798789",
+        "8991500378297743239",
+        "5275271613499674075",
+        "13385286199573099453",
+        "6832558858282674616",
+        "17006524300093717417",
+        "7662271683949831887",
+        "16784524662786888140",
+        "10112477544911017132",
+        "9320241213254355363",
+        "5074704308686828808"
+      ]
+    },
+    {
+      "id": "shape_train:249",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 249,
+      "text": "a rectangular bed and a conical lamp",
+      "normalized_sha256": "d80eb1eb1bc82c9b6107442c36982c5e560b7b58d0a34779937b99e8b2f086aa",
+      "group_id": "02a2f16b6bcea314edb50a92dd262c6cbd4a58373d2b77bec4d0a36f22b69fe3",
+      "split": "train",
+      "noise_seeds": [
+        "7209161414994385239",
+        "2664174642675735513",
+        "2518308518467726489",
+        "6226306471672606634",
+        "6102320816646794381",
+        "17701208676399280994",
+        "6476070454961700167",
+        "16795164867319632414",
+        "8047560349945901485",
+        "523489011258388047",
+        "12294088850147796996",
+        "10831646510953973530"
+      ]
+    },
+    {
+      "id": "shape_train:272",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 272,
+      "text": "a round pancake and a rectangular strip of bacon",
+      "normalized_sha256": "923356ad5875df6694909af1c86c2338d71e6fcde366e19bfa5aa662c0de0545",
+      "group_id": "4f8fb4b21891fbc94285322a05fcfa1951b1ddd781288f0fbe37b108a60ce570",
+      "split": "train",
+      "noise_seeds": [
+        "4559071643647010112",
+        "6476917012895063498",
+        "10865394334511876634",
+        "17154394491427703531",
+        "11271204211262857095",
+        "4186285963540617620",
+        "5097773384228683270",
+        "10485177526362853681",
+        "13635130305967914878",
+        "14352257550181460507",
+        "7900581592047892272",
+        "17547493331166680205"
+      ]
+    },
+    {
+      "id": "shape_train:333",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 333,
+      "text": "a short pencil and a long pen",
+      "normalized_sha256": "7f7a3e4ad2541d0f9ea98f5a9b22323cbd31bb567b64eb21401ae18e5f3ffd61",
+      "group_id": "db7ee558f859dc51d7923d58a298aa6fab11b542d76998344193dd4a61e1f505",
+      "split": "train",
+      "noise_seeds": [
+        "1684808637852501235",
+        "8306183265328877921",
+        "6039865121160562423",
+        "8762607212135358556",
+        "1334035323787804370",
+        "14620668406838226929",
+        "5650655738912723842",
+        "7015301632270848192",
+        "5627929465519257865",
+        "10535295673644829026",
+        "17451979029486857225",
+        "16313645639198787466"
+      ]
+    },
+    {
+      "id": "shape_train:346",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 346,
+      "text": "a long ruler and a short pencil",
+      "normalized_sha256": "f70a13ad989e03da795ee73a29050975a7eb3e7804a282d22b28e9711e34d8b3",
+      "group_id": "ddea4357c1185477bdf18df3d76d5bb44933535b7fbb15b3577990afae82b78f",
+      "split": "train",
+      "noise_seeds": [
+        "18007281547456022778",
+        "10573827748138902113",
+        "11903549171530809083",
+        "6285631419448703369",
+        "8902560586464129411",
+        "5836103291796208144",
+        "8959768331699553254",
+        "6144964434824150110",
+        "1069761709727698543",
+        "3119393889912834383",
+        "4658705189463451042",
+        "325042552281880726"
+      ]
+    },
+    {
+      "id": "shape_train:349",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 349,
+      "text": "an oblong zucchini and a teardrop nectarine",
+      "normalized_sha256": "99c368ea793bfc03112a327a3f1a39e3115eafdbc6565d282e53e530ee9c0d98",
+      "group_id": "32a958ec78d92e1f0cee1d35fd64255942dfb1fa3714b811a28863b182849c20",
+      "split": "train",
+      "noise_seeds": [
+        "15811252814951594241",
+        "14739303889024122516",
+        "17775424002946727430",
+        "12494825651310269647",
+        "10504701587723761567",
+        "7192696482084394711",
+        "12259519983665019990",
+        "14315375638109164250",
+        "4168233383313195386",
+        "3436031230724390273",
+        "226436395791497480",
+        "512053172397215472"
+      ]
+    },
+    {
+      "id": "shape_train:365",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 365,
+      "text": "a round donut and a rectangular biscuit",
+      "normalized_sha256": "13b54e062a2dc3f18777a94244f5d4f248394cd3358eacae3f3aea1b7c55d9a7",
+      "group_id": "313e9c8f55ebda006001a0ed8968e792832c562618930a8c5733bbe1e1323da8",
+      "split": "train",
+      "noise_seeds": [
+        "18344588029807858684",
+        "3103023052412400555",
+        "13031440537395948980",
+        "16261832149105784333",
+        "14796472145435552934",
+        "12980615488268582227",
+        "3034260860690075090",
+        "15671039320064610494",
+        "17502952234756937131",
+        "11753159797827808308",
+        "8570533080814855134",
+        "13501858662897147670"
+      ]
+    },
+    {
+      "id": "shape_train:367",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 367,
+      "text": "a cubic box and a cylindrical jar",
+      "normalized_sha256": "2b2c536045bc5cd1a22fa4dc3734be52d52742784a23e4708244a5fad0ad6b6c",
+      "group_id": "8fddd28f5629fcd3d7623d1772c4d5e400a4c7b607a8412c1b08e5a7cfdaa698",
+      "split": "train",
+      "noise_seeds": [
+        "1243337728313588342",
+        "16389217228044511622",
+        "7507156435019189505",
+        "2102164334199135566",
+        "934216411816671254",
+        "7915290636298876532",
+        "8056033231537350851",
+        "1125141782124491638",
+        "4351595075621924026",
+        "2406402135390192521",
+        "5374019831678890661",
+        "5050243807248032783"
+      ]
+    },
+    {
+      "id": "shape_train:392",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 392,
+      "text": "a triangular slice of pie and a pyramidal pie crust",
+      "normalized_sha256": "dc92522d1920b18193b7103cd94161965bfe6ced956890da698a7f4e808f0ee1",
+      "group_id": "98379f8313652c672d45249dba5a33cb49d152ae9c23bef21cfb4dc9fe901fa6",
+      "split": "train",
+      "noise_seeds": [
+        "9896024149638625877",
+        "14483393708401653976",
+        "7785598379263859839",
+        "3473385053603430769",
+        "14149167503604446412",
+        "12668238044829472731",
+        "5384628072888501876",
+        "16903116409193389928",
+        "15201719503192649659",
+        "2425675743423005633",
+        "14537477398025230678",
+        "16849075099779274858"
+      ]
+    },
+    {
+      "id": "shape_train:412",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 412,
+      "text": "a diamond bracelet and a round necklace",
+      "normalized_sha256": "06f546514a029a59e8877fa9136a2545d8f3653c7f7cd30a450ed7bc05f32762",
+      "group_id": "7190189009f908937c39b3407e68a3a9ca25ae3ed726c6777129078c9c83a085",
+      "split": "train",
+      "noise_seeds": [
+        "13646639513309971189",
+        "6030760114422602065",
+        "4906554959889670586",
+        "13054536162097921247",
+        "6494769942896397954",
+        "2066462712895326398",
+        "11320217618010734407",
+        "12229803386600549266",
+        "7342805786984219762",
+        "15414119745046768644",
+        "4013385018008101403",
+        "10723841518673503617"
+      ]
+    },
+    {
+      "id": "shape_train:470",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 470,
+      "text": "a pentagonal badge and a pyramidal bookend",
+      "normalized_sha256": "aa97d4e9c4304160cb72153d00e9172c394c7a4df1022e6af9bc16c0ceb296d8",
+      "group_id": "63846a152471d6a22f6a72cf44ff80aae334069322387af2f2435674646fabe9",
+      "split": "train",
+      "noise_seeds": [
+        "14144231573695719481",
+        "16972377485228037707",
+        "13213221313816135395",
+        "16505971532093873033",
+        "12453742470867785668",
+        "17135208526873896608",
+        "7315350707544456266",
+        "17698979515818327384",
+        "3628458577523027263",
+        "16479698238388596418",
+        "7812878859980891261",
+        "2871813262077963543"
+      ]
+    },
+    {
+      "id": "shape_train:490",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 490,
+      "text": "an oblong eggplant and a teardrop kiwi",
+      "normalized_sha256": "edad2f94e20ccd14a4b59f67ebf4a6ef0857ac7be354746e6132335d3e2437d0",
+      "group_id": "c3e043663989b1f929aa4b5eeb761502d1eae4e942629f2035384c3089bb40d5",
+      "split": "train",
+      "noise_seeds": [
+        "11701424661770261636",
+        "4030307767028534686",
+        "16703370307649629893",
+        "3040748858159393882",
+        "13870411925121455547",
+        "11178802469469721350",
+        "1305682882933189820",
+        "12103028302007300221",
+        "2949478494960750343",
+        "13020539426749687053",
+        "12143467055976272389",
+        "10912799862450835237"
+      ]
+    },
+    {
+      "id": "shape_train:494",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 494,
+      "text": "a diamond bracelet and a round watch",
+      "normalized_sha256": "853e476e8f52f6bd91b8f8a22e244b51188f14a83ad86d828df21d7d8c8d7986",
+      "group_id": "30c5701a9b18b8e0ff80341aef1e246b786fe4c7f38d0ef3c2fb3022812d9033",
+      "split": "train",
+      "noise_seeds": [
+        "2050378803698388475",
+        "787768974671763578",
+        "9911502315628421695",
+        "3777726747788148570",
+        "16811626201006527455",
+        "15817889668284541509",
+        "3801269347167582190",
+        "7238657950867719691",
+        "5051515139969225044",
+        "17546479859300758056",
+        "9037577540310673655",
+        "17430682530668881982"
+      ]
+    },
+    {
+      "id": "shape_train:508",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 508,
+      "text": "a big elephant and a small gecko",
+      "normalized_sha256": "b2b3978a493f79d872ddf2edbe78ee51f878f941355cf0df8bc0f1922c202c4b",
+      "group_id": "59fd38bb53c785820739eccd556828ad68917a617e3e9b76ee7c1e7d13de24d3",
+      "split": "train",
+      "noise_seeds": [
+        "4659577362254641228",
+        "15318119887670930152",
+        "11851529277445826229",
+        "6836377826313171447",
+        "1457430879263815835",
+        "16310067137714677490",
+        "8508434490191572060",
+        "16428446662406238487",
+        "14643648935546289129",
+        "2593201132631606651",
+        "2693117203286277573",
+        "15392360160122500890"
+      ]
+    },
+    {
+      "id": "shape_train:53",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 53,
+      "text": "a diamond tiara and a round hairpin",
+      "normalized_sha256": "16fff7cde32c1cddbba8a2c508dee7c44ab335127a0322a929eccb5b4a63d908",
+      "group_id": "61ed5f8d920c796c559ffedab309eb12f8ae753775770d6efba0431ec624d71c",
+      "split": "train",
+      "noise_seeds": [
+        "9663737584251376745",
+        "1894216189875110117",
+        "5016529379267334634",
+        "11160459201482623181",
+        "5763629841011496084",
+        "1929865413428348530",
+        "18229715028677785899",
+        "11299690179853515268",
+        "18359652177316646619",
+        "16522129120394382879",
+        "10164767523749700982",
+        "8320705680231520260"
+      ]
+    },
+    {
+      "id": "shape_train:559",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 559,
+      "text": "a tall redwood tree and a short fern",
+      "normalized_sha256": "8b7394d15fd45c5afd12bd3e3e7c5621f99ff520c8489953301afb5753ac7972",
+      "group_id": "40fe7ba5881ee3217d2975ab10b272bab409ad2d0c8a645e5af87ad1468df977",
+      "split": "train",
+      "noise_seeds": [
+        "3561427528571065521",
+        "12124144202379490032",
+        "10134597308695963569",
+        "6408095818293733608",
+        "13561479886590443472",
+        "8400352123093016897",
+        "11819535557403300203",
+        "18426085744747761187",
+        "14632554368567351575",
+        "2916658527597071362",
+        "13884964597579981210",
+        "9084455628329297118"
+      ]
+    },
+    {
+      "id": "shape_train:57",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 57,
+      "text": "a triangular slice of lemon and a cylindrical lemon squeezer",
+      "normalized_sha256": "d77430db8ecc981dadc0c75d8c79cd94be98a692aca56a059d828b542a0de648",
+      "group_id": "33a4224ddb440f328a6f2a486a2aab03fe6ea292ca6a112b7df7ba02bf080cf8",
+      "split": "train",
+      "noise_seeds": [
+        "12028670595326981019",
+        "13290440669499952595",
+        "16875602861312553352",
+        "2123390623128589798",
+        "8027306841469959919",
+        "13941706163926216020",
+        "3829669420079439025",
+        "10535842867908390496",
+        "3782218253798583065",
+        "7844107659402385100",
+        "13538533717914091890",
+        "4502129822443797347"
+      ]
+    },
+    {
+      "id": "shape_train:6",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 6,
+      "text": "a pyramidal bookend and a teardrop bookmark",
+      "normalized_sha256": "b34be9a4f4cd85f82da8202cd84cc99ec3cd5daa9df6196e4389e7e43bda9c9d",
+      "group_id": "999788c5436a4f02a74c372626b30521330052521cd877612ed62c195ca4236f",
+      "split": "train",
+      "noise_seeds": [
+        "8493379995915555616",
+        "15449702484708890016",
+        "13619031761525826658",
+        "11651833520247633327",
+        "15473205117543029547",
+        "12801501445017452510",
+        "12000052765297497870",
+        "12783107531954908277",
+        "3836003575184587284",
+        "10642853082373117226",
+        "8782959748724614865",
+        "11912536356923526053"
+      ]
+    },
+    {
+      "id": "shape_train:66",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 66,
+      "text": "a tall lighthouse and a short buoy",
+      "normalized_sha256": "fc5db1d515840b7ead0fb909fd384f679b2c56625acef8a1c1bfb4fe0e8c0956",
+      "group_id": "3031b41c244e80340d510a17a56fcbab261aed1822880fd035219a5b08978fb4",
+      "split": "train",
+      "noise_seeds": [
+        "2243050343481993422",
+        "4423704061821835902",
+        "479930226245365763",
+        "12649485687321954767",
+        "4798852212170672257",
+        "9465535425738251772",
+        "10290690980694810151",
+        "12033006168507799133",
+        "8149055095452504348",
+        "3405625116523359237",
+        "16712443478570606404",
+        "14676383356270921109"
+      ]
+    },
+    {
+      "id": "shape_train:82",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 82,
+      "text": "an oblong eggplant and a teardrop pear",
+      "normalized_sha256": "cce3834eff819d07d1806942940aa33b8e9c510de8c5fd277f8dcc3e94848da1",
+      "group_id": "8dec754562bcf2b5a6bac34ca9c8992f55f5bbcbdbe794c57d7d6f5ceaac5365",
+      "split": "train",
+      "noise_seeds": [
+        "1302076419115806651",
+        "8076369130735552837",
+        "13614550725917134794",
+        "469485571178538245",
+        "4703307996289442315",
+        "4407936750830398324",
+        "1337524445705247328",
+        "6720661501926883364",
+        "5544855365226270610",
+        "11072157171780288288",
+        "8243949296841575210",
+        "8232606753439898143"
+      ]
+    },
+    {
+      "id": "shape_train:89",
+      "category": "shape",
+      "source_split": "train",
+      "source_file": "examples/dataset/shape_train.txt",
+      "source_line": 89,
+      "text": "a spherical basketball and a conical basketball net",
+      "normalized_sha256": "40cd19a308622b188effe682e138932e8bcffc0207ed2a7dc19b029fe1765b33",
+      "group_id": "2520a7a9b0015a8f75fe26f7ee970119a920fdf55ccf98ee29262633dbb71f83",
+      "split": "train",
+      "noise_seeds": [
+        "1107397330430092994",
+        "1460959364870957746",
+        "4609445489125951414",
+        "9374698499667998568",
+        "11167029489458583325",
+        "11118580381143406519",
+        "7261740520735473873",
+        "10304775519501395915",
+        "5882970383333541069",
+        "7132604710930865585",
+        "6560734408491089995",
+        "9603678228266322156"
+      ]
+    },
+    {
+      "id": "texture_train:107",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 107,
+      "text": "a wooden spoon and a fabric shirt",
+      "normalized_sha256": "814b345b75d818237976ce9edfa2076be9f0cf3a48effdf0d201540130261275",
+      "group_id": "8b7f71a5722e5fde716547757acce7e038b624baad19743dc1f0bd586e80a3ee",
+      "split": "train",
+      "noise_seeds": [
+        "18049410061784006584",
+        "4183533946418245838",
+        "2660023117945576952",
+        "6847021372670152825",
+        "15558304336564992653",
+        "15379950289769789210",
+        "15136505404990500027",
+        "6833179287758555586",
+        "1996272229818358715",
+        "16612635505895529432",
+        "7851100440363857816",
+        "283968652873136372"
+      ]
+    },
+    {
+      "id": "texture_train:113",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 113,
+      "text": "wooden chopsticks and a leather belt",
+      "normalized_sha256": "1ac2a42eb3877e7c7aa05f27f0680d097b05d8e8f1e22d5bf8d8a201858dcd7c",
+      "group_id": "42b79faad6782dcf01c16e56bec9484b8c249c2f94c671b8f59ebb5b93fbbd61",
+      "split": "train",
+      "noise_seeds": [
+        "322167103348598137",
+        "13692853251792058334",
+        "16609356597690512808",
+        "5318134433518915879",
+        "15510811936628135151",
+        "11407355019775618486",
+        "1204847360972684327",
+        "3303589258123248828",
+        "4072961108265574952",
+        "17222939199106413816",
+        "8907325097388188200",
+        "1161611744520812672"
+      ]
+    },
+    {
+      "id": "texture_train:117",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 117,
+      "text": "a rubber eraser and a fabric rug",
+      "normalized_sha256": "12f83355dcf82e423ed17b1590e4598018538173ae3c33e2afabe906b06494f8",
+      "group_id": "1c429abe3f04bad74991c84c8b4e36be7a3cd956d2733c2524e1b96abe930f7a",
+      "split": "train",
+      "noise_seeds": [
+        "11703748115862163168",
+        "14456715797383930410",
+        "11119309037552291839",
+        "9538971951328526283",
+        "2063167949034076445",
+        "14431589896868336366",
+        "12024022765483490595",
+        "3468125826398617191",
+        "6195377547661179602",
+        "1719157995957526813",
+        "9579188597268695422",
+        "12455834357991994685"
+      ]
+    },
+    {
+      "id": "texture_train:122",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 122,
+      "text": "a wooden spoon and a fluffy towel",
+      "normalized_sha256": "12cc22e9dd3081bc1ee5831b1cce2756d6b90816d3f8d0f02eda1b86260af269",
+      "group_id": "c0ce5bdd851a1eb4f18fcaa27114344a304ce0b0c638f67bafdeacff6573e03c",
+      "split": "train",
+      "noise_seeds": [
+        "14884137786637958412",
+        "14836076145746186499",
+        "1050947406472529689",
+        "18429005710843242038",
+        "13774155058180580330",
+        "4584501089367027648",
+        "6337787822052294917",
+        "2457168955555206701",
+        "11221006325087678906",
+        "5010758087909035269",
+        "12956565104392576823",
+        "13454615667205042198"
+      ]
+    },
+    {
+      "id": "texture_train:16",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 16,
+      "text": "a rubber ball and a metallic watch",
+      "normalized_sha256": "8f5b29c88119a3524b344bffffcd060859b22054fdb35fcddcd91152be33ed10",
+      "group_id": "924bf999f5ad25e8b6f1ba0c71d5b8ca753c4b61343f9d0b2917124eaf2212ab",
+      "split": "train",
+      "noise_seeds": [
+        "1809921254238489712",
+        "16270148105579067988",
+        "4449863187851482097",
+        "10427229618377132817",
+        "2011692501865897755",
+        "1001213662301822220",
+        "4828332399348094053",
+        "16733246949056702869",
+        "5422613710213634306",
+        "7198037450332988506",
+        "4300181090292018197",
+        "8746901946363657527"
+      ]
+    },
+    {
+      "id": "texture_train:163",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 163,
+      "text": "a rubber tire and a wooden floor",
+      "normalized_sha256": "0f40efac7f39fd592d47c3568841d86b7fdeb207eb7799e615871f0e6c89f483",
+      "group_id": "15c137e13c1880acc43338bd7c56283b7b025769337a6e3e21350520b7ea4ba9",
+      "split": "train",
+      "noise_seeds": [
+        "6937920805286056010",
+        "1030807954709599478",
+        "4110031065994572763",
+        "300418058720083347",
+        "112487450895644571",
+        "1089593480134249486",
+        "694940911152856932",
+        "17517368904328589605",
+        "12505136864305832369",
+        "1422141865232706767",
+        "17109072546509811654",
+        "8592438843605166017"
+      ]
+    },
+    {
+      "id": "texture_train:171",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 171,
+      "text": "a metallic keychain and a fluffy rug",
+      "normalized_sha256": "973f1b9c857923d72b8c466925db121b77d097ea4310aa34ffab4b563854b817",
+      "group_id": "3ec4efed989f43ae15e3372349cef7625d056270720cf6521481a22e722eadc6",
+      "split": "train",
+      "noise_seeds": [
+        "15770045309934257556",
+        "17154769932395618183",
+        "897761495898430549",
+        "4107130258431369151",
+        "17862083015625042429",
+        "18396546266191254875",
+        "5206370693857575292",
+        "10741488447449003138",
+        "17791091070145288882",
+        "17077572866023497086",
+        "16272993932790953210",
+        "10091422524085120581"
+      ]
+    },
+    {
+      "id": "texture_train:176",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 176,
+      "text": "a rubber ball and a plastic cutlery",
+      "normalized_sha256": "f57ffa055b03cc2d81bdc559dffc6cd441f46d3929a32219d2cfa31633612993",
+      "group_id": "403eccca1b47858574c7239215f5ad9682ef7ce5a49c084ad4751ec2c804411e",
+      "split": "train",
+      "noise_seeds": [
+        "16444911176763147732",
+        "8765461343200703659",
+        "4005150113068015968",
+        "6391763575907115501",
+        "13849320846653054159",
+        "12693340294555334155",
+        "12108399123221842042",
+        "12383184781091025935",
+        "354915037028597371",
+        "1616766967177441187",
+        "114442407198312094",
+        "17061138319521847262"
+      ]
+    },
+    {
+      "id": "texture_train:215",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 215,
+      "text": "a metallic fork and fluffy clouds",
+      "normalized_sha256": "7b5746225da61c9b400bbc5acaa520d7d7fd02b03194c9b0d315f21ba4a9fee8",
+      "group_id": "2c3d16682b2e50b78fb9d6483c1c577b8cf38430068b464795d113fdd14d0f28",
+      "split": "train",
+      "noise_seeds": [
+        "7617780984587452580",
+        "5035635669894539635",
+        "8926088171983933596",
+        "4901026841956534296",
+        "14944029169026894102",
+        "5796714835308745863",
+        "10514762780008095038",
+        "6517491409146395375",
+        "6755182790570814062",
+        "10860260425002291336",
+        "8365964686376364263",
+        "14976070974988164511"
+      ]
+    },
+    {
+      "id": "texture_train:217",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 217,
+      "text": "a wooden table and a glass mirror",
+      "normalized_sha256": "deb340dff34c02e9b94c5354074581901d52dd16c10d1393a254cfc692c990a4",
+      "group_id": "7231a8b8947b975cb07e2f212d5447741f7de71d28f47e4489266f024026e9be",
+      "split": "train",
+      "noise_seeds": [
+        "16424281141173981519",
+        "10294955016920612456",
+        "16604652673003671121",
+        "7207612202408771216",
+        "5153300659979629701",
+        "17777815922464519422",
+        "16234558388883311586",
+        "1253748857528814888",
+        "10946342038517090991",
+        "11773373046674264118",
+        "7724713276266791909",
+        "5198730398664666801"
+      ]
+    },
+    {
+      "id": "texture_train:278",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 278,
+      "text": "a metallic knife and a leather wallet",
+      "normalized_sha256": "48258b5a439746619368099a116a378c784183130063cb13356034de237bd75f",
+      "group_id": "2906e7a115a57156f97719b70a386200b5dea3f425c33e0eca0eb2351ed5fead",
+      "split": "train",
+      "noise_seeds": [
+        "10391885096735060748",
+        "18365033066755795728",
+        "11304757519929384993",
+        "10424647908704915186",
+        "13595778637173485936",
+        "3732733463545020158",
+        "15053158367262563267",
+        "1142812267242265912",
+        "15050459821739480997",
+        "15242273428782198642",
+        "13185450191727937052",
+        "9450819912539664306"
+      ]
+    },
+    {
+      "id": "texture_train:299",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 299,
+      "text": "a wooden table and a leather wallet",
+      "normalized_sha256": "b17637072be95edd9012e5ff93edce25e18634bafe63f72c765880adf5d53500",
+      "group_id": "a6290c3ff57592e0308c823d372e0d3b96ac1f6c80273bea35a29127f10b6c64",
+      "split": "train",
+      "noise_seeds": [
+        "3573741431568999698",
+        "17837312470405670180",
+        "8377356771843194117",
+        "8266385376554326121",
+        "10408560627869565770",
+        "2035630272732155013",
+        "9247270373793286486",
+        "6628140034121300732",
+        "7324334328820620216",
+        "9178819745187296148",
+        "16323913906809457551",
+        "17597236442495704378"
+      ]
+    },
+    {
+      "id": "texture_train:300",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 300,
+      "text": "a plastic bottle and a wooden spoon",
+      "normalized_sha256": "cda37818bcd974e431a4012c5cca0badd705df95eb3a87ce3c2f58d0a9832713",
+      "group_id": "44cb413255c6919199b5ef445aa34480303b3ec0f1bafdc8f9ca2df7f74f0dee",
+      "split": "train",
+      "noise_seeds": [
+        "7927837389745820900",
+        "4629604167895080111",
+        "12266876611885966493",
+        "5193124550742304819",
+        "9718604686100350127",
+        "5199254933079754018",
+        "4991713777295866142",
+        "17839052744633813941",
+        "72799962357375294",
+        "8888196787322618959",
+        "12352739931162682934",
+        "6804555991004226374"
+      ]
+    },
+    {
+      "id": "texture_train:317",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 317,
+      "text": "a plastic cutlery and a metallic watch",
+      "normalized_sha256": "a3a2a11184416683d89f6c210115f8c168a1110510e1b722e26371cf79dad686",
+      "group_id": "26766197afa4384d1defbd839f36e4f5238177a7ed347465066162a7760b475f",
+      "split": "train",
+      "noise_seeds": [
+        "10467310245105457454",
+        "7592338970326268232",
+        "1108832437795563521",
+        "10028978488286801390",
+        "6168554872221802697",
+        "2687806233362366378",
+        "18104400299166012441",
+        "9270675658028294624",
+        "1015638644241477787",
+        "8423834742408017566",
+        "6918734727434481652",
+        "13711343295359733228"
+      ]
+    },
+    {
+      "id": "texture_train:329",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 329,
+      "text": "wooden chopsticks and a fabric pants",
+      "normalized_sha256": "23f0b138191d6eb5e3565e5af182fba1a2d68557922b9f6d262e32966837d11b",
+      "group_id": "a042cdfe4381c91239c4b0c8d63d322d2174a94a1b829dfbd14912b3560b6cd9",
+      "split": "train",
+      "noise_seeds": [
+        "7253074611803967070",
+        "9743588521800275596",
+        "17826306544911503005",
+        "1087244774209325758",
+        "7485609671351299915",
+        "10718932923253427882",
+        "12507777186998917983",
+        "12753139450610842159",
+        "5358321626800799596",
+        "14385153317106743194",
+        "17760069782803520014",
+        "16384217066877987985"
+      ]
+    },
+    {
+      "id": "texture_train:332",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 332,
+      "text": "a rubber ball and a plastic bottle",
+      "normalized_sha256": "03eda45f9909aaa5f57e54c1ba4d8ea1ac2d358a97ceaa4bcb8b5788989a2f7f",
+      "group_id": "20fb273c9d91c87c21c7e5917db540a2e1dee15626d48d2a642bc94980d5f416",
+      "split": "train",
+      "noise_seeds": [
+        "13364641127643608330",
+        "6436810176627808088",
+        "5965625751072613636",
+        "8500584864575501735",
+        "17686955051098686459",
+        "13443460529629704980",
+        "6377523668662490521",
+        "13316059361403172201",
+        "15568762575031227041",
+        "12733011019534070574",
+        "16567668131598330672",
+        "5636498267266319081"
+      ]
+    },
+    {
+      "id": "texture_train:376",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 376,
+      "text": "a metallic watch and a fabric dress",
+      "normalized_sha256": "aebe9faaac2070fe4591bfa9f54024cf6842a97f717f74c89433f5d106c00306",
+      "group_id": "3ffda1e6c6343fb770f9b29823b506f32e2ece3075a68b02e7c5245740e2b1e9",
+      "split": "train",
+      "noise_seeds": [
+        "5278673801246960692",
+        "14248628993760352967",
+        "7106369421245397631",
+        "1035036894088057416",
+        "14084714364730265609",
+        "14494711850579509236",
+        "4758983118284275643",
+        "17300049545172556486",
+        "5847911668043030608",
+        "11244875973527135294",
+        "14686268160891058582",
+        "15573083339402521070"
+      ]
+    },
+    {
+      "id": "texture_train:405",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 405,
+      "text": "a rubber ball and a fabric dress",
+      "normalized_sha256": "48d3e8760d519aa3e255fafed4a03f5a35deebed3ca3840852c2428094a8f8e2",
+      "group_id": "98d0353fd909e5d9962cb9ddcb452bc64e65ff212a4c19363304c9cb83125be2",
+      "split": "train",
+      "noise_seeds": [
+        "8918768383633999029",
+        "14725551358320374952",
+        "4753596743052340948",
+        "4057902907629157115",
+        "9618400665985183740",
+        "1194858245485315087",
+        "5145547637744546260",
+        "4243315998083953209",
+        "15815681510294392680",
+        "12283244424787418492",
+        "5947188081566352060",
+        "10416158631574627146"
+      ]
+    },
+    {
+      "id": "texture_train:415",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 415,
+      "text": "a rubber tire and a leather jacket",
+      "normalized_sha256": "53d8a519eddd8993a354a90a8914520d4e941060c0730c501385306610ed7c21",
+      "group_id": "3f1eab69abf215df9f51a01f51887443c907194e651ab557cd8d791103e67238",
+      "split": "train",
+      "noise_seeds": [
+        "12873229321205636442",
+        "14203058123414152975",
+        "9323273988505641602",
+        "6420898107115142518",
+        "13387153023479066651",
+        "3485698694655905283",
+        "4963637406245971411",
+        "11020042286410210218",
+        "11752830192808824085",
+        "3119177639209963369",
+        "8016206300706730353",
+        "13294835876413812448"
+      ]
+    },
+    {
+      "id": "texture_train:441",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 441,
+      "text": "a plastic cutlery and a fluffy towel",
+      "normalized_sha256": "83a1ac06854684e61ebb62632b0e3bf9d68085916cb9030e65b94e29a5b393b9",
+      "group_id": "39e389caaf73d45791fd2c6e3f2674daa63feaf5b2c975a275eb4ad373e0bddc",
+      "split": "train",
+      "noise_seeds": [
+        "5520896472593075436",
+        "1358652921767235877",
+        "897996756873556012",
+        "12205318582369837293",
+        "8781462567520488891",
+        "7534109352147385016",
+        "9904755294502464354",
+        "6583463705298395582",
+        "11731071150679311589",
+        "6789001921238756987",
+        "11932810977445653597",
+        "721517647212238902"
+      ]
+    },
+    {
+      "id": "texture_train:503",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 503,
+      "text": "a rubber band and a fluffy rug",
+      "normalized_sha256": "ca3cd70c513924c1565feea71dbdf3dd071b4e64669740c5566b0cad714b646a",
+      "group_id": "02e94f00118330b53675a487ed4bade1623a88697deb4e116ca4fc2f8950c58a",
+      "split": "train",
+      "noise_seeds": [
+        "18279493101435508660",
+        "11430221720188246205",
+        "13325482891861049369",
+        "2837877229576136288",
+        "11263409677892032888",
+        "9817954757110182722",
+        "2163670970084033580",
+        "12754376537298954520",
+        "728125121910187780",
+        "12778171583991956893",
+        "10777368583554599278",
+        "11586804431093458639"
+      ]
+    },
+    {
+      "id": "texture_train:524",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 524,
+      "text": "a wooden floor and fluffy clouds",
+      "normalized_sha256": "5a988e5d0b0c9c1543567f8adc5372b40aacc320f9239c2bf897e8b40e351ed5",
+      "group_id": "f08fdb25ba474b6babb5c479509760811b6e49f6f994fe88d649a9046d87090d",
+      "split": "train",
+      "noise_seeds": [
+        "12679594579040337663",
+        "9801774805465944886",
+        "5195674643777318639",
+        "13295687803277171328",
+        "1832471163061542500",
+        "10446965386602622610",
+        "573630156223176808",
+        "6398911723180428448",
+        "6214828675665355974",
+        "8148724886732758323",
+        "12194919618729410663",
+        "12963256520041400289"
+      ]
+    },
+    {
+      "id": "texture_train:528",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 528,
+      "text": "a metallic fork and a leather wallet",
+      "normalized_sha256": "3d75855710083d62d102e8e709cf86a71f645606cde9330b29221610efc47ea7",
+      "group_id": "f8ba14af02f5773233a3fc8121c3ebc95671291e0f26afddeca113f05b3432c6",
+      "split": "train",
+      "noise_seeds": [
+        "11754904698426956078",
+        "11000531057015908148",
+        "12252724683180727693",
+        "3565394886950534368",
+        "15040426864963364810",
+        "6267983356462635234",
+        "9622915718521381699",
+        "3008043772414222465",
+        "6330857333258360159",
+        "7565686631280366452",
+        "15500338806693453667",
+        "4473246795688538402"
+      ]
+    },
+    {
+      "id": "texture_train:554",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 554,
+      "text": "a wooden toy and a leather jacket",
+      "normalized_sha256": "7f54f54ba5befa567fcc70b4774049a5e0278bf777a37c4e8b00d5d3104ded28",
+      "group_id": "f0a5d448bf195090575f4cea7ae1c13411b2500221a7c7ff9f2c61b7702d8b09",
+      "split": "train",
+      "noise_seeds": [
+        "10301058733846666866",
+        "12282256753631731295",
+        "5859301625488393176",
+        "2536433847390068497",
+        "2116212431738999368",
+        "7738558260406924046",
+        "509632775239351180",
+        "5872625729998958381",
+        "2033044758100199717",
+        "11392427157382987469",
+        "2236331188748264241",
+        "13311112449165556093"
+      ]
+    },
+    {
+      "id": "texture_train:584",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 584,
+      "text": "The fluffy snow falls on the metallic car and wooden fence.",
+      "normalized_sha256": "4b1537c047bffb8f631337de8f20bb730132954f91431b40b048675c8ff47c1e",
+      "group_id": "b7c306857b8f79aa87ac6d669d62f13199d607a11baaf20d995dda72ecf3c4f4",
+      "split": "train",
+      "noise_seeds": [
+        "7488837548392104159",
+        "15878611680680428804",
+        "12417440174860083142",
+        "5329893908693979593",
+        "7058318110869524858",
+        "11239082183501436315",
+        "18376116443418742722",
+        "16159690857176972494",
+        "17933200514549729943",
+        "10876857517552083980",
+        "13796930133474514971",
+        "9555665702981779415"
+      ]
+    },
+    {
+      "id": "texture_train:604",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 604,
+      "text": "The rubber duck and fluffy bubbles float in the glass bathtub.",
+      "normalized_sha256": "66328d795965ed6d910cb6a284068d3a3252c742e283e73ca571883460d24d55",
+      "group_id": "7aeb4fcaad40b0fa5b21b82f80cea9cef3c111d5ccea62d3a76397eefe76fa28",
+      "split": "train",
+      "noise_seeds": [
+        "5585749450836524686",
+        "17188781805936378297",
+        "3917338914111121312",
+        "12609156218563349275",
+        "7403386813446603506",
+        "12151914923692309191",
+        "1951093889908234531",
+        "15006471548746862057",
+        "13413352171921795222",
+        "2368445883658997212",
+        "3750309035083045598",
+        "1004947172064298687"
+      ]
+    },
+    {
+      "id": "texture_train:629",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 629,
+      "text": "The fluffy clouds pass by the metallic airplane and wooden pier on the beach.",
+      "normalized_sha256": "09ef2184622c516164485f93f40f33045d52a30353ac4daac28bf4589fa881e0",
+      "group_id": "7af096f6defbb18046ca3259a45d9e4920fd57d4f6225ee7281d504e9d95ba79",
+      "split": "train",
+      "noise_seeds": [
+        "17248334972032576757",
+        "2094873446463047085",
+        "16088297007562867777",
+        "8307069793859929283",
+        "11645866030420831503",
+        "14413178578082253940",
+        "6610700033324457809",
+        "13259827183106918907",
+        "18073164169438228320",
+        "15624316978700928671",
+        "1433389138376464500",
+        "7798677756578887049"
+      ]
+    },
+    {
+      "id": "texture_train:671",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 671,
+      "text": "The wooden easel and metallic brush hold the glass palette for the paint on the fabric canvas.",
+      "normalized_sha256": "a3fd589657de8febe6a8028d51c07b8a319c7ba24be5877c9027fdee01d449aa",
+      "group_id": "a7e2628ce71c897a3592ee63dc9c7c49d2bc160b9f181b4b98d15423d7c28014",
+      "split": "train",
+      "noise_seeds": [
+        "11503561171807814276",
+        "2412430416652568797",
+        "16930553538549137203",
+        "1593221572416377312",
+        "16934767233189917553",
+        "2592344027490326106",
+        "2255473667965260221",
+        "16692979868448938231",
+        "6919849846824399134",
+        "12948412839183220607",
+        "16255503929598796650",
+        "10755435942443357121"
+      ]
+    },
+    {
+      "id": "texture_train:80",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 80,
+      "text": "a plastic bottle and a glass mirror",
+      "normalized_sha256": "9e21f12843c848232a2a644d2743c13c289e27786aa425eada439fff6bb7beb9",
+      "group_id": "95c5290b93474cbba8432d5ba63229377ecfe973e378e91cd28fe1be408425da",
+      "split": "train",
+      "noise_seeds": [
+        "4399532195111089016",
+        "1641518345314706796",
+        "1356867373243886630",
+        "7603672245259350262",
+        "3031200856298908213",
+        "6761826932518408019",
+        "12331774039365113244",
+        "5564474274672788771",
+        "17548400420397837756",
+        "13003998160372923659",
+        "1139994770490455228",
+        "10044031383728890280"
+      ]
+    },
+    {
+      "id": "texture_train:99",
+      "category": "texture",
+      "source_split": "train",
+      "source_file": "examples/dataset/texture_train.txt",
+      "source_line": 99,
+      "text": "a rubber eraser and a wooden spoon",
+      "normalized_sha256": "5a31953d52e825dd7deef916647a847462e53a048a5193540701e4eac4b3f1e8",
+      "group_id": "7a5c4b140b261ff02e7cf83c47b8be45cadcaf82e05ac4bbe21cf65666ac0f71",
+      "split": "train",
+      "noise_seeds": [
+        "11149851554535908977",
+        "6732671809570254175",
+        "1290787666927647309",
+        "17590796407913029442",
+        "15974486962016197443",
+        "305518469422341213",
+        "11951500765739797851",
+        "3560447623454996544",
+        "15231025069834132842",
+        "10489873702373931247",
+        "12002697622629697934",
+        "7030354811326650752"
+      ]
+    },
+    {
+      "id": "color_val:12",
+      "category": "color",
+      "source_split": "val",
+      "source_file": "examples/dataset/color_val.txt",
+      "source_line": 12,
+      "text": "a red bear and a brown book",
+      "normalized_sha256": "6f36b6be67c14cee2904ea0fee41b4df255b847d40faaca89d7a97d45d2918c7",
+      "group_id": "ee64216a2a0d8aa32c612c04d2f771487437dbc84dff0120726263e949ac47cb",
+      "split": "validation",
+      "noise_seeds": [
+        "4113451926741929277",
+        "6105169861977115833",
+        "7475756495023575385",
+        "1436947249312274963",
+        "4306596889297774923",
+        "8841900549405159833",
+        "16154966456564507637",
+        "7678200873779047207",
+        "2641346004917767767",
+        "4297320226702673892",
+        "14771964496437225354",
+        "5258211298167291996"
+      ]
+    },
+    {
+      "id": "color_val:134",
+      "category": "color",
+      "source_split": "val",
+      "source_file": "examples/dataset/color_val.txt",
+      "source_line": 134,
+      "text": "a yellow book and a red vase",
+      "normalized_sha256": "4d1c4f59e5a9062bcc52bcb5424bdb8c502bb20df843325b402b21c608da3fe5",
+      "group_id": "6d37cdbef3646c4f4cc7cd39350a754c1caae36e00f6cb38b55fe61a3f79e021",
+      "split": "validation",
+      "noise_seeds": [
+        "2220522460819545215",
+        "947887030292701248",
+        "15063345242565713764",
+        "2067138592567607393",
+        "14667250806648569529",
+        "2200895491001816079",
+        "6883918690910244859",
+        "7056323392041313446",
+        "9284695333435362707",
+        "16481692678134152907",
+        "17521888832903184729",
+        "15780444386088370562"
+      ]
+    },
+    {
+      "id": "color_val:136",
+      "category": "color",
+      "source_split": "val",
+      "source_file": "examples/dataset/color_val.txt",
+      "source_line": 136,
+      "text": "a brown bird and a blue bear",
+      "normalized_sha256": "bb8dde76c6e704808490aec67109f34698289d9fa081491eff3e6ae9e8da3d3c",
+      "group_id": "654c9468cdfb04f7b81615ba4e1b67069c78884bfef055a25cdaf9f33d242e67",
+      "split": "validation",
+      "noise_seeds": [
+        "13772114936027667767",
+        "15740245934686104503",
+        "9156788511420928423",
+        "17765787781186782377",
+        "1340723501028996527",
+        "8481741068902672641",
+        "5210688948092379207",
+        "5360482348007083964",
+        "14367823311764694296",
+        "1299190342998808012",
+        "11926564835045900188",
+        "16843200654371113516"
+      ]
+    },
+    {
+      "id": "color_val:193",
+      "category": "color",
+      "source_split": "val",
+      "source_file": "examples/dataset/color_val.txt",
+      "source_line": 193,
+      "text": "a yellow leaf and a green butterfly",
+      "normalized_sha256": "8827de0e2e3753c4ad3ea44317d17a7bb13750a0cde095e90621763c9c15b909",
+      "group_id": "223cda964651ae1c6d16f7349154953b64d7595b50f3106e628eec0941aec4a7",
+      "split": "validation",
+      "noise_seeds": [
+        "3619393027938701215",
+        "11302120338395123099",
+        "12127977873668936734",
+        "10346281513702566183",
+        "18087745063627154518",
+        "7491525367726946033",
+        "5849447749962951629",
+        "11777532455708307506",
+        "15375706490631121376",
+        "14209301334062006876",
+        "574583325631935648",
+        "12677446668461407543"
+      ]
+    },
+    {
+      "id": "color_val:281",
+      "category": "color",
+      "source_split": "val",
+      "source_file": "examples/dataset/color_val.txt",
+      "source_line": 281,
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "normalized_sha256": "d0325a334ff6fd860e66136797660ec302b5681274663b33b99dfbe742b39568",
+      "group_id": "d3ddd837865d62b9316c8044cb56f974a4b1f7b10c5e1b69dde4e4b87ed1904a",
+      "split": "validation",
+      "noise_seeds": [
+        "2318984988255908399",
+        "12194296001261321300",
+        "9202516230601991240",
+        "14028023612515318087",
+        "18191952378305662975",
+        "3343855998072562536",
+        "2477027290533483489",
+        "4195469802507885656",
+        "9715743941815464675",
+        "13944514603877341807",
+        "18385529698191465813",
+        "2848685024249370060"
+      ]
+    },
+    {
+      "id": "shape_val:181",
+      "category": "shape",
+      "source_split": "val",
+      "source_file": "examples/dataset/shape_val.txt",
+      "source_line": 181,
+      "text": "a pyramidal mountain and a conical volcano",
+      "normalized_sha256": "24206b143f29a192290c33a56ed28f9e5d1e2d174165cf5785b5b81ee7147c4b",
+      "group_id": "c5cf7208ad320a07faf42583dbf80e5dad13c5aa620e1627b377208430d07e49",
+      "split": "validation",
+      "noise_seeds": [
+        "13805332019049471319",
+        "7045315906102956879",
+        "3818308037212066999",
+        "5805177846959823236",
+        "9085010070324928104",
+        "16747800183161987813",
+        "15513168653182823643",
+        "8242446920304247445",
+        "3107787235215660872",
+        "8204947625802154713",
+        "1994148528446431299",
+        "8290874142837953144"
+      ]
+    },
+    {
+      "id": "shape_val:297",
+      "category": "shape",
+      "source_split": "val",
+      "source_file": "examples/dataset/shape_val.txt",
+      "source_line": 297,
+      "text": "The big elephant and the small mouse made an unlikely pair.",
+      "normalized_sha256": "16f0a9ca1172ec7ed1517533b0ae4d2c67ec0c57ea86b50daa7494173f51e1d3",
+      "group_id": "d973935d26a758aedcea59953c3a14ffc7820fa1bf78e07218711ccc5a199e85",
+      "split": "validation",
+      "noise_seeds": [
+        "11235335601885002680",
+        "7804185222362002497",
+        "13938178725388546741",
+        "16707876945469497065",
+        "12315175270311107235",
+        "2718370632782782706",
+        "822178913178642142",
+        "12427261770017364023",
+        "18151740490321601508",
+        "1706814214791922314",
+        "7261746075725217670",
+        "8065791053124055231"
+      ]
+    },
+    {
+      "id": "shape_val:83",
+      "category": "shape",
+      "source_split": "val",
+      "source_file": "examples/dataset/shape_val.txt",
+      "source_line": 83,
+      "text": "a round cookie and a square tin",
+      "normalized_sha256": "583e24389e6a2f6c4cc8fa813923257effead8271d70651a85c27ac5fc1a9bfe",
+      "group_id": "1636e7317c9d7a39a159885271e833556ea58f59ad3f99296212776a6ae8ba59",
+      "split": "validation",
+      "noise_seeds": [
+        "4986661243558244412",
+        "9873115244110371888",
+        "10633542025254238265",
+        "11037132425924166300",
+        "17063789451357192594",
+        "4192957525175836030",
+        "4723785863044252672",
+        "8334000638525472272",
+        "8424594195334036648",
+        "10669409538240092539",
+        "4562983585488263826",
+        "448755874086407754"
+      ]
+    },
+    {
+      "id": "shape_val:91",
+      "category": "shape",
+      "source_split": "val",
+      "source_file": "examples/dataset/shape_val.txt",
+      "source_line": 91,
+      "text": "a big tiger and a small kitten",
+      "normalized_sha256": "2fbbd80c7e3072f3ba674dd20d8d26de68663f12605918e12fadbef2d163634f",
+      "group_id": "9bfff288df05b63f4e06b89b677f2027282c33d8f844206209c9944806bdef9b",
+      "split": "validation",
+      "noise_seeds": [
+        "11237539270802053987",
+        "47252939660623723",
+        "16628663574933876590",
+        "1379060108135433075",
+        "17981051138932734731",
+        "8611178084506098404",
+        "5223559338414153295",
+        "6281632003552152378",
+        "8203658702376162640",
+        "10093836942910539628",
+        "13125891335274250440",
+        "12393234318052428503"
+      ]
+    },
+    {
+      "id": "shape_val:96",
+      "category": "shape",
+      "source_split": "val",
+      "source_file": "examples/dataset/shape_val.txt",
+      "source_line": 96,
+      "text": "a big elephant and a small cricket",
+      "normalized_sha256": "31cd7471bd5b892a24381f1316b3d4bc96a2ecf7496e5362a16d56636a261af1",
+      "group_id": "05d0bdf6b2f78170af795e34a2236c91d0b666879176bd3b6309545dcd6ea860",
+      "split": "validation",
+      "noise_seeds": [
+        "11947614572590811586",
+        "8230243814504466219",
+        "12419509537199723882",
+        "11473859145846044354",
+        "3185364850094415501",
+        "15851359778033632386",
+        "9013749689505290641",
+        "1966621474893964018",
+        "573685254171817016",
+        "7339292127188556720",
+        "10157586652880603281",
+        "10514031596623436586"
+      ]
+    },
+    {
+      "id": "texture_val:132",
+      "category": "texture",
+      "source_split": "val",
+      "source_file": "examples/dataset/texture_val.txt",
+      "source_line": 132,
+      "text": "a rubber tire and a fluffy rug",
+      "normalized_sha256": "1619a5ac031599792b1d37d216d1e29392eb000ecefb9668bfec099ee5feb043",
+      "group_id": "34cec36ad17c4a94b96a04a3e0b3958c1677bb7df60a2ab717ba8b4ad76c70a3",
+      "split": "validation",
+      "noise_seeds": [
+        "6380518657027783116",
+        "15915405293959951726",
+        "972714831326507134",
+        "2844492275046890532",
+        "3718037505699187115",
+        "3196147075432070584",
+        "9410696510007530552",
+        "16131666019741491433",
+        "9631014425694647631",
+        "888389355395001249",
+        "1602417295880349628",
+        "9130748181171946940"
+      ]
+    },
+    {
+      "id": "texture_val:15",
+      "category": "texture",
+      "source_split": "val",
+      "source_file": "examples/dataset/texture_val.txt",
+      "source_line": 15,
+      "text": "a leather wallet and a glass window",
+      "normalized_sha256": "5588d9479801652bf5263ae307d9d8272c0e6ea06d86bd48a2eb82ab99c06aa4",
+      "group_id": "af215085aa64295b875cb17673b991948e3eb61d72247a900af51c92bd644b9a",
+      "split": "validation",
+      "noise_seeds": [
+        "14076444337288445179",
+        "16898200159843491180",
+        "13321221790287551380",
+        "12296544757328751774",
+        "14226713036908774087",
+        "10596031757878153860",
+        "4961076596094446350",
+        "11456744583739437092",
+        "18299368814351454182",
+        "2429810597258527820",
+        "14051162398066084395",
+        "3294719037809568721"
+      ]
+    },
+    {
+      "id": "texture_val:207",
+      "category": "texture",
+      "source_split": "val",
+      "source_file": "examples/dataset/texture_val.txt",
+      "source_line": 207,
+      "text": "a metallic bracelet and a fabric jacket",
+      "normalized_sha256": "8c8432b8f3f3e1bf91b6ce97964f481a2fcc224624ef0ff3e04032387539e124",
+      "group_id": "f25e0074a02171885314796406301c745cc1a561719eb08620033b197d0f9bf4",
+      "split": "validation",
+      "noise_seeds": [
+        "7657328101497512052",
+        "2384091746768731095",
+        "1615991803306965178",
+        "6816101171127440004",
+        "3461491672456864275",
+        "17354618967867320073",
+        "9868863656504648726",
+        "9617360251891604724",
+        "12882446714556539993",
+        "18086307734484472758",
+        "1849225331771763495",
+        "12004211618217146706"
+      ]
+    },
+    {
+      "id": "texture_val:30",
+      "category": "texture",
+      "source_split": "val",
+      "source_file": "examples/dataset/texture_val.txt",
+      "source_line": 30,
+      "text": "a plastic container and a glass jar",
+      "normalized_sha256": "2ef3be0f2a8962e9c5439132c47299f1f9ff60cd4eb04807f54921942b229746",
+      "group_id": "d944652455fde7b155c8b223eee300a31da1420b246e4cf4e09ca0028a9e22f4",
+      "split": "validation",
+      "noise_seeds": [
+        "9999509456349011373",
+        "16974446790181126088",
+        "16306447130921264087",
+        "4175458387342296925",
+        "15071520106681516361",
+        "7899309478329664412",
+        "18312810693241731243",
+        "11801420343160854160",
+        "9491821413142492677",
+        "2420512351354360097",
+        "9772542941368309871",
+        "15440021375190537388"
+      ]
+    },
+    {
+      "id": "texture_val:72",
+      "category": "texture",
+      "source_split": "val",
+      "source_file": "examples/dataset/texture_val.txt",
+      "source_line": 72,
+      "text": "a rubber tire and a plastic bottle",
+      "normalized_sha256": "1449330e7913feb43101f7523526ce56649075db2043f4b23d1bef7e0d4e8926",
+      "group_id": "cd60ed9cb9fcbae023c55aa48a8df6e325cd9652aa7535f76468d611ca7911f2",
+      "split": "validation",
+      "noise_seeds": [
+        "14003242685674049905",
+        "4507931897464186705",
+        "106453543759583339",
+        "16470489186290253751",
+        "4919186762004027332",
+        "349094407866504638",
+        "11654633943197241078",
+        "8036775422953046594",
+        "13568048314475167174",
+        "13510313169883497774",
+        "12080091612074382299",
+        "7937406016084700279"
+      ]
+    },
+    {
+      "id": "color_val:150",
+      "category": "color",
+      "source_split": "val",
+      "source_file": "examples/dataset/color_val.txt",
+      "source_line": 150,
+      "text": "a black dove and a white feather",
+      "normalized_sha256": "6e881ae714dedbbdc7ecc2d84903bdb15b467eea9ff5ec89640c41095603192a",
+      "group_id": "3c8c05eca9d0d2016f0be2370b4bf85a8564715a371466f670ccd445e4be55c2",
+      "split": "test",
+      "noise_seeds": [
+        "12633998703049186237",
+        "2080348486855063249",
+        "10675395508452523192",
+        "17292417334868768047",
+        "2675251908481752648",
+        "1188316446841555536",
+        "12099130262812885119",
+        "17158899331744410970",
+        "15763522260446905768",
+        "2456011956566472553",
+        "15970620386445327573",
+        "10646047022430480585"
+      ]
+    },
+    {
+      "id": "color_val:214",
+      "category": "color",
+      "source_split": "val",
+      "source_file": "examples/dataset/color_val.txt",
+      "source_line": 214,
+      "text": "a blue jay and a green parrot",
+      "normalized_sha256": "ec356473f3247bdefb177cf7451789d37748dd8978fc618a79a5308eb8f2a89f",
+      "group_id": "664e6112400dba9c91bbdd95f596b97554d3b0d416cb2526c656610a18cf1ab5",
+      "split": "test",
+      "noise_seeds": [
+        "14272497611826592121",
+        "3653232844696079279",
+        "7992274052335257659",
+        "15926254268647149792",
+        "6655513373311424220",
+        "12013112141896908805",
+        "8469798153437429745",
+        "16585621905999452973",
+        "14064219746388486060",
+        "12750913968875497701",
+        "2449938807392128330",
+        "11272139398185019906"
+      ]
+    },
+    {
+      "id": "color_val:220",
+      "category": "color",
+      "source_split": "val",
+      "source_file": "examples/dataset/color_val.txt",
+      "source_line": 220,
+      "text": "a brown log and a green moss",
+      "normalized_sha256": "38ed3d3a25a42481de9b7e41074f45db10c2a00894670e561a7a9de60177d4c9",
+      "group_id": "27f83843d6a0e74428640fb5843f0df205d586b6a963106c88a557e24af49986",
+      "split": "test",
+      "noise_seeds": [
+        "6757318019684780537",
+        "5698976088129421594",
+        "4742314179464575637",
+        "1575135036349864325",
+        "6940621142207768797",
+        "717274748390391313",
+        "17551552211529852625",
+        "12236924979305650597",
+        "12474868430541423983",
+        "13062265724304893727",
+        "4295816731334905587",
+        "13320768498730178421"
+      ]
+    },
+    {
+      "id": "color_val:63",
+      "category": "color",
+      "source_split": "val",
+      "source_file": "examples/dataset/color_val.txt",
+      "source_line": 63,
+      "text": "a red suitcase and a blue vase",
+      "normalized_sha256": "000801794e6bf28a5719fa11bea1e7f5fb37fe56901948940de6eace5e63e472",
+      "group_id": "aed3e6139b8e613a073115861506105150f1718acaf0c48c0c16639f229fa35e",
+      "split": "test",
+      "noise_seeds": [
+        "610486676467259923",
+        "7389730817717479908",
+        "17603419269604069082",
+        "10179351827447883667",
+        "6002956107991767222",
+        "13460466924544823446",
+        "11749184592071106744",
+        "1273607481139255648",
+        "2026733677945830122",
+        "14073827986318846395",
+        "2373619732738869190",
+        "7813492348989360819"
+      ]
+    },
+    {
+      "id": "color_val:90",
+      "category": "color",
+      "source_split": "val",
+      "source_file": "examples/dataset/color_val.txt",
+      "source_line": 90,
+      "text": "a brown bear and a blue vase",
+      "normalized_sha256": "f714b63b113204312fe10eea5cedcd70527ccdf051d275a15f1d723c177ab5a8",
+      "group_id": "8405cee8f4611a3f73e835492a23fb3ed0e2ee095496257f398b38bfca33c131",
+      "split": "test",
+      "noise_seeds": [
+        "10608628991517887602",
+        "6124227743837184087",
+        "10884050083661695284",
+        "17517157119327234340",
+        "12478531248970536588",
+        "14995160938513344099",
+        "1787162275574821647",
+        "7150710378849778348",
+        "9398571473790359738",
+        "15906937462112118880",
+        "8453360701189697747",
+        "15715848842061727529"
+      ]
+    },
+    {
+      "id": "shape_val:12",
+      "category": "shape",
+      "source_split": "val",
+      "source_file": "examples/dataset/shape_val.txt",
+      "source_line": 12,
+      "text": "a pentagonal postbox and a pyramidal obelisk",
+      "normalized_sha256": "662f9eb6d0d4cc8e0cb7724c2efd27dbdae5d4d282a4373d9ef1f298ea745e0a",
+      "group_id": "187bb7755fe6a9d16acba4a5e652a8e055b023d22ff1187c0ac5a4402a793a37",
+      "split": "test",
+      "noise_seeds": [
+        "4699313059258201770",
+        "9294486757212911010",
+        "2912481777926972893",
+        "16719029729606227946",
+        "4073990880302564497",
+        "2746120151559391165",
+        "1402444338433313757",
+        "913951855749522519",
+        "11617648759885509726",
+        "15614465070742036797",
+        "18071384887014995981",
+        "14279653087225810078"
+      ]
+    },
+    {
+      "id": "shape_val:192",
+      "category": "shape",
+      "source_split": "val",
+      "source_file": "examples/dataset/shape_val.txt",
+      "source_line": 192,
+      "text": "an oblong eggplant and a teardrop fig.",
+      "normalized_sha256": "a254be7a8fab86ec0cd66c3392e67a6b134320f6d1bb6831704c4ad49d841668",
+      "group_id": "4674bb6a6b82c0980d5f3278a5a46cb49fe290a719e21d833286c7e5d59604d1",
+      "split": "test",
+      "noise_seeds": [
+        "1844353289986349631",
+        "8368220582661828176",
+        "2224737361173817443",
+        "12857070978841903231",
+        "14174639517722380150",
+        "15760371582600275687",
+        "6378972185675827701",
+        "3943805759833124036",
+        "10737938960567322731",
+        "17405505645497407501",
+        "7601341169938429524",
+        "12431335945011506541"
+      ]
+    },
+    {
+      "id": "shape_val:209",
+      "category": "shape",
+      "source_split": "val",
+      "source_file": "examples/dataset/shape_val.txt",
+      "source_line": 209,
+      "text": "a big mountain and a small tree",
+      "normalized_sha256": "7f0422e4526898f7b78982b7de349fabafe0c883ae57237ea6f525bdc8d733ba",
+      "group_id": "691b40b9b4bd61e3377079fbae749c2b64824a976ee89d63bb40ab526bf52abf",
+      "split": "test",
+      "noise_seeds": [
+        "1376644997084228714",
+        "5524259247814171937",
+        "17447145426872562939",
+        "6824185128668513402",
+        "15228344124587317039",
+        "18105945218353271369",
+        "17113423948252453541",
+        "258606333741063818",
+        "17104454092115493278",
+        "15656971780203742713",
+        "595026354217533493",
+        "4379865326975453199"
+      ]
+    },
+    {
+      "id": "shape_val:23",
+      "category": "shape",
+      "source_split": "val",
+      "source_file": "examples/dataset/shape_val.txt",
+      "source_line": 23,
+      "text": "a tall skyscraper and a short lamppost",
+      "normalized_sha256": "7301f2cf01f95eae347e548df9ab652707b641c4350c59eab115d00e6f476d58",
+      "group_id": "0a9a7946b00bef1e3528430553aa6aecf977bf974acd6c3132edfb14b2b7f371",
+      "split": "test",
+      "noise_seeds": [
+        "14676468506525630157",
+        "15062008612896929904",
+        "7653627929000988715",
+        "14836230415053537785",
+        "12155319131781786467",
+        "10041918494946278095",
+        "3053362386396971686",
+        "11967589294385111246",
+        "2140409898425586504",
+        "17959070998475563658",
+        "17708046028245974362",
+        "13635556485685839234"
+      ]
+    },
+    {
+      "id": "shape_val:67",
+      "category": "shape",
+      "source_split": "val",
+      "source_file": "examples/dataset/shape_val.txt",
+      "source_line": 67,
+      "text": "a rectangular mirror and a spherical magnifying glass",
+      "normalized_sha256": "b2e4e113e66ed89c2f70744608a1401badd6fcce10a705bd6573e952398c955b",
+      "group_id": "7c0c10f684b78fc79486cd5220519f4313083a7655383b07620a4ec0c082908e",
+      "split": "test",
+      "noise_seeds": [
+        "6783868529537047961",
+        "17509689168617474314",
+        "13257111445963606940",
+        "9516179053709994389",
+        "7568587220245195594",
+        "810585834807634823",
+        "11281845264109969734",
+        "17249344274137271943",
+        "4678508285556102486",
+        "5122668632543695761",
+        "4647187567478096169",
+        "3881581736810706698"
+      ]
+    },
+    {
+      "id": "texture_val:174",
+      "category": "texture",
+      "source_split": "val",
+      "source_file": "examples/dataset/texture_val.txt",
+      "source_line": 174,
+      "text": "a plastic container and a metallic jewelry",
+      "normalized_sha256": "8d4de75144abbedff54d2822d3132cc83b6249b969090f9324ab48f59c36178b",
+      "group_id": "8f2d7175385f8c18f068bfb16db451f39c2998dac9599c078b4557771464a079",
+      "split": "test",
+      "noise_seeds": [
+        "5112593235658497853",
+        "13772951231947960384",
+        "14506042260304864361",
+        "17758548679977996572",
+        "11107438217788286711",
+        "4828089244994025579",
+        "10744470318710937525",
+        "9686449301212813611",
+        "15301720245147616754",
+        "7108657341175251079",
+        "17267413848430212469",
+        "8039719768679200519"
+      ]
+    },
+    {
+      "id": "texture_val:176",
+      "category": "texture",
+      "source_split": "val",
+      "source_file": "examples/dataset/texture_val.txt",
+      "source_line": 176,
+      "text": "a fabric dress and a fluffy towel",
+      "normalized_sha256": "6f10b93f81deb3c599f2db54883d433718bf0747f525d095374a01bdd70d139e",
+      "group_id": "6e0d1150161753433b65684cf483a8307a16d71df9f122ce8681aed211b9653d",
+      "split": "test",
+      "noise_seeds": [
+        "9643776791787177164",
+        "15002589154688016550",
+        "7578376643998861275",
+        "5030638869479138337",
+        "4682665723283111333",
+        "3107531808347961621",
+        "382209307209473265",
+        "12268252800794645839",
+        "6155355659968998559",
+        "8155753762694637300",
+        "6347236397835250148",
+        "13287793013854282507"
+      ]
+    },
+    {
+      "id": "texture_val:232",
+      "category": "texture",
+      "source_split": "val",
+      "source_file": "examples/dataset/texture_val.txt",
+      "source_line": 232,
+      "text": "rubber mat and a metallic bracelet",
+      "normalized_sha256": "3e77f07c6c6fa876de5c6478a85d2f705867af20869c61237dd53b642daab699",
+      "group_id": "3397978e6a700640036a46daecc05a4151c104d86155a00be7cecb90850dcf5d",
+      "split": "test",
+      "noise_seeds": [
+        "14617071133039854302",
+        "1566939312480533141",
+        "11549380808334249585",
+        "14372209287729459503",
+        "7459252104423081654",
+        "16109672727681576966",
+        "3088293506161302671",
+        "13091008554607205960",
+        "13654765939413612743",
+        "6254650307895054082",
+        "4557751142999622581",
+        "13484316683681986132"
+      ]
+    },
+    {
+      "id": "texture_val:58",
+      "category": "texture",
+      "source_split": "val",
+      "source_file": "examples/dataset/texture_val.txt",
+      "source_line": 58,
+      "text": "a rubber ball and a fabric curtain",
+      "normalized_sha256": "ce52c7c2ae4317e9516ae9c836b58e9f6029df6d6fd18567aba98728b7f2c50c",
+      "group_id": "e58f725de6e059b4f56dea33d5bdccb040adb1acb35f6faa9683476a6e0432af",
+      "split": "test",
+      "noise_seeds": [
+        "6869940454604930269",
+        "12488646565681562506",
+        "5159357416248073019",
+        "9277588731100303221",
+        "17453829409099613378",
+        "6357726471509508628",
+        "4729976965491893570",
+        "16936230804996746873",
+        "17171923588763722899",
+        "2881548480138472948",
+        "12396346209621169046",
+        "14354605550184153347"
+      ]
+    },
+    {
+      "id": "texture_val:89",
+      "category": "texture",
+      "source_split": "val",
+      "source_file": "examples/dataset/texture_val.txt",
+      "source_line": 89,
+      "text": "a rubber band and wooden chopsticks",
+      "normalized_sha256": "8d7bdd4b5051c1d51b5c454b546b48907671d38a758e75cc8eaf5b0e76d913c9",
+      "group_id": "cf6b0c7c44122879d95fbfe2eca4e4c974260193bb10ae9e3650b90eefb92b08",
+      "split": "test",
+      "noise_seeds": [
+        "11529829293238673463",
+        "16672463657729329150",
+        "14613302910610043107",
+        "8277814619694453346",
+        "6859943881625235566",
+        "6694524348269384858",
+        "13034804929728988617",
+        "494638268797079440",
+        "7887507925813204173",
+        "6386356898729962253",
+        "4053951225577420821",
+        "11945446336821391489"
+      ]
+    }
+  ],
+  "audit": {
+    "lexical_components": 686,
+    "semantic_edges": 1331,
+    "combined_components": 612,
+    "semantic_components_spanning_selected_splits": 1,
+    "semantic_bridges_warning": "Combined full-source semantic components may span splits via unselected rows; see count.",
+    "selected_cross_split_pairs": 2925,
+    "highest_cross_split_cosine": 0.847967,
+    "top_30_cross_split_pairs": [
+      {
+        "ids": [
+          "color_train:485",
+          "color_val:150"
+        ],
+        "splits": [
+          "train",
+          "test"
+        ],
+        "cosine": 0.847967
+      },
+      {
+        "ids": [
+          "color_train:522",
+          "color_val:193"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.829563
+      },
+      {
+        "ids": [
+          "shape_train:82",
+          "shape_val:192"
+        ],
+        "splits": [
+          "train",
+          "test"
+        ],
+        "cosine": 0.811335
+      },
+      {
+        "ids": [
+          "texture_train:503",
+          "texture_val:132"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.810103
+      },
+      {
+        "ids": [
+          "shape_train:490",
+          "shape_val:192"
+        ],
+        "splits": [
+          "train",
+          "test"
+        ],
+        "cosine": 0.788443
+      },
+      {
+        "ids": [
+          "texture_train:113",
+          "texture_val:89"
+        ],
+        "splits": [
+          "train",
+          "test"
+        ],
+        "cosine": 0.783776
+      },
+      {
+        "ids": [
+          "texture_train:405",
+          "texture_val:58"
+        ],
+        "splits": [
+          "train",
+          "test"
+        ],
+        "cosine": 0.783548
+      },
+      {
+        "ids": [
+          "texture_train:329",
+          "texture_val:89"
+        ],
+        "splits": [
+          "train",
+          "test"
+        ],
+        "cosine": 0.766557
+      },
+      {
+        "ids": [
+          "texture_train:376",
+          "texture_val:207"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.762852
+      },
+      {
+        "ids": [
+          "texture_train:163",
+          "texture_val:132"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.762215
+      },
+      {
+        "ids": [
+          "texture_train:415",
+          "texture_val:72"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.758124
+      },
+      {
+        "ids": [
+          "texture_train:332",
+          "texture_val:72"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.750046
+      },
+      {
+        "ids": [
+          "texture_train:163",
+          "texture_val:72"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.743168
+      },
+      {
+        "ids": [
+          "texture_val:30",
+          "texture_val:174"
+        ],
+        "splits": [
+          "validation",
+          "test"
+        ],
+        "cosine": 0.736908
+      },
+      {
+        "ids": [
+          "texture_val:207",
+          "texture_val:232"
+        ],
+        "splits": [
+          "validation",
+          "test"
+        ],
+        "cosine": 0.734498
+      },
+      {
+        "ids": [
+          "texture_train:299",
+          "texture_val:15"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.732489
+      },
+      {
+        "ids": [
+          "shape_train:508",
+          "shape_val:96"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.731627
+      },
+      {
+        "ids": [
+          "texture_train:415",
+          "texture_val:132"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.726717
+      },
+      {
+        "ids": [
+          "texture_train:278",
+          "texture_val:15"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.724791
+      },
+      {
+        "ids": [
+          "color_train:551",
+          "color_val:12"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.718839
+      },
+      {
+        "ids": [
+          "texture_train:300",
+          "texture_val:30"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.705147
+      },
+      {
+        "ids": [
+          "color_val:136",
+          "color_val:90"
+        ],
+        "splits": [
+          "validation",
+          "test"
+        ],
+        "cosine": 0.70387
+      },
+      {
+        "ids": [
+          "color_train:551",
+          "color_val:136"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.699294
+      },
+      {
+        "ids": [
+          "texture_train:117",
+          "texture_val:132"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.692274
+      },
+      {
+        "ids": [
+          "shape_train:367",
+          "texture_val:30"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.69026
+      },
+      {
+        "ids": [
+          "texture_train:317",
+          "texture_val:174"
+        ],
+        "splits": [
+          "train",
+          "test"
+        ],
+        "cosine": 0.687921
+      },
+      {
+        "ids": [
+          "shape_train:412",
+          "texture_val:207"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.685104
+      },
+      {
+        "ids": [
+          "texture_train:332",
+          "texture_val:30"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.684929
+      },
+      {
+        "ids": [
+          "shape_train:494",
+          "texture_val:207"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.682429
+      },
+      {
+        "ids": [
+          "color_train:489",
+          "color_val:12"
+        ],
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "cosine": 0.681916
+      }
+    ],
+    "selected_groups_by_split_category": {
+      "train": {
+        "color": 30,
+        "shape": 30,
+        "texture": 30
+      },
+      "validation": {
+        "color": 5,
+        "shape": 5,
+        "texture": 5
+      },
+      "test": {
+        "color": 5,
+        "shape": 5,
+        "texture": 5
+      }
+    },
+    "source_statistics": {
+      "source_rows": 3000,
+      "selected_rows": 120,
+      "lexical_component_size_histogram": {
+        "1": 494,
+        "2": 156,
+        "3": 11,
+        "4": 17,
+        "5": 1,
+        "6": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "30": 1,
+        "2022": 1
+      },
+      "selected_from_mixed_source_components": 11
+    },
+    "limitations": [
+      "Embedding similarity is imperfect and may miss paraphrases, attribute swaps and semantic bridges below threshold.",
+      "Full-source semantic components span selected splits through unselected rows; semantic bridging is not prevented.",
+      "No human review, semantic ground truth, outcome-based tuning, protected custody, or sealed holdout is claimed.",
+      "Public benchmark prompts and prior test text have been exposed; model pretraining exposure is unknown.",
+      "Eligibility filtering and transitive grouping can severely bias the selected subset; seeds are not independent prompts.",
+      "Results target this selected subset, not the full benchmark. Threshold choice is heuristic, not calibrated recall."
+    ]
+  }
+}

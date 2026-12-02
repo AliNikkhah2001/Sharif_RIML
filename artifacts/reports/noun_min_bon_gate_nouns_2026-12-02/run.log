@@ -1,0 +1,41 @@
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:02<00:09,  2.42s/it]Loading pipeline components...:  60%|██████    | 3/5 [00:09<00:06,  3.40s/it]Loading pipeline components...:  80%|████████  | 4/5 [00:10<00:02,  2.43s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:10<00:00,  2.11s/it]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+models_ready
+=== color_val:136 nouns=['brown bird', 'blue bear'] ===
+  k0: ir=None clip=0.275 noun_min=0.171 [0.17114102840423584, 0.245523601770401]
+  k1: ir=None clip=0.325 noun_min=0.212 [0.2121376395225525, 0.26733657717704773]
+  k2: ir=None clip=0.321 noun_min=0.204 [0.2038758397102356, 0.27943164110183716]
+  k3: ir=None clip=0.328 noun_min=0.216 [0.21619442105293274, 0.27546900510787964]
+  k4: ir=None clip=0.328 noun_min=0.175 [0.1748783141374588, 0.30199724435806274]
+  k5: ir=None clip=0.312 noun_min=0.195 [0.194655641913414, 0.26812899112701416]
+  k6: ir=None clip=0.330 noun_min=0.245 [0.24699676036834717, 0.24534691870212555]
+  k7: ir=None clip=0.313 noun_min=0.210 [0.21019995212554932, 0.2636831998825073]
+=== shape_val:83 nouns=['round cookie', 'square tin'] ===
+  k0: ir=None clip=0.333 noun_min=0.243 [0.2876961827278137, 0.24272307753562927]
+  k1: ir=None clip=0.302 noun_min=0.213 [0.27244099974632263, 0.21304979920387268]
+  k2: ir=None clip=0.302 noun_min=0.211 [0.29270219802856445, 0.2112637460231781]
+  k3: ir=None clip=0.330 noun_min=0.255 [0.2547738552093506, 0.2652004659175873]
+  k4: ir=None clip=0.334 noun_min=0.235 [0.2935899794101715, 0.2349877655506134]
+  k5: ir=None clip=0.306 noun_min=0.222 [0.28543344140052795, 0.22245419025421143]
+  k6: ir=None clip=0.299 noun_min=0.203 [0.28759002685546875, 0.20254603028297424]
+  k7: ir=None clip=0.350 noun_min=0.276 [0.2763266861438751, 0.2756618857383728]
+=== shape_val:181 nouns=['pyramidal mountain', 'conical volcano'] ===
+  k0: ir=None clip=0.301 noun_min=0.267 [0.293365478515625, 0.26655006408691406]
+  k1: ir=None clip=0.326 noun_min=0.301 [0.3011830747127533, 0.30254578590393066]
+  k2: ir=None clip=0.324 noun_min=0.285 [0.3031589388847351, 0.2846193015575409]
+  k3: ir=None clip=0.310 noun_min=0.287 [0.2990071773529053, 0.2870962619781494]
+  k4: ir=None clip=0.277 noun_min=0.233 [0.2715872824192047, 0.23291456699371338]
+  k5: ir=None clip=0.320 noun_min=0.271 [0.3035774827003479, 0.2706456780433655]
+  k6: ir=None clip=0.311 noun_min=0.277 [0.3072526454925537, 0.2768940329551697]
+  k7: ir=None clip=0.314 noun_min=0.292 [0.30465757846832275, 0.29246509075164795]
+{
+  "schema": "noun-min-bon-select-v1",
+  "ts": "2026-12-02T12:01:21.734656+00:00",
+  "n": 8,
+  "seed": 20261202,
+  "device": "mps",
+  "not_equal_cat_blip": true,
+  "mean_delta_noun_min": 0.04725923637549082,
+  "frac_noun_min_improves": 1.0,
+  "wall_sec": 4126.823059797287
+}

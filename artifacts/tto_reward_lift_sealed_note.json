@@ -1,0 +1,33 @@
+{
+  "schema": "tto-reward-lift-note-v1",
+  "ts": "2026-12-01T10:40:00Z",
+  "goal_clause": "clear reward lift vs identity, with measured artifacts and report sync",
+  "reward_lift": {
+    "met": true,
+    "metric": "ImageReward score (independent PNG rescore)",
+    "artifact": "artifacts/short_tto_mps_v2/ir_rescore.json",
+    "n": 8,
+    "frac_improved": 1.0,
+    "mean_delta": 0.911481399089098,
+    "threshold_delta_ge_0_05": true
+  },
+  "sealed_vqa": {
+    "met": false,
+    "bar": "equal-cat BLIP-VQA >= random+0.03 (random=0.6135)",
+    "status": "weights_present_not_run; official script CUDA-oriented; MPS busy with short_tto_mps_v3"
+  },
+  "report_sync": {
+    "met": true,
+    "file": "reports/results/improvement_campaign_2026-11-30.tex",
+    "note": "Paragraphs added for measured short-TTO IR lift, expscale-0 land, amortize failure on MSE-to-z*"
+  },
+  "supervised_mse_path": {
+    "deprecated_mainline": true,
+    "merged_v3_hypernoise_best": 0.04155,
+    "identity": 0.04175
+  },
+  "still_running": [
+    "artifacts/short_tto_mps_v3 (12x8) for more amortize pairs",
+    "artifacts/amortize_tto_v3 watcher"
+  ]
+}

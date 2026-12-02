@@ -1,0 +1,16 @@
+{
+  "status": "exploratory_candidate_not_gpu_tested_user_reports_permission",
+  "scope": "single 512x512 prompt, one fixed latent and one weighted-loss backward; no training or benchmark evaluation",
+  "prompt": "A red cube beside a blue sphere.",
+  "seeds": {"latent_cpu_fp32_then_fp16": 1729, "pipeline_cuda": 2718},
+  "generator": {"model": "stabilityai/sd-turbo", "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2", "height": 512, "width": 512, "steps": 1, "guidance": 0.0, "dtype": "float16", "upstream_default_guidance": 1.0, "latent_shape": [1, 4, 64, 64]},
+  "upstream_reno_commit": "bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb",
+  "objective": {"HPS": 5.0, "ImageReward": 1.0, "CLIP": 1.0, "PickScore": 0.05, "latent_regularizer_coefficient": 0.01},
+  "experiment_matrix": ["joint one-point backward", "separate-process sequential one-point backward", "offline compare with existing fixed thresholds", "joint trajectory only after readiness and numerical gates"],
+  "smoke_v2_observed_versions": {"python": "3.13.16", "torch": "2.11.0+cu130", "diffusers": "0.32.2", "transformers": "4.49.0", "tokenizers": "0.21.1", "accelerate": "1.3.0", "huggingface-hub": "0.29.3", "safetensors": "0.5.3"},
+  "additional_candidate_dependencies": ["hpsv2==1.2.0", "image-reward==1.5", "memsave_torch from reviewed commit 154f88c432c3c7db404d1e96aaad421f168b503a", "compatible dependencies and reviewed HPS BPE resource"],
+  "environment_note": "Smoke versions only establish baseline inference; reward packages, dependencies, wheel installation, APIs, memsave and all transitive artifacts are unsolved for Python 3.13.",
+  "resource_estimate": {"hardware": "one Tesla T4 observed, 15636037632 bytes physical VRAM, exceeds literal 14 GiB assignment limit", "baseline_inference_peak_allocated_bytes": 3248735232, "baseline_inference_generation_seconds_one_cold_observation": 4.549, "full_reward_vram": "unknown; approximately 15 GB reported on A100, not a T4 estimate", "host_ram_and_storage": "unknown; inventory input bytes and measure process peak RAM before scaling", "diagnostic_walltime": "unknown; previous planning provision 25 minutes per session is not a prediction", "trajectory_walltime": "unknown; previous planning provision 40 minutes is not a prediction", "quota": "48 GPU-hours user aggregate authorization; check actual Kaggle quota, allocation and charging; no programmatic cap is enforced"},
+  "go_no_go": ["User reports exact-use permissions obtained; verify source and checkpoint security and check distribution obligations at release.", "Complete model staging with full immutable hashes and code/environment inputs; offline flags are not a sandbox.", "Verify fresh process, HPS BPE, tokenizer and checkpoint key coverage, compatible memsave and private API.", "Verify guidance 0 vs upstream 1 and fixed latent versus upstream RNG conventions.", "Require all four finite component losses, finite nonzero latent gradient, sufficient measured headroom and numerical comparison before scaling.", "Independently monitor provider budget, stop on errors, and verify output export; no guaranteed quota cap."
+  ]
+}

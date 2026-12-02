@@ -1,0 +1,29 @@
+{
+  "schema": "teacher-joint-capacity-probe-v1",
+  "ts": "2026-12-01T16:19:46.425469+00:00",
+  "identity_mse": 0.04452652856707573,
+  "oracle_free_residual_mse": 3.660405e-15,
+  "m1_no_zinit_2000_map_mse": 0.043366,
+  "m1_zeroinit_1500_map_mse": 0.04317910596728325,
+  "mlp_bottleneck_history": [
+    {
+      "step": 0,
+      "mse": 0.08682384341955185
+    },
+    {
+      "step": 200,
+      "mse": 0.022562095895409584
+    },
+    {
+      "step": 500,
+      "mse": 0.004758157301694155
+    },
+    {
+      "step": 1499,
+      "mse": 6.016769930283772e-06
+    }
+  ],
+  "mlp_final_mse": 6.016769930283772e-06,
+  "not_equal_cat_blip": true,
+  "finding": "Oracle residual ~0; FiLM M1 barely reaches identity on one pair; compare MLP memorize."
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "path1-routing-v1",
+  "status": "candidate only; no validation registration or GPU approval implied",
+  "base_model": {"kind": "m1", "channels": 4, "text_dim": 768, "width": 32},
+  "token_dim": 768,
+  "heads": 4,
+  "training": {"batch_size": 2, "learning_rate": 0.001, "weight_decay": 0.0, "seed": 42},
+  "epochs": 20,
+  "eval_seed": 1234,
+  "sample_steps": 1,
+  "wall_seconds_cap": 1800
+}

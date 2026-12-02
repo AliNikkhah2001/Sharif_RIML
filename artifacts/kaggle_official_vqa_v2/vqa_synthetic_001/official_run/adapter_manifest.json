@@ -1,0 +1,37 @@
+{
+  "schema": "t2i-compbench-blip-vqa-interchange-v1",
+  "out_dir": "/kaggle/working/vqa_synthetic_001/official_run",
+  "category": "color",
+  "method": "sd_turbo_baseline",
+  "source": {
+    "repository": "https://github.com/Karine-Huang/T2I-CompBench",
+    "revision": "4aa404212eb5d06e5adbcd9cee696c750d0d25a5",
+    "verified_files_sha256": {
+      "BLIPvqa_eval/BLIP_vqa.py": "ae9685431d20542cf7b3bf0883736c91fdf2bd648b23b8d38c3a4dbc8696a8a4",
+      "BLIPvqa_eval/BLIP/train_vqa_func.py": "6c908a4bbb296dcf7535a39822f79ad04751e5360bad31f82a7fff89511c904b",
+      "BLIPvqa_eval/models/blip_vqa.py": "4e1ecea6b1adde183193b0a27b74c9d12827c6e0b0ef066bfd70a68e243a604f",
+      "BLIPvqa_eval/data/vqa_dataset.py": "64b568579d1ae29b9c9071069be590c0c01a11341567755d6ac42dd889cc5197",
+      "BLIPvqa_eval/data/utils.py": "302e642338ac2174a70b152e734401bdce443712da7faad25e8b9c84587a6f8a",
+      "BLIPvqa_eval/configs/vqa.yaml": "e156aca60365aceccae0e0b7831ea5bfb2cda5802286baab342369c985ce74c2"
+    },
+    "full_checkout_verified": false,
+    "model_checkpoint_version": "unverified",
+    "spacy_model_version": "unverified",
+    "model_invocation": "unverified"
+  },
+  "records": [
+    {
+      "prompt_id": "synthetic-baseline",
+      "prompt": "A red cube beside a blue sphere.",
+      "seed": "1729",
+      "image_id": "synthetic-baseline-image",
+      "image_path": "/tmp/riml_vqa_t500neym/baseline.png",
+      "method": "sd_turbo_baseline",
+      "category": "color",
+      "group_id": "synthetic",
+      "filename": "A red cube beside a blue sphere._0.png",
+      "question_id": 0,
+      "image_sha256": "2af8794ee5251fdce26003081afbb9688b8c4ea437b383a2a8af3ffc074edb35"
+    }
+  ]
+}

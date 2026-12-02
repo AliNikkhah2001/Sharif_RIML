@@ -1,0 +1,706 @@
+{
+  "schema": "short-tto-mps-v1",
+  "ts": "2026-12-01T03:39:13.224647+00:00",
+  "device": "mps",
+  "dtype": "torch.float32",
+  "n_prompts": 8,
+  "n_ok": 8,
+  "steps": 10,
+  "lr": 0.05,
+  "reward": "ImageReward-only (ablation)",
+  "elapsed_sec": 15778.917759180069,
+  "mean_identity_score": 0.6439706236124039,
+  "mean_best_score": 1.5518420189619064,
+  "mean_delta_score": 0.9078713953495026,
+  "frac_improved": 1.0,
+  "distinguishable_reward_lift_ge_0_05": true,
+  "ladder": [
+    {
+      "k": 5,
+      "n": 8,
+      "mean_delta": 0.5872436016798019,
+      "frac_improved": 1.0
+    },
+    {
+      "k": 10,
+      "n": 8,
+      "mean_delta": 0.9078713953495026,
+      "frac_improved": 1.0
+    }
+  ],
+  "results": [
+    {
+      "ok": true,
+      "prompt_id": "texture_val:132",
+      "text": "a rubber tire and a fluffy rug",
+      "seed": 1,
+      "identity_reward_loss": 0.3326040506362915,
+      "best_reward_loss": 0.1142653226852417,
+      "identity_score": 1.6673959493637085,
+      "best_score": 1.8857346773147583,
+      "delta_score": 0.2183387279510498,
+      "best_step": 9,
+      "history": [
+        {
+          "step": 0,
+          "loss_total": -712.6463012695312,
+          "loss_reward": 0.3326040506362915,
+          "image_reward_score_proxy": 1.6673959493637085,
+          "latent_mse_to_z0": 0.0
+        },
+        {
+          "step": 1,
+          "loss_total": -712.7554321289062,
+          "loss_reward": 0.22351419925689697,
+          "image_reward_score_proxy": 1.776485800743103,
+          "latent_mse_to_z0": 1.1351758075761609e-05
+        },
+        {
+          "step": 2,
+          "loss_total": -712.7633056640625,
+          "loss_reward": 0.2157440185546875,
+          "image_reward_score_proxy": 1.7842559814453125,
+          "latent_mse_to_z0": 2.9888018616475165e-05
+        },
+        {
+          "step": 3,
+          "loss_total": -712.7911987304688,
+          "loss_reward": 0.18819212913513184,
+          "image_reward_score_proxy": 1.8118078708648682,
+          "latent_mse_to_z0": 4.98046720167622e-05
+        },
+        {
+          "step": 4,
+          "loss_total": -712.8169555664062,
+          "loss_reward": 0.16277623176574707,
+          "image_reward_score_proxy": 1.837223768234253,
+          "latent_mse_to_z0": 6.907051283633336e-05
+        },
+        {
+          "step": 5,
+          "loss_total": -712.83837890625,
+          "loss_reward": 0.14158999919891357,
+          "image_reward_score_proxy": 1.8584100008010864,
+          "latent_mse_to_z0": 8.927761518862098e-05
+        },
+        {
+          "step": 6,
+          "loss_total": -712.85546875,
+          "loss_reward": 0.12481880187988281,
+          "image_reward_score_proxy": 1.8751811981201172,
+          "latent_mse_to_z0": 0.00011188958160346374
+        },
+        {
+          "step": 7,
+          "loss_total": -712.864501953125,
+          "loss_reward": 0.11620640754699707,
+          "image_reward_score_proxy": 1.883793592453003,
+          "latent_mse_to_z0": 0.0001386062358506024
+        },
+        {
+          "step": 8,
+          "loss_total": -712.8661499023438,
+          "loss_reward": 0.11490654945373535,
+          "image_reward_score_proxy": 1.8850934505462646,
+          "latent_mse_to_z0": 0.00016778535791672766
+        },
+        {
+          "step": 9,
+          "loss_total": -712.8670654296875,
+          "loss_reward": 0.1142653226852417,
+          "image_reward_score_proxy": 1.8857346773147583,
+          "latent_mse_to_z0": 0.00019618633086793125
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "prompt_id": "color_val:281",
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "seed": 18,
+      "identity_reward_loss": 2.5234665870666504,
+      "best_reward_loss": 0.5712945461273193,
+      "identity_score": -0.5234665870666504,
+      "best_score": 1.4287054538726807,
+      "delta_score": 1.952172040939331,
+      "best_step": 9,
+      "history": [
+        {
+          "step": 0,
+          "loss_total": -710.4637451171875,
+          "loss_reward": 2.5234665870666504,
+          "image_reward_score_proxy": -0.5234665870666504,
+          "latent_mse_to_z0": 0.0
+        },
+        {
+          "step": 1,
+          "loss_total": -710.9391479492188,
+          "loss_reward": 2.0480310916900635,
+          "image_reward_score_proxy": -0.04803109169006348,
+          "latent_mse_to_z0": 1.0554706022958271e-05
+        },
+        {
+          "step": 2,
+          "loss_total": -710.9048461914062,
+          "loss_reward": 2.0824801921844482,
+          "image_reward_score_proxy": -0.08248019218444824,
+          "latent_mse_to_z0": 3.0127923309919424e-05
+        },
+        {
+          "step": 3,
+          "loss_total": -711.3397827148438,
+          "loss_reward": 1.6475417613983154,
+          "image_reward_score_proxy": 0.35245823860168457,
+          "latent_mse_to_z0": 5.6197553931269795e-05
+        },
+        {
+          "step": 4,
+          "loss_total": -711.5408325195312,
+          "loss_reward": 1.4466320276260376,
+          "image_reward_score_proxy": 0.5533679723739624,
+          "latent_mse_to_z0": 9.305546700488776e-05
+        },
+        {
+          "step": 5,
+          "loss_total": -712.1038818359375,
+          "loss_reward": 0.8836491107940674,
+          "image_reward_score_proxy": 1.1163508892059326,
+          "latent_mse_to_z0": 0.0001316092675551772
+        },
+        {
+          "step": 6,
+          "loss_total": -712.2548217773438,
+          "loss_reward": 0.7327350378036499,
+          "image_reward_score_proxy": 1.26726496219635,
+          "latent_mse_to_z0": 0.00017358636250719428
+        },
+        {
+          "step": 7,
+          "loss_total": -712.3058471679688,
+          "loss_reward": 0.6817641258239746,
+          "image_reward_score_proxy": 1.3182358741760254,
+          "latent_mse_to_z0": 0.0002137263072654605
+        },
+        {
+          "step": 8,
+          "loss_total": -712.3704223632812,
+          "loss_reward": 0.6171833276748657,
+          "image_reward_score_proxy": 1.3828166723251343,
+          "latent_mse_to_z0": 0.00025285157607868314
+        },
+        {
+          "step": 9,
+          "loss_total": -712.4164428710938,
+          "loss_reward": 0.5712945461273193,
+          "image_reward_score_proxy": 1.4287054538726807,
+          "latent_mse_to_z0": 0.00028910988476127386
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "prompt_id": "shape_val:181",
+      "text": "a pyramidal mountain and a conical volcano",
+      "seed": 35,
+      "identity_reward_loss": 0.5274358987808228,
+      "best_reward_loss": 0.11379396915435791,
+      "identity_score": 1.4725641012191772,
+      "best_score": 1.886206030845642,
+      "delta_score": 0.41364192962646484,
+      "best_step": 9,
+      "history": [
+        {
+          "step": 0,
+          "loss_total": -712.4605712890625,
+          "loss_reward": 0.5274358987808228,
+          "image_reward_score_proxy": 1.4725641012191772,
+          "latent_mse_to_z0": 0.0
+        },
+        {
+          "step": 1,
+          "loss_total": -712.6802978515625,
+          "loss_reward": 0.3077850341796875,
+          "image_reward_score_proxy": 1.6922149658203125,
+          "latent_mse_to_z0": 1.0650243893906008e-05
+        },
+        {
+          "step": 2,
+          "loss_total": -712.7517700195312,
+          "loss_reward": 0.23629558086395264,
+          "image_reward_score_proxy": 1.7637044191360474,
+          "latent_mse_to_z0": 3.1058851163834333e-05
+        },
+        {
+          "step": 3,
+          "loss_total": -712.7658081054688,
+          "loss_reward": 0.22224736213684082,
+          "image_reward_score_proxy": 1.7777526378631592,
+          "latent_mse_to_z0": 5.442963447421789e-05
+        },
+        {
+          "step": 4,
+          "loss_total": -712.8002319335938,
+          "loss_reward": 0.18782389163970947,
+          "image_reward_score_proxy": 1.8121761083602905,
+          "latent_mse_to_z0": 8.007664291653782e-05
+        },
+        {
+          "step": 5,
+          "loss_total": -712.8286743164062,
+          "loss_reward": 0.15938866138458252,
+          "image_reward_score_proxy": 1.8406113386154175,
+          "latent_mse_to_z0": 0.00010818838200066239
+        },
+        {
+          "step": 6,
+          "loss_total": -712.8389282226562,
+          "loss_reward": 0.14912784099578857,
+          "image_reward_score_proxy": 1.8508721590042114,
+          "latent_mse_to_z0": 0.00014145766908768564
+        },
+        {
+          "step": 7,
+          "loss_total": -712.8564453125,
+          "loss_reward": 0.1315903663635254,
+          "image_reward_score_proxy": 1.8684096336364746,
+          "latent_mse_to_z0": 0.00017883011605590582
+        },
+        {
+          "step": 8,
+          "loss_total": -712.8741455078125,
+          "loss_reward": 0.11387085914611816,
+          "image_reward_score_proxy": 1.8861291408538818,
+          "latent_mse_to_z0": 0.00021726731210947037
+        },
+        {
+          "step": 9,
+          "loss_total": -712.8742065429688,
+          "loss_reward": 0.11379396915435791,
+          "image_reward_score_proxy": 1.886206030845642,
+          "latent_mse_to_z0": 0.00025646836729720235
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "prompt_id": "texture_val:15",
+      "text": "a leather wallet and a glass window",
+      "seed": 52,
+      "identity_reward_loss": 0.3015516996383667,
+      "best_reward_loss": 0.12911701202392578,
+      "identity_score": 1.6984483003616333,
+      "best_score": 1.8708829879760742,
+      "delta_score": 0.17243468761444092,
+      "best_step": 9,
+      "history": [
+        {
+          "step": 0,
+          "loss_total": -712.6851196289062,
+          "loss_reward": 0.3015516996383667,
+          "image_reward_score_proxy": 1.6984483003616333,
+          "latent_mse_to_z0": 0.0
+        },
+        {
+          "step": 1,
+          "loss_total": -712.817626953125,
+          "loss_reward": 0.16906559467315674,
+          "image_reward_score_proxy": 1.8309344053268433,
+          "latent_mse_to_z0": 1.1805717804236338e-05
+        },
+        {
+          "step": 2,
+          "loss_total": -712.7227783203125,
+          "loss_reward": 0.263935923576355,
+          "image_reward_score_proxy": 1.736064076423645,
+          "latent_mse_to_z0": 2.9667022317880765e-05
+        },
+        {
+          "step": 3,
+          "loss_total": -712.763671875,
+          "loss_reward": 0.22302627563476562,
+          "image_reward_score_proxy": 1.7769737243652344,
+          "latent_mse_to_z0": 4.478868504520506e-05
+        },
+        {
+          "step": 4,
+          "loss_total": -712.7822875976562,
+          "loss_reward": 0.20446991920471191,
+          "image_reward_score_proxy": 1.795530080795288,
+          "latent_mse_to_z0": 5.506468369276263e-05
+        },
+        {
+          "step": 5,
+          "loss_total": -712.8225708007812,
+          "loss_reward": 0.1642090082168579,
+          "image_reward_score_proxy": 1.835790991783142,
+          "latent_mse_to_z0": 6.204079545568675e-05
+        },
+        {
+          "step": 6,
+          "loss_total": -712.8443603515625,
+          "loss_reward": 0.1423945426940918,
+          "image_reward_score_proxy": 1.8576054573059082,
+          "latent_mse_to_z0": 7.311528315767646e-05
+        },
+        {
+          "step": 7,
+          "loss_total": -712.7962646484375,
+          "loss_reward": 0.1905076503753662,
+          "image_reward_score_proxy": 1.8094923496246338,
+          "latent_mse_to_z0": 8.644827175885439e-05
+        },
+        {
+          "step": 8,
+          "loss_total": -712.853515625,
+          "loss_reward": 0.133215069770813,
+          "image_reward_score_proxy": 1.866784930229187,
+          "latent_mse_to_z0": 0.00010277246474288404
+        },
+        {
+          "step": 9,
+          "loss_total": -712.857666015625,
+          "loss_reward": 0.12911701202392578,
+          "image_reward_score_proxy": 1.8708829879760742,
+          "latent_mse_to_z0": 0.00012438214616850019
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "prompt_id": "shape_val:83",
+      "text": "a round cookie and a square tin",
+      "seed": 69,
+      "identity_reward_loss": 2.9209096431732178,
+      "best_reward_loss": 0.62508225440979,
+      "identity_score": -0.9209096431732178,
+      "best_score": 1.37491774559021,
+      "delta_score": 2.2958273887634277,
+      "best_step": 6,
+      "history": [
+        {
+          "step": 0,
+          "loss_total": -710.06640625,
+          "loss_reward": 2.9209096431732178,
+          "image_reward_score_proxy": -0.9209096431732178,
+          "latent_mse_to_z0": 0.0
+        },
+        {
+          "step": 1,
+          "loss_total": -710.6838989257812,
+          "loss_reward": 2.3034164905548096,
+          "image_reward_score_proxy": -0.30341649055480957,
+          "latent_mse_to_z0": 1.0792108696477953e-05
+        },
+        {
+          "step": 2,
+          "loss_total": -711.2993774414062,
+          "loss_reward": 1.687902808189392,
+          "image_reward_score_proxy": 0.3120971918106079,
+          "latent_mse_to_z0": 2.847540599759668e-05
+        },
+        {
+          "step": 3,
+          "loss_total": -711.7999267578125,
+          "loss_reward": 1.187504529953003,
+          "image_reward_score_proxy": 0.8124954700469971,
+          "latent_mse_to_z0": 5.169969153939746e-05
+        },
+        {
+          "step": 4,
+          "loss_total": -711.843017578125,
+          "loss_reward": 1.1442766189575195,
+          "image_reward_score_proxy": 0.8557233810424805,
+          "latent_mse_to_z0": 7.592417387058958e-05
+        },
+        {
+          "step": 5,
+          "loss_total": -712.0822143554688,
+          "loss_reward": 0.9051905870437622,
+          "image_reward_score_proxy": 1.0948094129562378,
+          "latent_mse_to_z0": 9.732393664307892e-05
+        },
+        {
+          "step": 6,
+          "loss_total": -712.3623657226562,
+          "loss_reward": 0.62508225440979,
+          "image_reward_score_proxy": 1.37491774559021,
+          "latent_mse_to_z0": 0.00012062136374879628
+        },
+        {
+          "step": 7,
+          "loss_total": -712.3001708984375,
+          "loss_reward": 0.6871246099472046,
+          "image_reward_score_proxy": 1.3128753900527954,
+          "latent_mse_to_z0": 0.00014557462418451905
+        },
+        {
+          "step": 8,
+          "loss_total": -712.2954711914062,
+          "loss_reward": 0.6918225288391113,
+          "image_reward_score_proxy": 1.3081774711608887,
+          "latent_mse_to_z0": 0.00016490468988195062
+        },
+        {
+          "step": 9,
+          "loss_total": -712.34814453125,
+          "loss_reward": 0.6391886472702026,
+          "image_reward_score_proxy": 1.3608113527297974,
+          "latent_mse_to_z0": 0.00018099094450008124
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "prompt_id": "shape_val:91",
+      "text": "a big tiger and a small kitten",
+      "seed": 86,
+      "identity_reward_loss": 0.36953234672546387,
+      "best_reward_loss": 0.1721557378768921,
+      "identity_score": 1.6304676532745361,
+      "best_score": 1.827844262123108,
+      "delta_score": 0.19737660884857178,
+      "best_step": 9,
+      "history": [
+        {
+          "step": 0,
+          "loss_total": -712.6183471679688,
+          "loss_reward": 0.36953234672546387,
+          "image_reward_score_proxy": 1.6304676532745361,
+          "latent_mse_to_z0": 0.0
+        },
+        {
+          "step": 1,
+          "loss_total": -712.6122436523438,
+          "loss_reward": 0.3756372928619385,
+          "image_reward_score_proxy": 1.6243627071380615,
+          "latent_mse_to_z0": 1.1385391189833172e-05
+        },
+        {
+          "step": 2,
+          "loss_total": -712.6605224609375,
+          "loss_reward": 0.3273196220397949,
+          "image_reward_score_proxy": 1.672680377960205,
+          "latent_mse_to_z0": 2.8457714506657794e-05
+        },
+        {
+          "step": 3,
+          "loss_total": -712.749267578125,
+          "loss_reward": 0.2385709285736084,
+          "image_reward_score_proxy": 1.7614290714263916,
+          "latent_mse_to_z0": 4.4368258386384696e-05
+        },
+        {
+          "step": 4,
+          "loss_total": -712.8070678710938,
+          "loss_reward": 0.18077564239501953,
+          "image_reward_score_proxy": 1.8192243576049805,
+          "latent_mse_to_z0": 6.5236134105362e-05
+        },
+        {
+          "step": 5,
+          "loss_total": -712.7877807617188,
+          "loss_reward": 0.20006155967712402,
+          "image_reward_score_proxy": 1.799938440322876,
+          "latent_mse_to_z0": 8.555315434932709e-05
+        },
+        {
+          "step": 6,
+          "loss_total": -712.7855224609375,
+          "loss_reward": 0.20233523845672607,
+          "image_reward_score_proxy": 1.797664761543274,
+          "latent_mse_to_z0": 0.00010632691555656493
+        },
+        {
+          "step": 7,
+          "loss_total": -712.80126953125,
+          "loss_reward": 0.1865774393081665,
+          "image_reward_score_proxy": 1.8134225606918335,
+          "latent_mse_to_z0": 0.00012860223068855703
+        },
+        {
+          "step": 8,
+          "loss_total": -712.7932739257812,
+          "loss_reward": 0.19459152221679688,
+          "image_reward_score_proxy": 1.8054084777832031,
+          "latent_mse_to_z0": 0.00015334348427131772
+        },
+        {
+          "step": 9,
+          "loss_total": -712.815673828125,
+          "loss_reward": 0.1721557378768921,
+          "image_reward_score_proxy": 1.827844262123108,
+          "latent_mse_to_z0": 0.00017752830171957612
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "seed": 103,
+      "identity_reward_loss": 1.3850162029266357,
+      "best_reward_loss": 0.6504465341567993,
+      "identity_score": 0.6149837970733643,
+      "best_score": 1.3495534658432007,
+      "delta_score": 0.7345696687698364,
+      "best_step": 9,
+      "history": [
+        {
+          "step": 0,
+          "loss_total": -711.6028442382812,
+          "loss_reward": 1.3850162029266357,
+          "image_reward_score_proxy": 0.6149837970733643,
+          "latent_mse_to_z0": 0.0
+        },
+        {
+          "step": 1,
+          "loss_total": -711.61865234375,
+          "loss_reward": 1.3692182302474976,
+          "image_reward_score_proxy": 0.6307817697525024,
+          "latent_mse_to_z0": 1.126221650338266e-05
+        },
+        {
+          "step": 2,
+          "loss_total": -711.6675415039062,
+          "loss_reward": 1.3203158378601074,
+          "image_reward_score_proxy": 0.6796841621398926,
+          "latent_mse_to_z0": 2.5021106921485625e-05
+        },
+        {
+          "step": 3,
+          "loss_total": -711.6673583984375,
+          "loss_reward": 1.3205121755599976,
+          "image_reward_score_proxy": 0.6794878244400024,
+          "latent_mse_to_z0": 3.4340075217187405e-05
+        },
+        {
+          "step": 4,
+          "loss_total": -711.1322631835938,
+          "loss_reward": 1.8557301759719849,
+          "image_reward_score_proxy": 0.14426982402801514,
+          "latent_mse_to_z0": 4.173468187218532e-05
+        },
+        {
+          "step": 5,
+          "loss_total": -711.7396850585938,
+          "loss_reward": 1.2483088970184326,
+          "image_reward_score_proxy": 0.7516911029815674,
+          "latent_mse_to_z0": 4.4235399400349706e-05
+        },
+        {
+          "step": 6,
+          "loss_total": -711.98095703125,
+          "loss_reward": 1.007016897201538,
+          "image_reward_score_proxy": 0.9929831027984619,
+          "latent_mse_to_z0": 4.566269490169361e-05
+        },
+        {
+          "step": 7,
+          "loss_total": -712.2124633789062,
+          "loss_reward": 0.7754963636398315,
+          "image_reward_score_proxy": 1.2245036363601685,
+          "latent_mse_to_z0": 4.63820542790927e-05
+        },
+        {
+          "step": 8,
+          "loss_total": -712.2448120117188,
+          "loss_reward": 0.743162989616394,
+          "image_reward_score_proxy": 1.256837010383606,
+          "latent_mse_to_z0": 5.2155541197862476e-05
+        },
+        {
+          "step": 9,
+          "loss_total": -712.3375244140625,
+          "loss_reward": 0.6504465341567993,
+          "image_reward_score_proxy": 1.3495534658432007,
+          "latent_mse_to_z0": 6.01665087742731e-05
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "prompt_id": "texture_val:207",
+      "text": "a metallic bracelet and a fabric jacket",
+      "seed": 120,
+      "identity_reward_loss": 2.4877185821533203,
+      "best_reward_loss": 1.2091084718704224,
+      "identity_score": -0.4877185821533203,
+      "best_score": 0.7908915281295776,
+      "delta_score": 1.278610110282898,
+      "best_step": 9,
+      "history": [
+        {
+          "step": 0,
+          "loss_total": -710.4869384765625,
+          "loss_reward": 2.4877185821533203,
+          "image_reward_score_proxy": -0.4877185821533203,
+          "latent_mse_to_z0": 0.0
+        },
+        {
+          "step": 1,
+          "loss_total": -710.8198852539062,
+          "loss_reward": 2.1547694206237793,
+          "image_reward_score_proxy": -0.1547694206237793,
+          "latent_mse_to_z0": 1.162684930022806e-05
+        },
+        {
+          "step": 2,
+          "loss_total": -710.8536987304688,
+          "loss_reward": 2.1207752227783203,
+          "image_reward_score_proxy": -0.12077522277832031,
+          "latent_mse_to_z0": 2.6923864425043575e-05
+        },
+        {
+          "step": 3,
+          "loss_total": -711.1536254882812,
+          "loss_reward": 1.820742130279541,
+          "image_reward_score_proxy": 0.17925786972045898,
+          "latent_mse_to_z0": 3.9066766476025805e-05
+        },
+        {
+          "step": 4,
+          "loss_total": -711.435791015625,
+          "loss_reward": 1.5386203527450562,
+          "image_reward_score_proxy": 0.46137964725494385,
+          "latent_mse_to_z0": 5.5059295846149325e-05
+        },
+        {
+          "step": 5,
+          "loss_total": -711.5631103515625,
+          "loss_reward": 1.411185383796692,
+          "image_reward_score_proxy": 0.5888146162033081,
+          "latent_mse_to_z0": 6.999302422627807e-05
+        },
+        {
+          "step": 6,
+          "loss_total": -711.5336303710938,
+          "loss_reward": 1.4407458305358887,
+          "image_reward_score_proxy": 0.5592541694641113,
+          "latent_mse_to_z0": 8.475255890516564e-05
+        },
+        {
+          "step": 7,
+          "loss_total": -711.5244140625,
+          "loss_reward": 1.4500324726104736,
+          "image_reward_score_proxy": 0.5499675273895264,
+          "latent_mse_to_z0": 9.671180305304006e-05
+        },
+        {
+          "step": 8,
+          "loss_total": -711.673828125,
+          "loss_reward": 1.3006759881973267,
+          "image_reward_score_proxy": 0.6993240118026733,
+          "latent_mse_to_z0": 0.00010984649998135865
+        },
+        {
+          "step": 9,
+          "loss_total": -711.765380859375,
+          "loss_reward": 1.2091084718704224,
+          "image_reward_score_proxy": 0.7908915281295776,
+          "latent_mse_to_z0": 0.00012141617480665445
+        }
+      ]
+    }
+  ],
+  "note": "Not full ReNO; MPS ImageReward ablation. Success signal is mean ImageReward score lift vs step0."
+}

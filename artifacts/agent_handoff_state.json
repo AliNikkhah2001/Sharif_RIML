@@ -1,0 +1,108 @@
+{
+  "schema": "riml-agent-handoff-state-v1",
+  "written_local": "2026-12-02T15:35:00+03:30",
+  "workspace": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro",
+  "git": {
+    "branch": "main",
+    "remote_origin": "https://github.com/AliNikkhah2001/Sharif_RIML.git",
+    "remote_was_empty_at_handoff": true,
+    "note": "Local commits exist; GitHub repo had no commits when origin was set."
+  },
+  "goal": {
+    "description": "Sealed Equal-cat Disentangled BLIP-VQA beat random baseline; Read-validated binding samples",
+    "goal_complete": false,
+    "clears_random_0_6135": false,
+    "random_equal_cat": 0.6135,
+    "teacher_equal_cat": 0.7427,
+    "m1_equal_cat": 0.5890,
+    "m2_equal_cat": 0.5881,
+    "campaign_threshold_optional": 0.6435,
+    "vqa_source": "artifacts/kaggle_vqa_v9_primary/vqa_summary.json"
+  },
+  "falsified_paths": [
+    "supervised_mse_film_residual_to_teacher_zstar",
+    "hypernoise_mse_to_zstar",
+    "bottleneck_mlp_latent_mse",
+    "m2_cvae_prior_mean_and_k8_latent_oracle",
+    "imagereward_only_tto_as_compbench_promotion",
+    "amortize_ir_tto_holdout"
+  ],
+  "mainline": {
+    "phase_a": {
+      "kernel_id": "alinikkhah2001/reno-short-multireward-gate-v1",
+      "path": "notebooks/kaggle_short_reno_gate",
+      "n_points": 50,
+      "updates": 49,
+      "rewards": {"HPS": 5, "ImageReward": 1, "CLIP": 1, "PickScore": 0.05},
+      "saved_frame": "joint_weighted_loss_argmin",
+      "pushed": false,
+      "runbook": "notebooks/kaggle_short_reno_gate/README.md",
+      "acceptance": "artifacts/gate_dec5_acceptance_checklist.md",
+      "required_noun_reads": ["color_val:136", "shape_val:83", "shape_val:181"]
+    },
+    "texture_resume": {
+      "after": "phase_a_session_idle_and_gpu_gt_0",
+      "shards": [
+        "artifacts/kaggle_teacher_expscale_resume_r1/shard0",
+        "artifacts/kaggle_teacher_expscale_resume_r1/shard1"
+      ],
+      "missing_pairs": 29,
+      "pushed": false
+    },
+    "phase_b": {
+      "kernel_id": "alinikkhah2001/reno-equal-cat-180-v1",
+      "path": "notebooks/kaggle_equal_cat_180",
+      "requires": "noun_gate_pass",
+      "pushed": false,
+      "blip_script": "src/equal_cat_blip_vqa_followon.py"
+    },
+    "do_not_push_as_phase_a": "alinikkhah2001/reno-short-tto-priority-v1"
+  },
+  "quota": {
+    "primary_user": "alinikkhah2001",
+    "secondary_user": "alinikkhahiyan",
+    "last_status_file": "artifacts/push_reno_gate_when_quota/status.json",
+    "gpu_remaining_h": 0.0,
+    "gpu_refresh": "2026-12-05T00:00:00",
+    "push_allowed": false,
+    "launchd_label": "com.riml.push-reno-gate"
+  },
+  "data": {
+    "expscale_train_pairs": 720,
+    "expscale_val_pairs": 151,
+    "expscale_val_missing": 29,
+    "partial_export": "artifacts/mapper_export_expscale_partial_v1",
+    "identity_val_mse": 0.041105,
+    "kaggle_partial_dataset": "alinikkhah2001/mapper-expscale-partial-v1"
+  },
+  "docs": {
+    "skill": ".cursor/skills/riml-continue/SKILL.md",
+    "handoff": "research/notes/agent-handoff/HANDOFF.md",
+    "conversation_compact": "research/notes/agent-handoff/CONVERSATION_COMPACT.md",
+    "results_readme": "README.md",
+    "durable_log": "research/notes/durable-results-log-2026-12-01.md",
+    "improvement_log": "artifacts/IMPROVEMENT_LOG.md",
+    "agents_md": "AGENTS.md"
+  },
+  "chats": [
+    {
+      "id": "a88bb9c7-bd26-4af1-abef-5f2da467f648",
+      "title": "Research project setup"
+    },
+    {
+      "id": "9719a601-8bd4-4233-aaa9-866705f664b8",
+      "title": "Model validation research"
+    },
+    {
+      "id": "5419112c-0143-4431-b60c-e17029c897dc",
+      "title": "Project location and README"
+    }
+  ],
+  "next_actions": [
+    "Poll primary GPU quota",
+    "If gpu_remaining>0 and pushed=false: push notebooks/kaggle_short_reno_gate",
+    "Download gate; analyze scores; Read bird/tin/volcano",
+    "Only then equal-cat-180 + BLIP",
+    "Append measured notes to durable log; keep Equal-cat claims fail-closed"
+  ]
+}

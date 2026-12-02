@@ -1,0 +1,11 @@
+\subsection*{Campaign status diagram (operational)}
+\begin{center}
+\fbox{\parbox{0.95\linewidth}{\footnotesize
+\textbf{Blocked vs open (post multi-agent diagnosis):}\\[0.4em]
+1.\ \textbf{Deprecated mainline:} further FiLM / \texttt{ConvResidualHyperNoise} MSE scaling to chase MSE~$\ll 0.03$.\\[0.3em]
+2.\ \textbf{Open (GPU when free):} short ReNO TTO $\{5,10,20\}$; true HyperNoise reward-tilt LoRA; LoRA MSE-vs-reward ablation.\\[0.3em]
+3.\ \textbf{Landed:} \texttt{expscale-1} recovery ($445$ unique); merged dedup HyperNoise MSE retrain (gate still fail).\\[0.3em]
+4.\ \textbf{In flight:} primary \texttt{expscale-0} \textbf{RUNNING} (pairs for reward trainers, not FiLM-MSE hope).\\[0.3em]
+5.\ \textbf{Gate:} MSE~$\ll 0.03$ unmet and scale-law unreachable; elevate sealed VQA vs random/identity as primary promote metric.
+}}
+\end{center}
