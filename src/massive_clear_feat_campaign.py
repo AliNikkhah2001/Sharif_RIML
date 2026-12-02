@@ -1,0 +1,694 @@
+#!/usr/bin/env python3
+"""Resumable local-CUDA massive clear-feat campaign (SD×N → CLIP → BLIP subprocess).
+
+Target ≥5000 successful labeled samples. Not Equal-cat BLIP-VQA.
+Laptop path: SD on CUDA, CLIP+BLIP on CPU (BLIP subprocess forces CUDA_VISIBLE_DEVICES="").
+"""
+from __future__ import annotations
+
+import argparse
+import gc
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+import clip
+import torch
+import torch.nn.functional as F
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+STAGING = ROOT / "data/raw/reno-staging"
+RENO = STAGING / "reno"
+COMPBENCH_EX = ROOT / "data/external/T2I-CompBench/examples/dataset"
+LOCAL_EX = ROOT / "examples/dataset"
+BLIP_PY = ROOT / ".venv-blip/bin/python"
+BLIP_SCRIPT = ROOT / "src/massive_clear_feat_blip_score.py"
+DEFAULT_OUT = ROOT / "artifacts/reports/massive_clear_feat_5k_2026-12-03"
+CATEGORIES = ("color", "shape", "texture")
+LEDGER_SCHEMA = "massive-clear-feat-ledger-v1"
+STATUS_SCHEMA = "massive-clear-feat-status-v1"
+BASE_SEED = 20261203
+
+sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "notebooks" / "kaggle_short_reno_gate"))
+sys.path.insert(0, str(RENO))
+
+from models.RewardStableDiffusion import RewardStableDiffusion  # noqa: E402
+from short_reno_gate_entry import ATTRIBUTE_SLOTS, GATE_PROMPTS  # noqa: E402
+
+GATE_TEXT = {row["prompt_id"]: row["text"] for row in GATE_PROMPTS}
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def safe_id(prompt_id: str) -> str:
+    return prompt_id.replace(":", "_")
+
+
+def dataset_dir() -> Path:
+    if COMPBENCH_EX.is_dir():
+        return COMPBENCH_EX
+    if LOCAL_EX.is_dir():
+        return LOCAL_EX
+    raise FileNotFoundError("missing CompBench examples/dataset")
+
+
+def _rel_to(path: Path, base: Path) -> str:
+    try:
+        return str(path.resolve().relative_to(base.resolve()))
+    except ValueError:
+        return str(path)
+
+
+def load_prompt_bank(split: str) -> list[dict]:
+    if split == "train":
+        want = ["train"]
+    elif split == "val":
+        want = ["val"]
+    elif split == "all":
+        want = ["train", "val"]
+    else:
+        raise ValueError(f"unknown split {split!r}")
+    base = dataset_dir()
+    rows: list[dict] = []
+    for category in CATEGORIES:
+        for sp in want:
+            path = base / f"{category}_{sp}.txt"
+            if not path.is_file():
+                raise FileNotFoundError(path)
+            for line_idx, raw in enumerate(path.read_text(encoding="utf-8").splitlines()):
+                text = raw.strip()
+                if not text:
+                    continue
+                rows.append(
+                    {
+                        "prompt_id": f"{category}_{sp}:{line_idx}",
+                        "category": category,
+                        "split": sp,
+                        "text": text,
+                        "line": line_idx,
+                    }
+                )
+    return rows
+
+
+def derive_slots(text: str) -> list[str]:
+    t = text.strip().rstrip(".")
+    lower = t.lower()
+    for needle in (" and a ", " and an ", " and the ", " and "):
+        idx = lower.find(needle)
+        if idx < 0:
+            continue
+        left = t[:idx].strip()
+        right = t[idx + len(needle) :].strip().rstrip(".")
+        left = re.sub(r"^(?:many\s+)?(?:the\s+)?(?:a|an)\s+", "", left, flags=re.IGNORECASE)
+        right = re.sub(r"^(?:the\s+)?(?:a|an)\s+", "", right, flags=re.IGNORECASE)
+        right = re.split(r"\s+made\s+", right, maxsplit=1, flags=re.IGNORECASE)[0].strip()
+        if left and right:
+            return [left, right]
+    raise ValueError(f"cannot derive slots from prompt: {text!r}")
+
+
+def slots_for_prompt(prompt_id: str, text: str) -> list[str]:
+    if prompt_id in ATTRIBUTE_SLOTS:
+        return list(ATTRIBUTE_SLOTS[prompt_id])
+    return derive_slots(text)
+
+
+@torch.no_grad()
+def clip_sims(model, preprocess, pil: Image.Image, texts: list[str], device) -> list[float]:
+    image = preprocess(pil).unsqueeze(0).to(device)
+    tokens = clip.tokenize(list(texts), truncate=True).to(device)
+    image_f = F.normalize(model.encode_image(image).float(), dim=-1)
+    text_f = F.normalize(model.encode_text(tokens).float(), dim=-1)
+    return [float(x) for x in (image_f @ text_f.T).squeeze(0).cpu()]
+
+
+def attempt_key(prompt_id: str, stream: int, n: int, idea: str) -> str:
+    return f"{idea}|{prompt_id}|stream{stream}|N{n}"
+
+
+def read_ledger(ledger_path: Path) -> tuple[set[str], int]:
+    completed: set[str] = set()
+    n_success = 0
+    if not ledger_path.is_file():
+        return completed, n_success
+    for line in ledger_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        row = json.loads(line)
+        key = row.get("attempt_key") or str(row.get("prompt_id"))
+        completed.add(str(key))
+        if row.get("success"):
+            n_success += 1
+    return completed, n_success
+
+
+def summarize_ledger(ledger_path: Path) -> dict:
+    counts = {
+        "success_total": 0,
+        "success_train": 0,
+        "success_val": 0,
+        "major_total": 0,
+        "major_train": 0,
+        "major_val": 0,
+        "attempts": 0,
+        "errors": 0,
+        "train_attempts": 0,
+        "val_attempts": 0,
+    }
+    if not ledger_path.is_file():
+        return counts
+    for line in ledger_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            row = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        counts["attempts"] += 1
+        sp = row.get("split", "train")
+        if sp == "val":
+            counts["val_attempts"] += 1
+        else:
+            counts["train_attempts"] += 1
+        if row.get("error"):
+            counts["errors"] += 1
+        if not row.get("success"):
+            continue
+        counts["success_total"] += 1
+        if sp == "val":
+            counts["success_val"] += 1
+        else:
+            counts["success_train"] += 1
+        if row.get("major_improvement") or float(row.get("delta_blip_vs_identity") or 0) >= 0.20:
+            counts["major_total"] += 1
+            if sp == "val":
+                counts["major_val"] += 1
+            else:
+                counts["major_train"] += 1
+    return counts
+
+
+def append_ledger(ledger_path: Path, record: dict) -> None:
+    ledger_path.parent.mkdir(parents=True, exist_ok=True)
+    with ledger_path.open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps(record, ensure_ascii=True) + "\n")
+
+
+def write_status(status_path: Path, payload: dict) -> None:
+    status_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = status_path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(status_path)
+
+
+def run_blip_subprocess(slots: list[str], items: list[dict], device: str) -> list[dict]:
+    if not BLIP_PY.is_file():
+        raise FileNotFoundError(f"missing BLIP venv interpreter: {BLIP_PY}")
+    if not BLIP_SCRIPT.is_file():
+        raise FileNotFoundError(BLIP_SCRIPT)
+    with tempfile.TemporaryDirectory(prefix="massive_blip_") as tmp:
+        req = Path(tmp) / "request.json"
+        resp = Path(tmp) / "response.json"
+        req.write_text(json.dumps({"slots": slots, "items": items}, ensure_ascii=True), encoding="utf-8")
+        env = dict(os.environ)
+        if not str(device).startswith("cuda"):
+            env["CUDA_VISIBLE_DEVICES"] = ""
+        subprocess.run(
+            [
+                str(BLIP_PY),
+                str(BLIP_SCRIPT),
+                "--request",
+                str(req),
+                "--response",
+                str(resp),
+                "--device",
+                device,
+            ],
+            check=True,
+            cwd=str(ROOT),
+            env=env,
+        )
+        data = json.loads(resp.read_text(encoding="utf-8"))
+    by_k = {int(x["k"]): x for x in data["items"]}
+    return [by_k[int(it["k"])] for it in items]
+
+
+def generate_candidates(
+    pipe,
+    clip_model,
+    clip_pre,
+    *,
+    prompt_id: str,
+    text: str,
+    slots: list[str],
+    n: int,
+    seed: int,
+    device: torch.device,
+    dtype: torch.dtype,
+    clip_device: torch.device,
+    gen_dir: Path,
+) -> list[dict]:
+    from diffusers import DiffusionPipeline
+
+    gen_dir.mkdir(parents=True, exist_ok=True)
+    id_salt = sum(ord(c) for c in prompt_id) * 97
+    cands: list[dict] = []
+    for k in range(n):
+        path = (gen_dir / f"k{k:02d}.png").resolve()
+        if path.is_file():
+            pil = Image.open(path).convert("RGB")
+        else:
+            g = torch.Generator(device=device).manual_seed(seed + id_salt + k)
+            z = torch.randn(1, 4, 64, 64, device=device, dtype=dtype, generator=g)
+            g2 = torch.Generator(device=device).manual_seed(seed + id_salt + k)
+            with torch.inference_mode():
+                img_t = pipe.apply(
+                    latents=z,
+                    prompt=text,
+                    num_inference_steps=1,
+                    guidance_scale=0.0,
+                    generator=g2,
+                )
+            pil = DiffusionPipeline.numpy_to_pil(
+                img_t.detach().float().cpu().permute(0, 2, 3, 1).numpy()
+            )[0]
+            pil.save(path)
+            del z, g, g2, img_t
+            if device.type == "cuda" and (k + 1) % 4 == 0:
+                torch.cuda.empty_cache()
+        noun_sims = clip_sims(clip_model, clip_pre, pil, slots, clip_device)
+        noun_min = min(noun_sims)
+        noun_prod = 1.0
+        for s in noun_sims:
+            noun_prod *= max(float(s), 1e-8)
+        try:
+            rel = str(path.relative_to(ROOT.resolve()))
+        except ValueError:
+            rel = str(path)
+        cands.append(
+            {
+                "k": k,
+                "path": rel,
+                "abs_path": str(path),
+                "noun_sims": noun_sims,
+                "noun_min": noun_min,
+                "noun_product": noun_prod,
+            }
+        )
+        del pil
+    return cands
+
+
+def slim_cand(c: dict) -> dict:
+    return {
+        "k": c["k"],
+        "path": c.get("path"),
+        "noun_sims": c.get("noun_sims"),
+        "noun_min": c.get("noun_min"),
+        "noun_product": c.get("noun_product"),
+        "blip_slots": c.get("blip_slots"),
+        "blip_product": c.get("blip_product"),
+    }
+
+
+def expand_gen_text(text: str, idea: str) -> str:
+    if idea == "B":
+        return (
+            f"{text}, each mentioned object clearly shows its stated attribute, "
+            "distinct subjects, no swapped attributes"
+        )
+    if idea == "C":
+        return f"{text}, sharp attribute binding, photorealistic"
+    return text
+
+
+def process_prompt(
+    row: dict,
+    *,
+    args: argparse.Namespace,
+    device: torch.device,
+    dtype: torch.dtype,
+    clip_device: torch.device,
+    pipe,
+    clip_model,
+    clip_pre,
+    out: Path,
+    blip_device: str,
+    stream: int = 0,
+) -> tuple[dict, object]:
+    prompt_id = row["prompt_id"]
+    text = GATE_TEXT.get(prompt_id, row["text"])
+    gen_text = expand_gen_text(text, args.idea)
+    slots = slots_for_prompt(prompt_id, text)
+    key = attempt_key(prompt_id, stream, args.n, args.idea)
+    gen_dir = out / "generated" / f"{safe_id(prompt_id)}_s{stream}_{args.idea}"
+    t0 = time.time()
+    stream_seed = args.seed + stream * 100_003
+    cands = generate_candidates(
+        pipe,
+        clip_model,
+        clip_pre,
+        prompt_id=prompt_id,
+        text=gen_text,
+        slots=slots,
+        n=args.n,
+        seed=stream_seed,
+        device=device,
+        dtype=dtype,
+        clip_device=clip_device,
+        gen_dir=gen_dir,
+    )
+    ranked = sorted(cands, key=lambda c: c["noun_product"], reverse=True)
+    short: list[dict] = []
+    for c in cands:
+        if c["k"] == 0:
+            short.append(c)
+            break
+    for c in ranked:
+        if c["k"] == 0:
+            continue
+        short.append(c)
+        if len(short) >= args.shortlist:
+            break
+    identity = cands[0]
+
+    unloaded = False
+    if str(blip_device).startswith("cuda"):
+        del pipe
+        pipe = None
+        unloaded = True
+        if device.type == "cuda":
+            torch.cuda.empty_cache()
+            gc.collect()
+
+    unique_items = []
+    seen_k = set()
+    for c in short:
+        if c["k"] in seen_k:
+            continue
+        seen_k.add(c["k"])
+        unique_items.append({"k": c["k"], "path": c["abs_path"]})
+
+    scored = run_blip_subprocess(slots, unique_items, blip_device)
+    by_k = {int(s["k"]): s for s in scored}
+    for c in cands:
+        if c["k"] in by_k:
+            c["blip_slots"] = by_k[c["k"]]["blip_slots"]
+            c["blip_product"] = by_k[c["k"]]["blip_product"]
+    identity["blip_slots"] = by_k[identity["k"]]["blip_slots"]
+    identity["blip_product"] = by_k[identity["k"]]["blip_product"]
+
+    short_scored = [c for c in short if "blip_product" in c]
+    best = max(short_scored, key=lambda c: c["blip_product"]) if short_scored else identity
+    delta = float(best["blip_product"]) - float(identity["blip_product"])
+    slot_ok = all(float(p) >= args.slot_min for p in best.get("blip_slots") or [])
+    success = (best["k"] != identity["k"]) and (delta >= args.delta_min) and slot_ok
+
+    record: dict = {
+        "schema": LEDGER_SCHEMA,
+        "ts": utc_now(),
+        "attempt_key": key,
+        "prompt_id": prompt_id,
+        "category": row["category"],
+        "split": row["split"],
+        "text": text,
+        "gen_text": gen_text,
+        "idea": args.idea,
+        "stream": stream,
+        "slots": slots,
+        "slots_source": "ATTRIBUTE_SLOTS" if prompt_id in ATTRIBUTE_SLOTS else "derived",
+        "n": args.n,
+        "shortlist": args.shortlist,
+        "delta_min": args.delta_min,
+        "slot_min": args.slot_min,
+        "seed": stream_seed,
+        "identity": slim_cand(identity),
+        "best": slim_cand(best),
+        "delta_blip_vs_identity": delta,
+        "major_improvement": bool(success and delta >= 0.20),
+        "success": success,
+        "not_equal_cat_blip": True,
+        "identity_image_path": identity["path"],
+        "best_image_path": best["path"],
+        "wall_sec": time.time() - t0,
+        "generated_dir": _rel_to(gen_dir, out),
+        "sd_unloaded_for_blip": unloaded,
+    }
+
+    if success:
+        succ_dir = out / "successes" / row["split"] / row["category"]
+        succ_dir.mkdir(parents=True, exist_ok=True)
+        dest = succ_dir / f"{safe_id(prompt_id)}_s{stream}_{args.idea}_d{delta:.3f}_k{best['k']}.png"
+        shutil.copy2(best["abs_path"], dest)
+        id_dest = succ_dir / f"{safe_id(prompt_id)}_s{stream}_{args.idea}_identity.png"
+        shutil.copy2(identity["abs_path"], id_dest)
+        meta = dest.with_suffix(".json")
+        meta.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
+        record["success_image_path"] = str(dest.relative_to(ROOT.resolve()))
+        record["identity_success_image_path"] = str(id_dest.relative_to(ROOT.resolve()))
+        if row["split"] == "val":
+            eval_dir = out / "eval"
+            eval_dir.mkdir(parents=True, exist_ok=True)
+            (eval_dir / f"{safe_id(prompt_id)}_s{stream}_{args.idea}.json").write_text(
+                json.dumps(record, indent=2) + "\n", encoding="utf-8"
+            )
+
+    # Disk discipline: drop non-kept candidate PNGs after scoring (6GB laptop + multi-k run).
+    keep = {Path(identity["abs_path"]).resolve(), Path(best["abs_path"]).resolve()}
+    for c in cands:
+        p = Path(c["abs_path"])
+        if p.resolve() not in keep and p.is_file():
+            try:
+                p.unlink()
+            except OSError:
+                pass
+
+    return record, pipe
+
+
+def parse_args() -> argparse.Namespace:
+    ap = argparse.ArgumentParser(description="Massive clear-feat campaign runner")
+    ap.add_argument("--n", type=int, default=8)
+    ap.add_argument("--shortlist", type=int, default=4)
+    ap.add_argument("--delta-min", type=float, default=0.05)
+    ap.add_argument("--slot-min", type=float, default=0.55)
+    ap.add_argument("--device", default="cuda")
+    ap.add_argument("--clip-device", default="cpu")
+    ap.add_argument("--blip-device", default="cpu")
+    ap.add_argument("--target-successes", type=int, default=5000)
+    ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
+    ap.add_argument("--split", choices=("train", "val", "all"), default="all")
+    ap.add_argument("--streams", type=int, default=3)
+    ap.add_argument("--idea", default="A", choices=("A", "B", "C", "D"))
+    ap.add_argument("--max-prompts", type=int, default=None)
+    ap.add_argument("--seed", type=int, default=BASE_SEED)
+    return ap.parse_args()
+
+
+def main() -> None:
+    args = parse_args()
+    out = args.out.resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "logs").mkdir(parents=True, exist_ok=True)
+    ledger_path = out / "ledger.jsonl"
+    status_path = out / "status.json"
+
+    completed, n_success = read_ledger(ledger_path)
+    bank = load_prompt_bank(args.split)
+    bank.sort(key=lambda r: (0 if r["split"] == "train" else 1, r["category"], r["line"]))
+    queue: list[tuple[dict, int]] = []
+    for row in bank:
+        for stream in range(max(1, args.streams)):
+            key = attempt_key(row["prompt_id"], stream, args.n, args.idea)
+            if key not in completed:
+                queue.append((row, stream))
+    if args.max_prompts is not None:
+        queue = queue[: args.max_prompts]
+
+    write_status(
+        status_path,
+        {
+            "schema": STATUS_SCHEMA,
+            "ts": utc_now(),
+            "split": args.split,
+            "idea": args.idea,
+            "streams": args.streams,
+            "n": args.n,
+            "shortlist": args.shortlist,
+            "target_successes": args.target_successes,
+            "n_success": n_success,
+            "n_completed": len(completed),
+            "n_pending_this_run": len(queue),
+            "out": str(out),
+            "not_equal_cat_blip": True,
+        },
+    )
+
+    if not queue:
+        print("no pending prompts", flush=True)
+        return
+    if n_success >= args.target_successes:
+        print("target already met", n_success, flush=True)
+        return
+
+    if args.device == "cuda" and not torch.cuda.is_available():
+        raise RuntimeError("cuda requested but unavailable")
+    device = torch.device(args.device)
+    clip_device = torch.device(args.clip_device)
+    dtype = torch.float16 if device.type == "cuda" else torch.float32
+
+    if not (STAGING / "sd_turbo").is_dir():
+        raise FileNotFoundError(STAGING / "sd_turbo")
+
+    clip_model, clip_pre = clip.load("ViT-B/32", device=clip_device, jit=False)
+    clip_model.eval()
+    print("sd_clip_ready", flush=True)
+
+    def load_sd_pipeline():
+        sd = RewardStableDiffusion.from_pretrained(
+            str(STAGING / "sd_turbo"),
+            local_files_only=True,
+            torch_dtype=dtype,
+            variant="fp16",
+            safety_checker=None,
+            requires_safety_checker=False,
+        ).to(device)
+        sd.set_progress_bar_config(disable=True)
+        return sd
+
+    processed = 0
+    pipe = load_sd_pipeline()
+    for row, stream in queue:
+        if n_success >= args.target_successes:
+            break
+        key = attempt_key(row["prompt_id"], stream, args.n, args.idea)
+        print(f"prompt {key}: {row['text'][:80]}", flush=True)
+        try:
+            if pipe is None:
+                pipe = load_sd_pipeline()
+            record, pipe = process_prompt(
+                row,
+                args=args,
+                device=device,
+                dtype=dtype,
+                clip_device=clip_device,
+                pipe=pipe,
+                clip_model=clip_model,
+                clip_pre=clip_pre,
+                out=out,
+                blip_device=args.blip_device,
+                stream=stream,
+            )
+        except Exception as exc:
+            record = {
+                "schema": LEDGER_SCHEMA,
+                "ts": utc_now(),
+                "attempt_key": key,
+                "prompt_id": row["prompt_id"],
+                "text": row["text"],
+                "split": row["split"],
+                "category": row["category"],
+                "stream": stream,
+                "idea": args.idea,
+                "success": False,
+                "error": f"{type(exc).__name__}: {exc}",
+                "not_equal_cat_blip": True,
+            }
+            pipe = None
+            if device.type == "cuda":
+                torch.cuda.empty_cache()
+                gc.collect()
+
+        append_ledger(ledger_path, record)
+        completed.add(key)
+        if record.get("success"):
+            n_success += 1
+        processed += 1
+        counts = summarize_ledger(ledger_path)
+        write_status(
+            status_path,
+            {
+                "schema": STATUS_SCHEMA,
+                "ts": utc_now(),
+                "split": args.split,
+                "idea": args.idea,
+                "target_successes": args.target_successes,
+                "n_success": n_success,
+                "counts": counts,
+                "n_completed": len(completed),
+                "last_attempt_key": key,
+                "last_success": bool(record.get("success")),
+                "last_delta": record.get("delta_blip_vs_identity"),
+                "last_wall_sec": record.get("wall_sec"),
+                "not_equal_cat_blip": True,
+            },
+        )
+        print(
+            json.dumps(
+                {
+                    "attempt_key": key,
+                    "success": record.get("success"),
+                    "major": record.get("major_improvement"),
+                    "delta": record.get("delta_blip_vs_identity"),
+                    "n_success": n_success,
+                    "val_success": counts["success_val"],
+                    "wall_sec": record.get("wall_sec"),
+                    "error": record.get("error"),
+                }
+            ),
+            flush=True,
+        )
+
+    counts = summarize_ledger(ledger_path)
+    summary = {
+        "updated": utc_now(),
+        "idea": args.idea,
+        "counts": counts,
+        "train_success_rate": (
+            counts["success_train"] / counts["train_attempts"] if counts["train_attempts"] else None
+        ),
+        "val_success_rate": (
+            counts["success_val"] / counts["val_attempts"] if counts["val_attempts"] else None
+        ),
+        "target_successes": args.target_successes,
+        "reached": counts["success_total"] >= args.target_successes,
+        "not_equal_cat_blip": True,
+    }
+    (out / "eval").mkdir(parents=True, exist_ok=True)
+    (out / "eval" / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+    (out / "REPORT.md").write_text(
+        f"""# Massive clear-feat campaign report
+
+Updated: {summary['updated']}
+Idea: `{args.idea}`
+
+## Counts
+- successes: **{counts['success_total']}** / {args.target_successes} (train={counts['success_train']}, val={counts['success_val']})
+- majors (Δ≥0.20): {counts['major_total']} (train={counts['major_train']}, val={counts['major_val']})
+- attempts: {counts['attempts']} (errors={counts['errors']})
+- train success rate: {summary['train_success_rate']}
+- val success rate: {summary['val_success_rate']}
+
+## Honesty
+BLIP-rr diagnostic only. Sealed Equal-cat gate remains open until official CompBench Disentangled BLIP-VQA > 0.6135.
+"""
+    )
+    print("done", summary, flush=True)
+
+
+if __name__ == "__main__":
+    main()

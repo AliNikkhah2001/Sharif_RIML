@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Keep Idea-A massive clear-feat campaign alive on local CUDA.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+OUT="$ROOT/artifacts/reports/massive_clear_feat_5k_2026-12-03"
+LOGDIR="$OUT/logs"
+mkdir -p "$LOGDIR"
+LOCK=/tmp/riml_massive_clear_feat.lock
+PY="$ROOT/.venv/bin/python"
+
+while true; do
+  if [[ -f "$OUT/status.json" ]]; then
+    n=$(python3 -c "import json; print(json.load(open('$OUT/status.json')).get('n_success',0))" 2>/dev/null || echo 0)
+    if [[ "$n" -ge 5000 ]]; then
+      echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) target reached n_success=$n" | tee -a "$LOGDIR/watchdog.log"
+      exit 0
+    fi
+  fi
+  LOG="$LOGDIR/campaign_ideaA_$(date -u +%Y%m%dT%H%M%SZ).log"
+  echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) launching campaign -> $LOG" | tee -a "$LOGDIR/watchdog.log"
+  flock -n "$LOCK" "$PY" -u src/massive_clear_feat_campaign.py \
+    --split all --streams 3 --n 8 --shortlist 4 --idea A \
+    --blip-device cpu --device cuda --target-successes 5000 \
+    --out "$OUT" >>"$LOG" 2>&1 || true
+  echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) campaign exited; sleep 15 then restart if needed" | tee -a "$LOGDIR/watchdog.log"
+  sleep 15
+done

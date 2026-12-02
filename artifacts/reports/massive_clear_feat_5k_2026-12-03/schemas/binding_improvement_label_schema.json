@@ -1,0 +1,254 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "riml:binding-improvement-label-v1",
+  "title": "binding_improvement_label_v1",
+  "description": "One labeled outcome for SD-Turbo BoN clear-feat. Local BLIP slot-product; NOT Equal-cat 180.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "record_id",
+    "ts",
+    "prompt_id",
+    "category",
+    "text",
+    "latent_seed",
+    "method",
+    "n_candidates",
+    "shortlist",
+    "slots",
+    "identity_blip_product",
+    "best_blip_product",
+    "delta",
+    "identity_blip_slots",
+    "best_blip_slots",
+    "paths",
+    "success",
+    "fail_closed_reason",
+    "split",
+    "provenance"
+  ],
+  "properties": {
+    "schema": {
+      "const": "binding-improvement-label-v1"
+    },
+    "record_id": {
+      "type": "string",
+      "description": "SHA-256 over canonical JSON of (prompt_id, latent_seed, method, n_candidates, shortlist, sd_revision)."
+    },
+    "ts": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "prompt_id": {
+      "type": "string",
+      "pattern": "^(color|shape|texture)_(train|val):[0-9]+$",
+      "description": "CompBench-style id, e.g. color_val:136"
+    },
+    "category": {
+      "enum": ["color", "shape", "texture"]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "latent_seed": {
+      "type": "integer",
+      "description": "Base --seed passed to blip_rerank (per-prompt salt unchanged)."
+    },
+    "method": {
+      "enum": [
+        "blip_rerank",
+        "blip_attr_decompose",
+        "volcano_augprompt",
+        "noun_min_clip",
+        "identity_only"
+      ],
+      "description": "Primary production method is blip_rerank only; others are logged controls/ablations."
+    },
+    "n_candidates": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "shortlist": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "slots": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "Attribute phrases; BLIP questions are '{slot}?'"
+    },
+    "identity_blip_product": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "best_blip_product": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "delta": {
+      "type": "number",
+      "description": "best_blip_product - identity_blip_product"
+    },
+    "identity_blip_slots": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "best_blip_slots": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "paths": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["shard_dir", "identity_png", "best_png"],
+      "properties": {
+        "shard_dir": { "type": "string" },
+        "identity_png": { "type": "string" },
+        "best_png": { "type": "string" },
+        "compare_grid_png": { "type": "string" },
+        "summary_json": { "type": "string" }
+      }
+    },
+    "success": {
+      "type": "boolean",
+      "description": "true iff delta > 0 AND fail_closed_reason is null AND method is allowed for production counting."
+    },
+    "fail_closed_reason": {
+      "type": ["string", "null"],
+      "enum": [
+        null,
+        "delta_non_positive",
+        "infrastructure_oom",
+        "infrastructure_missing_weights",
+        "infrastructure_blip_transformers_incompat",
+        "infrastructure_partial_shard",
+        "slot_spec_missing",
+        "slot_spec_low_confidence",
+        "read_reject_cricket",
+        "read_reject_missing_required_noun",
+        "method_killed_control_only",
+        "prompt_not_in_train_split",
+        "duplicate_record"
+      ]
+    },
+    "split": {
+      "enum": ["train", "validation", "test", "gate15_holdout", "unassigned"]
+    },
+    "read": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": { "enum": ["pending", "pass", "fail"] },
+        "reviewer": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sd_turbo_revision",
+        "not_equal_cat_blip",
+        "sd_venv",
+        "blip_venv",
+        "clip_device",
+        "blip_device",
+        "host"
+      ],
+      "properties": {
+        "sd_turbo_revision": {
+          "const": "b261bac6fd2cf515557d5d0707481eafa0485ec2"
+        },
+        "not_equal_cat_blip": { "const": true },
+        "sd_venv": { "const": ".venv" },
+        "blip_venv": { "const": ".venv-blip" },
+        "blip_transformers": { "const": "4.49.x" },
+        "clip_device": { "enum": ["cpu"] },
+        "blip_device": { "enum": ["cpu", "cuda"] },
+        "cuda_device_name": { "type": "string" },
+        "git_rev": { "type": "string" },
+        "wall_sec": { "type": "number" },
+        "host": { "type": "string" }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "success": { "const": true } },
+        "required": ["success"]
+      },
+      "then": {
+        "properties": {
+          "fail_closed_reason": { "const": null },
+          "delta": { "type": "number", "exclusiveMinimum": 0 },
+          "method": { "enum": ["blip_rerank", "blip_attr_decompose", "volcano_augprompt"] }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": { "success": { "const": false } },
+        "required": ["success"]
+      },
+      "then": {
+        "properties": {
+          "fail_closed_reason": { "type": "string" }
+        }
+      }
+    }
+  ],
+  "examples": [
+    {
+      "schema": "binding-improvement-label-v1",
+      "record_id": "EXAMPLE_ONLY",
+      "ts": "2026-12-02T19:10:07Z",
+      "prompt_id": "color_val:136",
+      "category": "color",
+      "text": "a brown bird and a blue bear",
+      "latent_seed": 20261202,
+      "method": "blip_rerank",
+      "n_candidates": 32,
+      "shortlist": 8,
+      "slots": ["brown bird", "blue bear"],
+      "identity_blip_product": 0.63989696,
+      "best_blip_product": 0.92870064,
+      "delta": 0.28880368,
+      "identity_blip_slots": [0.9056, 0.7066],
+      "best_blip_slots": [0.9884, 0.9396],
+      "paths": {
+        "shard_dir": "artifacts/datasets/massive_clear_feat_5k_2026-12-03/shards/color_val_136/seed_20261202",
+        "identity_png": "samples/identity_best.png",
+        "best_png": "samples/blip_rerank_best.png",
+        "compare_grid_png": "samples/compare_grid.png",
+        "summary_json": "summary.json"
+      },
+      "success": true,
+      "fail_closed_reason": null,
+      "split": "train",
+      "read": { "status": "pending" },
+      "provenance": {
+        "sd_turbo_revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+        "not_equal_cat_blip": true,
+        "sd_venv": ".venv",
+        "blip_venv": ".venv-blip",
+        "blip_transformers": "4.49.x",
+        "clip_device": "cpu",
+        "blip_device": "cpu",
+        "cuda_device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "wall_sec": 28.70830988883972,
+        "host": "laptop-cuda-continue"
+      }
+    }
+  ]
+}

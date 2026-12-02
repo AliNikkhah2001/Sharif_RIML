@@ -1,0 +1,61 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-02T22:29:25.672655+00:00",
+  "attempt_key": "A|color_train:0|stream0|N8",
+  "prompt_id": "color_train:0",
+  "category": "color",
+  "split": "train",
+  "text": "a green bench and a red car",
+  "gen_text": "a green bench and a red car",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "green bench",
+    "red car"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_0_s0_A/k00.png",
+    "noun_sims": [
+      0.22216786444187164,
+      0.2684231400489807
+    ],
+    "noun_min": 0.22216786444187164,
+    "noun_product": 0.059634995791463474,
+    "blip_slots": [
+      0.2112,
+      0.1006
+    ],
+    "blip_product": 0.02124672
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_0_s0_A/k05.png",
+    "noun_sims": [
+      0.3088681697845459,
+      0.28308531641960144
+    ],
+    "noun_min": 0.28308531641960144,
+    "noun_product": 0.08743604357540136,
+    "blip_slots": [
+      0.9914,
+      0.9887
+    ],
+    "blip_product": 0.98019718
+  },
+  "delta_blip_vs_identity": 0.95895046,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_0_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_0_s0_A/k05.png",
+  "wall_sec": 19.436153411865234,
+  "generated_dir": "generated/color_train_0_s0_A",
+  "sd_unloaded_for_blip": false
+}

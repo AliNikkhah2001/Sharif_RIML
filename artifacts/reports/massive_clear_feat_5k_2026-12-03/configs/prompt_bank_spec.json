@@ -1,0 +1,79 @@
+{
+  "schema": "prompt-bank-spec-massive-clear-feat-v1",
+  "status": "IMPLEMENTATION_REQUIRED",
+  "compbench_source": {
+    "repository": "https://github.com/Karine-Huang/T2I-CompBench",
+    "revision": "4aa404212eb5d06e5adbcd9cee696c750d0d25a5",
+    "local_clone": "data/external/T2I-CompBench",
+    "files_sha256": {
+      "color_train": "db5d3287027d453f8c977f0c7315f8a01a770f02f61fa54ae19406762982393f",
+      "color_val": "1634259756dbc77d13093d907d414480080ec9790a8c97ad09efaea7b2534f2d",
+      "shape_train": "451bdfccd330d4cf979d45664817be7959e89250b93d5c591cc562b858175a87",
+      "shape_val": "37e1a276906c7ea9516cbd7ac8501be896006c0c17ca7344f260562834455bae",
+      "texture_train": "4846315c5972f9e9cc82e4833099e8ec2c28b999ca77269512715f3f56bde54f",
+      "texture_val": "fbb5363515b4a28009e360afaaaf389d2dd2289e50dbb0c6ef4ea0c7fe4f3d4f"
+    },
+    "relative_paths": {
+      "color_train": "examples/dataset/color_train.txt",
+      "color_val": "examples/dataset/color_val.txt",
+      "shape_train": "examples/dataset/shape_train.txt",
+      "shape_val": "examples/dataset/shape_val.txt",
+      "texture_train": "examples/dataset/texture_train.txt",
+      "texture_val": "examples/dataset/texture_val.txt"
+    }
+  },
+  "outputs": {
+    "prompt_bank_jsonl": "artifacts/datasets/massive_clear_feat_5k_2026-12-03/prompt_bank.jsonl",
+    "attribute_slots_json": "artifacts/datasets/massive_clear_feat_5k_2026-12-03/attribute_slots.json",
+    "build_script_to_implement": "src/build_massive_clear_feat_prompt_bank.py"
+  },
+  "tier_a_gate15": {
+    "source": "notebooks/kaggle_short_reno_gate/short_reno_gate_entry.py",
+    "digest": "1baef4609b6c51f05305304f4d4c1e7453500ac7e3171d510f3ca9d447a4910a",
+    "count": 15,
+    "slots_source": "ATTRIBUTE_SLOTS in same file",
+    "split_override": "gate15_holdout",
+    "note": "Always include for regression; do not use test split leakage checks against assignment 120."
+  },
+  "tier_b_assignment_120": {
+    "source_manifest": "artifacts/t2i_compbench_prompt_manifest_candidate_v2_2026.json",
+    "manifest_status": "DRAFT_REQUIRES_INDEPENDENT_SEMANTIC_REVIEW",
+    "counts_per_split": { "train": 90, "validation": 15, "test": 15 },
+    "slots_source": "merge gate ATTRIBUTE_SLOTS + configs/attribute_slots_overlay.json",
+    "labeling_eligible_splits": ["train", "gate15_holdout"],
+    "eval_only_splits": ["validation", "test"]
+  },
+  "tier_c_compbench_val_expansion": {
+    "files": ["color_val.txt", "shape_val.txt", "texture_val.txt"],
+    "max_lines_each": 300,
+    "inclusion_filter": {
+      "require_regex": "\\band\\b",
+      "exclude_regex": "(?i)(many |several |group of |crowd )",
+      "min_tokens": 6,
+      "max_tokens": 24
+    },
+    "split_assignment": "validation",
+    "labeling_eligible": false,
+    "purpose": "Held-out prompt generalization probes only"
+  },
+  "tier_d_compbench_train_expansion": {
+    "files": ["color_train.txt", "shape_train.txt", "texture_train.txt"],
+    "max_prompts_per_category_for_5k": 350,
+    "selection_seed": "20261203",
+    "deterministic_shuffle": "SHA-256 sort key",
+    "split_assignment": "train",
+    "labeling_eligible": true,
+    "exclude_prompt_ids_in": [
+      "artifacts/t2i_compbench_prompt_manifest_candidate_v2_2026.json:test split ids",
+      "artifacts/t2i_compbench_prompt_manifest_candidate_v2_2026.json:validation split ids"
+    ]
+  },
+  "excluded_pools": {
+    "synthetic_prompt_pool_merged_v1": {
+      "path": "artifacts/synthetic_prompt_pool_merged_v1.json",
+      "reason": "CANDIDATE_SYNTHETIC — not CompBench-official without explicit approval"
+    }
+  },
+  "prompt_id_format": "{category}_{source_split}:{line_index}",
+  "example_ids": ["color_val:136", "shape_train:42", "texture_val:72"]
+}

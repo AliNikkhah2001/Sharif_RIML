@@ -1,0 +1,67 @@
+{
+  "schema": "experiment-matrix-massive-clear-feat-v1",
+  "goal_successes": 5000,
+  "hardware": "RTX_4050_6GB",
+  "cells": [
+    {
+      "method": "blip_rerank",
+      "split_scope": "train+gate15_holdout",
+      "n_candidates": 32,
+      "shortlist": 8,
+      "seeds_per_prompt": 12,
+      "priority": 1,
+      "quota_share_of_5000": 0.92,
+      "script": "src/blip_rerank_bon_candidates.py",
+      "status": "primary"
+    },
+    {
+      "method": "blip_rerank",
+      "split_scope": "validation_assignment_15",
+      "n_candidates": 32,
+      "shortlist": 8,
+      "seeds_per_prompt": 3,
+      "priority": 2,
+      "quota_share_of_5000": 0,
+      "counts_toward_5000": false,
+      "cadence": "every_500_train_successes",
+      "status": "eval_probe"
+    },
+    {
+      "method": "volcano_augprompt",
+      "split_scope": "gate15_holdout",
+      "prompt_ids": ["shape_val:181"],
+      "n_candidates": 24,
+      "priority": 3,
+      "quota_share_of_5000": 0.02,
+      "script": "src/volcano_augprompt_bon.py",
+      "status": "optional_ablation"
+    },
+    {
+      "method": "blip_attr_decompose",
+      "split_scope": "train",
+      "n_candidates": 32,
+      "shortlist": 8,
+      "priority": 4,
+      "quota_share_of_5000": 0.05,
+      "trigger": "compound_delta>0 but read_pending>7d",
+      "script": "src/blip_attr_decompose_probe.py",
+      "status": "optional_secondary_score"
+    },
+    {
+      "method": "noun_min_clip",
+      "split_scope": "validation_assignment_15",
+      "n_candidates": 16,
+      "priority": 5,
+      "quota_share_of_5000": 0,
+      "counts_toward_5000": false,
+      "max_attempts": 45,
+      "script": "src/noun_min_bon_select.py",
+      "status": "killed_control"
+    }
+  ],
+  "tier_order": ["tier_a_gate15", "tier_b_assignment_train", "tier_d_compbench_train_subsample"],
+  "stop_conditions": [
+    "counters.successes_labeling_eligible >= 5000",
+    "METHOD_KILL_CRITERIA campaign-level kill triggered"
+  ]
+}

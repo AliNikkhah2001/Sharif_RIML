@@ -1,0 +1,38 @@
+{
+  "schema": "split-policy-massive-clear-feat-v1",
+  "assignment_reference": "artifacts/t2i_compbench_prompt_manifest_candidate_v2_2026.json",
+  "assignment_counts": {
+    "train": 90,
+    "validation": 15,
+    "test": 15
+  },
+  "counter_field_toward_5000": "successes_labeling_eligible",
+  "labeling_eligible_splits": ["train", "gate15_holdout"],
+  "eval_only_splits": ["validation", "test"],
+  "gate15_split_label": "gate15_holdout",
+  "compbench_full_val_policy": {
+    "split_label": "validation",
+    "labeling_eligible": false,
+    "max_eval_prompts_per_wave": 50,
+    "waves": "periodic after every 500 train successes"
+  },
+  "sealed_test_policy": {
+    "forbidden_actions": [
+      "tuning N or shortlist based on test delta",
+      "excluding prompts from bank after seeing test delta"
+    ],
+    "allowed_actions": [
+      "single frozen end-of-campaign test pass"
+    ]
+  },
+  "leakage_guards": {
+    "exclude_test_val_text_from_tier_d_train_sampler": true,
+    "cross_split_pair_review_tool": "src/t2i_prompt_manifest.py cross_split_candidates",
+    "manifest_status_ack": "DRAFT_REQUIRES_INDEPENDENT_SEMANTIC_REVIEW"
+  },
+  "reporting": {
+    "primary_generalization_metric_local": "mean delta_blip_product on validation split prompts",
+    "not_equal_cat_disclaimer": true,
+    "official_equal_cat_only_on_kaggle_followon": "src/equal_cat_blip_vqa_followon.py"
+  }
+}

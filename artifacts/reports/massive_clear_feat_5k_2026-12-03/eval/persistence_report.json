@@ -1,0 +1,114 @@
+{
+  "schema": "massive-clear-feat-persistence-eval-v1",
+  "generated_at": "2026-12-02T22:28:53.621964+00:00",
+  "not_equal_cat_blip": true,
+  "equal_cat_blip_claimed": false,
+  "ledger_schema": "massive-clear-feat-ledger-v1",
+  "ledger_path": "/home/ali/Documents/sharif_riml/artifacts/reports/massive_clear_feat_5k_2026-12-03/ledger.jsonl",
+  "n_ledger_rows": 2,
+  "splits": {
+    "train": {
+      "split": "train",
+      "attempts": 2,
+      "successes": 2,
+      "majors": 2,
+      "success_rate": 1.0,
+      "major_rate": 1.0,
+      "major_among_successes_rate": 1.0,
+      "delta_blip_vs_identity": {
+        "mean": 0.802859905,
+        "median": 0.802859905,
+        "n": 2
+      },
+      "bootstrap_success_rate": null,
+      "bootstrap_major_rate": null,
+      "by_category": {
+        "color": {
+          "attempts": 2,
+          "successes": 2,
+          "majors": 2
+        }
+      }
+    },
+    "val": {
+      "split": "val",
+      "attempts": 0,
+      "successes": 0,
+      "majors": 0,
+      "success_rate": null,
+      "major_rate": null,
+      "major_among_successes_rate": null,
+      "delta_blip_vs_identity": {
+        "mean": null,
+        "median": null,
+        "n": 0
+      },
+      "bootstrap_success_rate": null,
+      "bootstrap_major_rate": null,
+      "by_category": {}
+    },
+    "other_split_counts": {}
+  },
+  "persistence": {
+    "persistence_claim_permitted": false,
+    "persistence_supported": false,
+    "verdict": "insufficient_val_data",
+    "gates": [
+      {
+        "id": "G1_min_val_attempts",
+        "required": 30,
+        "observed": 0,
+        "pass": false
+      },
+      {
+        "id": "G2_not_equal_cat_disclosure",
+        "pass": true,
+        "note": "Report uses BLIP-rr only; not Equal-cat BLIP-VQA."
+      },
+      {
+        "id": "G3_min_val_majors",
+        "required": 3,
+        "observed": 0,
+        "pass": false
+      },
+      {
+        "id": "G4_val_success_rate_floor",
+        "required": 0.15,
+        "observed": null,
+        "pass": false
+      },
+      {
+        "id": "G5_val_major_rate_vs_train",
+        "train_major_rate": 1.0,
+        "val_major_rate": null,
+        "ratio_floor": 0.25,
+        "pass": false,
+        "skipped_compare": true
+      },
+      {
+        "id": "G6_val_major_bootstrap_ci_lb_gt_0",
+        "pass": false,
+        "ci_95": null,
+        "skipped_bootstrap": true
+      }
+    ],
+    "fail_closed": true,
+    "claim_requested": true,
+    "error": "FAIL CLOSED: --claim-persistence requires val_attempts>=30 (observed 0)."
+  },
+  "artifacts": {
+    "ledger_success_rows": 2,
+    "missing_success_files": [],
+    "png_under_successes_excl_identity": 2,
+    "artifact_ok": true
+  },
+  "constants": {
+    "MIN_VAL_ATTEMPTS_PERSISTENCE": 30,
+    "MAJOR_DELTA_THRESHOLD": 0.2,
+    "BOOTSTRAP_MIN_N": 30,
+    "BOOTSTRAP_DRAWS": 2000
+  },
+  "integrity": {
+    "all_rows_not_equal_cat_blip": true
+  }
+}

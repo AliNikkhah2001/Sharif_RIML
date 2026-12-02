@@ -1,0 +1,99 @@
+{
+  "schema": "throughput-plan-rtx4050-6gb-v1",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "vram_gb": 6,
+    "measured_smoke": {
+      "source": "artifacts/reports/blip_rerank_bird_bear_laptop_smoke/summary.json",
+      "n": 32,
+      "shortlist": 8,
+      "wall_sec": 28.70830988883972,
+      "note": "CUDA SD generation; BLIP on CPU via .venv-blip"
+    }
+  },
+  "venvs": {
+    "generation_clip": ".venv/bin/python",
+    "blip_scoring_subprocess": ".venv-blip/bin/python",
+    "blip_transformers_pin": "4.49.x",
+    "blip_transformers_forbidden_major": "5.x"
+  },
+  "pipeline": {
+    "sd_dtype": "float16",
+    "sd_steps": 1,
+    "guidance_scale": 0.0,
+    "clip_model": "ViT-B/32",
+    "clip_device": "cpu",
+    "sd_device": "cuda",
+    "blip_device_default": "cpu",
+    "unload_sd_before_blip": true,
+    "del_pipe_after_generation": true,
+    "empty_cache_every_n_gens_cuda": 4
+  },
+  "batching": {
+    "concurrent_processes": 1,
+    "reason": "Single 6GB GPU; RewardStableDiffusion + latent batch — no multi-prompt parallelism.",
+    "sd_microbatch_latents": 1,
+    "blip_batch_size": 1,
+    "optional_blip_cuda_if_vram_headroom_mb": 512,
+    "note": "If BLIP moved to cuda, keep SD unloaded; profile peak before enabling."
+  },
+  "n_candidates": {
+    "default": 32,
+    "shortlist_default": 8,
+    "oom_fallback_n": 24,
+    "oom_fallback_shortlist": 6,
+    "gate15_hard_prompts_n": 32,
+    "gate15_hard_prompt_ids": [
+      "color_val:136",
+      "shape_val:83",
+      "shape_val:181",
+      "shape_val:96",
+      "texture_val:30"
+    ]
+  },
+  "vram_budget_mb_estimates": {
+    "sd_turbo_fp16_peak_measured_class": "3500-4500",
+    "clip_vit_b32_cpu": "0_on_gpu",
+    "blip_vqa_cpu": "0_on_gpu",
+    "blip_vqa_cuda_optional": "1200-1800",
+    "safety_margin_mb": 512
+  },
+  "wall_time_sec_per_attempt_ranges": {
+    "p50_fresh_n32": [35, 55],
+    "p90_fresh_n32": [60, 90],
+    "resume_skip_gens_if_png_exist": [8, 20],
+    "assumption": "Derived from 28.7s smoke with partial reuse; fresh 32 decodes add linear SD cost."
+  },
+  "resume": {
+    "shard_pattern": "artifacts/datasets/massive_clear_feat_5k_2026-12-03/shards/{prompt_id_sanitized}/seed_{latent_seed}",
+    "skip_existing_k_png": true,
+    "require_summary_json_for_done": true,
+    "ledger_append_only": "artifacts/datasets/massive_clear_feat_5k_2026-12-03/ledger.jsonl",
+    "idempotent_record_id": true
+  },
+  "orchestrator_recommendation": {
+    "script_path_to_implement": "src/massive_clear_feat_shard.py",
+    "invoke_template": [
+      ".venv/bin/python src/blip_rerank_bon_candidates.py",
+      "--device cuda",
+      "--clip-device cpu",
+      "--n {n}",
+      "--shortlist {shortlist}",
+      "--prompt-id {prompt_id}",
+      "--text {text}",
+      "--seed {latent_seed}",
+      "--out {shard_dir}"
+    ],
+    "post_step": "Map summary.json pick_blip_rerank vs identity into ledger row; subprocess .venv-blip if BLIP split from gen in future refactor."
+  },
+  "quota_5000_successes": {
+    "count_field": "success",
+    "target": 5000,
+    "expected_yield_gate15_prior": 0.93,
+    "expected_yield_expanded_bank_assumed_low": 0.55,
+    "attempts_if_yield_0.55": 9091,
+    "wall_hours_if_60s_per_attempt_and_yield_0.55": 151.5,
+    "wall_hours_if_45s_per_attempt_and_yield_0.85_on_train_heavy": 82.4,
+    "note": "Ranges are planning math only — not measured on expanded bank."
+  }
+}

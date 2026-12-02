@@ -1,0 +1,58 @@
+{
+  "schema": "resource-estimate-massive-clear-feat-v1",
+  "status": "PLANNING_RANGES_NOT_MEASURED_ON_FULL_BANK",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "vram_gb": 6,
+    "host_ram_gb_assumed": 16
+  },
+  "measured_anchors": [
+    {
+      "metric": "wall_sec_per_shard",
+      "value": 28.70830988883972,
+      "config": "color_val:136 N=32 CUDA+BLIP CPU",
+      "source": "artifacts/reports/blip_rerank_bird_bear_laptop_smoke/summary.json"
+    },
+    {
+      "metric": "gate15_frac_delta_positive",
+      "value": 0.9333333333333333,
+      "source": "artifacts/reports/blip_rerank_merged_2026-12-02/summary.json"
+    }
+  ],
+  "vram_peak_mb": {
+    "p50": 4200,
+    "p90": 4800,
+    "assumption": "SD FP16 only on GPU; BLIP on CPU"
+  },
+  "wall_clock_hours_to_5000_successes": {
+    "low_yield_0.55_sec_per_attempt_60": 151.5,
+    "mid_yield_0.75_sec_per_attempt_50": 92.6,
+    "high_yield_0.93_sec_per_attempt_45": 82.4,
+    "formula": "ceil(5000 / yield) * sec_per_attempt / 3600"
+  },
+  "storage_gb": {
+    "per_shard_with_n32_all_pngs_mb": 8,
+    "per_shard_identity_best_only_mb": 0.8,
+    "ledger_jsonl_5000_rows_mb": 15,
+    "total_if_keep_all_candidates_gb_low": 25,
+    "total_if_keep_all_candidates_gb_high": 45,
+    "recommended_retention": "identity_best + blip_rerank_best + compare_grid; delete k PNGs not in shortlist after ledger write"
+  },
+  "network": {
+    "required_local_assets": [
+      "data/raw/reno-staging/sd_turbo/",
+      "data/external/blip/model_base_vqa_capfilt_large.pth",
+      "data/external/T2I-CompBench/",
+      "data/raw/reno-staging/reno @ bd6f6acfe369"
+    ],
+    "offline_capable_after_staging": true
+  },
+  "reproducibility_seeds": {
+    "campaign_master": "20261203",
+    "per_prompt_streams": 12,
+    "sd_turbo_revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2"
+  },
+  "go_no_go": {
+    "see": "GO_NO_GO_SCALING.md"
+  }
+}
