@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/home/ali/Documents/sharif_riml/src/blip_rerank_bon_candidates.py", line 29, in <module>
+    from models.RewardStableDiffusion import RewardStableDiffusion  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ali/Documents/sharif_riml/data/raw/reno-staging/reno/models/__init__.py", line 1, in <module>
+    from .utils import get_model, get_multi_apply_fn
+  File "/home/ali/Documents/sharif_riml/data/raw/reno-staging/reno/models/utils.py", line 4, in <module>
+    from diffusers import (
+    ...<7 lines>...
+    )
+  File "/home/ali/Documents/sharif_riml/.venv/lib/python3.14/site-packages/diffusers/__init__.py", line 5, in <module>
+    from .utils import (
+    ...<21 lines>...
+    )
+  File "/home/ali/Documents/sharif_riml/.venv/lib/python3.14/site-packages/diffusers/utils/__init__.py", line 53, in <module>
+    from .hub_utils import (
+    ...<7 lines>...
+    )
+  File "/home/ali/Documents/sharif_riml/.venv/lib/python3.14/site-packages/diffusers/utils/hub_utils.py", line 26, in <module>
+    from huggingface_hub import (
+    ...<8 lines>...
+    )
+ImportError: cannot import name 'resolve_revision' from 'huggingface_hub' (/home/ali/Documents/sharif_riml/.venv/lib/python3.14/site-packages/huggingface_hub/__init__.py)
