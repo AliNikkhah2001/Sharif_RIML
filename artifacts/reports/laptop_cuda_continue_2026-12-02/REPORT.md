@@ -14,7 +14,8 @@ Follows `research/notes/agent-handoff/LAPTOP_GPU_CONTINUE.md` and `.cursor/skill
 4. Vendored **T2I-CompBench** under `data/external/T2I-CompBench` (gitignored); pointed `BLIPvqa_eval/configs/vqa.yaml` `pretrained:` at the local `.pth`.
 5. Checked out **ReNO** `@ bd6f6acfe369` into `data/raw/reno-staging/reno`.
 6. Python env: `.venv` on system Python 3.14 + system-site CUDA torch; installed `diffusers`, `openai-clip`, `accelerate`, `transformers`, `huggingface_hub`, etc.
-7. SD-Turbo staging in progress under `data/raw/reno-staging/sd_turbo/` (text encoder present; unet/vae downloading with `HF_HUB_DISABLE_XET=1` after Xet-bridge hangs).
+7. SD-Turbo staging under `data/raw/reno-staging/sd_turbo/` — **text encoder present**; **unet/vae blocked** by intermittent SSL timeouts to `us.aws.cdn.hf.co` (Xet bridge). Long-retry download loop left running locally (`/tmp/sd_turbo_retry.log`).
+8. Pushed branch: [`research/laptop-cuda-continue-2026-12-02`](https://github.com/AliNikkhah2001/Sharif_RIML/tree/research/laptop-cuda-continue-2026-12-02) (`ff0f4ec`).
 
 ## Not Equal-cat
 
