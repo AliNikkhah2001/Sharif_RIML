@@ -1,0 +1,31 @@
+{
+  "schema": "massive-clear-feat-read-audit-v1",
+  "ts": "2026-12-02T22:42:00Z",
+  "not_equal_cat_blip": true,
+  "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success ≠ Tier B Read PASS.",
+  "audits": [
+    {
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "required_nouns": ["bird"],
+      "delta_blip_vs_identity": 0.738,
+      "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_136_s0_A_identity.png",
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_136_s0_A_d0.738_k4.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Identity: two brown bears, no clear brown bird co-subject. Pick: blue bear + brown bear; small brown furry blobs near blue bear are not a clear brown bird. Binding noun bird not Read-validated despite high BLIP Δ. Metric success only."
+    },
+    {
+      "prompt_id": "color_val:12",
+      "text": "a red bear and a brown book",
+      "delta_blip_vs_identity": 0.273,
+      "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_12_s0_A_identity.png",
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_12_s0_A_d0.273_k2.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Identity: reddish-brown bear + book with red cover visible. Pick: brown teddy + tan book; no clear red bear. Color binding not clearly improved for red bear; Tier A only."
+    }
+  ],
+  "tier_b_pass_count": 0,
+  "tier_a_metric_successes_at_audit": 19
+}
