@@ -31,6 +31,8 @@ COMPBENCH_EX = ROOT / "data/external/T2I-CompBench/examples/dataset"
 LOCAL_EX = ROOT / "examples/dataset"
 BLIP_PY = ROOT / ".venv-blip/bin/python"
 BLIP_SCRIPT = ROOT / "src/massive_clear_feat_blip_score.py"
+BLIP_SERVER = ROOT / "src/massive_clear_feat_blip_server.py"
+_BLIP_PROC = None
 DEFAULT_OUT = ROOT / "artifacts/reports/massive_clear_feat_5k_2026-12-03"
 CATEGORIES = ("color", "shape", "texture")
 LEDGER_SCHEMA = "massive-clear-feat-ledger-v1"
@@ -216,8 +218,44 @@ def write_status(status_path: Path, payload: dict) -> None:
 
 
 def run_blip_subprocess(slots: list[str], items: list[dict], device: str) -> list[dict]:
+    global _BLIP_PROC
     if not BLIP_PY.is_file():
         raise FileNotFoundError(f"missing BLIP venv interpreter: {BLIP_PY}")
+    # Prefer persistent server to avoid ~8-12s BLIP reload per prompt.
+    if False and BLIP_SERVER.is_file():  # disabled: stdout protocol flaky under transformers warnings
+        if _BLIP_PROC is None or _BLIP_PROC.poll() is not None:
+            env = dict(os.environ)
+            if not str(device).startswith("cuda"):
+                env["CUDA_VISIBLE_DEVICES"] = ""
+            env.setdefault("HF_HUB_OFFLINE", "1")
+            env.setdefault("TRANSFORMERS_OFFLINE", "1")
+            env["RIML_BLIP_DEVICE"] = device
+            err_log = open(ROOT / "artifacts/reports/massive_clear_feat_5k_2026-12-03/logs/blip_server.err", "ab")
+            _BLIP_PROC = subprocess.Popen(
+                [str(BLIP_PY), str(BLIP_SERVER)],
+                stdin=subprocess.PIPE,
+                stdout=subprocess.PIPE,
+                stderr=err_log,
+                text=True,
+                cwd=str(ROOT),
+                env=env,
+                bufsize=1,
+            )
+            ready = _BLIP_PROC.stdout.readline()
+            if not ready or "ready" not in ready:
+                raise RuntimeError(f"BLIP server failed to start: {ready!r}")
+        payload = json.dumps({"slots": slots, "items": items}, ensure_ascii=True) + "\n"
+        assert _BLIP_PROC.stdin is not None and _BLIP_PROC.stdout is not None
+        _BLIP_PROC.stdin.write(payload)
+        _BLIP_PROC.stdin.flush()
+        line = _BLIP_PROC.stdout.readline()
+        if not line:
+            raise RuntimeError("BLIP server died (empty stdout)")
+        data = json.loads(line)
+        by_k = {int(x["k"]): x for x in data["items"]}
+        return [by_k[int(it["k"])] for it in items]
+
+    # Fallback one-shot script
     if not BLIP_SCRIPT.is_file():
         raise FileNotFoundError(BLIP_SCRIPT)
     with tempfile.TemporaryDirectory(prefix="massive_blip_") as tmp:
@@ -227,7 +265,6 @@ def run_blip_subprocess(slots: list[str], items: list[dict], device: str) -> lis
         env = dict(os.environ)
         if not str(device).startswith("cuda"):
             env["CUDA_VISIBLE_DEVICES"] = ""
-        # Prefer local caches; CompBench BLIP repeatedly probes bert-base-uncased otherwise.
         env.setdefault("HF_HUB_OFFLINE", "1")
         env.setdefault("TRANSFORMERS_OFFLINE", "1")
         env.setdefault("HF_DATASETS_OFFLINE", "1")
@@ -249,6 +286,7 @@ def run_blip_subprocess(slots: list[str], items: list[dict], device: str) -> lis
         data = json.loads(resp.read_text(encoding="utf-8"))
     by_k = {int(x["k"]): x for x in data["items"]}
     return [by_k[int(it["k"])] for it in items]
+
 
 
 def generate_candidates(

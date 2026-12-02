@@ -193,3 +193,13 @@ Laptop can run a **short** joint ReNO smoke if all reward weights fit VRAM (ofte
 8. Only then Equal-cat 180 + official BLIP.
 
 **Stop condition for “path success” locally:** repeated Read-validated clear feats across Color/Shape/Texture gate nouns **and** a plan/artifacts ready for sealed Equal-cat. **Stop condition for project goal:** Equal-cat &gt; 0.6135.
+
+## Massive 5k clear-feat campaign (live) — 2026-12-02T22:33Z
+
+- Branch: `research/laptop-cuda-continue-2026-12-02`
+- Runner: `src/massive_clear_feat_campaign.py` Idea **A** N=8 shortlist=4 streams=3, BLIP CPU offline
+- Watchdog: `scripts/run_massive_clear_feat_watchdog.sh` (flock `/tmp/riml_massive_clear_feat.lock`)
+- Progress: successes=11/5000 majors=8 attempts=12 val_success=0
+- Artifacts: `artifacts/reports/massive_clear_feat_5k_2026-12-03/` (bulk generated/successes gitignored)
+- Ranking: keep A; expand B narrowly; defer C/D (`PARALLEL_IDEA_RANKING.md`)
+- NOT Equal-cat. Target remains sealed Equal-cat >0.6135 separately.
