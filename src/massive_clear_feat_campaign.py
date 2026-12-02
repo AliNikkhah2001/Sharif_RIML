@@ -551,12 +551,32 @@ def main() -> None:
 
     completed, n_success = read_ledger(ledger_path)
     bank = load_prompt_bank(args.split)
-    bank.sort(key=lambda r: (0 if r["split"] == "train" else 1, r["category"], r["line"]))
+    train_rows = [r for r in bank if r["split"] == "train"]
+    val_rows = [r for r in bank if r["split"] == "val"]
+    train_rows.sort(key=lambda r: (r["category"], r["line"]))
+    val_rows.sort(key=lambda r: (r["category"], r["line"]))
+    # Interleave val early so persistence can be measured before 5k train-only stop.
     queue: list[tuple[dict, int]] = []
-    for row in bank:
-        for stream in range(max(1, args.streams)):
+    val_i = 0
+    val_every = 15  # one val attempt after every 15 train attempts (stream0-heavy first)
+    train_added = 0
+    for stream in range(max(1, args.streams)):
+        for row in train_rows:
             key = attempt_key(row["prompt_id"], stream, args.n, args.idea)
             if key not in completed:
+                queue.append((row, stream))
+                train_added += 1
+                if val_rows and train_added % val_every == 0:
+                    v = val_rows[val_i % len(val_rows)]
+                    vkey = attempt_key(v["prompt_id"], 0, args.n, args.idea)
+                    if vkey not in completed and (v, 0) not in queue:
+                        queue.append((v, 0))
+                    val_i += 1
+    # Remaining val streams after train volume
+    for stream in range(max(1, args.streams)):
+        for row in val_rows:
+            key = attempt_key(row["prompt_id"], stream, args.n, args.idea)
+            if key not in completed and (row, stream) not in queue:
                 queue.append((row, stream))
     if args.max_prompts is not None:
         queue = queue[: args.max_prompts]
