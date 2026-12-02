@@ -2,6 +2,10 @@
 """BLIP slot-product scorer for massive campaign (run under .venv-blip / transformers 4.49)."""
 from __future__ import annotations
 
+import os
+os.environ.setdefault("HF_HUB_OFFLINE", "1")
+os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
+
 import argparse
 import json
 import sys

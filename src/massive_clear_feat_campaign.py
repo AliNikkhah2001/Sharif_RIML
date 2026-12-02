@@ -227,6 +227,10 @@ def run_blip_subprocess(slots: list[str], items: list[dict], device: str) -> lis
         env = dict(os.environ)
         if not str(device).startswith("cuda"):
             env["CUDA_VISIBLE_DEVICES"] = ""
+        # Prefer local caches; CompBench BLIP repeatedly probes bert-base-uncased otherwise.
+        env.setdefault("HF_HUB_OFFLINE", "1")
+        env.setdefault("TRANSFORMERS_OFFLINE", "1")
+        env.setdefault("HF_DATASETS_OFFLINE", "1")
         subprocess.run(
             [
                 str(BLIP_PY),
