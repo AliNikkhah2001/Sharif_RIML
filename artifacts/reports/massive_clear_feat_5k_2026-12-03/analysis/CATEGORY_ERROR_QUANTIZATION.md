@@ -1,6 +1,6 @@
 # Category / cluster error quantization
 
-Generated: `2026-12-03T17:38:24.318953+00:00` · `not_equal_cat_blip`
+Generated: `2026-12-03T19:54:43.670760+00:00` · `not_equal_cat_blip`
 
 ## By category (Tier A)
 

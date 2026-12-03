@@ -1,10 +1,11 @@
-# GOAL STATUS (retarget 2000)
+# GOAL STATUS
 
-Updated: `2026-12-03T14:03:36.610725+00:00`
+Updated: `2026-12-03T19:58:46.006182+00:00`
 
-- **ACTIVE GOAL:** sealed Equal-cat > **0.6135** — **NOT MET**.
-- **Train-quota Idea A:** **1494 / 2000**.
-- **Tier B:** n=122 PASS+SOFT=70 (audited only).
-- Geometry Read weak (1/12); sentence-like majors often PASS; color_other majors 4/6 PASS+SOFT.
-- Post-2000: wait-a1 → H1 → H2 → H5/B1 geom panel → T1.
+- **ACTIVE GOAL Equal-cat > 0.6135:** NOT MET.
+- **Train-quota Idea A:** **2000/2000** reached.
+- **H1/A1 N=32:** Read PASS+SOFT **9/15** vs N8 **1/15** → hypothesis **SUPPORTED** (`analysis/H1_N32_ASSESSMENT_2026-12-03.md`).
+- **H2** shortlist=4: running.
+- **H5/B1** geom panel: queued after H2.
+- Tier B audits n=137 PASS+SOFT=79.
 - `not_equal_cat_blip` — no breakthrough claim.

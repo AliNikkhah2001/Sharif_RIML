@@ -1,0 +1,19 @@
+{
+  "schema": "h1_n32_assessment_v1",
+  "generated_at": "2026-12-03T19:58:46.006032+00:00",
+  "not_equal_cat_blip": true,
+  "n8_baseline_pass_soft": 1,
+  "n8_baseline_n": 15,
+  "n32_pass_soft": 9,
+  "n32_fail_closed": 6,
+  "n32_n": 15,
+  "tierA_n32_success_on_panel": 19,
+  "tierA_n32_major_on_panel": 18,
+  "panel_n": 20,
+  "primary_endpoint": "Read PASS+SOFT",
+  "verdict": "SUPPORTED",
+  "rationale": "N32 Read PASS+SOFT 9/15 > N8 baseline 1/15. Geometry still mostly FAIL-CLOSED; rare-noun bird mixed; color binding wins on cake/suitcase, backpack/elephant, bird/cow.",
+  "falsify_criterion": "N32 Read P+S \u2264 N8 AND major_rate lift <0.10",
+  "falsify_met": false,
+  "next": "H2 shortlist4 running; then H5/B1 geom optimize panel"
+}
