@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T09:53:40.440392+00:00",
+  "attempt_key": "A|shape_val:74|stream0|N8",
+  "prompt_id": "shape_val:74",
+  "category": "shape",
+  "split": "val",
+  "text": "a pyramidal candle and a diamond candlestick holder",
+  "gen_text": "a pyramidal candle and a diamond candlestick holder",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "pyramidal candle",
+    "diamond candlestick holder"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_74_s0_A/k00.png",
+    "noun_sims": [
+      0.32981377840042114,
+      0.3326823115348816
+    ],
+    "noun_min": 0.32981377840042114,
+    "noun_product": 0.10972321017430531,
+    "blip_slots": [
+      0.9908,
+      0.7542
+    ],
+    "blip_product": 0.74726136
+  },
+  "best": {
+    "k": 7,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_74_s0_A/k07.png",
+    "noun_sims": [
+      0.34519919753074646,
+      0.32339420914649963
+    ],
+    "noun_min": 0.32339420914649963,
+    "noun_product": 0.11163542148346206,
+    "blip_slots": [
+      0.9955,
+      0.9736
+    ],
+    "blip_product": 0.9692188
+  },
+  "delta_blip_vs_identity": 0.22195744000000006,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_74_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_74_s0_A/k07.png",
+  "wall_sec": 18.709341287612915,
+  "generated_dir": "generated/shape_val_74_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_74_s0_A_d0.222_k7.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_74_s0_A_identity.png"
+}

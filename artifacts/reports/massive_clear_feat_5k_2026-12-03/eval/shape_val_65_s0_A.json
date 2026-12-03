@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T09:36:48.334233+00:00",
+  "attempt_key": "A|shape_val:65|stream0|N8",
+  "prompt_id": "shape_val:65",
+  "category": "shape",
+  "split": "val",
+  "text": "a round basketball and a cylindrical water bottle",
+  "gen_text": "a round basketball and a cylindrical water bottle",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "round basketball",
+    "cylindrical water bottle"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_65_s0_A/k00.png",
+    "noun_sims": [
+      0.2643985152244568,
+      0.2750793695449829
+    ],
+    "noun_min": 0.2643985152244568,
+    "noun_product": 0.07273057687657314,
+    "blip_slots": [
+      0.9374,
+      0.9103
+    ],
+    "blip_product": 0.85331522
+  },
+  "best": {
+    "k": 4,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_65_s0_A/k04.png",
+    "noun_sims": [
+      0.2933777868747711,
+      0.260730117559433
+    ],
+    "noun_min": 0.260730117559433,
+    "noun_product": 0.07649242486118535,
+    "blip_slots": [
+      0.9494,
+      0.9683
+    ],
+    "blip_product": 0.9193040200000001
+  },
+  "delta_blip_vs_identity": 0.06598880000000007,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_65_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_65_s0_A/k04.png",
+  "wall_sec": 18.685889959335327,
+  "generated_dir": "generated/shape_val_65_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_65_s0_A_d0.066_k4.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_65_s0_A_identity.png"
+}

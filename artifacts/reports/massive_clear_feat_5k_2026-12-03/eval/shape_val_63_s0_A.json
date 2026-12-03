@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T09:33:02.594771+00:00",
+  "attempt_key": "A|shape_val:63|stream0|N8",
+  "prompt_id": "shape_val:63",
+  "category": "shape",
+  "split": "val",
+  "text": "a pentagonal yield sign and a pyramidal book stand.",
+  "gen_text": "a pentagonal yield sign and a pyramidal book stand.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "pentagonal yield sign",
+    "pyramidal book stand"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_63_s0_A/k00.png",
+    "noun_sims": [
+      0.23833434283733368,
+      0.3227244019508362
+    ],
+    "noun_min": 0.23833434283733368,
+    "noun_product": 0.07691630825652407,
+    "blip_slots": [
+      0.7807,
+      0.9882
+    ],
+    "blip_product": 0.77148774
+  },
+  "best": {
+    "k": 1,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_63_s0_A/k01.png",
+    "noun_sims": [
+      0.2583909034729004,
+      0.3360036313533783
+    ],
+    "noun_min": 0.2583909034729004,
+    "noun_product": 0.08682028187557478,
+    "blip_slots": [
+      0.8894,
+      0.9873
+    ],
+    "blip_product": 0.8781046199999999
+  },
+  "delta_blip_vs_identity": 0.10661687999999991,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_63_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_63_s0_A/k01.png",
+  "wall_sec": 18.68307638168335,
+  "generated_dir": "generated/shape_val_63_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_63_s0_A_d0.107_k1.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_63_s0_A_identity.png"
+}
