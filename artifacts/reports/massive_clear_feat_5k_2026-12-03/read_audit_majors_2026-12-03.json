@@ -7,40 +7,30 @@
     {
       "prompt_id": "color_val:136",
       "text": "a brown bird and a blue bear",
-      "required_nouns": [
-        "bird"
-      ],
-      "delta_blip_vs_identity": 0.738,
-      "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_136_s0_A_identity.png",
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_136_s0_A_d0.738_k4.png",
+      "category": "color",
+      "delta_blip_vs_identity": 0.928,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
       "agent_inspected": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Identity: two brown bears, no clear brown bird co-subject. Pick: blue bear + brown bear; small brown furry blobs near blue bear are not a clear brown bird. Binding noun bird not Read-validated despite high BLIP \u0394. Metric success only."
+      "not_equal_cat_blip": true,
+      "verdict": "PASS",
+      "read_note": "Brown bird in flight + blue bear (+ brown bear). Required bird co-subject present \u2014 N8 FAIL\u2192PASS."
     },
     {
       "prompt_id": "color_val:12",
       "text": "a red bear and a brown book",
-      "delta_blip_vs_identity": 0.273,
-      "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_12_s0_A_identity.png",
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_12_s0_A_d0.273_k2.png",
-      "agent_inspected": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Identity: reddish-brown bear + book with red cover visible. Pick: brown teddy + tan book; no clear red bear. Color binding not clearly improved for red bear; Tier A only."
-    },
-    {
-      "prompt_id": "color_val:136",
-      "run": "amplify_n32_ideaA",
-      "text": "a brown bird and a blue bear",
-      "required_nouns": [
-        "bird"
-      ],
+      "category": "color",
+      "delta_blip_vs_identity": 0.147,
+      "run": "amplify_n32_ideaA_H1",
       "n": 32,
-      "delta_blip_vs_identity": 0.28880368,
-      "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/color_val_136_ideaA_n32/samples/k00.png",
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/color_val_136_ideaA_n32/samples/k31.png",
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
       "agent_inspected": true,
-      "verdict": "PASS",
-      "read_note": "Pick k31: clear brown bird in flight + blue-tinted bear cub + brown bear. Required noun bird present as co-subject. Improves on N=8 campaign FAIL-CLOSED (no bird). Aligns with prior laptop smoke Read PASS pattern. not_equal_cat_blip."
+      "not_equal_cat_blip": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Clear red teddy with open books; book cover brown binding weak (tan pages)."
     },
     {
       "prompt_id": "color_train:0",
@@ -82,11 +72,16 @@
     {
       "prompt_id": "shape_val:8",
       "text": "a pentagonal speed limit sign and a pyramidal paperweight",
-      "delta_blip_vs_identity": 0.935,
+      "category": "shape",
+      "delta_blip_vs_identity": 0.853,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
       "agent_inspected": true,
+      "not_equal_cat_blip": true,
       "verdict": "FAIL-CLOSED",
-      "read_note": "Pick shows orange diamond glyph + hexagonal frame with pyramid motif \u2014 not a clear pentagonal speed-limit sign + separate pyramidal paperweight. Metric \u0394 only.",
-      "batch": "val_majors_2026-12-03T12"
+      "read_note": "Still abstract diamond/glyph with orange A mark \u2014 not pentagonal sign + paperweight. Metric\u2260Read."
     },
     {
       "prompt_id": "color_val:50",
@@ -100,11 +95,16 @@
     {
       "prompt_id": "color_val:174",
       "text": "a gray cat and a black mouse",
-      "delta_blip_vs_identity": 0.88,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Pick: clear gray cat but black mouse is a distorted blob; identity also lacks clear mouse. Do not promote.",
+      "category": "color",
+      "delta_blip_vs_identity": 0.898,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
       "agent_inspected": true,
-      "batch": "val_majors_2026-12-03T12b"
+      "not_equal_cat_blip": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Gray cat OK; small dark animal amorphous/kitten-like \u2014 mouse binding broken."
     },
     {
       "prompt_id": "shape_val:14",
@@ -140,12 +140,16 @@
     {
       "prompt_id": "color_val:135",
       "text": "a brown bird and a blue bear",
-      "delta_blip_vs_identity": 0.831,
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_135_s0_A_d0.831_k4.png",
+      "category": "color",
+      "delta_blip_vs_identity": 0.909,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
       "agent_inspected": true,
+      "not_equal_cat_blip": true,
       "verdict": "FAIL-CLOSED",
-      "read_note": "Blue bear clear; co-subjects are tan mammal + hybrid \u2014 no clear brown bird. Same bird-binding failure mode as color_val:136 N=8.",
-      "batch": "val_majors_2026-12-03T13"
+      "read_note": "Blue bear clear; small brown creatures are cub/marmot-like \u2014 no clear brown bird co-subject."
     },
     {
       "prompt_id": "color_val:239",
@@ -182,12 +186,16 @@
     {
       "prompt_id": "color_val:19",
       "text": "a red cake and a blue suitcase",
-      "delta_blip_vs_identity": 0.817,
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_19_s0_A_d0.817_k7.png",
+      "category": "color",
+      "delta_blip_vs_identity": 0.893,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
       "agent_inspected": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Blue suitcase clear; red foreground object reads as meat/brick slab, not a cake. Do not promote.",
-      "batch": "val_majors_2026-12-03T13b"
+      "not_equal_cat_blip": true,
+      "verdict": "PASS",
+      "read_note": "Red cake on plate + distinct blue suitcase (extra red suitcase). Both slots hold."
     },
     {
       "prompt_id": "color_val:194",
@@ -252,12 +260,16 @@
     {
       "prompt_id": "color_val:51",
       "text": "a blue apple and a green backpack",
-      "delta_blip_vs_identity": 0.794,
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_51_s0_A_d0.794_k2.png",
+      "category": "color",
+      "delta_blip_vs_identity": 0.314,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
       "agent_inspected": true,
+      "not_equal_cat_blip": true,
       "verdict": "FAIL-CLOSED",
-      "read_note": "Teal/blue backpacks + green apples \u2014 attributes swapped vs prompt (blue apple / green backpack). Fail-closed.",
-      "batch": "val_majors_2026-12-03T14"
+      "read_note": "Teal backpack + green apples; blue apple absent. TierA also non-success."
     },
     {
       "prompt_id": "color_train:437",
@@ -402,12 +414,16 @@
     {
       "prompt_id": "shape_train:242",
       "text": "a big elephant and a small cat",
+      "category": "shape",
       "delta_blip_vs_identity": 0.941,
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_242_s0_A_d0.941_k2.png",
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
       "agent_inspected": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Large elephant present; small co-animal reads canine/fox-like, not a clear cat. Size contrast only \u2014 fail noun.",
-      "batch": "train_majors_2026-12-03T15d"
+      "not_equal_cat_blip": true,
+      "verdict": "PASS",
+      "read_note": "Large elephant + small feline co-subject. Size slots hold (trunk artifact)."
     },
     {
       "prompt_id": "color_train:352",
@@ -478,29 +494,44 @@
     {
       "prompt_id": "shape_train:196",
       "text": "a big elephant and a small rabbit",
-      "delta": 0.898,
-      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_196_s0_A_d0.898_k4.png",
-      "verdict": "FAIL-CLOSED",
-      "note": "Big elephant OK; small figure is rabbit\u2013elephant hybrid with trunk \u2014 rabbit binding broken.",
-      "ts": "2026-12-03T12:09:39.567015+00:00"
+      "category": "shape",
+      "delta_blip_vs_identity": 0.898,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Elephant + upright white rabbit; rabbit head has trunk-like glitch."
     },
     {
       "prompt_id": "color_train:295",
       "text": "a brown backpack and a blue elephant",
-      "delta": 0.799,
-      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_295_s0_A_d0.799_k3.png",
-      "verdict": "FAIL-CLOSED",
-      "note": "Brown backpack OK; elephant is brown not blue; blue blob is not an elephant.",
-      "ts": "2026-12-03T12:09:39.567040+00:00"
+      "category": "color",
+      "delta_blip_vs_identity": 0.92,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "PASS",
+      "read_note": "Blue elephant + brown leather backpacks. Color bindings clear \u2014 improves N8 FAIL."
     },
     {
       "prompt_id": "color_train:102",
       "text": "a brown bird and a pink sheep",
-      "delta": 0.874,
-      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_102_s0_A_d0.874_k7.png",
+      "category": "color",
+      "delta_blip_vs_identity": 0.874,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
       "verdict": "FAIL-CLOSED",
-      "note": "Pink sheep clear; no clear brown bird co-subject (tiny dark sky birds only).",
-      "ts": "2026-12-03T12:09:39.567044+00:00"
+      "read_note": "Pink sheep clear; only tiny sky silhouettes \u2014 no clear brown bird co-subject."
     },
     {
       "prompt_id": "color_train:311",
@@ -532,11 +563,16 @@
     {
       "prompt_id": "color_train:148",
       "text": "a red bird and a brown cow",
-      "delta": 0.844,
-      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_148_s0_A_d0.844_k4.png",
-      "verdict": "FAIL-CLOSED",
-      "note": "Red birds present; brown figure is headless furry mash \u2014 not a cow.",
-      "ts": "2026-12-03T12:11:55.138280+00:00"
+      "category": "color",
+      "delta_blip_vs_identity": 0.912,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "PASS",
+      "read_note": "Multiple red birds + brown cow. Both slots clear \u2014 improves N8 FAIL."
     },
     {
       "prompt_id": "color_train:103",
@@ -559,11 +595,16 @@
     {
       "prompt_id": "shape_train:156",
       "text": "a triangular slice of cake and a cylindrical cake stand",
-      "delta": 0.808,
-      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_156_s0_A_d0.808_k2.png",
+      "category": "shape",
+      "delta_blip_vs_identity": 0.808,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
       "verdict": "FAIL-CLOSED",
-      "note": "Dome cake with wedge missing; no clear triangular slice; stand only weakly cylindrical.",
-      "ts": "2026-12-03T12:14:18.805817+00:00"
+      "read_note": "Dome cake with wedge; slice not triangular; stand weakly cylindrical."
     },
     {
       "prompt_id": "shape_train:538",
@@ -577,11 +618,16 @@
     {
       "prompt_id": "shape_train:16",
       "text": "a big elephant and a small fly",
-      "delta": 0.789,
-      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_16_s0_A_d0.789_k4.png",
-      "verdict": "FAIL-CLOSED",
-      "note": "Big elephant clear; no clear small fly (tiny dark blur only).",
-      "ts": "2026-12-03T12:15:30.783831+00:00"
+      "category": "shape",
+      "delta_blip_vs_identity": 0.796,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Big elephant clear; small dark airborne speck/insect \u2014 fly weak but present."
     },
     {
       "prompt_id": "color_train:145",
@@ -865,11 +911,16 @@
     {
       "prompt_id": "shape_val:83",
       "text": "a round cookie and a square tin",
-      "delta": 0.55,
-      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_83_s0_A_d0.550_k4.png",
-      "verdict": "FAIL-CLOSED",
-      "note": "Stacked square metal trays; no round cookie.",
-      "ts": "2026-12-03T12:33:28.672665+00:00"
+      "category": "shape",
+      "delta_blip_vs_identity": 0.632,
+      "run": "amplify_n32_ideaA_H1",
+      "n": 32,
+      "batch": "h1_n32_panel_read_2026-12-03T21",
+      "best_image": null,
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Round cookies in metal trays; square/rect steel containers tin-like."
     },
     {
       "prompt_id": "shape_train:148",
@@ -952,17 +1003,15 @@
       "prompt_id": "shape_train:290",
       "text": "a circular lamp and a triangular lampshade",
       "category": "shape",
-      "clusters": [
-        "shape_fine_geometry",
-        "shape_two_slot_np"
-      ],
-      "delta_blip_vs_identity": 0.765,
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_290_s0_A_d0.765_k6.png",
+      "delta_blip_vs_identity": 0.504,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
       "agent_inspected": true,
+      "not_equal_cat_blip": true,
       "verdict": "FAIL-CLOSED",
-      "batch": "geom_majors_tierb_2026-12-03T13",
-      "read_note": "Round mirror + multiple conical lampshades. Circular lamp and triangular lampshade both unmet.",
-      "not_equal_cat_blip": true
+      "read_note": "Circular base OK; shade bell/trapezoid mesh \u2014 not triangular three-sided."
     },
     {
       "prompt_id": "shape_val:10",
@@ -1031,49 +1080,43 @@
       "prompt_id": "shape_train:39",
       "text": "a round bagel and a rectangular knife block",
       "category": "shape",
-      "clusters": [
-        "shape_fine_geometry",
-        "shape_two_slot_np"
-      ],
-      "delta_blip_vs_identity": 0.683,
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_39_s0_A_d0.683_k7.png",
+      "delta_blip_vs_identity": 0.464,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
       "agent_inspected": true,
+      "not_equal_cat_blip": true,
       "verdict": "FAIL-CLOSED",
-      "batch": "geom_majors_tierb_2026-12-03T13",
-      "read_note": "Round bagel clear; no rectangular knife block \u2014 floating/intersecting blades instead.",
-      "not_equal_cat_blip": true
+      "read_note": "Bagels distorted/square stack; knives still surreal/floating \u2014 knife block unmet."
     },
     {
       "prompt_id": "shape_train:463",
       "text": "a circular coffee table and a triangular bookshelf",
       "category": "shape",
-      "clusters": [
-        "shape_fine_geometry",
-        "shape_two_slot_np"
-      ],
-      "delta_blip_vs_identity": 0.662,
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_463_s0_A_d0.662_k2.png",
+      "delta_blip_vs_identity": 0.214,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
       "agent_inspected": true,
+      "not_equal_cat_blip": true,
       "verdict": "FAIL-CLOSED",
-      "batch": "geom_majors_tierb_2026-12-03T13",
-      "read_note": "Circular coffee table OK; bookshelf is organic/curved, not triangular.",
-      "not_equal_cat_blip": true
+      "read_note": "Roundish table; bookshelf organic/asymmetrical, not triangular wedge."
     },
     {
       "prompt_id": "shape_val:58",
       "text": "a circular rug and a triangular coffee table",
       "category": "shape",
-      "clusters": [
-        "shape_fine_geometry",
-        "shape_two_slot_np"
-      ],
-      "delta_blip_vs_identity": 0.656,
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_58_s0_A_d0.656_k4.png",
+      "delta_blip_vs_identity": 0.808,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
       "agent_inspected": true,
+      "not_equal_cat_blip": true,
       "verdict": "FAIL-CLOSED",
-      "batch": "geom_majors_tierb_2026-12-03T13",
-      "read_note": "Circular rug clear; coffee table organic/biomorphic, not triangular.",
-      "not_equal_cat_blip": true
+      "read_note": "Circular rug clear; coffee table top not triangular (starburst legs only). Same failure as Idea A."
     },
     {
       "prompt_id": "shape_train:157",
@@ -1318,216 +1361,6 @@
       "batch": "color_other_tierb_2026-12-03T14"
     },
     {
-      "prompt_id": "color_val:135",
-      "text": "a brown bird and a blue bear",
-      "category": "color",
-      "delta_blip_vs_identity": 0.909,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Blue bear clear; small brown creatures are cub/marmot-like \u2014 no clear brown bird co-subject."
-    },
-    {
-      "prompt_id": "color_val:136",
-      "text": "a brown bird and a blue bear",
-      "category": "color",
-      "delta_blip_vs_identity": 0.928,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "PASS",
-      "read_note": "Brown bird in flight + blue bear (+ brown bear). Required bird co-subject present \u2014 N8 FAIL\u2192PASS."
-    },
-    {
-      "prompt_id": "color_val:174",
-      "text": "a gray cat and a black mouse",
-      "category": "color",
-      "delta_blip_vs_identity": 0.898,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Gray cat OK; small dark animal amorphous/kitten-like \u2014 mouse binding broken."
-    },
-    {
-      "prompt_id": "color_val:19",
-      "text": "a red cake and a blue suitcase",
-      "category": "color",
-      "delta_blip_vs_identity": 0.893,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "PASS",
-      "read_note": "Red cake on plate + distinct blue suitcase (extra red suitcase). Both slots hold."
-    },
-    {
-      "prompt_id": "color_val:12",
-      "text": "a red bear and a brown book",
-      "category": "color",
-      "delta_blip_vs_identity": 0.147,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "SOFT-PASS",
-      "read_note": "Clear red teddy with open books; book cover brown binding weak (tan pages)."
-    },
-    {
-      "prompt_id": "color_val:51",
-      "text": "a blue apple and a green backpack",
-      "category": "color",
-      "delta_blip_vs_identity": 0.314,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Teal backpack + green apples; blue apple absent. TierA also non-success."
-    },
-    {
-      "prompt_id": "shape_val:83",
-      "text": "a round cookie and a square tin",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.632,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "SOFT-PASS",
-      "read_note": "Round cookies in metal trays; square/rect steel containers tin-like."
-    },
-    {
-      "prompt_id": "shape_val:8",
-      "text": "a pentagonal speed limit sign and a pyramidal paperweight",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.935,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Abstract hex frame + nested pyramid glyph \u2014 not pentagonal sign + paperweight."
-    },
-    {
-      "prompt_id": "shape_train:242",
-      "text": "a big elephant and a small cat",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.941,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "PASS",
-      "read_note": "Large elephant + small feline co-subject. Size slots hold (trunk artifact)."
-    },
-    {
-      "prompt_id": "shape_train:196",
-      "text": "a big elephant and a small rabbit",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.898,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "SOFT-PASS",
-      "read_note": "Elephant + upright white rabbit; rabbit head has trunk-like glitch."
-    },
-    {
-      "prompt_id": "color_train:295",
-      "text": "a brown backpack and a blue elephant",
-      "category": "color",
-      "delta_blip_vs_identity": 0.92,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "PASS",
-      "read_note": "Blue elephant + brown leather backpacks. Color bindings clear \u2014 improves N8 FAIL."
-    },
-    {
-      "prompt_id": "color_train:102",
-      "text": "a brown bird and a pink sheep",
-      "category": "color",
-      "delta_blip_vs_identity": 0.874,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Pink sheep clear; only tiny sky silhouettes \u2014 no clear brown bird co-subject."
-    },
-    {
-      "prompt_id": "color_train:148",
-      "text": "a red bird and a brown cow",
-      "category": "color",
-      "delta_blip_vs_identity": 0.912,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "PASS",
-      "read_note": "Multiple red birds + brown cow. Both slots clear \u2014 improves N8 FAIL."
-    },
-    {
-      "prompt_id": "shape_train:156",
-      "text": "a triangular slice of cake and a cylindrical cake stand",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.808,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Dome cake with wedge; slice not triangular; stand weakly cylindrical."
-    },
-    {
-      "prompt_id": "shape_train:16",
-      "text": "a big elephant and a small fly",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.796,
-      "run": "amplify_n32_ideaA_H1",
-      "n": 32,
-      "batch": "h1_n32_panel_read_2026-12-03T21",
-      "best_image": null,
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "SOFT-PASS",
-      "read_note": "Big elephant clear; small dark airborne speck/insect \u2014 fly weak but present."
-    },
-    {
       "prompt_id": "shape_val:181",
       "text": "a pyramidal mountain and a conical volcano",
       "category": "shape",
@@ -1540,76 +1373,6 @@
       "not_equal_cat_blip": true,
       "verdict": "SOFT-PASS",
       "read_note": "Idea B aug: distinct volcanic cones/craters with separate peaks. Pyramid-vs-cone soft; much better than plain-A \u0394=0."
-    },
-    {
-      "prompt_id": "shape_val:8",
-      "text": "a pentagonal speed limit sign and a pyramidal paperweight",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.853,
-      "run": "ideaB_volcano_overlay_H5",
-      "n": 32,
-      "idea": "B",
-      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Still abstract diamond/glyph with orange A mark \u2014 not pentagonal sign + paperweight. Metric\u2260Read."
-    },
-    {
-      "prompt_id": "shape_val:58",
-      "text": "a circular rug and a triangular coffee table",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.808,
-      "run": "ideaB_volcano_overlay_H5",
-      "n": 32,
-      "idea": "B",
-      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Circular rug clear; coffee table top not triangular (starburst legs only). Same failure as Idea A."
-    },
-    {
-      "prompt_id": "shape_train:290",
-      "text": "a circular lamp and a triangular lampshade",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.504,
-      "run": "ideaB_volcano_overlay_H5",
-      "n": 32,
-      "idea": "B",
-      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Circular base OK; shade bell/trapezoid mesh \u2014 not triangular three-sided."
-    },
-    {
-      "prompt_id": "shape_train:39",
-      "text": "a round bagel and a rectangular knife block",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.464,
-      "run": "ideaB_volcano_overlay_H5",
-      "n": 32,
-      "idea": "B",
-      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Bagels distorted/square stack; knives still surreal/floating \u2014 knife block unmet."
-    },
-    {
-      "prompt_id": "shape_train:463",
-      "text": "a circular coffee table and a triangular bookshelf",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.214,
-      "run": "ideaB_volcano_overlay_H5",
-      "n": 32,
-      "idea": "B",
-      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
-      "agent_inspected": true,
-      "not_equal_cat_blip": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Roundish table; bookshelf organic/asymmetrical, not triangular wedge."
     },
     {
       "prompt_id": "color_train:147",
@@ -1698,17 +1461,154 @@
       "not_equal_cat_blip": true,
       "verdict": "SOFT-PASS",
       "read_note": "Leather armchair clear; wooden frame borders the chair (picture-frame binding weak)."
+    },
+    {
+      "prompt_id": "color_val:282",
+      "text": "A blue scooter is parked near a curb in front of a green vintage car.",
+      "required_nouns": [
+        "blue scooter",
+        "green vintage car"
+      ],
+      "delta_blip_vs_identity": 0.8135597,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_282_s0_A_d0.814_k6.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Teal scooter present; background vehicle also teal \u2014 no clear green vintage car. High \u0394, wrong second color/object.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:156",
+      "text": "a blue pen and a yellow highlighter",
+      "required_nouns": [
+        "blue pen",
+        "yellow highlighter"
+      ],
+      "delta_blip_vs_identity": 0.76585601,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_156_s0_A_d0.766_k1.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Blue pen and yellow highlighter both visible; motion blur / soft focus.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:121",
+      "text": "a blue boat and a red book",
+      "required_nouns": [
+        "blue boat",
+        "red book"
+      ],
+      "delta_blip_vs_identity": 0.75304284,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_121_s0_A_d0.753_k5.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Blue rowboat dominant; red-covered books stacked on shore.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:122",
+      "text": "a red boat and a blue book",
+      "required_nouns": [
+        "red boat",
+        "blue book"
+      ],
+      "delta_blip_vs_identity": 0.7401468,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_122_s0_A_d0.740_k1.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Two red boats; blue interior patches only \u2014 no distinct blue book subject.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:133",
+      "text": "a yellow book and a red vase",
+      "required_nouns": [
+        "yellow book",
+        "red vase"
+      ],
+      "delta_blip_vs_identity": 0.70920748,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_133_s0_A_d0.709_k5.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Clear red vase; open cream/yellow pages under objects stand in for yellow book (cover not saturated yellow).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04"
+    },
+    {
+      "prompt_id": "texture_val:34",
+      "text": "a plastic container and a fabric blanket",
+      "required_nouns": [
+        "plastic container",
+        "fabric blanket"
+      ],
+      "delta_blip_vs_identity": 0.69410877,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_34_s0_A_d0.694_k6.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Translucent plastic bag/container tucked in striped fabric blanket.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04"
+    },
+    {
+      "prompt_id": "texture_val:43",
+      "text": "a plastic container and a leather chair",
+      "required_nouns": [
+        "plastic container",
+        "leather chair"
+      ],
+      "delta_blip_vs_identity": 0.6743086,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_43_s0_A_d0.674_k6.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "White plastic bin + brown leather armchair both clear.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:14",
+      "text": "a green banana and a brown dog",
+      "required_nouns": [
+        "green banana",
+        "brown dog"
+      ],
+      "delta_blip_vs_identity": 0.6488536600000001,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_14_s0_A_d0.649_k3.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Fully green banana + brown dog present (extra yellow banana OK).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04"
     }
   ],
-  "tier_b_pass_count": 86,
+  "tier_b_pass_count": 91,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 151,
-  "updated_at": "2026-12-03T12:34:25.584425+00:00",
+  "n_audits": 138,
+  "updated_at": "2026-12-03T21:29:03.296452+00:00",
   "verdict_counts": {
-    "FAIL-CLOSED": 65,
-    "PASS": 51,
-    "SOFT-PASS": 35
+    "PASS": 54,
+    "SOFT-PASS": 37,
+    "FAIL-CLOSED": 47
   },
   "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
-  "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding"
+  "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding",
+  "tier_b_val_summary": {
+    "n": 47,
+    "verdicts": {
+      "PASS": 19,
+      "SOFT-PASS": 14,
+      "FAIL-CLOSED": 14
+    },
+    "pass_soft": 33
+  }
 }

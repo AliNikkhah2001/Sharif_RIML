@@ -1,0 +1,281 @@
+{
+  "schema": "tierb-val-read-queue-v1",
+  "n_major_val_with_image": 130,
+  "n_unaudited": 92,
+  "n_audited_already": 38,
+  "queue_unaudited_top20": [
+    {
+      "prompt_id": "color_val:282",
+      "category": "color",
+      "text": "A blue scooter is parked near a curb in front of a green vintage car.",
+      "delta_blip_vs_identity": 0.8135597,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_282_s0_A_d0.814_k6.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:156",
+      "category": "color",
+      "text": "a blue pen and a yellow highlighter",
+      "delta_blip_vs_identity": 0.76585601,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_156_s0_A_d0.766_k1.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:121",
+      "category": "color",
+      "text": "a blue boat and a red book",
+      "delta_blip_vs_identity": 0.75304284,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_121_s0_A_d0.753_k5.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:122",
+      "category": "color",
+      "text": "a red boat and a blue book",
+      "delta_blip_vs_identity": 0.7401468,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_122_s0_A_d0.740_k1.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:133",
+      "category": "color",
+      "text": "a yellow book and a red vase",
+      "delta_blip_vs_identity": 0.70920748,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_133_s0_A_d0.709_k5.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "texture_val:34",
+      "category": "texture",
+      "text": "a plastic container and a fabric blanket",
+      "delta_blip_vs_identity": 0.69410877,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_34_s0_A_d0.694_k6.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "texture_val:43",
+      "category": "texture",
+      "text": "a plastic container and a leather chair",
+      "delta_blip_vs_identity": 0.6743086,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_43_s0_A_d0.674_k6.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:14",
+      "category": "color",
+      "text": "a green banana and a brown dog",
+      "delta_blip_vs_identity": 0.6488536600000001,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_14_s0_A_d0.649_k3.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:235",
+      "category": "color",
+      "text": "a red rabbit and a yellow rat",
+      "delta_blip_vs_identity": 0.63379585,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_235_s0_A_d0.634_k4.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "texture_val:22",
+      "category": "texture",
+      "text": "a rubber band and a wooden spoon",
+      "delta_blip_vs_identity": 0.61590061,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_22_s0_A_d0.616_k5.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:68",
+      "category": "color",
+      "text": "a red cup and a blue orange",
+      "delta_blip_vs_identity": 0.6044340500000001,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_68_s0_A_d0.604_k5.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:80",
+      "category": "color",
+      "text": "a red giraffe and a brown train",
+      "delta_blip_vs_identity": 0.5827301599999999,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_80_s0_A_d0.583_k5.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:289",
+      "category": "color",
+      "text": "A traffic light with a smile red light above a green sign.",
+      "delta_blip_vs_identity": 0.57960525,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_289_s0_A_d0.580_k6.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:179",
+      "category": "color",
+      "text": "a green frog and a yellow fly",
+      "delta_blip_vs_identity": 0.5770757999999999,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_179_s0_A_d0.577_k6.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "shape_val:51",
+      "category": "shape",
+      "text": "a spherical ornament and a triangular tree topper",
+      "delta_blip_vs_identity": 0.5759706600000001,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_51_s0_A_d0.576_k4.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "shape_val:73",
+      "category": "shape",
+      "text": "a cubic block and a cylindrical paper towel roll",
+      "delta_blip_vs_identity": 0.57395222,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_73_s0_A_d0.574_k2.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "shape_val:57",
+      "category": "shape",
+      "text": "a spherical basketball and a conical referee hat",
+      "delta_blip_vs_identity": 0.56543136,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_57_s0_A_d0.565_k3.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:94",
+      "category": "color",
+      "text": "a brown banana and a green bear",
+      "delta_blip_vs_identity": 0.54722504,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_94_s0_A_d0.547_k1.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "shape_val:37",
+      "category": "shape",
+      "text": "a round bag and a square box",
+      "delta_blip_vs_identity": 0.53886243,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_37_s0_A_d0.539_k1.png",
+      "prior_audit": null,
+      "needs_read": true
+    },
+    {
+      "prompt_id": "color_val:23",
+      "category": "color",
+      "text": "a brown apple and a green horse",
+      "delta_blip_vs_identity": 0.53800856,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_23_s0_A_d0.538_k1.png",
+      "prior_audit": null,
+      "needs_read": true
+    }
+  ],
+  "queue_audited_val_sample": [
+    {
+      "prompt_id": "shape_val:8",
+      "category": "shape",
+      "text": "a pentagonal speed limit sign and a pyramidal paperweight",
+      "delta_blip_vs_identity": 0.93460968,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_8_s0_A_d0.935_k6.png",
+      "prior_audit": "FAIL-CLOSED",
+      "needs_read": false
+    },
+    {
+      "prompt_id": "color_val:211",
+      "category": "color",
+      "text": "a blue pencil and a yellow notebook",
+      "delta_blip_vs_identity": 0.92364373,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_211_s0_A_d0.924_k5.png",
+      "prior_audit": "SOFT-PASS",
+      "needs_read": false
+    },
+    {
+      "prompt_id": "color_val:81",
+      "category": "color",
+      "text": "a blue boat and a red suitcase",
+      "delta_blip_vs_identity": 0.91869265,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_81_s0_A_d0.919_k1.png",
+      "prior_audit": "SOFT-PASS",
+      "needs_read": false
+    },
+    {
+      "prompt_id": "color_val:124",
+      "category": "color",
+      "text": "a brown cup and a blue elephant",
+      "delta_blip_vs_identity": 0.89945481,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_124_s0_A_d0.899_k7.png",
+      "prior_audit": "PASS",
+      "needs_read": false
+    },
+    {
+      "prompt_id": "shape_val:14",
+      "category": "shape",
+      "text": "a cylindrical candle and a pentagonal candle holder",
+      "delta_blip_vs_identity": 0.89860662,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_14_s0_A_d0.899_k3.png",
+      "prior_audit": "FAIL-CLOSED",
+      "needs_read": false
+    },
+    {
+      "prompt_id": "color_val:174",
+      "category": "color",
+      "text": "a gray cat and a black mouse",
+      "delta_blip_vs_identity": 0.8803858,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_174_s0_A_d0.880_k5.png",
+      "prior_audit": "FAIL-CLOSED",
+      "needs_read": false
+    },
+    {
+      "prompt_id": "texture_val:31",
+      "category": "texture",
+      "text": "a rubber eraser and a metallic door knob",
+      "delta_blip_vs_identity": 0.8771247600000001,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_31_s0_A_d0.877_k3.png",
+      "prior_audit": "FAIL-CLOSED",
+      "needs_read": false
+    },
+    {
+      "prompt_id": "texture_val:10",
+      "category": "texture",
+      "text": "a wooden door and a glass jar",
+      "delta_blip_vs_identity": 0.8750800400000001,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_10_s0_A_d0.875_k7.png",
+      "prior_audit": "PASS",
+      "needs_read": false
+    },
+    {
+      "prompt_id": "color_val:50",
+      "category": "color",
+      "text": "a green apple and a blue backpack",
+      "delta_blip_vs_identity": 0.8596306499999999,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_50_s0_A_d0.860_k5.png",
+      "prior_audit": "PASS",
+      "needs_read": false
+    },
+    {
+      "prompt_id": "color_val:245",
+      "category": "color",
+      "text": "a black white and gold vase sitting on a counter",
+      "delta_blip_vs_identity": 0.85535652,
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_245_s0_A_d0.855_k4.png",
+      "prior_audit": "PASS",
+      "needs_read": false
+    }
+  ],
+  "not_equal_cat_blip": true
+}
