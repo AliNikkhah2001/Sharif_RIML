@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T02:09:05.652949+00:00",
+  "attempt_key": "A|color_val:109|stream0|N8",
+  "prompt_id": "color_val:109",
+  "category": "color",
+  "split": "val",
+  "text": "a green banana and a brown cow",
+  "gen_text": "a green banana and a brown cow",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "green banana",
+    "brown cow"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_109_s0_A/k00.png",
+    "noun_sims": [
+      0.2432360202074051,
+      0.2838321030139923
+    ],
+    "noun_min": 0.2432360202074051,
+    "noun_product": 0.06903819114422172,
+    "blip_slots": [
+      0.7452,
+      0.8594
+    ],
+    "blip_product": 0.64042488
+  },
+  "best": {
+    "k": 7,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_109_s0_A/k07.png",
+    "noun_sims": [
+      0.2720317840576172,
+      0.2536076307296753
+    ],
+    "noun_min": 0.2536076307296753,
+    "noun_product": 0.06898933623801895,
+    "blip_slots": [
+      0.9751,
+      0.9341
+    ],
+    "blip_product": 0.91084091
+  },
+  "delta_blip_vs_identity": 0.27041603000000003,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_109_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_109_s0_A/k07.png",
+  "wall_sec": 18.63907480239868,
+  "generated_dir": "generated/color_val_109_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_109_s0_A_d0.270_k7.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_109_s0_A_identity.png"
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T02:20:19.851644+00:00",
+  "attempt_key": "A|color_val:119|stream0|N8",
+  "prompt_id": "color_val:119",
+  "category": "color",
+  "split": "val",
+  "text": "a green banana and a brown giraffe",
+  "gen_text": "a green banana and a brown giraffe",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "green banana",
+    "brown giraffe"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_119_s0_A/k00.png",
+    "noun_sims": [
+      0.23596829175949097,
+      0.27490729093551636
+    ],
+    "noun_min": 0.23596829175949097,
+    "noun_product": 0.06486940383428319,
+    "blip_slots": [
+      0.8477,
+      0.8829
+    ],
+    "blip_product": 0.74843433
+  },
+  "best": {
+    "k": 7,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_119_s0_A/k07.png",
+    "noun_sims": [
+      0.27085697650909424,
+      0.2573820650577545
+    ],
+    "noun_min": 0.2573820650577545,
+    "noun_product": 0.06971372794921038,
+    "blip_slots": [
+      0.981,
+      0.9047
+    ],
+    "blip_product": 0.8875107
+  },
+  "delta_blip_vs_identity": 0.13907636999999995,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_119_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_119_s0_A/k07.png",
+  "wall_sec": 18.370739936828613,
+  "generated_dir": "generated/color_val_119_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_119_s0_A_d0.139_k7.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_119_s0_A_identity.png"
+}
