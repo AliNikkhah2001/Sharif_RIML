@@ -1,8 +1,7 @@
 # GOAL STATUS
 
-Updated: `2026-12-03T22:16:28.707193+00:00`
+Updated: `2026-12-03T22:21:15.523738+00:00`
 
-- **Equal-cat > 0.6135:** NOT MET — **early 12-seed clear-feat decode RUNNING now** (Idea A paused at quota **2199**). Official BLIP will run when adapters stage; then Idea A resumes toward 5000.
-- Stage-from-bank seed-reuse is diagnostic only; this decode uses streams=12 × N=32.
-- Scorer dry-run previously OK. Vast rent blocked (2FA); Kaggle API 403.
-- `not_equal_cat_blip` until official mean is in.
+- **Equal-cat > 0.6135:** NOT MET — early 12-seed decode **in progress** (`campaign/ledger` attempts=8, success=5). Target ~144 Idea A + ~36 Idea B @ N=32 (~1–2h). Then official BLIP via `run_eqcat_early_decode_watch.sh`.
+- **Train-quota Idea A:** paused at **2199 / 5000**; auto-resume after decode+score.
+- Persistence previously **supported**. `not_equal_cat_blip` until official mean.
