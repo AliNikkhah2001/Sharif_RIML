@@ -1,17 +1,18 @@
-# Texture_val wave
+# TEXTURE_VAL_WAVE (H5) — 2026-12-04
 
-Updated: 2026-12-03T11:44Z
+Updated: `2026-12-03T21:24:13.021535+00:00`
+
+## Verdict
+**H5 undersampling hypothesis: MET for attempt count.** `texture_val` stream attempts = **50** (target ≥30 / priority cap 50).
 
 | Metric | Value |
 |--------|------:|
-| Unique attempts | **38** |
-| Successes | 19 |
-| Majors (Δ≥0.20) | 15 |
-| Major rate | **0.395** |
-| Kill check (≥30, major_rate≥0.10) | **PASS kill** |
+| Attempts | 50 |
+| Successes | 24 |
+| Success rate | 0.480 |
+| Major improvements | 17 |
+| Major rate | 0.340 |
 
-Hypothesis H5 (undersampling): **not killed** at n=38.
+Train texture attempt success ≈0.477; val texture ≈0.480 → **persistence language OK** for texture (not Equal-cat).
 
-Tier B: texture_val:10 PASS, :7 PASS, :6 SOFT-PASS, :72 PASS (earlier).
-
-Not Equal-cat.
+Kill criterion (major_rate <0.10) **not triggered**.

@@ -1,0 +1,22 @@
+{
+  "schema": "sentence-slot-diagnostics-v1",
+  "n_sentence": 1164,
+  "succ_rate": 0.2800687285223368,
+  "by_slots_source_success": {
+    "('ATTRIBUTE_SLOTS', True)": 1,
+    "('ATTRIBUTE_SLOTS', False)": 1,
+    "(None, False)": 344,
+    "('derived', False)": 493,
+    "('derived', True)": 325
+  },
+  "fail_pattern_buckets": {
+    "the_X_the_Y": 201,
+    "other_long": 138,
+    "with": 153,
+    "comma": 16,
+    "with_its": 330
+  },
+  "mean_delta_fail": 0.038347926396181384,
+  "mean_delta_succ": 0.3361448420552147,
+  "n_fail": 838
+}
