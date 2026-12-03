@@ -1,9 +1,9 @@
 {
   "schema": "massive-clear-feat-read-queue-ranking-v1",
-  "generated_at": "2026-12-03T12:20:10.489474+00:00",
+  "generated_at": "2026-12-03T12:27:39.557181+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
-  "n_majors_unique": 836,
+  "n_majors_unique": 845,
   "top_k": 40,
   "queue": [
     {
@@ -385,6 +385,34 @@
       "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_109_s0_A_identity.png"
     },
     {
+      "prompt_id": "shape_train:36",
+      "text": "a pentagonal caution sign and a pyramidal trophy",
+      "split": "train",
+      "category": "shape",
+      "delta_blip_vs_identity": 0.6752178099999999,
+      "campaign_read": "FAIL-CLOSED",
+      "amplify_n32_read": null,
+      "hard_noun": true,
+      "priority": 0,
+      "reason": "fail_closed_needs_n32",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_36_s0_A_d0.675_k6.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_36_s0_A_identity.png"
+    },
+    {
+      "prompt_id": "color_train:202",
+      "text": "a pink elephant and a brown giraffe",
+      "split": "train",
+      "category": "color",
+      "delta_blip_vs_identity": 0.65942965,
+      "campaign_read": "FAIL-CLOSED",
+      "amplify_n32_read": null,
+      "hard_noun": true,
+      "priority": 0,
+      "reason": "fail_closed_needs_n32",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_202_s0_A_d0.659_k3.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_202_s0_A_identity.png"
+    },
+    {
       "prompt_id": "color_val:12",
       "text": "a red bear and a brown book",
       "split": "val",
@@ -411,62 +439,6 @@
       "reason": "unaudited_hard_noun_major",
       "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_107_s1_A_d0.835_k7.png",
       "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_107_s1_A_identity.png"
-    },
-    {
-      "prompt_id": "shape_train:42",
-      "text": "a spherical marble and a conical birthday hat",
-      "split": "train",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.68141282,
-      "campaign_read": null,
-      "amplify_n32_read": null,
-      "hard_noun": true,
-      "priority": 1,
-      "reason": "unaudited_hard_noun_major",
-      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_42_s0_A_d0.681_k3.png",
-      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_42_s0_A_identity.png"
-    },
-    {
-      "prompt_id": "shape_train:36",
-      "text": "a pentagonal caution sign and a pyramidal trophy",
-      "split": "train",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.6752178099999999,
-      "campaign_read": null,
-      "amplify_n32_read": null,
-      "hard_noun": true,
-      "priority": 1,
-      "reason": "unaudited_hard_noun_major",
-      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_36_s0_A_d0.675_k6.png",
-      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_36_s0_A_identity.png"
-    },
-    {
-      "prompt_id": "color_train:202",
-      "text": "a pink elephant and a brown giraffe",
-      "split": "train",
-      "category": "color",
-      "delta_blip_vs_identity": 0.65942965,
-      "campaign_read": null,
-      "amplify_n32_read": null,
-      "hard_noun": true,
-      "priority": 1,
-      "reason": "unaudited_hard_noun_major",
-      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_202_s0_A_d0.659_k3.png",
-      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_202_s0_A_identity.png"
-    },
-    {
-      "prompt_id": "shape_train:544",
-      "text": "a spherical snowball and a conical hat",
-      "split": "train",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.64987764,
-      "campaign_read": null,
-      "amplify_n32_read": null,
-      "hard_noun": true,
-      "priority": 1,
-      "reason": "unaudited_hard_noun_major",
-      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_544_s0_A_d0.650_k7.png",
-      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_544_s0_A_identity.png"
     },
     {
       "prompt_id": "shape_train:356",
@@ -565,6 +537,34 @@
       "reason": "unaudited_hard_noun_major",
       "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_38_s0_A_d0.610_k6.png",
       "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_38_s0_A_identity.png"
+    },
+    {
+      "prompt_id": "color_train:83",
+      "text": "a pink bird and a brown elephant",
+      "split": "train",
+      "category": "color",
+      "delta_blip_vs_identity": 0.60600459,
+      "campaign_read": null,
+      "amplify_n32_read": null,
+      "hard_noun": true,
+      "priority": 1,
+      "reason": "unaudited_hard_noun_major",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_83_s0_A_d0.606_k7.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_83_s0_A_identity.png"
+    },
+    {
+      "prompt_id": "color_train:104",
+      "text": "a red bird and a brown sheep",
+      "split": "train",
+      "category": "color",
+      "delta_blip_vs_identity": 0.6020538800000002,
+      "campaign_read": null,
+      "amplify_n32_read": null,
+      "hard_noun": true,
+      "priority": 1,
+      "reason": "unaudited_hard_noun_major",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_104_s0_A_d0.602_k3.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_104_s0_A_identity.png"
     }
   ],
   "notes": "Tier-B Read prioritization only. FAIL-CLOSED / hard-noun first. Do not treat queue position as Equal-cat evidence."
