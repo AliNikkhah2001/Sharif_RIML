@@ -110,7 +110,7 @@ _MATERIAL_NOUN = re.compile(
     re.IGNORECASE,
 )
 _COLOR = (
-    r"black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver"
+    r"black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver|tan"
 )
 _COLOR_SPATIAL = re.compile(
     rf"\b(?:a|an|some|the|a large|a very small)\s+"
@@ -186,6 +186,47 @@ def derive_slots(text: str) -> list[str]:
     )
     if m:
         return [m.group(1).strip().lower(), m.group(2).strip().lower()]
+    # "A tan bath tub sits empty in a white, clean bathroom."
+    m = re.search(
+        rf"\b((?:{_COLOR})\s+[a-zA-Z\-]+(?:\s+[a-zA-Z\-]+)?)"
+        r"\s+sits\s+(?:empty\s+)?in\s+(?:a|an)\s+"
+        rf"((?:{_COLOR})\b)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        return [m.group(1).strip().lower(), f"{m.group(2).strip().lower()} bathroom"]
+    # "two women ... one with a black shirt the other blue"
+    m = re.search(
+        rf"one with (?:a|an)\s+((?:{_COLOR})\s+[a-zA-Z\-]+)\s+the other\s+((?:{_COLOR}))\b",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        noun = m.group(1).strip().split()[-1].lower()
+        return [m.group(1).strip().lower(), f"{m.group(2).strip().lower()} {noun}"]
+    # "A wood framed mirror hangs over a silver, square sink ..."
+    m = re.search(
+        r"\b((?:wood|wooden|metallic|silver|glass)\s+framed\s+[a-zA-Z\-]+)"
+        r".{0,40}?"
+        rf"((?:{_COLOR}|silver)\s*,?\s*(?:square\s+)?[a-zA-Z\-]+)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        left = re.sub(r"\s+", " ", m.group(1).strip().lower())
+        right = re.sub(r"\s*,\s*", " ", m.group(2).strip().lower())
+        return [left, right]
+    # "The fluffy clouds drift over the glassy lake."
+    m = re.search(
+        r"\b((?:fluffy|glassy|metallic|wooden|plastic|leather|rubber|fabric)\s+[a-zA-Z\-]+)"
+        r".{0,40}?"
+        r"\b((?:fluffy|glassy|metallic|wooden|plastic|leather|rubber|fabric)\s+[a-zA-Z\-]+)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m and m.group(1).lower() != m.group(2).lower():
+        return [m.group(1).strip().lower(), m.group(2).strip().lower()]
     # "Some yellow objects are floating in red liquid in a jar."
     m = re.search(
         r"\b((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver)\s+[a-zA-Z\-]+)"
@@ -199,9 +240,42 @@ def derive_slots(text: str) -> list[str]:
     raise ValueError(f"cannot derive slots from prompt: {text!r}")
 
 
-def slots_for_prompt(prompt_id: str, text: str) -> list[str]:
+def load_overlay(path: Path | None) -> dict[str, dict]:
+    """Map prompt_id (+ gate_alias) → overlay entry for Idea B gen_text."""
+    if path is None or not path.is_file():
+        return {}
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    overlays = raw.get("overlays") or {}
+    by_id: dict[str, dict] = {}
+    for pid, entry in overlays.items():
+        if not isinstance(entry, dict):
+            continue
+        by_id[pid] = entry
+        alias = entry.get("gate_alias")
+        if isinstance(alias, str) and alias:
+            by_id[alias] = entry
+    return by_id
+
+
+def _attribute_slots_for(prompt_id: str) -> list[str] | None:
     if prompt_id in ATTRIBUTE_SLOTS:
         return list(ATTRIBUTE_SLOTS[prompt_id])
+    # Historical gate shape_val:181 ↔ CompBench 0-based shape_val:180
+    if prompt_id.endswith(":181"):
+        alt = prompt_id[:-3] + "180"
+        if alt in ATTRIBUTE_SLOTS:
+            return list(ATTRIBUTE_SLOTS[alt])
+    if prompt_id.endswith(":180"):
+        alt = prompt_id[:-3] + "181"
+        if alt in ATTRIBUTE_SLOTS:
+            return list(ATTRIBUTE_SLOTS[alt])
+    return None
+
+
+def slots_for_prompt(prompt_id: str, text: str) -> list[str]:
+    slots = _attribute_slots_for(prompt_id)
+    if slots is not None:
+        return slots
     return derive_slots(text)
 
 
@@ -454,7 +528,9 @@ def slim_cand(c: dict) -> dict:
     }
 
 
-def expand_gen_text(text: str, idea: str) -> str:
+def expand_gen_text(text: str, idea: str, overlay_entry: dict | None = None) -> str:
+    if overlay_entry and isinstance(overlay_entry.get("gen_text"), str) and overlay_entry["gen_text"].strip():
+        return overlay_entry["gen_text"].strip()
     if idea == "B":
         return (
             f"{text}, each mentioned object clearly shows its stated attribute, "
@@ -478,10 +554,15 @@ def process_prompt(
     out: Path,
     blip_device: str,
     stream: int = 0,
+    overlay_by_id: dict[str, dict] | None = None,
 ) -> tuple[dict, object]:
     prompt_id = row["prompt_id"]
     text = GATE_TEXT.get(prompt_id, row["text"])
-    gen_text = expand_gen_text(text, args.idea)
+    overlay_entry = (overlay_by_id or {}).get(prompt_id)
+    if overlay_entry and isinstance(overlay_entry.get("original_text"), str) and overlay_entry["original_text"].strip():
+        # Score original CompBench wording; generate with overlay gen_text when present.
+        text = overlay_entry["original_text"].strip()
+    gen_text = expand_gen_text(text, args.idea, overlay_entry)
     slots = slots_for_prompt(prompt_id, text)
     key = attempt_key(prompt_id, stream, args.n, args.idea)
     gen_dir = out / "generated" / f"{safe_id(prompt_id)}_s{stream}_{args.idea}"
@@ -559,7 +640,9 @@ def process_prompt(
         "idea": args.idea,
         "stream": stream,
         "slots": slots,
-        "slots_source": "ATTRIBUTE_SLOTS" if prompt_id in ATTRIBUTE_SLOTS else "derived",
+        "slots_source": ("ATTRIBUTE_SLOTS" if _attribute_slots_for(prompt_id) is not None else "derived"),
+        "overlay_used": bool(overlay_entry),
+        "gen_text_source": "overlay" if overlay_entry and overlay_entry.get("gen_text") else args.idea,
         "n": args.n,
         "shortlist": args.shortlist,
         "delta_min": args.delta_min,
@@ -625,6 +708,18 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--idea", default="A", choices=("A", "B", "C", "D"))
     ap.add_argument("--max-prompts", type=int, default=None)
     ap.add_argument("--seed", type=int, default=BASE_SEED)
+    ap.add_argument(
+        "--prompt-ids",
+        type=str,
+        default="",
+        help="Comma-separated prompt_ids; if set, only these ids (idle amplify / Idea B). Does not invent prompts.",
+    )
+    ap.add_argument(
+        "--overlay-json",
+        type=Path,
+        default=None,
+        help="Idea B attribute_slots_overlay.json (gen_text + score original slots)",
+    )
     return ap.parse_args()
 
 
@@ -638,6 +733,29 @@ def main() -> None:
 
     completed, n_success, n_success_total = read_ledger(ledger_path)
     bank = load_prompt_bank(args.split)
+    overlay_by_id = load_overlay(args.overlay_json)
+    want_ids = {x.strip() for x in str(args.prompt_ids or "").split(",") if x.strip()}
+    if want_ids:
+        by_id = {r["prompt_id"]: r for r in bank}
+        filtered = []
+        for pid in want_ids:
+            if pid in by_id:
+                filtered.append(by_id[pid])
+            elif pid in GATE_TEXT:
+                cat = pid.split("_", 1)[0]
+                sp = "val" if "_val:" in pid else "train"
+                filtered.append(
+                    {
+                        "prompt_id": pid,
+                        "category": cat,
+                        "split": sp if sp in ("train", "val") else "val",
+                        "text": GATE_TEXT[pid],
+                        "line": -1,
+                    }
+                )
+            else:
+                raise SystemExit(f"unknown --prompt-ids entry (not in CompBench bank/GATE): {pid}")
+        bank = filtered
     train_rows = [r for r in bank if r["split"] == "train"]
     val_rows = [r for r in bank if r["split"] == "val"]
     train_rows.sort(key=lambda r: (r["category"], r["line"]))
@@ -715,6 +833,8 @@ def main() -> None:
         seen.add(k)
         merged.append(item)
     queue = merged
+    if want_ids:
+        queue = [(r, s) for (r, s) in queue if r["prompt_id"] in want_ids]
 
     if args.max_prompts is not None:
         queue = queue[: args.max_prompts]
@@ -796,6 +916,7 @@ def main() -> None:
                 out=out,
                 blip_device=args.blip_device,
                 stream=stream,
+                overlay_by_id=overlay_by_id,
             )
         except Exception as exc:
             record = {

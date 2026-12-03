@@ -1,14 +1,29 @@
 {
   "schema": "attribute-slots-overlay-v1",
-  "note": "Idea B narrow overlays; score original CompBench slots",
+  "note": "Idea B narrow overlays; score original CompBench slots. shape_val:180 is CompBench 0-based line; shape_val:181 is historical GATE alias (same text).",
   "overlays": {
-    "shape_val:180": {
-      "gate_alias": "shape_val:181",
-      "note": "CompBench 0-based line 180 == historical gate shape_val:181 (1-based)",
+    "shape_val:181": {
+      "compbench_0based": "shape_val:180",
+      "note": "CompBench 0-based line 180 == historical gate shape_val:181 (1-based). Ledger uses shape_val:181.",
       "original_text": "a pyramidal mountain and a conical volcano",
       "gen_text": "a pyramidal mountain next to a separate conical volcano with a crater cone, distinct peaks",
       "score_slots_from": "original",
       "idea": "B",
+      "n": 32,
+      "shortlist": 8,
+      "streams": 1,
+      "kill": "wrong_object_read"
+    },
+    "shape_val:180": {
+      "gate_alias": "shape_val:181",
+      "note": "Alias of shape_val:181 for bank line indexing",
+      "original_text": "a pyramidal mountain and a conical volcano",
+      "gen_text": "a pyramidal mountain next to a separate conical volcano with a crater cone, distinct peaks",
+      "score_slots_from": "original",
+      "idea": "B",
+      "n": 32,
+      "shortlist": 8,
+      "streams": 1,
       "kill": "wrong_object_read"
     }
   }

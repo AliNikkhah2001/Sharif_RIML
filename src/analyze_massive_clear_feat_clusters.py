@@ -555,6 +555,139 @@ def build_cluster_performance(
     }
 
 
+
+def write_read_queue_ranking(
+    rows: list[dict[str, Any]],
+    read_audit: dict[str, Any] | None,
+    path: Path,
+    *,
+    top_k: int = 40,
+) -> dict[str, Any]:
+    """CPU-only Tier-B Read queue: prioritize FAIL-CLOSED / unaudited hard nouns / high-Δ majors.
+
+    Not Equal-cat. Does not claim beat of 0.6135.
+    """
+    audits = (read_audit or {}).get("audits") or []
+    by_pid: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for a in audits:
+        pid = a.get("prompt_id")
+        if pid:
+            by_pid[str(pid)].append(a)
+
+    hard_noun_re = re.compile(
+        r"\b(bird|mouse|cake|volcano|tin|cricket|elephant|pentagonal|pyramidal|conical)\b",
+        re.I,
+    )
+
+    # latest successful major per prompt_id
+    best_by_pid: dict[str, dict[str, Any]] = {}
+    for r in rows:
+        if not r.get("success") or not r.get("major_improvement"):
+            continue
+        pid = str(r.get("prompt_id") or "")
+        d = r.get("delta_blip_vs_identity")
+        if not isinstance(d, (int, float)):
+            continue
+        prev = best_by_pid.get(pid)
+        if prev is None or float(d) > float(prev.get("delta_blip_vs_identity") or -1):
+            best_by_pid[pid] = r
+
+    ranked: list[dict[str, Any]] = []
+    for pid, r in best_by_pid.items():
+        audits_pid = by_pid.get(pid) or []
+        campaign_audits = [a for a in audits_pid if a.get("run") != "amplify_n32_ideaA"]
+        amplify_audits = [a for a in audits_pid if a.get("run") == "amplify_n32_ideaA"]
+        campaign_v = None
+        for a in campaign_audits:
+            if a.get("verdict"):
+                campaign_v = a.get("verdict")
+                break
+        amplify_v = None
+        for a in amplify_audits:
+            if a.get("verdict"):
+                amplify_v = a.get("verdict")
+                break
+        text = str(r.get("text") or "")
+        hard = bool(hard_noun_re.search(text))
+        # Priority: FAIL-CLOSED unaudited amplify > FAIL-CLOSED > unaudited hard-noun > unaudited high Δ
+        if campaign_v == "FAIL-CLOSED" and amplify_v != "PASS":
+            pri = 0
+            reason = "fail_closed_needs_n32"
+        elif campaign_v == "FAIL-CLOSED" and amplify_v == "PASS":
+            pri = 3
+            reason = "fail_closed_but_amplify_pass"
+        elif not campaign_audits and hard:
+            pri = 1
+            reason = "unaudited_hard_noun_major"
+        elif not campaign_audits:
+            pri = 2
+            reason = "unaudited_major"
+        elif campaign_v in ("PASS", "SOFT-PASS"):
+            pri = 5
+            reason = "already_read_passish"
+        else:
+            pri = 4
+            reason = f"audited_{campaign_v}"
+        ranked.append(
+            {
+                "prompt_id": pid,
+                "text": text,
+                "split": r.get("split"),
+                "category": r.get("category"),
+                "delta_blip_vs_identity": r.get("delta_blip_vs_identity"),
+                "campaign_read": campaign_v,
+                "amplify_n32_read": amplify_v,
+                "hard_noun": hard,
+                "priority": pri,
+                "reason": reason,
+                "best_image_path": r.get("success_image_path") or ((r.get("best") or {}).get("path")),
+                "identity_image_path": r.get("identity_success_image_path")
+                or ((r.get("identity") or {}).get("path")),
+            }
+        )
+    ranked.sort(
+        key=lambda x: (
+            x["priority"],
+            -float(x.get("delta_blip_vs_identity") or 0),
+            str(x["prompt_id"]),
+        )
+    )
+    top = ranked[:top_k]
+    payload = {
+        "schema": "massive-clear-feat-read-queue-ranking-v1",
+        "generated_at": _now(),
+        "not_equal_cat_blip": True,
+        "equal_cat_blip_claimed": False,
+        "n_majors_unique": len(ranked),
+        "top_k": top_k,
+        "queue": top,
+        "notes": (
+            "Tier-B Read prioritization only. FAIL-CLOSED / hard-noun first. "
+            "Do not treat queue position as Equal-cat evidence."
+        ),
+    }
+    path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    md_lines = [
+        "# Read queue ranking (Tier B)",
+        "",
+        f"Generated: `{payload['generated_at']}`",
+        "",
+        "**Disclosure:** not Equal-cat. Prioritize FAIL-CLOSED / hard-noun majors for human/agent Read.",
+        "",
+        "| rank | priority | reason | prompt_id | Δ | campaign_read | amplify_n32 |",
+        "|-----:|---------:|--------|-----------|--:|---------------|-------------|",
+    ]
+    for i, row in enumerate(top, 1):
+        md_lines.append(
+            f"| {i} | {row['priority']} | `{row['reason']}` | `{row['prompt_id']}` | "
+            f"{float(row['delta_blip_vs_identity']):.3f} | {row.get('campaign_read') or '—'} | "
+            f"{row.get('amplify_n32_read') or '—'} |"
+        )
+    md_lines += ["", f"- n_majors_unique: {len(ranked)}", ""]
+    path.with_suffix(".md").write_text("\n".join(md_lines) + "\n", encoding="utf-8")
+    return payload
+
+
 def write_cluster_md(data: dict[str, Any], path: Path) -> None:
     yt = data["yield_table"]
     tr = data["transfer"]
@@ -656,8 +789,7 @@ def write_cluster_md(data: dict[str, Any], path: Path) -> None:
         "1. **Raise N / diversify streams on hard nouns** — dominant fail class is `best_equals_identity` "
         "(BoN never beats k0). Amplify N=32 already flipped `color_val:136` bird to Read PASS; streams still "
         "skew stream0≫stream1≫2 (6 configured, 3 observed).",
-        "2. **Rebalance sampling toward `texture_val`** — attempts=5 (n_thin); transfer gap is not estimable. "
-        "Keep official CompBench prompts; change stream/schedule weights only.",
+        "2. **Keep texture_val streams warm** — H5 ≥30 already met in this snapshot; continue stream≥1 on low-yield texture `best_equals_identity` ids only (stock CompBench). ",
         "3. **Expand `derive_slots` / ATTRIBUTE_SLOTS for sentence prompts** — 137 `cannot_derive_slots` "
         "(spatial/copular sentences); watchdog already retries these keys after parser fixes.",
         "4. **Per-slot gate / min-slot objective** — 318 `slot_gate_fail_despite_delta` + 109 `slot_gate_fail`: "
@@ -786,6 +918,8 @@ def main() -> int:
     bw_json.write_text(json.dumps(best_worst, indent=2) + "\n", encoding="utf-8")
     write_cluster_md(cluster, cluster_md)
     write_best_worst_md(best_worst, bw_md)
+    rq_json = analysis / "READ_QUEUE_RANKING.json"
+    write_read_queue_ranking(rows, read_audit, rq_json, top_k=40)
 
     print(
         json.dumps(
@@ -796,6 +930,8 @@ def main() -> int:
                     str(tax_json),
                     str(bw_json),
                     str(bw_md),
+                    str(rq_json),
+                    str(rq_json.with_suffix(".md")),
                 ],
                 "n_rows": len(rows),
                 "n_failure_classes": len(taxonomy["classes"]),
