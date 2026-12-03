@@ -21,7 +21,7 @@ while true; do
   LOG="$LOGDIR/campaign_ideaA_$(date -u +%Y%m%dT%H%M%SZ).log"
   echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) launching campaign -> $LOG" | tee -a "$LOGDIR/watchdog.log"
   flock -n "$LOCK" "$PY" -u src/massive_clear_feat_campaign.py \
-    --split all --streams 3 --n 8 --shortlist 4 --idea A \
+    --split all --streams 6 --n 8 --shortlist 4 --idea A \
     --blip-device cpu --device cuda --target-successes 5000 \
     --out "$OUT" >>"$LOG" 2>&1 || true
   echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) campaign exited; sleep 15 then restart if needed" | tee -a "$LOGDIR/watchdog.log"
