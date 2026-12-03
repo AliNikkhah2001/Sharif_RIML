@@ -1,30 +1,29 @@
 # Breakthrough interim — massive clear-feat (not Equal-cat)
 
-Updated: 2026-12-03T10:01Z
+Updated: 2026-12-03T10:08Z
 
 ## Tier A (BLIP-rr labeled) — live
 
-- successes: **~1045 / 5000** (~45% attempt yield)
-- majors: ~666 (val majors ~110)
-- val attempts: ~388 · train/val success rates ~0.45 / ~0.41
-- **Val persistence:** `supported` — majors persist on held-out prompts at similar rates
+- successes: **1054 / 5000**
+- majors: 672 (val majors 110)
+- attempts: 2327 · errors 99
+- recent yield ~0.50 · mean wall ~22.1s → ETA ~48.5h to 5k
+- **Val persistence:** `supported`
 
 ## Tier B (Read-validated binding)
 
-- audited PASS/SOFT-PASS count: **6** (of 11 audited; fail-closed when metric lies)
-- Notable PASS: `color_val:136` N=32 bird+blue bear; `color_val:124` brown cup + blue elephant; `color_val:50` green apple + blue backpack
+- PASS/SOFT-PASS: **11** / 19 audits
+- Notable PASS: color_val:136 N=32 bird; color_val:124 cup/elephant; color_val:50 apple/backpack; texture_val:72 tire/bottle; color_val:194 tomato/pepper
+
+## Speedup (2026-12-03)
+
+- Enabled persistent BLIP server (was one-shot reload ~19s/prompt → ~10.3s/prompt).
+- `load_blip` always uses local weight; hashed `vqa.yaml` left pristine for Equal-cat dry-run.
 
 ## Sealed Equal-cat (>0.6135)
 
-- **Not measured yet.** Local **staging complete**: `dry_run_ok: true` — see `EQUAL_CAT_STAGING.md`.
-- Kaggle GPU remaining historically 0 until **2026-12-05**; do not fake Equal-cat from BLIP-rr.
+- **Not measured.** Staging `dry_run_ok: true` — `EQUAL_CAT_STAGING.md`. GPU quota target 2026-12-05.
 
 ## Honesty
 
-`not_equal_cat_blip: true` on all campaign rows. Persistence support is for BLIP-rr success labels, not Equal-cat.
-
-## Ops
-
-- Campaign + watchdog alive under flock; Idea A N=8/shortlist=4; BLIP CPU one-shot.
-- spaCy installed via binary wheels on Python 3.14; `vqa.yaml` restored to pristine pretrained URL for dry-run.
-- Generated PNG prune previously reclaimed ~1.5GB; successes retained.
+`not_equal_cat_blip: true`. Persistence is BLIP-rr labels, not Equal-cat.

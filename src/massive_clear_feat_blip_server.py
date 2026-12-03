@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
-"""Persistent BLIP slot-product server (stdin/stdout JSON lines). Run under .venv-blip."""
+"""Persistent BLIP slot-product server (stdin/stdout JSON lines). Run under .venv-blip.
+
+Stdout is JSON-only. Load chatter and transformers warnings go to stderr.
+"""
 from __future__ import annotations
 
 import json
 import os
 import sys
+import warnings
 from pathlib import Path
 
 os.environ.setdefault("HF_HUB_OFFLINE", "1")
 os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
+os.environ.setdefault("HF_DATASETS_OFFLINE", "1")
 os.environ.setdefault("CUDA_VISIBLE_DEVICES", "")
+warnings.filterwarnings("ignore")
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))

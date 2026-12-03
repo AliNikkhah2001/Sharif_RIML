@@ -13,10 +13,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BLIP_ROOT = ROOT / "data/external/T2I-CompBench/BLIPvqa_eval"
+LOCAL_WEIGHT = ROOT / "data/external/blip/model_base_vqa_capfilt_large.pth"
 
 
 def load_blip(device: str):
+    import contextlib
+    import io
     import os
+    import warnings
 
     import torch
     import yaml
@@ -28,17 +32,29 @@ def load_blip(device: str):
             del sys.modules[key]
     from models.blip_vqa import blip_vqa  # noqa: WPS433
 
+    # Keep hashed configs/vqa.yaml pristine (Equal-cat dry-run expects Google URL).
+    # Always load the local checkpoint for campaign scoring.
+    weight = str(LOCAL_WEIGHT)
+    if not LOCAL_WEIGHT.is_file():
+        raise FileNotFoundError(f"missing local BLIP weight: {LOCAL_WEIGHT}")
+
     prev = Path.cwd()
     os.chdir(BLIP_ROOT)
     try:
         cfg = yaml.load(open("configs/vqa.yaml", "r"), Loader=yaml.Loader)
-        model = blip_vqa(
-            pretrained=cfg["pretrained"],
-            image_size=cfg["image_size"],
-            vit=cfg["vit"],
-            vit_grad_ckpt=cfg["vit_grad_ckpt"],
-            vit_ckpt_layer=cfg["vit_ckpt_layer"],
-        )
+        cfg = dict(cfg)
+        cfg["pretrained"] = weight
+        # blip_vqa prints "load checkpoint from ..." to stdout — silence for server IPC.
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            with contextlib.redirect_stdout(io.StringIO()):
+                model = blip_vqa(
+                    pretrained=weight,
+                    image_size=cfg["image_size"],
+                    vit=cfg["vit"],
+                    vit_grad_ckpt=cfg["vit_grad_ckpt"],
+                    vit_ckpt_layer=cfg["vit_ckpt_layer"],
+                )
     finally:
         os.chdir(prev)
     model = model.to(torch.device(device))

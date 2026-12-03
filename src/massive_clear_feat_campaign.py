@@ -222,7 +222,7 @@ def run_blip_subprocess(slots: list[str], items: list[dict], device: str) -> lis
     if not BLIP_PY.is_file():
         raise FileNotFoundError(f"missing BLIP venv interpreter: {BLIP_PY}")
     # Prefer persistent server to avoid ~8-12s BLIP reload per prompt.
-    if False and BLIP_SERVER.is_file():  # disabled: stdout protocol flaky under transformers warnings
+    if BLIP_SERVER.is_file():  # persistent server; load chatter redirected in load_blip
         if _BLIP_PROC is None or _BLIP_PROC.poll() is not None:
             env = dict(os.environ)
             if not str(device).startswith("cuda"):

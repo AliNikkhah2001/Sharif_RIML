@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-03T10:02Z",
+  "ts": "2026-12-03T10:07Z",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -167,8 +167,38 @@
       "verdict": "FAIL-CLOSED",
       "read_note": "Pick shows rustic wooden door + dusty green glass bottle \u2014 neither rubber band nor metallic desk lamp. High BLIP \u0394, binding absent.",
       "batch": "gallery_live_2026-12-03T13"
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "text": "a rubber tire and a plastic bottle",
+      "delta_blip_vs_identity": 0.82,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_72_s0_A_d0.820_k2.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Clear rubber tires/tire fragments + translucent plastic bottle co-subjects. Texture binding holds.",
+      "batch": "val_majors_2026-12-03T13b"
+    },
+    {
+      "prompt_id": "color_val:19",
+      "text": "a red cake and a blue suitcase",
+      "delta_blip_vs_identity": 0.817,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_19_s0_A_d0.817_k7.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Blue suitcase clear; red foreground object reads as meat/brick slab, not a cake. Do not promote.",
+      "batch": "val_majors_2026-12-03T13b"
+    },
+    {
+      "prompt_id": "color_val:194",
+      "text": "a yellow tomato and a red pepper",
+      "delta_blip_vs_identity": 0.795,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_194_s0_A_d0.795_k2.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Multiple yellow tomatoes + small red chili peppers. Both color-object bindings clear.",
+      "batch": "val_majors_2026-12-03T13b"
     }
   ],
-  "tier_b_pass_count": 9,
-  "tier_a_metric_successes_at_audit": 1046
+  "tier_b_pass_count": 11,
+  "tier_a_metric_successes_at_audit": 1049
 }
