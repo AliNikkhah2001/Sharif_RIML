@@ -789,10 +789,46 @@
       "verdict": "FAIL-CLOSED",
       "note": "Ornate gold/blue clock; no gold cake.",
       "ts": "2026-12-03T12:30:14.433398+00:00"
+    },
+    {
+      "prompt_id": "shape_val:25",
+      "text": "a spherical balloon and a conical party hat",
+      "delta": 0.634,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_25_s0_A_d0.634_k2.png",
+      "verdict": "PASS",
+      "note": "Spherical balloons + conical fabric/hat forms present.",
+      "ts": "2026-12-03T12:31:18.406450+00:00"
+    },
+    {
+      "prompt_id": "shape_train:639",
+      "text": "The pentagonal rug with its oblong tassels and circular pattern tied together the decor of the spherical bedroom.",
+      "delta": 0.627,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_639_s0_A_d0.627_k1.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Circular daybed/rug room; pentagonal rug / shape bindings not held.",
+      "ts": "2026-12-03T12:31:18.406472+00:00"
+    },
+    {
+      "prompt_id": "shape_val:38",
+      "text": "a spherical ball and a conical party hat",
+      "delta": 0.61,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_38_s0_A_d0.610_k6.png",
+      "verdict": "PASS",
+      "note": "Large sphere + red conical hats clear.",
+      "ts": "2026-12-03T12:31:18.406476+00:00"
+    },
+    {
+      "prompt_id": "color_train:83",
+      "text": "a pink bird and a brown elephant",
+      "delta": 0.606,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_83_s0_A_d0.606_k7.png",
+      "verdict": "SOFT-PASS",
+      "note": "Pink bird + brown elephant present but heavily fused/hybrid anatomy.",
+      "ts": "2026-12-03T12:31:18.406478+00:00"
     }
   ],
-  "tier_b_pass_count": 48,
+  "tier_b_pass_count": 51,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 82,
-  "updated_at": "2026-12-03T12:30:14.433408+00:00"
+  "n_audits": 86,
+  "updated_at": "2026-12-03T12:31:18.406487+00:00"
 }
