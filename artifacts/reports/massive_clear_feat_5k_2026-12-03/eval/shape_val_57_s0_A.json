@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T09:21:46.015112+00:00",
+  "attempt_key": "A|shape_val:57|stream0|N8",
+  "prompt_id": "shape_val:57",
+  "category": "shape",
+  "split": "val",
+  "text": "a spherical basketball and a conical referee hat",
+  "gen_text": "a spherical basketball and a conical referee hat",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "spherical basketball",
+    "conical referee hat"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_57_s0_A/k00.png",
+    "noun_sims": [
+      0.31975552439689636,
+      0.19325748085975647
+    ],
+    "noun_min": 0.19325748085975647,
+    "noun_product": 0.06179514713593459,
+    "blip_slots": [
+      0.8942,
+      0.0771
+    ],
+    "blip_product": 0.06894282
+  },
+  "best": {
+    "k": 3,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_57_s0_A/k03.png",
+    "noun_sims": [
+      0.3315250873565674,
+      0.21322135627269745
+    ],
+    "noun_min": 0.21322135627269745,
+    "noun_product": 0.0706882287645918,
+    "blip_slots": [
+      0.9603,
+      0.6606
+    ],
+    "blip_product": 0.63437418
+  },
+  "delta_blip_vs_identity": 0.56543136,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_57_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_57_s0_A/k03.png",
+  "wall_sec": 19.10042428970337,
+  "generated_dir": "generated/shape_val_57_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_57_s0_A_d0.565_k3.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_57_s0_A_identity.png"
+}

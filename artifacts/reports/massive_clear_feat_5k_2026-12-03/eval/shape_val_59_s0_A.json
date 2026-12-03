@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T09:25:31.232504+00:00",
+  "attempt_key": "A|shape_val:59|stream0|N8",
+  "prompt_id": "shape_val:59",
+  "category": "shape",
+  "split": "val",
+  "text": "a pyramidal paperweight and a pentagonal paperclip holder",
+  "gen_text": "a pyramidal paperweight and a pentagonal paperclip holder",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "pyramidal paperweight",
+    "pentagonal paperclip holder"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_59_s0_A/k00.png",
+    "noun_sims": [
+      0.3083939552307129,
+      0.3275238871574402
+    ],
+    "noun_min": 0.3083939552307129,
+    "noun_product": 0.10100638699302067,
+    "blip_slots": [
+      0.9851,
+      0.7207
+    ],
+    "blip_product": 0.70996157
+  },
+  "best": {
+    "k": 1,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_59_s0_A/k01.png",
+    "noun_sims": [
+      0.3222995400428772,
+      0.3449218273162842
+    ],
+    "noun_min": 0.3222995400428772,
+    "noun_product": 0.1111681462947871,
+    "blip_slots": [
+      0.9749,
+      0.9892
+    ],
+    "blip_product": 0.9643710799999999
+  },
+  "delta_blip_vs_identity": 0.2544095099999999,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_59_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_59_s0_A/k01.png",
+  "wall_sec": 18.69346857070923,
+  "generated_dir": "generated/shape_val_59_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_59_s0_A_d0.254_k1.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_59_s0_A_identity.png"
+}
