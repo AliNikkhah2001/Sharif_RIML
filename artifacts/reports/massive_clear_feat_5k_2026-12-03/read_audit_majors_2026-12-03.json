@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-03T12:00Z",
+  "ts": "2026-12-03T13:19:29.685584+00:00",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -915,10 +915,328 @@
       "verdict": "PASS",
       "note": "Metallic key on leather garment/surface \u2014 both materials clear.",
       "ts": "2026-12-03T12:34:25.584416+00:00"
+    },
+    {
+      "prompt_id": "shape_train:153",
+      "text": "a cubic block and a cylindrical candle",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.787,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_153_s0_A_d0.787_k3.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Cubic/blocky stone forms present; candles are square-based stubs, not cylindrical. Cylinder binding broken despite high \u0394.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_train:285",
+      "text": "a diamond engagement ring and a round necklace",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.771,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_285_s0_A_d0.771_k2.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Diamond halo ring-like jewelry clear; chain fused into setting \u2014 no separable round necklace co-subject.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_train:290",
+      "text": "a circular lamp and a triangular lampshade",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.765,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_290_s0_A_d0.765_k6.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Round mirror + multiple conical lampshades. Circular lamp and triangular lampshade both unmet.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_val:10",
+      "text": "a diamond brooch and a teardrop bracelet",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.748,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_10_s0_A_d0.748_k5.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Diamond necklace suite with leaf/teardrop drops; no clear brooch+bracelet pair as two slots.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_train:468",
+      "text": "a cubic die and a diamond game board",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.723,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_468_s0_A_d0.723_k6.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Abstract crystalline cube on platform; diamond floor tiles \u2260 diamond game board; die pips absent.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_train:552",
+      "text": "an oval rug and a square cushion",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry"
+      ],
+      "delta_blip_vs_identity": 0.713,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_552_s0_A_d0.713_k2.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Circular (not oval) rug dominant; no square cushion co-subject (chair blanket only).",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_train:334",
+      "text": "a cubic dice and a cylindrical lipstick",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.701,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_334_s0_A_d0.701_k7.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Two cubes with irregular pip-like marks (dice-ish) + small metallic cylinder. Lipstick identity weak but cylindrical co-object present.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_train:39",
+      "text": "a round bagel and a rectangular knife block",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.683,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_39_s0_A_d0.683_k7.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Round bagel clear; no rectangular knife block \u2014 floating/intersecting blades instead.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_train:463",
+      "text": "a circular coffee table and a triangular bookshelf",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.662,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_463_s0_A_d0.662_k2.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Circular coffee table OK; bookshelf is organic/curved, not triangular.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_val:58",
+      "text": "a circular rug and a triangular coffee table",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.656,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_58_s0_A_d0.656_k4.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Circular rug clear; coffee table organic/biomorphic, not triangular.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_train:157",
+      "text": "a diamond brooch and a cubic jewelry box",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.647,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_157_s0_A_d0.647_k6.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Jeweled object in ornate open box; neither clear diamond-geometry brooch nor cubic box.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_val:53",
+      "text": "a round bagel and a square toaster",
+      "category": "shape",
+      "clusters": [
+        "shape_fine_geometry",
+        "shape_two_slot_np"
+      ],
+      "delta_blip_vs_identity": 0.627,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_53_s0_A_d0.627_k2.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "batch": "geom_majors_tierb_2026-12-03T13",
+      "read_note": "Bagel fused into metallic plate; appliance not a square toaster. Object binding broken.",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "color_train:682",
+      "text": "two women sitting on benches one with a black shirt the other blue",
+      "category": "color",
+      "clusters": [
+        "color_sentence_like"
+      ],
+      "delta_blip_vs_identity": 0.939,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_682_s0_A_d0.939_k7.png",
+      "verdict": "PASS",
+      "read_note": "Two women on bench: left blue shirt, right black shirt. Both color bindings Read-clear.",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "batch": "sentence_like_tierb_2026-12-03T13"
+    },
+    {
+      "prompt_id": "color_train:630",
+      "text": "A bathroom with a white toilet and an orange tub.",
+      "category": "color",
+      "clusters": [
+        "color_sentence_like"
+      ],
+      "delta_blip_vs_identity": 0.871,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_630_s1_A_d0.871_k7.png",
+      "verdict": "PASS",
+      "read_note": "White toilet centered; bright orange tub/basin co-present. Slot colors hold.",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "batch": "sentence_like_tierb_2026-12-03T13"
+    },
+    {
+      "prompt_id": "color_train:597",
+      "text": "A bathroom with red fixtures, a white tiled floor and a black counter.",
+      "category": "color",
+      "clusters": [
+        "color_sentence_like"
+      ],
+      "delta_blip_vs_identity": 0.757,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_597_s1_A_d0.757_k5.png",
+      "verdict": "PASS",
+      "read_note": "Red fixtures (toilet lid/shelf), white tiled floor, black counters all readable.",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "batch": "sentence_like_tierb_2026-12-03T13"
+    },
+    {
+      "prompt_id": "color_train:670",
+      "text": "A blue motorcycle parked next to a red motorcycle on a lush green field.",
+      "category": "color",
+      "clusters": [
+        "color_sentence_like"
+      ],
+      "delta_blip_vs_identity": 0.744,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_670_s0_A_d0.744_k7.png",
+      "verdict": "SOFT-PASS",
+      "read_note": "Two bikes on green field; colors mixed across both (red+blue panels) rather than clean one-blue / one-red wholes.",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "batch": "sentence_like_tierb_2026-12-03T13"
+    },
+    {
+      "prompt_id": "color_train:623",
+      "text": "View of a narrow bathroom with brown vanity and commode with white tile",
+      "category": "color",
+      "clusters": [
+        "color_sentence_like"
+      ],
+      "delta_blip_vs_identity": 0.732,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_623_s1_A_d0.732_k6.png",
+      "verdict": "SOFT-PASS",
+      "read_note": "Brown vanity + white tile OK; toilet present but floating duplicate lid artifact.",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "batch": "sentence_like_tierb_2026-12-03T13"
+    },
+    {
+      "prompt_id": "color_train:574",
+      "text": "A door is open to a white bathroom that has a black garbage back on the floor.",
+      "category": "color",
+      "clusters": [
+        "color_sentence_like"
+      ],
+      "delta_blip_vs_identity": 0.71,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_574_s0_A_d0.710_k7.png",
+      "verdict": "SOFT-PASS",
+      "read_note": "White bathroom/tiles; dark bag-like debris on floor (garbage bag). Scene grimy/BW but bindings present.",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "batch": "sentence_like_tierb_2026-12-03T13"
+    },
+    {
+      "prompt_id": "color_train:580",
+      "text": "a white stoves burners with a green timer and some decorations",
+      "category": "color",
+      "clusters": [
+        "color_sentence_like"
+      ],
+      "delta_blip_vs_identity": 0.71,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_580_s1_A_d0.710_k2.png",
+      "verdict": "SOFT-PASS",
+      "read_note": "White stove-like body + mint-green timer/clock panel; surreal fusion but color slots hold.",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "batch": "sentence_like_tierb_2026-12-03T13"
+    },
+    {
+      "prompt_id": "color_train:696",
+      "text": "A tan dog with sky blue eyes posing for a picture with a man sitting on a chair in the background.",
+      "category": "color",
+      "clusters": [
+        "color_sentence_like"
+      ],
+      "delta_blip_vs_identity": 0.682,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_696_s1_A_d0.682_k2.png",
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Tan dog clear; sky-blue eyes not both clear; man-on-chair background missing/indistinct.",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "batch": "sentence_like_tierb_2026-12-03T13"
     }
   ],
-  "tier_b_pass_count": 58,
+  "tier_b_pass_count": 66,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 96,
-  "updated_at": "2026-12-03T12:34:25.584425+00:00"
+  "n_audits": 116,
+  "updated_at": "2026-12-03T12:34:25.584425+00:00",
+  "verdict_counts": {
+    "FAIL-CLOSED": 50,
+    "PASS": 40,
+    "SOFT-PASS": 26
+  },
+  "last_batch": "sentence_like_tierb_2026-12-03T13",
+  "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding"
 }

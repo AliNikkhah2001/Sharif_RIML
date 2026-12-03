@@ -1,25 +1,25 @@
 # Category / cluster error quantization
 
-Generated: `2026-12-03T13:09:45.883385+00:00` · `not_equal_cat_blip`
+Generated: `2026-12-03T13:19:29.811100+00:00` · `not_equal_cat_blip`
 
 ## By category (Tier A)
 
 | category | attempts | succ_rate | major_rate | err_rate | meanΔ | train_succ | val_succ | val−train |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| color | 1807 | 0.439 | 0.294 | 0.079 | 0.217 | 0.487 | 0.423 | -0.064 |
-| shape | 833 | 0.455 | 0.286 | 0.000 | 0.173 | 0.447 | 0.529 | +0.083 |
-| texture | 768 | 0.488 | 0.284 | 0.026 | 0.186 | 0.502 | 0.490 | -0.012 |
+| color | 1826 | 0.436 | 0.293 | 0.081 | 0.217 | 0.485 | 0.423 | -0.062 |
+| shape | 871 | 0.454 | 0.287 | 0.000 | 0.175 | 0.445 | 0.529 | +0.084 |
+| texture | 769 | 0.488 | 0.283 | 0.026 | 0.186 | 0.501 | 0.490 | -0.012 |
 
 ## Worst clusters (n≥30 attempts)
 
 | cluster | attempts | succ_rate | major_rate | meanΔ |
 |---|---:|---:|---:|---:|
 | `color_other` | 80 | 0.188 | 0.100 | 0.110 |
-| `color_sentence_like` | 316 | 0.316 | 0.206 | 0.193 |
-| `shape_two_slot_np` | 221 | 0.403 | 0.258 | 0.178 |
-| `color_two_slot_np` | 1127 | 0.469 | 0.318 | 0.217 |
-| `shape_fine_geometry` | 610 | 0.475 | 0.297 | 0.172 |
-| `texture_material` | 768 | 0.488 | 0.284 | 0.186 |
+| `color_sentence_like` | 330 | 0.315 | 0.206 | 0.195 |
+| `shape_two_slot_np` | 231 | 0.403 | 0.260 | 0.178 |
+| `color_two_slot_np` | 1132 | 0.467 | 0.316 | 0.216 |
+| `shape_fine_geometry` | 638 | 0.473 | 0.298 | 0.174 |
+| `texture_material` | 769 | 0.488 | 0.283 | 0.186 |
 | `color_rare_noun` | 284 | 0.525 | 0.356 | 0.252 |
 
 ## Best clusters (n≥30)
@@ -27,11 +27,11 @@ Generated: `2026-12-03T13:09:45.883385+00:00` · `not_equal_cat_blip`
 | cluster | attempts | succ_rate | major_rate |
 |---|---:|---:|---:|
 | `color_rare_noun` | 284 | 0.525 | 0.356 |
-| `texture_material` | 768 | 0.488 | 0.284 |
-| `shape_fine_geometry` | 610 | 0.475 | 0.297 |
-| `color_two_slot_np` | 1127 | 0.469 | 0.318 |
-| `shape_two_slot_np` | 221 | 0.403 | 0.258 |
-| `color_sentence_like` | 316 | 0.316 | 0.206 |
+| `texture_material` | 769 | 0.488 | 0.283 |
+| `shape_fine_geometry` | 638 | 0.473 | 0.298 |
+| `color_two_slot_np` | 1132 | 0.467 | 0.316 |
+| `shape_two_slot_np` | 231 | 0.403 | 0.260 |
+| `color_sentence_like` | 330 | 0.315 | 0.206 |
 | `color_other` | 80 | 0.188 | 0.100 |
 
 ## Tier B Read by category
@@ -39,14 +39,14 @@ Generated: `2026-12-03T13:09:45.883385+00:00` · `not_equal_cat_blip`
 ```json
 {
   "color": {
-    "PASS": 25,
-    "FAIL-CLOSED": 17,
-    "SOFT-PASS": 14
+    "PASS": 28,
+    "FAIL-CLOSED": 18,
+    "SOFT-PASS": 18
   },
   "shape": {
-    "FAIL-CLOSED": 19,
+    "FAIL-CLOSED": 30,
     "PASS": 5,
-    "SOFT-PASS": 5
+    "SOFT-PASS": 6
   },
   "texture": {
     "PASS": 7,
