@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T07:37:15.768246+00:00",
+  "attempt_key": "A|shape_val:1|stream0|N8",
+  "prompt_id": "shape_val:1",
+  "category": "shape",
+  "split": "val",
+  "text": "a pentagonal stop sign and a spherical traffic light",
+  "gen_text": "a pentagonal stop sign and a spherical traffic light",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "pentagonal stop sign",
+    "spherical traffic light"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_1_s0_A/k00.png",
+    "noun_sims": [
+      0.298256516456604,
+      0.2823001742362976
+    ],
+    "noun_min": 0.2823001742362976,
+    "noun_product": 0.08419786656281047,
+    "blip_slots": [
+      0.9729,
+      0.6234
+    ],
+    "blip_product": 0.60650586
+  },
+  "best": {
+    "k": 1,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_1_s0_A/k01.png",
+    "noun_sims": [
+      0.28696209192276,
+      0.29392877221107483
+    ],
+    "noun_min": 0.28696209192276,
+    "noun_product": 0.08434641534997844,
+    "blip_slots": [
+      0.9819,
+      0.8297
+    ],
+    "blip_product": 0.81468243
+  },
+  "delta_blip_vs_identity": 0.20817657,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_1_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_1_s0_A/k01.png",
+  "wall_sec": 18.428860425949097,
+  "generated_dir": "generated/shape_val_1_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_1_s0_A_d0.208_k1.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_1_s0_A_identity.png"
+}

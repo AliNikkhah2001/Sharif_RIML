@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T07:52:09.773113+00:00",
+  "attempt_key": "A|shape_val:9|stream0|N8",
+  "prompt_id": "shape_val:9",
+  "category": "shape",
+  "split": "val",
+  "text": "a diamond ring and a pyramidal ring box",
+  "gen_text": "a diamond ring and a pyramidal ring box",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "diamond ring",
+    "pyramidal ring box"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_9_s0_A/k00.png",
+    "noun_sims": [
+      0.2991662621498108,
+      0.26433855295181274
+    ],
+    "noun_min": 0.26433855295181274,
+    "noun_product": 0.07908117682868365,
+    "blip_slots": [
+      0.9931,
+      0.2265
+    ],
+    "blip_product": 0.22493715
+  },
+  "best": {
+    "k": 3,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_9_s0_A/k03.png",
+    "noun_sims": [
+      0.2884913980960846,
+      0.29163649678230286
+    ],
+    "noun_min": 0.2884913980960846,
+    "noun_product": 0.08413462069257083,
+    "blip_slots": [
+      0.9807,
+      0.9752
+    ],
+    "blip_product": 0.95637864
+  },
+  "delta_blip_vs_identity": 0.7314414899999999,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_9_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_9_s0_A/k03.png",
+  "wall_sec": 18.481410264968872,
+  "generated_dir": "generated/shape_val_9_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_9_s0_A_d0.731_k3.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_9_s0_A_identity.png"
+}

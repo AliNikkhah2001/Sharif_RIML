@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T08:01:27.910474+00:00",
+  "attempt_key": "A|shape_val:14|stream0|N8",
+  "prompt_id": "shape_val:14",
+  "category": "shape",
+  "split": "val",
+  "text": "a cylindrical candle and a pentagonal candle holder",
+  "gen_text": "a cylindrical candle and a pentagonal candle holder",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "cylindrical candle",
+    "pentagonal candle holder"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_14_s0_A/k00.png",
+    "noun_sims": [
+      0.2989722490310669,
+      0.3029389977455139
+    ],
+    "noun_min": 0.2989722490310669,
+    "noun_product": 0.0905703534751936,
+    "blip_slots": [
+      0.9297,
+      0.081
+    ],
+    "blip_product": 0.0753057
+  },
+  "best": {
+    "k": 3,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_14_s0_A/k03.png",
+    "noun_sims": [
+      0.30139756202697754,
+      0.3408036530017853
+    ],
+    "noun_min": 0.30139756202697754,
+    "noun_product": 0.10271739014462611,
+    "blip_slots": [
+      0.9792,
+      0.9946
+    ],
+    "blip_product": 0.97391232
+  },
+  "delta_blip_vs_identity": 0.89860662,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_14_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_14_s0_A/k03.png",
+  "wall_sec": 18.733739852905273,
+  "generated_dir": "generated/shape_val_14_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_14_s0_A_d0.899_k3.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_14_s0_A_identity.png"
+}

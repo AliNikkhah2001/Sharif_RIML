@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T07:50:17.853004+00:00",
+  "attempt_key": "A|shape_val:8|stream0|N8",
+  "prompt_id": "shape_val:8",
+  "category": "shape",
+  "split": "val",
+  "text": "a pentagonal speed limit sign and a pyramidal paperweight",
+  "gen_text": "a pentagonal speed limit sign and a pyramidal paperweight",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "pentagonal speed limit sign",
+    "pyramidal paperweight"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_8_s0_A/k00.png",
+    "noun_sims": [
+      0.2332318127155304,
+      0.2913964092731476
+    ],
+    "noun_min": 0.2332318127155304,
+    "noun_product": 0.0679629127535728,
+    "blip_slots": [
+      0.0488,
+      0.9684
+    ],
+    "blip_product": 0.04725792
+  },
+  "best": {
+    "k": 6,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_8_s0_A/k06.png",
+    "noun_sims": [
+      0.27690768241882324,
+      0.3311481177806854
+    ],
+    "noun_min": 0.27690768241882324,
+    "noun_product": 0.09169745783200511,
+    "blip_slots": [
+      0.987,
+      0.9948
+    ],
+    "blip_product": 0.9818676
+  },
+  "delta_blip_vs_identity": 0.93460968,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_8_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_8_s0_A/k06.png",
+  "wall_sec": 18.429739952087402,
+  "generated_dir": "generated/shape_val_8_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_8_s0_A_d0.935_k6.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_8_s0_A_identity.png"
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T07:54:01.014675+00:00",
+  "attempt_key": "A|shape_val:10|stream0|N8",
+  "prompt_id": "shape_val:10",
+  "category": "shape",
+  "split": "val",
+  "text": "a diamond brooch and a teardrop bracelet",
+  "gen_text": "a diamond brooch and a teardrop bracelet",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "diamond brooch",
+    "teardrop bracelet"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_10_s0_A/k00.png",
+    "noun_sims": [
+      0.29737749695777893,
+      0.23277655243873596
+    ],
+    "noun_min": 0.23277655243873596,
+    "noun_product": 0.06922250851469247,
+    "blip_slots": [
+      0.6512,
+      0.0765
+    ],
+    "blip_product": 0.0498168
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_10_s0_A/k05.png",
+    "noun_sims": [
+      0.29405292868614197,
+      0.24338069558143616
+    ],
+    "noun_min": 0.24338069558143616,
+    "noun_product": 0.07156680632139167,
+    "blip_slots": [
+      0.9738,
+      0.8192
+    ],
+    "blip_product": 0.79773696
+  },
+  "delta_blip_vs_identity": 0.7479201600000001,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_10_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_10_s0_A/k05.png",
+  "wall_sec": 18.64399290084839,
+  "generated_dir": "generated/shape_val_10_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_10_s0_A_d0.748_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_10_s0_A_identity.png"
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T07:55:52.397233+00:00",
+  "attempt_key": "A|shape_val:11|stream0|N8",
+  "prompt_id": "shape_val:11",
+  "category": "shape",
+  "split": "val",
+  "text": "a pentagonal postbox and a pyramidal obelisk",
+  "gen_text": "a pentagonal postbox and a pyramidal obelisk",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "pentagonal postbox",
+    "pyramidal obelisk"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_11_s0_A/k00.png",
+    "noun_sims": [
+      0.2711006700992584,
+      0.26452723145484924
+    ],
+    "noun_min": 0.26452723145484924,
+    "noun_product": 0.07171350970691126,
+    "blip_slots": [
+      0.4133,
+      0.454
+    ],
+    "blip_product": 0.1876382
+  },
+  "best": {
+    "k": 1,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_11_s0_A/k01.png",
+    "noun_sims": [
+      0.2774820327758789,
+      0.29014161229133606
+    ],
+    "noun_min": 0.2774820327758789,
+    "noun_product": 0.08050908437147086,
+    "blip_slots": [
+      0.9288,
+      0.961
+    ],
+    "blip_product": 0.8925768
+  },
+  "delta_blip_vs_identity": 0.7049386,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_11_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_11_s0_A/k01.png",
+  "wall_sec": 18.451820611953735,
+  "generated_dir": "generated/shape_val_11_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_11_s0_A_d0.705_k1.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_11_s0_A_identity.png"
+}
