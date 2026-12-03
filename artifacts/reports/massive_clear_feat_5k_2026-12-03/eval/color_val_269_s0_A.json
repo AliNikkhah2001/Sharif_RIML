@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T06:42:25.429963+00:00",
+  "attempt_key": "A|color_val:269|stream0|N8",
+  "prompt_id": "color_val:269",
+  "category": "color",
+  "split": "val",
+  "text": "two black sheep, a white goat and a white goat in a field",
+  "gen_text": "two black sheep, a white goat and a white goat in a field",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "two black sheep, a white goat",
+    "white goat in a field"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_269_s0_A/k00.png",
+    "noun_sims": [
+      0.2951449155807495,
+      0.24726738035678864
+    ],
+    "noun_min": 0.24726738035678864,
+    "noun_product": 0.07297971010127746,
+    "blip_slots": [
+      0.7706,
+      0.8364
+    ],
+    "blip_product": 0.64452984
+  },
+  "best": {
+    "k": 1,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_269_s0_A/k01.png",
+    "noun_sims": [
+      0.30555546283721924,
+      0.29007473587989807
+    ],
+    "noun_min": 0.29007473587989807,
+    "noun_product": 0.08863392017916638,
+    "blip_slots": [
+      0.9425,
+      0.9652
+    ],
+    "blip_product": 0.909701
+  },
+  "delta_blip_vs_identity": 0.26517115999999996,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_269_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_269_s0_A/k01.png",
+  "wall_sec": 18.364469528198242,
+  "generated_dir": "generated/color_val_269_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_269_s0_A_d0.265_k1.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_269_s0_A_identity.png"
+}
