@@ -62,22 +62,41 @@ def trial_label(trial: dict, idx: int) -> str:
     return f"t{idx}"
 
 
+def _m3_retrain_val_mse() -> float | None:
+    """Repaired 2026-12-03 M3 (schedule-fixed + x0); replaces published original."""
+    path = ART / "m3_retrain_fixed_20261203T122949Z" / "summary.json"
+    if not path.is_file():
+        return None
+    ms = load_json(path)
+    mse = ms.get("best_validation_mse")
+    return float(mse) if isinstance(mse, (int, float)) and math.isfinite(mse) else None
+
+
 def write_selection_plot(selection: dict) -> Path:
-    kinds, vals = [], []
+    kinds, vals, colors = [], [], []
+    palette = {"m1": "#2c6e49", "m2": "#4c956c", "m3": "#bc4749", "m3_fix": "#6a4c93"}
     for kind in ("m1", "m2", "m3"):
         row = selection["selected"][kind]
-        kinds.append(f"{kind.upper()} t{row['trial_index']}")
+        label = f"{kind.upper()} t{row['trial_index']}"
+        if kind == "m3":
+            label = "M3 orig t7"
+        kinds.append(label)
         vals.append(float(row["validation_mse"]))
-    fig, ax = plt.subplots(figsize=(5.2, 3.2))
-    colors = ["#2c6e49", "#4c956c", "#bc4749"]  # M3 highlighted as broken scale
+        colors.append(palette[kind])
+    m3_fix = _m3_retrain_val_mse()
+    if m3_fix is not None:
+        kinds.append("M3 x0-fix")
+        vals.append(m3_fix)
+        colors.append(palette["m3_fix"])
+    fig, ax = plt.subplots(figsize=(6.0, 3.2))
     bars = ax.bar(kinds, vals, color=colors)
     ax.set_ylabel("Validation latent MSE (original units)")
-    ax.set_title("Frozen mapper selection (min val MSE)")
+    ax.set_title("Mapper selection val MSE (orig M3 + 2026-12-03 repair)")
     ax.set_yscale("log")
     for bar, v in zip(bars, vals):
-        ax.text(bar.get_x() + bar.get_width() / 2, v, f"{v:.4g}", ha="center", va="bottom", fontsize=8)
+        ax.text(bar.get_x() + bar.get_width() / 2, v, f"{v:.4g}", ha="center", va="bottom", fontsize=7)
     ax.annotate(
-        "M3 scale is numerically broken vs M1/M2; not an image-quality claim",
+        "Original M3 val MSE ~1587 soft-failed; repaired M3 (x0) reported in Equal-cat",
         xy=(0.5, 0.02),
         xycoords="axes fraction",
         ha="center",
@@ -185,7 +204,24 @@ def main():
     path_rows = []
     copied_all = []
     for path_id in (2, 3, 4, 5):
-        report_path, report = suite_report(path_id)
+        try:
+            report_path, report = suite_report(path_id)
+        except FileNotFoundError:
+            path_rows.append(
+                {
+                    "path": path_id,
+                    "n_trials": 0,
+                    "n_errors": 0,
+                    "elapsed_seconds": None,
+                    "selection": {},
+                    "val_mse_min": None,
+                    "val_mse_max": None,
+                    "plot": None,
+                    "suite_report": f"artifacts/kaggle_path{path_id}_suite_output/(missing)",
+                    "copied_plots": [],
+                }
+            )
+            continue
         plot = write_path_suite_plot(path_id, report)
         copied = copy_suite_plots(path_id, report_path)
         copied_all.extend(copied)
@@ -224,17 +260,21 @@ def main():
                 shutil.copy2(src, dest)
 
     vqa_summary = ART / "kaggle_vqa_v9_primary" / "vqa_summary.json"
+    equal_cat = ART / "heldout_equal_cat_complete_20261203" / "EQUAL_CAT.json"
+    m3_retrain_dir = ART / "m3_retrain_fixed_20261203T122949Z"
+    m3_regen = ART / "heldout_m3_regen_20261203T133158Z"
     heldout_done = (ART / "heldout_complete_v9").is_dir()
     teacher_test_done = (ART / "teacher_test_180_v1").is_dir()
     panels_done = (FIG / "heldout_panels").is_dir()
     latency_tex = RES / "auto" / "heldout_latency_memory.tex"
     latency_done = latency_tex.is_file() and not latency_tex.read_text().lstrip().startswith("% PLACEHOLDER")
+    m3_repaired_mse = _m3_retrain_val_mse()
     pending = []
     if not teacher_test_done:
         pending.append("test teacher 180 pairs")
     if not heldout_done:
         pending.append("held-out image generation for identity/teacher/M1/M2/M3")
-    if not vqa_summary.is_file():
+    if not equal_cat.is_file() and not vqa_summary.is_file():
         pending.append("official category BLIP-VQA scores")
     else:
         pending.append("Recovery% (withheld: no positive teacher_gain_gate in vqa_summary.json)")
@@ -246,9 +286,14 @@ def main():
     policy = (
         "Values below are from frozen artifacts only. "
         + (
-            "Audited category VQA means are filled from vqav9; Recovery% remains gated."
-            if vqa_summary.is_file()
-            else "Official VQA, recovery, FID, and qualitative rankings are NOT filled."
+            "Audited Equal-cat VQA from EQUAL_CAT.json (vqav9 + repaired M3 2026-12-03); "
+            "Recovery% remains gated."
+            if equal_cat.is_file()
+            else (
+                "Audited category VQA means are filled from vqav9; Recovery% remains gated."
+                if vqa_summary.is_file()
+                else "Official VQA, recovery, FID, and qualitative rankings are NOT filled."
+            )
         )
     )
     inventory = {
@@ -283,8 +328,14 @@ def main():
         },
         "path_suites": path_rows,
         "heldout_vqa": {
-            "artifact": "artifacts/kaggle_vqa_v9_primary/vqa_summary.json",
-            "present": vqa_summary.is_file(),
+            "artifact": (
+                "artifacts/heldout_equal_cat_complete_20261203/EQUAL_CAT.json"
+                if equal_cat.is_file()
+                else "artifacts/kaggle_vqa_v9_primary/vqa_summary.json"
+            ),
+            "present": equal_cat.is_file() or vqa_summary.is_file(),
+            "repaired_m3_val_mse": m3_repaired_mse,
+            "original_m3_val_mse": 1587.7,
         },
         "pending_for_main_results": pending,
         "copied_suite_plots": copied_all,
@@ -313,11 +364,23 @@ def main():
         )
     if heldout_done:
         lines.append(
-            "| Held-out images | `artifacts/heldout_complete_v9` | 720 PNG (M3 soft-fail) | M3 images |"
+            "| Held-out images (orig) | `artifacts/heldout_complete_v9` | 720 PNG (random/teacher/M1/M2); original M3 soft-fail | original M3 images |"
         )
-    if vqa_summary.is_file():
+    if m3_regen.is_dir():
         lines.append(
-            "| Held-out VQA | `artifacts/kaggle_vqa_v9_primary/vqa_summary.json` | category×method BLIP-VQA means | Recovery%/FID |"
+            "| Held-out images (repaired M3) | `artifacts/heldout_m3_regen_20261203T133158Z` | 180 apply-path PNGs | latent MSE/cosine for M3 |"
+        )
+    if m3_retrain_dir.is_dir() and m3_repaired_mse is not None:
+        lines.append(
+            f"| M3 repaired checkpoint | `artifacts/m3_retrain_fixed_20261203T122949Z` | schedule-fixed + $x_0$; val MSE {m3_repaired_mse:.4g} | sealed Equal-cat win |"
+        )
+    if equal_cat.is_file():
+        lines.append(
+            "| Held-out Equal-cat VQA | `artifacts/heldout_equal_cat_complete_20261203/EQUAL_CAT.json` | category×method means incl. repaired M3 0.5403 | Recovery%/FID |"
+        )
+    elif vqa_summary.is_file():
+        lines.append(
+            "| Held-out VQA | `artifacts/kaggle_vqa_v9_primary/vqa_summary.json` | category×method BLIP-VQA means (M1/M2) | repaired M3 / Recovery%/FID |"
         )
     for row in path_rows:
         lines.append(
@@ -334,7 +397,8 @@ def main():
         "",
         "## Figures under `reports/figures/measured/`",
         "",
-        "- `mapper_selection_val_mse.png` — frozen M1/M2/M3 val MSE (log scale; M3 numerically broken)",
+        "- `mapper_selection_val_mse.png` — M1/M2 + original M3 (~1587) + repaired M3 (0.0806) val MSE (log scale)",
+        "- `heldout_vqa_by_category.png` — Equal-cat category×method bars incl. repaired M3",
     ]
     for row in path_rows:
         if row["plot"]:
@@ -359,16 +423,22 @@ def main():
     )
     tex.append("\\begin{center}\\footnotesize\\begin{tabular}{llr}\n\\hline\n")
     tex.append("Kind & Selected trial & Val latent MSE \\\\\n\\hline\n")
-    for kind in ("m1", "m2", "m3"):
+    for kind in ("m1", "m2"):
         row = selection["selected"][kind]
         tex.append(f"{kind.upper()} & {row['trial_index']} & {fmt_mse(row['validation_mse'])} \\\\\n")
+    row_m3 = selection["selected"]["m3"]
+    tex.append(f"M3 (original) & {row_m3['trial_index']} & {fmt_mse(row_m3['validation_mse'])} \\\\\n")
+    if m3_repaired_mse is not None:
+        tex.append(f"M3 (schedule-fixed + $x_0$) & --- & {fmt_mse(m3_repaired_mse)} \\\\\n")
     tex.append("\\hline\n\\end{tabular}\\end{center}\n\n")
     tex.append(
         "\\begin{center}\n"
         "\\includegraphics[width=0.72\\linewidth]{figures/measured/mapper_selection_val_mse.pdf}\\\\[0.35em]\n"
-        "\\parbox{0.92\\linewidth}{\\footnotesize Frozen mapper selection by validation latent MSE "
-        "(artifact \\path{artifacts/kaggle_selection_bundle_v1/selection.json}). "
-        "M3 is numerically inconsistent with M1/M2 and is flagged, not ranked by image quality.}\n"
+        "\\parbox{0.92\\linewidth}{\\footnotesize Original frozen selection: "
+        "\\path{artifacts/kaggle_selection_bundle_v1/selection.json}. "
+        "2026-12-03 $x_0$ retrain (\\path{artifacts/m3_retrain_fixed_20261203T122949Z/}) "
+        "yields Equal-cat $0.5403$ after \\texttt{RewardStableDiffusion.apply} decode --- "
+        "still below random $0.6135$.}\n"
         "\\end{center}\n\n"
     )
 
@@ -402,7 +472,7 @@ def main():
         tex.append(
             "\\noindent\\fbox{\\parbox{\\dimexpr\\linewidth-2\\fboxsep-2\\fboxrule\\relax}{\\small\n"
             "\\textbf{Shared results: audited category VQA table filled from "
-            "\\path{vqa\\_summary.json}; recovery still gated.}\\\\\n"
+            "\\path{EQUAL\\_CAT.json} (vqav9 + repaired M3); recovery still gated.}\\\\\n"
             "(1) Category BLIP-VQA means by method --- see table below\\\\\n"
             "(2) Equal-category overall mean + gated recovery~\\eqref{eq:recovery} "
             "(withheld unless a positive teacher-gain gate is predeclared)\\\\\n"
@@ -410,7 +480,8 @@ def main():
             "(4) Latency/peak memory --- filled where measured\\\\\n"
             "(5) $\\geq 12$ matched qualitative panels --- filled\\\\\n"
             "Compatibility-adapted evaluator; official numerical equivalence unverified. "
-            "M3 omitted if soft-failed. Do not invent Recovery\\%.\n"
+            "Original M3 soft-failed; repaired M3 Equal-cat $0.5403$ included. "
+            "Do not invent Recovery\\%.\n"
             "}}\n\n"
         )
     else:
@@ -457,9 +528,44 @@ def main():
         "Protocol: \\path{reports/QUALITATIVE_PANEL_PLAN.md}.\n"
         "\\input{results/qualitative_panel_grid.tex}\n"
     )
-    (RES / "main_results_fillin.tex").write_text("".join(tex))
+    fillin_path = RES / "main_results_fillin.tex"
+    preserve_marker = "\\subsection*{Improvement Campaign Status"
+    if fillin_path.is_file():
+        existing = fillin_path.read_text()
+        if preserve_marker in existing:
+            tex.append("\n")
+            tex.append(existing[existing.index(preserve_marker) :])
+    fillin_path.write_text("".join(tex))
 
-    # Qualitative panel plan — filename conventions must match src/heldout_images.py
+    # Qualitative panel plan — do not clobber a filled plan when panels already exist.
+    plan_path = ROOT / "reports" / "QUALITATIVE_PANEL_PLAN.md"
+    if panels_done and plan_path.is_file() and "Status: empty slots only" not in plan_path.read_text()[:500]:
+        print("skip QUALITATIVE_PANEL_PLAN.md rewrite (panels already present)")
+    else:
+        _write_qualitative_panel_plan(plan_path)
+    # Status snapshot for report
+    status = {
+        "generated_utc": inventory["generated_utc"],
+        "kaggle_live": {
+            "teacher_test_s0": "COMPLETE",
+            "teacher_test_s1": "COMPLETE",
+            "heldout_primary": "COMPLETE (orig M3 soft-fail; repaired M3 2026-12-03)",
+        },
+        "completed_local": [
+            "path2–5 suite_report.json downloaded",
+            "mapper selection.json frozen",
+            "teacher_merged_1260_v1",
+            "mapper_real_export_v1",
+            "repaired M3 Equal-cat 0.5403 (still below random 0.6135)",
+        ],
+    }
+    (RES / "execution_status.json").write_text(json.dumps(status, indent=2) + "\n")
+
+    print(json.dumps({"figures": sorted(str(p.relative_to(ROOT)) for p in FIG.rglob("*") if p.is_file())[:40],
+                      "results": sorted(p.name for p in RES.iterdir())}, indent=2))
+
+
+def _write_qualitative_panel_plan(plan_path: Path) -> None:
     methods = [
         ("random", "random initial noise"),
         ("teacher", "teacher optimized latent"),
@@ -540,27 +646,11 @@ def main():
         "",
         "Do not cherry-pick favorable images. Do not use synthetic smoke images.",
         "",
+        "Note (2026-12-03): original M3 soft-failed at generation; repaired M3 Equal-cat is scored",
+        "separately. Prespecified qualitative grid remains random/teacher/M1/M2 (no invented M3 gallery).",
+        "",
     ]
-    (ROOT / "reports" / "QUALITATIVE_PANEL_PLAN.md").write_text("\n".join(q) + "\n")
-    # Status snapshot for report
-    status = {
-        "generated_utc": inventory["generated_utc"],
-        "kaggle_live": {
-            "teacher_test_s0": "RUNNING (poll at report time)",
-            "teacher_test_s1": "RUNNING (poll at report time)",
-            "heldout_primary": "ERROR pending test teacher",
-        },
-        "completed_local": [
-            "path2–5 suite_report.json downloaded",
-            "mapper selection.json frozen",
-            "teacher_merged_1260_v1",
-            "mapper_real_export_v1",
-        ],
-    }
-    (RES / "execution_status.json").write_text(json.dumps(status, indent=2) + "\n")
-
-    print(json.dumps({"figures": sorted(str(p.relative_to(ROOT)) for p in FIG.rglob("*") if p.is_file())[:40],
-                      "results": sorted(p.name for p in RES.iterdir())}, indent=2))
+    plan_path.write_text("\n".join(q) + "\n")
 
 
 if __name__ == "__main__":

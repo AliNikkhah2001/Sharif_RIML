@@ -33,6 +33,8 @@ class MapperConfig:
     depth: int = 1
     # Extra weight on 1 - cosine(pred_delta, target_delta) for M1; 0 preserves historical MSE-only.
     cosine_weight: float = 0.0
+    # Extra weight on predicted-x0 vs true normalized delta for M3 (helps DDIM stay on-manifold).
+    x0_weight: float = 0.0
     # Zero-init the CNN output conv so training starts at identity (residual learning).
     zero_init_output: bool = False
 
@@ -61,6 +63,8 @@ class MapperConfig:
             raise ValueError("depth must be an integer in [1, 8]")
         if isinstance(self.cosine_weight, bool) or not isinstance(self.cosine_weight, Real) or not math.isfinite(self.cosine_weight) or self.cosine_weight < 0:
             raise ValueError("cosine_weight must be finite and nonnegative")
+        if isinstance(self.x0_weight, bool) or not isinstance(self.x0_weight, Real) or not math.isfinite(self.x0_weight) or self.x0_weight < 0:
+            raise ValueError("x0_weight must be finite and nonnegative")
         if type(self.zero_init_output) is not bool:
             raise ValueError("zero_init_output must be boolean")
         if self.routing_blocks and (self.kind != 'm1' or not self.token_dim or self.no_prompt):
@@ -178,7 +182,10 @@ class LatentMapper(nn.Module):
             cumulative = torch.cos((times + 0.008) / 1.008 * math.pi / 2).square()
             cumulative = cumulative / cumulative[0]
             beta = (1 - cumulative[1:] / cumulative[:-1]).clamp(1e-8, 0.999)
-            self.register_buffer("alpha_bar", torch.cumprod(1 - beta, dim=0).float())
+            # Unclamped cosine ends near 1e-7; DDIM x0 = (x-…)/sqrt(a) then explodes under
+            # any epsilon error (selected historical M3 val MSE ~1e3). Keep terminal SNR finite.
+            alpha_bar = torch.cumprod(1 - beta, dim=0).float().clamp(min=1e-3)
+            self.register_buffer("alpha_bar", alpha_bar)
 
     def _check(self, z, text, target=None):
         if z.ndim != 4 or z.shape[1] != self.config.channels or min(z.shape) < 1:
@@ -255,12 +262,24 @@ class LatentMapper(nn.Module):
                 metrics["cosine"] = cosine.detach()
                 loss = loss + self.config.cosine_weight * cosine
             return loss, metrics
-        t = torch.randint(self.config.diffusion_steps, (z.shape[0],), device=z.device, generator=generator)
+        # Match _randn: sample with the generator's device (CPU on MPS trainers), then move.
+        gen_device = generator.device if hasattr(generator, "device") else torch.device("cpu")
+        t = torch.randint(
+            self.config.diffusion_steps, (z.shape[0],), device=gen_device, generator=generator
+        ).to(device=z.device)
         eps = _randn(delta.shape, delta, generator)
         a = self.alpha_bar[t, None, None, None]
         noisy = a.sqrt() * delta + (1 - a).sqrt() * eps
-        mse = F.mse_loss(self.predict_epsilon(noisy, z, text, t), eps)
-        return mse, {"epsilon_mse": mse.detach()}
+        eps_pred = self.predict_epsilon(noisy, z, text, t)
+        mse = F.mse_loss(eps_pred, eps)
+        metrics = {"epsilon_mse": mse.detach()}
+        loss = mse
+        if self.config.x0_weight:
+            x0_pred = (noisy - (1 - a).sqrt() * eps_pred) / a.sqrt().clamp_min(1e-3)
+            x0_mse = F.mse_loss(x0_pred, delta)
+            metrics["x0_mse"] = x0_mse.detach()
+            loss = loss + self.config.x0_weight * x0_mse
+        return loss, metrics
 
     @torch.no_grad()
     def map(self, z, text, *, generator=None, prior_mean=False, sample_steps=4, initial_noise=None, tokens=None, mask=None, strength=1.0):
@@ -273,8 +292,8 @@ class LatentMapper(nn.Module):
         text = self._conditioning(z, text, tokens, mask)
         if isinstance(strength, bool) or not isinstance(strength, Real) or not math.isfinite(strength) or strength < 0:
             raise ValueError("strength must be finite and nonnegative")
-        if self.config.kind != 'm1' and strength != 1:
-            raise ValueError("strength calibration applies only to M1")
+        if self.config.kind == "m2" and strength != 1:
+            raise ValueError("strength calibration applies to M1/M3 only")
         if self.config.kind == "m1":
             if strength == 0:
                 return z.clone()
@@ -301,6 +320,8 @@ class LatentMapper(nn.Module):
                 eps = self.predict_epsilon(x, z, text, t)
                 a = self.alpha_bar[index]
                 x0 = (x - (1 - a).sqrt() * eps) / a.sqrt()
+                # Normalized-delta units; training corrections are O(1) after whitening.
+                x0 = x0.clamp(-20.0, 20.0)
                 if i + 1 == len(indices):
                     x = x0
                 else:

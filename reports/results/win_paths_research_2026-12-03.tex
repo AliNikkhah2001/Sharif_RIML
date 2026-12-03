@@ -1,0 +1,166 @@
+\subsection*{Open research paths that can still win}
+\label{sec:win-paths-research}
+\noindent\textit{Literature-backed agenda after the MSE falsification and the 2026-12-03 code audit
+\cite{scarlettaudit,winpathsnote}.
+This section is a research plan with author-reported external numbers and this study's
+already-measured diagnostics. It does \textbf{not} claim a new sealed Equal-cat score.
+Bar unchanged: random Equal-cat Disentangled BLIP-VQA $\mathbf{0.6135}$ / teacher $\mathbf{0.7427}$
+(\texttt{vqav9}).}
+
+\paragraph{Why M1--M3 failed (settled).}
+Supervised latent MSE to stored ReNO targets $z^\star$ collapses to a near-identity map:
+held-out identity MSE $0.04077$, M1 $0.04071$, M2 $0.04067$; correction cosines
+${\approx}0.05$ vs teacher $\Delta$ \cite{scarlettaudit}.
+Both selected checkpoints peak at epoch~2 by validation MSE, then worsen
+(\path{artifacts/kaggle\_selection\_bundle\_v1/runs/m\{1,2\}/metrics.json}).
+On the sealed 180 pairs, M1 applies a ${\approx}1.5\%$ norm shrink while the teacher
+moves ${\approx}20\%$ of $\|z\|_2$; ${\approx}60\%$ of M1's tiny MSE gain is a
+prompt-agnostic mean pattern; $\cos(\Delta_{\mathrm{M1}},\Delta_{\mathrm{M2}})=0.83$
+so the two mappers are one shared failure, not two \cite{scarlettaudit,noiserefine,leno}.
+Equal-cat M1$-$random is $-0.0245$ with paired bootstrap 95\% CI $[-0.0364,-0.0117]$
+(texture $-0.064$; color/shape CIs include zero) --- statistically real on $n{=}15$
+prompts, but not evidence that every noise edit hurts.
+NoiseRefine reports that regressing inversion noise in noise space yields blurry
+reconstructions and switches to image-space loss \cite{noiserefine};
+LeNO reports GoldenNoise-style offline supervision gives only marginal gains
+\cite{leno}. The method hypothesis is therefore: \emph{the learning signal must
+see rewards (or binding metrics) through $G$, not MSE to a seed-specific $z^\star$.}
+
+\input{results/win_paths_comparison_diagram.tex}
+
+\paragraph{What already shows binding gains in this project (test-time).}
+\begin{itemize}\setlength{\itemsep}{0.12em}\footnotesize
+\item \textbf{Joint four-reward ReNO teacher} (HPS$\times$5, ImageReward$\times$1,
+  CLIP$\times$1, PickScore$\times$0.05; 50 pts / 49 updates) raises sealed Equal-cat
+  from $0.6135$ to $0.7427$ on the same 180 pairs \cite{reno}. Decode latency of the
+  saved $z^\star$ is ${\approx}0.34$\,s/image on T4; \emph{optimization} cost is
+  author-reported ${\approx}20$\,s/image on A100 for full-reward SD-Turbo \cite{reno},
+  not yet re-timed end-to-end on this project's T4 gate notebook.
+\item \textbf{Noun-min CLIP Best-of-$N$} recovers a readable brown bird co-subject where
+  ImageReward BoN keeps two bears (\S\ref{sec:enhancement-campaign-bon}).
+\item \textbf{BLIP slot-product rerank} after CLIP shortlist lifts local BLIP product
+  mean $\Delta{+}0.362$ on 15 Phase-A gate prompts ($14/15$; core-4 mean $+0.523$),
+  with Read-validated wins on bird/tin/tire--bottle and Read fail-closed cricket
+  (\S\ref{sec:blip-rerank-gate15}, \S\ref{sec:read-gallery-n32-attr}).
+  These are \textbf{not} Equal-cat.
+\end{itemize}
+
+\begin{center}
+\includegraphics[width=0.48\linewidth]{figures/measured/heldout_vqa_by_category.png}%
+\hfill
+\includegraphics[width=0.48\linewidth]{figures/measured/heldout_latent_mse_bars.png}\\[0.25em]
+\parbox{0.96\linewidth}{\footnotesize
+Held-out sealed evidence that the teacher wins and MSE mappers do not:
+category Disentangled BLIP-VQA (left) and latent MSE / correction cosine (right).
+Sources: \path{artifacts/kaggle\_vqa\_v9\_primary/vqa\_summary.json},
+\path{artifacts/heldout\_complete\_v9/}.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=0.32\linewidth]{figures/clear_feat_gallery_2026-12-02/bird_blip_rerank_grid.png}%
+\hfill
+\includegraphics[width=0.32\linewidth]{figures/clear_feat_gallery_2026-12-02/CLEAR_FEAT_tire_rug.png}%
+\hfill
+\includegraphics[width=0.32\linewidth]{figures/read_gallery_clear_vs_fail_2026-12-02/gallery.png}\\[0.25em]
+\parbox{0.96\linewidth}{\footnotesize
+Test-time binding samples (diagnostic only): BLIP-rerank bird/bear grid; tire/rug clear feat;
+Read gallery clear-vs-fail. Not Equal-cat; cricket-style metric-only wins stay fail-closed.}
+\end{center}
+
+% ---------- comparison table ----------
+\paragraph{Architecture, compute, and wall-time comparison.}
+Author-reported external rows are \emph{not} this study's measurements.
+Project rows use sealed T4 held-out decode times and local/Kaggle training logs.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{2.15cm}p{2.35cm}p{2.1cm}p{1.55cm}p{1.7cm}p{1.85cm}@{}}
+\toprule
+Method & Architecture / loss & Train data & Train HW (reported) & Infer cost & Binding evidence \\
+\midrule
+M1 (this) & Compact FiLM CNN; MSE to $z^\star{-}z$ & ${\approx}1$k ReNO pairs & CPU/Kaggle short; ep\,2 select & ${\approx}0.35$\,s T4 decode & Equal-cat $0.589$ $<$ random \\
+M2 (this) & CVAE + std prior; ELBO/MSE & same & same; ep\,2 & ${\approx}0.35$\,s & $0.588$; $K{=}8$ MSE oracle $+0.23\%$ \\
+M3 (this) & Cond.\ diffusion on $\Delta$ & same & val MSE $1588{\to}0.0806$ & apply-path decode & Equal-cat $0.540$ $<$ random \\
+ReNO TTO \cite{reno} & Per-sample SGD on $z$; 4 rewards & none (test-time) & --- & ${\approx}20$\,s/img A100 (author) & Equal-cat $0.743$ sealed \\
+BoN+BLIP (this) & $N$ SD-Turbo + CLIP + BLIP product & none & laptop MPS/CUDA & $N{\times}$ decode + BLIP & gate-15 $\Delta{+}0.362$ local; Read wins \\
+HyperNoise \cite{hypernoise} & UNet+LoRA residual; $\tfrac12\|f\|^2-r(G(z{+}f))$ & ${\approx}70$k prompts online & \textbf{6$\times$H100} (author) & $+{\approx}0.1$\,s (author $0.2{\to}0.3$) & GenEval $0.49{\to}0.57$ (author; not Equal-cat) \\
+LeNO \cite{leno} & Residual + NormProj; Local GRPO & online scalar rewards & RTX~4090 (author) & 1 correction (${\approx}2$ NFE) & reward$\uparrow$; GoldenNoise marginal \\
+NPNet \cite{golden} & SVD/UNet MSE to inversion targets & $10^4$--$10^5$ pairs & paper scale & 1 forward & not ReNO; no SD-Turbo weights \\
+\bottomrule
+\end{tabular}
+\par\vspace{0.25em}
+\parbox{0.98\linewidth}{\footnotesize
+\textbf{Table.} Win-path comparison. HyperNoise/LeNO/NPNet/ReNO times and GenEval are
+author-reported on their hardware and splits \cite{hypernoise,leno,golden,reno}.
+This project's sealed metric remains Disentangled BLIP-VQA Equal-cat, not GenEval.}
+\end{center}
+
+\paragraph{Win path A --- Reward-trained amortization (hypothesis).}
+Implement \emph{true} HyperNoise semantics on frozen SD-Turbo
+\cite{hypernoise}: residual $z+f_\phi(z,c)$ with LoRA on the UNet (incl.\ text pathways),
+zero-init last LoRA so $f{=}0$ at start, loss
+\begin{equation}
+\mathcal L(\phi)=\mathbb E\!\left[\tfrac12\|f_\phi(z,c)\|_2^2 - r\!\big(G(z+f_\phi(z,c),c)\big)\right]
+\label{eq:hypernoise-tilt}
+\end{equation}
+with fresh $z\sim\mathcal N(0,I)$ each step and differentiable Rewards (start with
+ImageReward$+$CLIP or the full ReNO mix). Optional LeNO NormProj
+$\|z\|(z{+}a)/\|z{+}a\|$ and Local GRPO if rewards are treated as scalar-only
+\cite{leno}. Repositories: \url{https://github.com/ExplainableML/HyperNoise} (MIT;
+SD-Turbo training script; \textbf{no} public SD-Turbo weights --- retrain),
+\url{https://github.com/ExplainableML/ReNO} @ \texttt{bd6f6ac} for reward plumbing
+\cite{reno}. NPNet/GoldenNoise remains a negative control for offline MSE
+\cite{golden}.
+
+\textit{Projected T4 protocol (this lab; not yet run).}
+Start with LoRA rank $8$--$32$, batch $1$--$2$, gradient checkpointing, $1$--$2$
+rewards, CompBench \texttt{*\_train.txt} prompts; estimate wall time as
+queue wait $+$ multi-hour self-contained run with checkpoints (Lane-B policy).
+Paper SD-Turbo HyperNoise used batch~48 on 6$\times$H100 for ${\approx}25$ epochs
+over ${\approx}70$k prompts --- a full replica exceeds a single free T4; the
+scientific question for this assignment is whether a \emph{scaled-down} reward FT
+beats Equal-cat random under the sealed 180 protocol, not whether GenEval $0.57$
+reproduces.
+
+\textit{Acceptance.} Same 180 held-out pairs; Disentangled BLIP-VQA Equal-cat with
+paired bootstrap CIs (\path{src/paired\_evaluation.py}). Promote only if mean
+$>0.6135$ (campaign bar often $\ge 0.6435$) \emph{and} Read bird / square tin /
+volcano pass (\path{artifacts/gate\_dec5\_acceptance\_checklist.md}).
+
+\paragraph{Win path B --- Test-time methods that already move binding.}
+Keep Phase~A joint ReNO noun gate as the upper-bound screen (\S\ref{sec:phases-a-d}).
+In parallel on laptop GPU: scale clear-feat
+$N\in\{32,64\}$ BLIP-rr / attr-decompose with fail-closed Reads
+(\path{research/notes/agent-handoff/LAPTOP\_GPU\_CONTINUE.md}).
+Optional hybrid at inference: HyperNoise/LeNO candidate shortlist + BLIP product
+rerank (LeNO reports BoN over corrected candidates improves efficiency vs raw
+800-NFE search \cite{leno}). IR-only TTO stays an ablation: IR$\uparrow$ can
+anti-bind (\S\ref{sec:ir-vs-binding}).
+
+\paragraph{Win path C --- Sealed Equal-cat (mandatory gate).}
+No method above is ``done'' without:
+\begin{enumerate}\setlength{\itemsep}{0.08em}\footnotesize
+\item Matched 180 test pairs (15 prompts $\times$ 12 seeds; prompt-disjoint).
+\item Official-pathway Disentangled BLIP-VQA Color/Shape/Texture; Equal-cat $=$
+  unweighted mean of category means.
+\item Bootstrap CIs; disclose $n{=}15$ optimism.
+\item Read-validated qualitative panels (not IR-only crops).
+\item Fail closed: BoN/BLIP-rr diagnostics and GenEval author tables do not fill
+  this slot.
+\end{enumerate}
+
+\paragraph{Recommended execution order.}
+\begin{enumerate}\setlength{\itemsep}{0.1em}\footnotesize
+\item Finish Scarlett GPU hygiene checks if cheap (zero-$\Delta$ identity; reseed /
+  iso / mean-shift; shuffled prompt) \cite{scarlettaudit}.
+\item Laptop: clear-feat amplify + Read (Path~B).
+\item When T4 free: either joint ReNO gate (Path~B upper bound) \emph{or}
+  scaled HyperNoise reward FT (Path~A) as a self-contained $\ge 10$\,h job ---
+  not another MSE sweep.
+\item Path~C Equal-cat seal; only then claim amortization success.
+\end{enumerate}
+
+\paragraph{Honesty fences.}
+GenEval $0.57$ is not Equal-cat $0.6135$.
+Local ``HyperNoise'' residual MSE code is not Eq.~\eqref{eq:hypernoise-tilt}.
+M1/M2 below-random is one shared mean shift concentrated on texture.
+No Equal-cat number is invented in this section.

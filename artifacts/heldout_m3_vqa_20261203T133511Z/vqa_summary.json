@@ -1,0 +1,52 @@
+{
+  "schema": "heldout-m3-vqa-v1",
+  "ts": "2026-12-03T15:08:39.873085+00:00",
+  "device": "mps",
+  "m3_root": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_regen_20261203T133158Z",
+  "checkpoint_sha256": "35e251e6e900feea90c8c15fa962ac30cd29bc450ff7ce880b8bc8e63457e02e",
+  "np_num": 8,
+  "limit_per_run": 0,
+  "audited": {
+    "color-m3": {
+      "official_mean": 0.6430350000000001,
+      "n_rows": 60,
+      "seconds": 1593.6067731670046
+    },
+    "shape-m3": {
+      "official_mean": 0.50816,
+      "n_rows": 60,
+      "seconds": 3143.699810207996
+    },
+    "texture-m3": {
+      "official_mean": 0.46983833333333336,
+      "n_rows": 60,
+      "seconds": 870.2140119170072
+    }
+  },
+  "by_category_method": {
+    "color": {
+      "m3": 0.6430350000000001
+    },
+    "shape": {
+      "m3": 0.50816
+    },
+    "texture": {
+      "m3": 0.46983833333333336
+    }
+  },
+  "equal_cat_m3": 0.5403444444444444,
+  "equal_cat_context": {
+    "random": 0.613508888888889,
+    "teacher": 0.7427127777777778,
+    "m1": 0.5890016666666666,
+    "m2": 0.5881466666666667
+  },
+  "old_m3_note": "Previous published M3 had no images; val MSE 1587.7.",
+  "limitations": [
+    "Compatibility-adapted BLIP-VQA on local MPS.",
+    "M3 images decoded with RewardStableDiffusion.apply + Euler trailing (not AutoPipeline).",
+    "Primary M3 sample_steps=4; checkpoint artifacts/m3_retrain_fixed_20261203T122949Z (x0_weight=1, alpha_bar clamp).",
+    "M3 Equal-cat is below random; not a sealed-gate win."
+  ],
+  "pipe": "reward_stable_diffusion_apply"
+}

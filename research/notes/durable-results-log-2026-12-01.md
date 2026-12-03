@@ -2583,3 +2583,32 @@ Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00
 - **steps 2-3 goal: cyrus reno-short gate RUNNING** (proto6 pack). Hourly monitor active; will download on COMPLETE.
 - Meysam still on Lane-B longrun; short-gate slug 404 until slot frees.
 - Not Equal-cat.
+
+## 2026-12-03 — gate dropout fix + repush (steps 2–3)
+
+- Prior cyrus gate ERROR: `protobuf_runtime_ok 6.31.1`, then all 15+multiseed failed `TypeError: dropout(): argument 'train' must be bool, not method` (pinned memsave Dropout). Download had **no** `short_reno_gate/` tree.
+- Fix: inline `_replace_broken_memsave_dropout` in `short_reno_gate_entry.py` after pipe+rewards load (UNet/VAE/text_encoder/HPS/IR/CLIP/PickScore); rebuild selfcontained; push **cyrus v2** + **meysam v1**.
+- Both gates **QUEUED** at push. Hourly monitor restarted (`src/hourly_gate_monitor.py`). Not Equal-cat.
+
+## 2026-12-03 — gate harden (triple memsave Dropout defense) + repush
+
+- Prior cyrus gate: ~6.2 min wall, protobuf OK, all prompts `dropout train=method` TypeError; **no** downloadable images/scores/latents.
+- Longruns: ~9h to disk-full empty-round spam; zip has **0** PNG/latent/score — not usable for steps 2–3.
+- Upstream memsave still buggy on master. Hardened entry: source patch + class monkeypatch + smoke + module replace + PickScore `dropout=False`.
+- Pushed hardened selfcontained to cyrus+meysam; monitors restarted. Not Equal-cat.
+
+## 2026-12-03 afternoon — gate error chase (dropout → dtype) + v5 queued
+
+### Prior outputs (not reusable for steps 2–3)
+- Pre-harden gate: ~6.2 min; dropout TypeError; **no** images/scores/latents.
+- Longruns: ~9h to disk-full; zip **0** PNG/latent/metric (empty-round spam).
+- Gate v3 (dropout harden): ~5m10s; smoke OK; then Float vs Half on all prompts.
+- Gate v4: VAE dtype smoke OK; apply path still Float vs Half; abort after first; still burned multiseed until fixed.
+
+### Fixes shipped
+1. Memsave Dropout: source patch + monkeypatch + smoke + module replace + `dropout=False` convert.
+2. Dtype: `.to(device, dtype)` after memsave; VAE smoke; **v5** `encode_prompt`→FP16 embeds (prepare_latents was upcasting); apply+backward smoke; skip multiseed on systemic abort.
+
+### Now
+- Cyrus **v5 QUEUED**; meysam push blocked (max 2 batch GPU sessions) — still old QUEUED ticket.
+- Monitors keep-alive running. Not Equal-cat.

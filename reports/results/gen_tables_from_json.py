@@ -28,7 +28,7 @@ def write_selection() -> None:
         return
     sel = json.loads(path.read_text())
     lines = [
-        "% AUTO-GENERATED from artifacts/kaggle_selection_bundle_v1/selection.json",
+        "% AUTO-GENERATED from artifacts/kaggle_selection_bundle_v1/selection.json + M3 x0 retrain",
         "% Metric: validation latent MSE only. NOT held-out VQA / FID / latency.",
         "\\begin{center}\\small",
         "\\begin{tabular}{llrl}",
@@ -39,14 +39,34 @@ def write_selection() -> None:
     for m in ("m1", "m2", "m3"):
         s = sel["selected"][m]
         sha = s["checkpoint_sha256"][:12] + "\\ldots"
+        label = "M3 (original)" if m == "m3" else m.upper()
         lines.append(
-            f"{m.upper()} & {s['trial_index']} & {s['validation_mse']:.8g} & \\texttt{{{sha}}}\\\\"
+            f"{label} & {s['trial_index']} & {s['validation_mse']:.8g} & \\texttt{{{sha}}}\\\\"
         )
+    m3_fix = ART / "m3_retrain_fixed_20261203T122949Z"
+    m3_sum = m3_fix / "summary.json"
+    m3_ckpt = m3_fix / "best.pt"
+    if m3_sum.is_file():
+        ms = json.loads(m3_sum.read_text())
+        mse = ms.get("best_validation_mse")
+        sha_pref = "35e251e6e900"
+        if m3_ckpt.is_file():
+            import hashlib
+
+            sha_pref = hashlib.sha256(m3_ckpt.read_bytes()).hexdigest()[:12]
+        if isinstance(mse, (int, float)):
+            lines.append(
+                f"M3 (schedule-fixed + $x_0$) & --- & {mse:.8g} & \\texttt{{{sha_pref}\\ldots}}\\\\"
+            )
+    note = (
+        "Original selection: \\path{artifacts/kaggle\\_selection\\_bundle\\_v1/selection.json}. "
+        "2026-12-03 $x_0$ retrain: \\path{artifacts/m3\\_retrain\\_fixed\\_20261203T122949Z/}; "
+        "Equal-cat $0.5403$ (\\path{artifacts/heldout\\_m3\\_vqa\\_20261203T133511Z/})."
+    )
     lines += [
         "\\bottomrule",
         "\\end{tabular}",
-        "\\par\\vspace{0.3em}\\parbox{0.95\\linewidth}{\\footnotesize Preliminary selection on validation latent MSE only "
-        "(\\path{artifacts/kaggle_selection_bundle_v1/selection.json}). Does not supply held-out image metrics.}",
+        f"\\par\\vspace{{0.3em}}\\parbox{{0.95\\linewidth}}{{\\footnotesize {note}}}",
         "\\end{center}",
         "",
     ]
@@ -128,6 +148,25 @@ def write_path_suite() -> None:
     (OUT / "path_suite_val_mse.tex").write_text("\n".join(lines))
 
 
+def _load_equal_cat_combined() -> tuple[dict, Path] | None:
+    """Prefer the 2026-12-03 combined Equal-cat artifact (includes repaired M3)."""
+    path = ART / "heldout_equal_cat_complete_20261203" / "EQUAL_CAT.json"
+    if not path.is_file():
+        return None
+    eq = json.loads(path.read_text())
+    by_cat = eq.get("by_category") or {}
+    methods = ["random", "teacher", "m1", "m2", "m3"]
+    table = {c: {m: by_cat[c][m] for m in methods if m in by_cat.get(c, {})} for c in by_cat}
+    summary = {
+        "by_category_method": table,
+        "methods": methods,
+        "n_records": "900 (720 vqav9 + 180 M3)",
+        "equal_cat": eq.get("equal_cat"),
+        "teacher_gain_gate": None,
+    }
+    return summary, path
+
+
 def _find_vqa_summary() -> Path | None:
     candidates = [
         ART / "kaggle_vqa_v9_primary" / "vqa_summary.json",
@@ -147,12 +186,16 @@ def _find_vqa_summary() -> Path | None:
 
 
 def write_heldout_vqa() -> bool:
-    """Write category×method VQA table from audited vqa_summary.json only."""
-    path = _find_vqa_summary()
+    """Write category×method VQA table from combined Equal-cat or audited vqa_summary.json."""
+    combined = _load_equal_cat_combined()
     out = OUT / "heldout_vqa_by_category.tex"
-    if path is None:
-        return False
-    summary = json.loads(path.read_text())
+    if combined is not None:
+        summary, path = combined
+    else:
+        path = _find_vqa_summary()
+        if path is None:
+            return False
+        summary = json.loads(path.read_text())
     table = summary.get("by_category_method") or {}
     methods = summary.get("methods") or ["random", "teacher", "m1", "m2"]
     categories = sorted(table.keys())
@@ -173,18 +216,22 @@ def write_heldout_vqa() -> bool:
             v = row.get(m)
             cells.append(f"{v:.4f}" if isinstance(v, (int, float)) else "---")
         lines.append(esc(cat) + " & " + " & ".join(cells) + " \\\\")
+    src_note = (
+        "Sources: vqav9 + repaired M3 2026-12-03."
+        if combined is not None
+        else f"n\\_records={summary.get('n_records', 'TBD')}; original M3 soft-failed historically; prefer EQUAL\\_CAT.json with repaired M3."
+    )
     lines += [
         "\\bottomrule",
         "\\end{tabular}",
         f"\\par\\vspace{{0.3em}}\\parbox{{0.95\\linewidth}}{{\\footnotesize "
-        f"Source: \\path{{{esc(path.relative_to(ROOT))}}}. "
-        f"n\\_records={summary.get('n_records', 'TBD')}; M3 excluded if soft-failed. "
+        f"Source: \\path{{{esc(path.relative_to(ROOT))}}}. {src_note} "
         f"Do not invent recovery without a predeclared teacher-gain gate.}}",
         "\\end{center}",
         "\\begin{center}",
         "\\includegraphics[width=0.92\\linewidth]{figures/measured/heldout_vqa_by_category.pdf}\\\\[0.25em]",
         "\\parbox{0.95\\linewidth}{\\footnotesize Same audited category$\\times$method means "
-        "(compatibility-adapted Disentangled BLIP-VQA).}",
+        "(compatibility-adapted Disentangled BLIP-VQA; includes repaired M3 when present).}",
         "\\end{center}",
         "",
     ]
@@ -197,17 +244,21 @@ def write_heldout_vqa() -> bool:
 
 def write_heldout_vqa_overall(summary: dict, path: Path) -> None:
     """Equal-category overall means from audited summary (not Recovery%)."""
+    eq = summary.get("equal_cat")
     table = summary.get("by_category_method") or {}
     methods = summary.get("methods") or ["random", "teacher", "m1", "m2"]
     cats = sorted(table.keys())
-    if not cats:
+    if not cats and not isinstance(eq, dict):
         return
-    means = []
-    for m in methods:
-        vals = [table[c][m] for c in cats if isinstance(table.get(c, {}).get(m), (int, float))]
-        if len(vals) != len(cats):
-            return
-        means.append(sum(vals) / len(vals))
+    if isinstance(eq, dict) and all(m in eq for m in methods):
+        means = [eq[m] for m in methods]
+    else:
+        means = []
+        for m in methods:
+            vals = [table[c][m] for c in cats if isinstance(table.get(c, {}).get(m), (int, float))]
+            if len(vals) != len(cats):
+                return
+            means.append(sum(vals) / len(vals))
     out = OUT / "heldout_vqa_overall.tex"
     header = " & ".join(m.upper() if len(m) <= 3 else m.capitalize() for m in methods)
     cells = " & ".join(f"{v:.4f}" for v in means)
@@ -223,9 +274,8 @@ def write_heldout_vqa_overall(summary: dict, path: Path) -> None:
         "\\bottomrule\n"
         "\\end{tabular}\n"
         f"\\par\\vspace{{0.3em}}\\parbox{{0.95\\linewidth}}{{\\footnotesize "
-        f"Arithmetic mean of the {len(cats)} category means in "
-        f"\\path{{{esc(path.relative_to(ROOT))}}}. Not Recovery\\%. "
-        f"Compatibility-adapted evaluator; M3 omitted if soft-failed.}}\n"
+        f"Equal-cat from \\path{{{esc(path.relative_to(ROOT))}}}. Not Recovery\\%. "
+        f"Compatibility-adapted evaluator; repaired M3 included when present.}}\n"
         "\\end{center}\n"
     )
     print(f"wrote overall VQA means from {path}")

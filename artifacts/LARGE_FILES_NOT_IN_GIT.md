@@ -24,7 +24,7 @@ Local machine still has the full tree at
 | `artifacts/mapper_export_*/**/*.safetensors` (large) | 100 MB–325 MB | Over GitHub file limit | Prefer Kaggle dataset `alinikkhah2001/mapper-expscale-partial-v1`; or copy from author’s disk / re-export with `src/export_partial_teacher_pairs.py` |
 | Large `*.pt` checkpoints (M2 / bottleneck / HyperNoise) | tens–hundreds MB | Pack / file limits | Re-train from tracked configs/scripts, or copy from author’s local `artifacts/` |
 | `research/literature/papers/*.pdf` | ~1.6 GB | ArXiv PDF corpus | Use arXiv links in `research/literature/*.md` |
-| `reports/variant-{2,3,4,5}-*.pdf` | ~50 MB each | Duplicate layouts of same body | Rebuild: `make` in `reports/`; variant-1 PDF is on GitHub |
+| `reports/variant-{1,3,4,5}-*.pdf` | ~50–86 MB each | Duplicate layouts of same body | Rebuild: `make` in `reports/`; documented upload is `variant-2-columns.pdf` |
 | `.venv/`, `.venv-tto/` | ~1.4 GB | Local Python envs | `uv sync` from `pyproject.toml` / `uv.lock` |
 
 ## Credentials (encrypted on GitHub)
@@ -40,4 +40,4 @@ artifacts/kaggle_accounts/kaggle_as.sh primary kernels output -y -o /tmp/out <ke
 
 ## What *is* on GitHub
 
-Code (`src/`, `tests/`, `notebooks/`, `configs/`), LaTeX + measured figures, `reports/variant-1-balanced.pdf`, JSON/MD experiment logs, agent handoff + `riml-continue` skill, and this inventory.
+Code (`src/`, `tests/`, `notebooks/`, `configs/`), LaTeX + measured figures, documented report `reports/variant-2-columns.pdf`, JSON/MD experiment logs, agent handoff + `riml-continue` skill, and this inventory.

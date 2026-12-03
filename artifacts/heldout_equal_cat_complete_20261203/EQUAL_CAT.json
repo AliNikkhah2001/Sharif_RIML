@@ -1,0 +1,44 @@
+{
+  "schema": "heldout-equal-cat-recompute-complete-v1",
+  "m1_m2_source": "artifacts/heldout_vqa_recompute_20261203T002201Z",
+  "m3_source": "artifacts/heldout_m3_vqa_20261203T133511Z",
+  "m3_images": "artifacts/heldout_m3_regen_20261203T133158Z",
+  "m3_checkpoint": "artifacts/m3_retrain_fixed_20261203T122949Z/best.pt",
+  "equal_cat": {
+    "random": 0.613508888888889,
+    "teacher": 0.7427127777777778,
+    "m1": 0.5890016666666666,
+    "m2": 0.5881466666666667,
+    "m3": 0.5403444444444444
+  },
+  "by_category": {
+    "color": {
+      "random": 0.697528,
+      "teacher": 0.75607,
+      "m1": 0.694672,
+      "m2": 0.692932,
+      "m3": 0.6430350000000001
+    },
+    "shape": {
+      "random": 0.61983,
+      "teacher": 0.70879,
+      "m1": 0.613068,
+      "m2": 0.602453,
+      "m3": 0.50816
+    },
+    "texture": {
+      "random": 0.523168,
+      "teacher": 0.763278,
+      "m1": 0.459265,
+      "m2": 0.469055,
+      "m3": 0.46983833333333336
+    }
+  },
+  "m3_val_mse": 0.0806,
+  "old_m3_val_mse": 1587.7,
+  "limitations": [
+    "Compatibility-adapted BLIP-VQA on local device.",
+    "M3 images decoded with diffusers AutoPipeline (not RewardStableDiffusion.apply).",
+    "Primary M3 sample_steps=4."
+  ]
+}

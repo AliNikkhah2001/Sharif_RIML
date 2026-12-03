@@ -1,0 +1,29 @@
+% Shared schematic: falsified MSE path vs win candidates (reward FT / test-time / Equal-cat).
+\begin{center}
+\begin{tikzpicture}[
+  font=\footnotesize,
+  box/.style={draw=accent, rounded corners=1.2pt, align=center, inner sep=3.5pt,
+              minimum width=2.55cm, minimum height=0.85cm},
+  fail/.style={box, fill=red!8},
+  win/.style={box, fill=green!10},
+  gate/.style={box, fill=yellow!18},
+  arr/.style={-{Latex[length=1.6mm]}, thick, accent},
+  lab/.style={font=\scriptsize\itshape, text=black!70}
+]
+\node[fail] (m1) {M1 FiLM CNN\\MSE$\to z^\star$};
+\node[fail, right=0.35cm of m1] (m2) {M2 CVAE\\MSE / ELBO};
+\node[fail, right=0.35cm of m2] (m3) {M3 $\Delta$-diff.\\MSE schedule};
+\node[lab, above=0.12cm of m2] {Falsified on sealed Equal-cat (\S\ref{sec:main-results})};
+\node[win, below=1.15cm of m1] (tto) {Test-time\\ReNO / BoN+BLIP};
+\node[win, below=1.15cm of m2] (hn) {HyperNoise / LeNO\\reward amortization};
+\node[gate, below=1.15cm of m3] (eq) {Sealed Equal-cat\\BLIP-VQA $>0.6135$};
+\draw[arr] (m1.south) -- ++(0,-0.28) -| node[pos=0.2,lab,above]{do not promote} (tto.north);
+\draw[arr] (m2.south) -- ++(0,-0.28) -| (hn.north);
+\draw[arr] (tto.east) -- (hn.west);
+\draw[arr] (hn.east) -- (eq.west);
+\draw[arr] (tto.east) -- ++(1.05,0) |- (eq.west);
+\node[lab, below=0.08cm of hn] {Literature-backed win hypotheses};
+\end{tikzpicture}\\[0.35em]
+\parbox{0.96\linewidth}{\footnotesize
+Research fork after the MSE falsification. Compact M1--M3 supervised maps to stored ReNO $z^\star$ stay near identity and below random Equal-cat. Win candidates are (i)~test-time methods that already move binding in this project and (ii)~reward-trained amortization (HyperNoise / LeNO). Neither replaces the sealed Equal-cat gate.}
+\end{center}

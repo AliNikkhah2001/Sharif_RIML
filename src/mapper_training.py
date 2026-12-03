@@ -178,7 +178,9 @@ class MapperTrainer:
         """Original-unit correction MSE, one fixed stochastic draw per example."""
         _check_data(data, self.model.config)
         self.model.eval()
-        generator = torch.Generator(device=self.device).manual_seed(seed)
+        # Keep eval RNG on CPU when training on MPS (same as loss_rng).
+        gen_device = "cpu" if self.device.type == "mps" else self.device
+        generator = torch.Generator(device=gen_device).manual_seed(seed)
         total, n = 0.0, 0
         for start in range(0, len(data[0]), self.train_config.batch_size):
             batch = [x[start:start + self.train_config.batch_size].to(self.device) for x in data]

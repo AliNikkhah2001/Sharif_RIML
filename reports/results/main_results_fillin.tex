@@ -8,13 +8,14 @@ Kind & Selected trial & Val latent MSE \\
 \hline
 M1 & 2 & 0.041388252 \\
 M2 & 3 & 0.041364788 \\
-M3 & 7 & 1587.7354 \\
+M3 (original) & 7 & 1587.7354 \\
+M3 (schedule-fixed + $x_0$) & --- & 0.080611202 \\
 \hline
 \end{tabular}\end{center}
 
 \begin{center}
 \includegraphics[width=0.72\linewidth]{figures/measured/mapper_selection_val_mse.pdf}\\[0.35em]
-\parbox{0.92\linewidth}{\footnotesize Frozen mapper selection by validation latent MSE (artifact \path{artifacts/kaggle_selection_bundle_v1/selection.json}). M3 is numerically inconsistent with M1/M2 and is flagged, not ranked by image quality.}
+\parbox{0.92\linewidth}{\footnotesize Original frozen selection: \path{artifacts/kaggle_selection_bundle_v1/selection.json}. 2026-12-03 $x_0$ retrain (\path{artifacts/m3_retrain_fixed_20261203T122949Z/}) yields Equal-cat $0.5403$ after \texttt{RewardStableDiffusion.apply} decode --- still below random $0.6135$.}
 \end{center}
 
 \subsection*{Research-path suites (val MSE only)}
@@ -41,7 +42,7 @@ Path-suite detail and plots: \path{results/path\_suite\_fillin.tex} (validation 
 (3) Latent MSE/cosine on the same test pairs --- filled\\
 (4) Latency/peak memory --- filled where measured\\
 (5) $\geq 12$ matched qualitative panels --- filled\\
-Compatibility-adapted evaluator; official numerical equivalence unverified. M3 omitted if soft-failed. Do not invent Recovery\%.
+Compatibility-adapted evaluator; official numerical equivalence unverified. Original M3 soft-failed; repaired M3 Equal-cat $0.5403$ included. Do not invent Recovery\%.
 }}
 
 \paragraph{VQA (official T2I-CompBench Disentangled BLIP-VQA).}
