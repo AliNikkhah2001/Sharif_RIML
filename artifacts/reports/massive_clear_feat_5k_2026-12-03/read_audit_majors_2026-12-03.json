@@ -1846,26 +1846,48 @@
       "read_note": "Cubic ice-block clear; bottle more rectangular than cylindrical.",
       "not_equal_cat_blip": true,
       "wave": "tierb_w4"
+    },
+    {
+      "prompt_id": "color_val:193",
+      "text": "a yellow leaf and a green butterfly",
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_193_s0_A_eqcat_fill_kbest.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "EQCAT fill (not Tier-A): green/yellow butterfly on yellow leaf \u2014 binding visible despite \u0394<delta_min vs identity.",
+      "not_equal_cat_blip": true,
+      "tier_a_success": false,
+      "wave": "eqcat_fill_read_2026-12-04"
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "text": "a plastic container and a glass jar",
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_30_s0_A_eqcat_fill_kbest.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "EQCAT fill (not Tier-A): glass jars present; plastic container missing/weak (explains min-slot fail).",
+      "not_equal_cat_blip": true,
+      "tier_a_success": false,
+      "wave": "eqcat_fill_read_2026-12-04"
     }
   ],
-  "tier_b_pass_count": 100,
+  "tier_b_pass_count": 101,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 158,
-  "updated_at": "2026-12-03T21:47:27.478364+00:00",
+  "n_audits": 160,
+  "updated_at": "2026-12-03T21:48:18.462639+00:00",
   "verdict_counts": {
-    "PASS": 56,
+    "PASS": 57,
     "SOFT-PASS": 44,
-    "FAIL-CLOSED": 58
+    "FAIL-CLOSED": 59
   },
   "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding",
   "tier_b_val_summary": {
-    "n": 67,
+    "n": 69,
     "verdicts": {
-      "PASS": 21,
+      "PASS": 22,
       "SOFT-PASS": 21,
-      "FAIL-CLOSED": 25
+      "FAIL-CLOSED": 26
     },
-    "pass_soft": 42
+    "pass_soft": 43
   }
 }
