@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T03:51:46.313152+00:00",
+  "attempt_key": "A|color_val:176|stream0|N8",
+  "prompt_id": "color_val:176",
+  "category": "color",
+  "split": "val",
+  "text": "a yellow apple and a red pear",
+  "gen_text": "a yellow apple and a red pear",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "yellow apple",
+    "red pear"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_176_s0_A/k00.png",
+    "noun_sims": [
+      0.27904120087623596,
+      0.26292362809181213
+    ],
+    "noun_min": 0.26292362809181213,
+    "noun_product": 0.0733665249214761,
+    "blip_slots": [
+      0.5575,
+      0.4636
+    ],
+    "blip_product": 0.258457
+  },
+  "best": {
+    "k": 6,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_176_s0_A/k06.png",
+    "noun_sims": [
+      0.2913215756416321,
+      0.2796766757965088
+    ],
+    "noun_min": 0.2796766757965088,
+    "noun_product": 0.08147584986325285,
+    "blip_slots": [
+      0.9123,
+      0.8527
+    ],
+    "blip_product": 0.77791821
+  },
+  "delta_blip_vs_identity": 0.51946121,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_176_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_176_s0_A/k06.png",
+  "wall_sec": 18.96146249771118,
+  "generated_dir": "generated/color_val_176_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_176_s0_A_d0.519_k6.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_176_s0_A_identity.png"
+}

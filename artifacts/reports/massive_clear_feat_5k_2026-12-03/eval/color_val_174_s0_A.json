@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T03:48:02.846287+00:00",
+  "attempt_key": "A|color_val:174|stream0|N8",
+  "prompt_id": "color_val:174",
+  "category": "color",
+  "split": "val",
+  "text": "a gray cat and a black mouse",
+  "gen_text": "a gray cat and a black mouse",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "gray cat",
+    "black mouse"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_174_s0_A/k00.png",
+    "noun_sims": [
+      0.2864869236946106,
+      0.24134625494480133
+    ],
+    "noun_min": 0.24134625494480133,
+    "noun_product": 0.06914254612435133,
+    "blip_slots": [
+      0.9534,
+      0.0214
+    ],
+    "blip_product": 0.02040276
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_174_s0_A/k05.png",
+    "noun_sims": [
+      0.29171302914619446,
+      0.2663002014160156
+    ],
+    "noun_min": 0.2663002014160156,
+    "noun_product": 0.07768323841730762,
+    "blip_slots": [
+      0.9506,
+      0.9476
+    ],
+    "blip_product": 0.90078856
+  },
+  "delta_blip_vs_identity": 0.8803858,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_174_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_174_s0_A/k05.png",
+  "wall_sec": 18.47743320465088,
+  "generated_dir": "generated/color_val_174_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_174_s0_A_d0.880_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_174_s0_A_identity.png"
+}
