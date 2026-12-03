@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T11:43:58.676986+00:00",
+  "attempt_key": "A|texture_val:33|stream0|N8",
+  "prompt_id": "texture_val:33",
+  "category": "texture",
+  "split": "val",
+  "text": "a fabric bag and a glass vase",
+  "gen_text": "a fabric bag and a glass vase",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "fabric bag",
+    "glass vase"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_33_s0_A/k00.png",
+    "noun_sims": [
+      0.25851622223854065,
+      0.2903531491756439
+    ],
+    "noun_min": 0.25851622223854065,
+    "noun_product": 0.07506099923995091,
+    "blip_slots": [
+      0.5512,
+      0.9303
+    ],
+    "blip_product": 0.5127813600000001
+  },
+  "best": {
+    "k": 6,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_33_s0_A/k06.png",
+    "noun_sims": [
+      0.2589039206504822,
+      0.30238425731658936
+    ],
+    "noun_min": 0.2589039206504822,
+    "noun_product": 0.07828846976224924,
+    "blip_slots": [
+      0.958,
+      0.9342
+    ],
+    "blip_product": 0.8949636
+  },
+  "delta_blip_vs_identity": 0.3821822399999999,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_33_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_33_s0_A/k06.png",
+  "wall_sec": 10.575591564178467,
+  "generated_dir": "generated/texture_val_33_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_33_s0_A_d0.382_k6.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_33_s0_A_identity.png"
+}

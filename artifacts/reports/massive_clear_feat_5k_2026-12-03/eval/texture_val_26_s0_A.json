@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T11:42:55.333239+00:00",
+  "attempt_key": "A|texture_val:26|stream0|N8",
+  "prompt_id": "texture_val:26",
+  "category": "texture",
+  "split": "val",
+  "text": "a rubber tire and a metallic key",
+  "gen_text": "a rubber tire and a metallic key",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "rubber tire",
+    "metallic key"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_26_s0_A/k00.png",
+    "noun_sims": [
+      0.2925519049167633,
+      0.21073371171951294
+    ],
+    "noun_min": 0.21073371171951294,
+    "noun_product": 0.06165054879372356,
+    "blip_slots": [
+      0.9905,
+      0.5426
+    ],
+    "blip_product": 0.5374453
+  },
+  "best": {
+    "k": 3,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_26_s0_A/k03.png",
+    "noun_sims": [
+      0.2866917550563812,
+      0.23251675069332123
+    ],
+    "noun_min": 0.23251675069332123,
+    "noun_product": 0.06666063533627531,
+    "blip_slots": [
+      0.9871,
+      0.9204
+    ],
+    "blip_product": 0.90852684
+  },
+  "delta_blip_vs_identity": 0.37108153999999993,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_26_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_26_s0_A/k03.png",
+  "wall_sec": 10.371781826019287,
+  "generated_dir": "generated/texture_val_26_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_26_s0_A_d0.371_k3.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_26_s0_A_identity.png"
+}

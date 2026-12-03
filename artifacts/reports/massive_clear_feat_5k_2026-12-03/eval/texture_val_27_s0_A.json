@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T11:43:05.861169+00:00",
+  "attempt_key": "A|texture_val:27|stream0|N8",
+  "prompt_id": "texture_val:27",
+  "category": "texture",
+  "split": "val",
+  "text": "a metallic keychain and wooden chopsticks",
+  "gen_text": "a metallic keychain and wooden chopsticks",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "metallic keychain",
+    "wooden chopsticks"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_27_s0_A/k00.png",
+    "noun_sims": [
+      0.17799024283885956,
+      0.33096492290496826
+    ],
+    "noun_min": 0.17799024283885956,
+    "noun_product": 0.05890852699899973,
+    "blip_slots": [
+      0.0023,
+      0.9939
+    ],
+    "blip_product": 0.00228597
+  },
+  "best": {
+    "k": 3,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_27_s0_A/k03.png",
+    "noun_sims": [
+      0.2115078568458557,
+      0.30877846479415894
+    ],
+    "noun_min": 0.2115078568458557,
+    "noun_product": 0.06530907132876607,
+    "blip_slots": [
+      0.8531,
+      0.9238
+    ],
+    "blip_product": 0.78809378
+  },
+  "delta_blip_vs_identity": 0.78580781,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_27_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_27_s0_A/k03.png",
+  "wall_sec": 10.495323419570923,
+  "generated_dir": "generated/texture_val_27_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_27_s0_A_d0.786_k3.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_27_s0_A_identity.png"
+}

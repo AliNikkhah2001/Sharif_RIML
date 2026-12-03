@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T11:39:34.703436+00:00",
+  "attempt_key": "A|texture_val:6|stream0|N8",
+  "prompt_id": "texture_val:6",
+  "category": "texture",
+  "split": "val",
+  "text": "a rubber ball and a leather wallet",
+  "gen_text": "a rubber ball and a leather wallet",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "rubber ball",
+    "leather wallet"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_6_s0_A/k00.png",
+    "noun_sims": [
+      0.21943505108356476,
+      0.30767983198165894
+    ],
+    "noun_min": 0.21943505108356476,
+    "noun_product": 0.06751573964827795,
+    "blip_slots": [
+      0.2659,
+      0.7674
+    ],
+    "blip_product": 0.20405166000000002
+  },
+  "best": {
+    "k": 6,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_6_s0_A/k06.png",
+    "noun_sims": [
+      0.24617500603199005,
+      0.2921268045902252
+    ],
+    "noun_min": 0.24617500603199005,
+    "noun_product": 0.07191431788210467,
+    "blip_slots": [
+      0.8762,
+      0.9557
+    ],
+    "blip_product": 0.83738434
+  },
+  "delta_blip_vs_identity": 0.6333326799999999,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_6_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_6_s0_A/k06.png",
+  "wall_sec": 10.51787805557251,
+  "generated_dir": "generated/texture_val_6_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_6_s0_A_d0.633_k6.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_6_s0_A_identity.png"
+}

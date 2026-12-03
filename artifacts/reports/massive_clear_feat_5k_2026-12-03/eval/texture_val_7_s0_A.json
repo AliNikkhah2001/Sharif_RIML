@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T11:39:45.354556+00:00",
+  "attempt_key": "A|texture_val:7|stream0|N8",
+  "prompt_id": "texture_val:7",
+  "category": "texture",
+  "split": "val",
+  "text": "a fabric towel and a leather chair",
+  "gen_text": "a fabric towel and a leather chair",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "fabric towel",
+    "leather chair"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_7_s0_A/k00.png",
+    "noun_sims": [
+      0.27513498067855835,
+      0.248089000582695
+    ],
+    "noun_min": 0.248089000582695,
+    "noun_product": 0.06825796238188264,
+    "blip_slots": [
+      0.8552,
+      0.2763
+    ],
+    "blip_product": 0.23629176
+  },
+  "best": {
+    "k": 2,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_7_s0_A/k02.png",
+    "noun_sims": [
+      0.2667544484138489,
+      0.2329934537410736
+    ],
+    "noun_min": 0.2329934537410736,
+    "noun_product": 0.062152040236737705,
+    "blip_slots": [
+      0.8603,
+      0.9542
+    ],
+    "blip_product": 0.82089826
+  },
+  "delta_blip_vs_identity": 0.5846065,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_7_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_7_s0_A/k02.png",
+  "wall_sec": 10.612852334976196,
+  "generated_dir": "generated/texture_val_7_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_7_s0_A_d0.585_k2.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_7_s0_A_identity.png"
+}

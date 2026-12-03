@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T11:40:16.948021+00:00",
+  "attempt_key": "A|texture_val:10|stream0|N8",
+  "prompt_id": "texture_val:10",
+  "category": "texture",
+  "split": "val",
+  "text": "a wooden door and a glass jar",
+  "gen_text": "a wooden door and a glass jar",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "wooden door",
+    "glass jar"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_10_s0_A/k00.png",
+    "noun_sims": [
+      0.30842944979667664,
+      0.19140292704105377
+    ],
+    "noun_min": 0.19140292704105377,
+    "noun_product": 0.059034299476745655,
+    "blip_slots": [
+      0.9906,
+      0.0091
+    ],
+    "blip_product": 0.00901446
+  },
+  "best": {
+    "k": 7,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_10_s0_A/k07.png",
+    "noun_sims": [
+      0.2592575252056122,
+      0.30037277936935425
+    ],
+    "noun_min": 0.2592575252056122,
+    "noun_product": 0.07787390341843015,
+    "blip_slots": [
+      0.9769,
+      0.905
+    ],
+    "blip_product": 0.8840945
+  },
+  "delta_blip_vs_identity": 0.8750800400000001,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_10_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_10_s0_A/k07.png",
+  "wall_sec": 10.500742673873901,
+  "generated_dir": "generated/texture_val_10_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_10_s0_A_d0.875_k7.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_10_s0_A_identity.png"
+}
