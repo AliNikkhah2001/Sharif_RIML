@@ -1,46 +1,46 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-03T10:02:56.288344+00:00",
+  "generated_at": "2026-12-03T10:08:38.921464+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
   "ledger_path": "/home/ali/Documents/sharif_riml/artifacts/reports/massive_clear_feat_5k_2026-12-03/ledger.jsonl",
-  "n_ledger_rows": 2310,
+  "n_ledger_rows": 2327,
   "splits": {
     "train": {
       "split": "train",
-      "attempts": 1922,
-      "successes": 882,
-      "majors": 556,
-      "success_rate": 0.4588969823100936,
-      "major_rate": 0.2892819979188345,
-      "major_among_successes_rate": 0.6303854875283447,
+      "attempts": 1937,
+      "successes": 890,
+      "majors": 562,
+      "success_rate": 0.45947341249354673,
+      "major_rate": 0.29013939081053175,
+      "major_among_successes_rate": 0.6314606741573033,
       "delta_blip_vs_identity": {
-        "mean": 0.19259691255826558,
-        "median": 0.09489031999999997,
-        "n": 1845
+        "mean": 0.19231449806451612,
+        "median": 0.09401932000000002,
+        "n": 1860
       },
       "bootstrap_success_rate": {
-        "n": 1922,
-        "point_estimate": 0.4588969823100936,
+        "n": 1937,
+        "point_estimate": 0.45947341249354673,
         "ci_95": [
-          0.43600416233090533,
-          0.48074921956295524
+          0.43675787299948376,
+          0.4827052142488384
         ],
         "draws": 2000,
-        "seed": 20267214,
+        "seed": 20266206,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
       "bootstrap_major_rate": {
-        "n": 1922,
-        "point_estimate": 0.2892819979188345,
+        "n": 1937,
+        "point_estimate": 0.29013939081053175,
         "ci_95": [
-          0.2684703433922997,
-          0.3100936524453694
+          0.270521424883841,
+          0.3097702632937531
         ],
         "draws": 2000,
-        "seed": 20284214,
+        "seed": 20283206,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -56,46 +56,46 @@
           "majors": 199
         },
         "texture": {
-          "attempts": 506,
-          "successes": 261,
-          "majors": 150
+          "attempts": 521,
+          "successes": 269,
+          "majors": 156
         }
       }
     },
     "val": {
       "split": "val",
-      "attempts": 388,
+      "attempts": 390,
       "successes": 164,
       "majors": 110,
-      "success_rate": 0.422680412371134,
-      "major_rate": 0.28350515463917525,
+      "success_rate": 0.4205128205128205,
+      "major_rate": 0.28205128205128205,
       "major_among_successes_rate": 0.6707317073170732,
       "delta_blip_vs_identity": {
-        "mean": 0.19612621426229507,
-        "median": 0.07839473999999998,
-        "n": 366
+        "mean": 0.19506031092391304,
+        "median": 0.076887095,
+        "n": 368
       },
       "bootstrap_success_rate": {
-        "n": 388,
-        "point_estimate": 0.422680412371134,
+        "n": 390,
+        "point_estimate": 0.4205128205128205,
         "ci_95": [
-          0.37371134020618557,
-          0.4742268041237113
+          0.3742948717948718,
+          0.46923076923076923
         ],
         "draws": 2000,
-        "seed": 20262740,
+        "seed": 20263189,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
       "bootstrap_major_rate": {
-        "n": 388,
-        "point_estimate": 0.28350515463917525,
+        "n": 390,
+        "point_estimate": 0.28205128205128205,
         "ci_95": [
-          0.23969072164948454,
-          0.32989690721649484
+          0.23846153846153847,
+          0.32564102564102565
         ],
         "draws": 2000,
-        "seed": 20279740,
+        "seed": 20280189,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -106,7 +106,7 @@
           "majors": 81
         },
         "shape": {
-          "attempts": 83,
+          "attempts": 85,
           "successes": 45,
           "majors": 28
         },
@@ -127,7 +127,7 @@
       {
         "id": "G1_min_val_attempts",
         "required": 30,
-        "observed": 388,
+        "observed": 390,
         "pass": true
       },
       {
@@ -144,13 +144,13 @@
       {
         "id": "G4_val_success_rate_floor",
         "required": 0.15,
-        "observed": 0.422680412371134,
+        "observed": 0.4205128205128205,
         "pass": true
       },
       {
         "id": "G5_val_major_rate_vs_train",
-        "train_major_rate": 0.2892819979188345,
-        "val_major_rate": 0.28350515463917525,
+        "train_major_rate": 0.29013939081053175,
+        "val_major_rate": 0.28205128205128205,
         "ratio_floor": 0.25,
         "pass": true,
         "skipped_compare": false
@@ -159,8 +159,8 @@
         "id": "G6_val_major_bootstrap_ci_lb_gt_0",
         "pass": true,
         "ci_95": [
-          0.23969072164948454,
-          0.32989690721649484
+          0.23846153846153847,
+          0.32564102564102565
         ],
         "skipped_bootstrap": false
       }
@@ -169,9 +169,9 @@
     "claim_requested": false
   },
   "artifacts": {
-    "ledger_success_rows": 1046,
+    "ledger_success_rows": 1054,
     "missing_success_files": [],
-    "png_under_successes_excl_identity": 1046,
+    "png_under_successes_excl_identity": 1054,
     "artifact_ok": true
   },
   "constants": {
