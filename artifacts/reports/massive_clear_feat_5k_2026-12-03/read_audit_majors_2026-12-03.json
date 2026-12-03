@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-02T22:44:21Z",
+  "ts": "2026-12-03T09:07:54Z",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -51,8 +51,44 @@
       "agent_inspected": true,
       "verdict": "SOFT-PASS",
       "read_note": "Identity: red car fused with green bench. Pick: distinct green park bench + red car(s) in scene (surreal extras). Color objects more separable; surreal artifacts remain."
+    },
+    {
+      "prompt_id": "color_val:124",
+      "text": "a brown cup and a blue elephant",
+      "delta_blip_vs_identity": 0.899,
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Identity: blue patterned cup + grey elephant (cup color wrong). Pick: brown ornate mug + clearly blue elephant face/trunk. Both slot bindings improved.",
+      "batch": "val_majors_2026-12-03T12"
+    },
+    {
+      "prompt_id": "color_val:81",
+      "text": "a blue boat and a red suitcase",
+      "delta_blip_vs_identity": 0.919,
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Identity: red+blue boat (suitcase absent). Pick: blue boat with distinct red crate/box cargo \u2014 suitcase-like but not literal suitcase. Blue boat clear.",
+      "batch": "val_majors_2026-12-03T12"
+    },
+    {
+      "prompt_id": "color_val:211",
+      "text": "a blue pencil and a yellow notebook",
+      "delta_blip_vs_identity": 0.924,
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Identity: yellow pencil + white notebook. Pick: yellow spiral notebook + blue pen (pencil\u2192pen). Yellow notebook binding clear; writing tool blue.",
+      "batch": "val_majors_2026-12-03T12"
+    },
+    {
+      "prompt_id": "shape_val:8",
+      "text": "a pentagonal speed limit sign and a pyramidal paperweight",
+      "delta_blip_vs_identity": 0.935,
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Pick shows orange diamond glyph + hexagonal frame with pyramid motif \u2014 not a clear pentagonal speed-limit sign + separate pyramidal paperweight. Metric \u0394 only.",
+      "batch": "val_majors_2026-12-03T12"
     }
   ],
-  "tier_b_pass_count": 2,
-  "tier_a_metric_successes_at_audit": 21
+  "tier_b_pass_count": 5,
+  "tier_a_metric_successes_at_audit": 954
 }
