@@ -1,6 +1,6 @@
 # Best / worst cases — massive clear-feat 5k
 
-Generated: `2026-12-03T11:38:55.317993+00:00`
+Generated: `2026-12-03T12:01:04.522814+00:00`
 
 **Disclosure:** Δ = local BLIP slot-product vs identity (`not_equal_cat_blip`). Tier A ledger success ≠ Tier B Read. Cross-check marks from `read_audit_majors_2026-12-03.json`.
 
@@ -28,7 +28,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - split/cat/stream: train / texture / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/texture/texture_train_161_s0_A_d0.958_k2.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_161_s0_A/k00.png`
 - hypothesis: `texture_material`
-- read_audit: **FAIL-CLOSED**
+- read_audit: **PASS**
 
 ### 4. `color_train:98` — Δ=0.9566
 
@@ -44,7 +44,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - split/cat/stream: train / color / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_97_s0_A_d0.957_k4.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_97_s0_A/k00.png`
 - hypothesis: `two_slot_color_separable`
-- read_audit: **—**
+- read_audit: **PASS**
 
 ### 6. `texture_train:103` — Δ=0.9544
 
@@ -52,7 +52,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - split/cat/stream: train / texture / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/texture/texture_train_103_s0_A_d0.954_k4.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_103_s0_A/k00.png`
 - hypothesis: `texture_material`
-- read_audit: **—**
+- read_audit: **PASS**
 
 ### 7. `color_train:407` — Δ=0.9512
 
@@ -68,7 +68,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - split/cat/stream: train / color / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_287_s0_A_d0.945_k6.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_287_s0_A/k00.png`
 - hypothesis: `two_slot_color_separable`
-- read_audit: **—**
+- read_audit: **PASS**
 
 ### 9. `color_train:671` — Δ=0.9446
 
@@ -76,7 +76,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - split/cat/stream: train / color / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_671_s0_A_d0.945_k1.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_671_s0_A/k00.png`
 - hypothesis: `sentence_slot_parse`
-- read_audit: **—**
+- read_audit: **FAIL-CLOSED**
 
 ### 10. `color_train:465` — Δ=0.9445
 
@@ -84,7 +84,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - split/cat/stream: train / color / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_465_s0_A_d0.945_k1.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_465_s0_A/k00.png`
 - hypothesis: `two_slot_color_separable`
-- read_audit: **—**
+- read_audit: **PASS**
 
 ### 11. `color_train:29` — Δ=0.9416
 
@@ -92,7 +92,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - split/cat/stream: train / color / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_29_s0_A_d0.942_k1.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_29_s0_A/k00.png`
 - hypothesis: `two_slot_color_separable`
-- read_audit: **—**
+- read_audit: **PASS**
 
 ### 12. `shape_train:242` — Δ=0.9407
 
@@ -100,7 +100,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - split/cat/stream: train / shape / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_242_s0_A_d0.941_k2.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_242_s0_A/k00.png`
 - hypothesis: `shape_geometry_binding`
-- read_audit: **—**
+- read_audit: **FAIL-CLOSED**
 
 ### 13. `color_train:352` — Δ=0.9357
 
@@ -108,7 +108,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - split/cat/stream: train / color / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_352_s0_A_d0.936_k2.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_352_s0_A/k00.png`
 - hypothesis: `two_slot_color_separable`
-- read_audit: **—**
+- read_audit: **SOFT-PASS**
 
 ### 14. `shape_val:8` — Δ=0.9346
 
@@ -124,7 +124,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - split/cat/stream: train / color / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_13_s0_A_d0.930_k5.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_13_s0_A/k00.png`
 - hypothesis: `two_slot_color_separable`
-- read_audit: **—**
+- read_audit: **PASS**
 
 ## Top 15 worst (fail: high identity and/or ≤0 Δ)
 
@@ -164,7 +164,16 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - hypothesis: `other_or_surreal_merge`
 - read_audit: **—**
 
-### 5. `texture_train:139` — Δ=0.0000 · id_prod=0.98234172
+### 5. `color_train:606` — Δ=0.0000 · id_prod=0.98297254
+
+- text: A brown dog standing in front of white cabinets.
+- fail_class: `best_equals_identity`
+- split/cat/stream: train / color / 0
+- paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_606_s0_A/k00.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_606_s0_A/k00.png`
+- hypothesis: `other_or_surreal_merge`
+- read_audit: **—**
+
+### 6. `texture_train:139` — Δ=0.0000 · id_prod=0.98234172
 
 - text: a metallic car and a fluffy teddy bear
 - fail_class: `best_equals_identity`
@@ -173,7 +182,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - hypothesis: `texture_material`
 - read_audit: **—**
 
-### 6. `color_train:562` — Δ=0.0000 · id_prod=0.9822791999999999
+### 7. `color_train:562` — Δ=0.0000 · id_prod=0.9822791999999999
 
 - text: A black cat is inside a white toilet.
 - fail_class: `best_equals_identity`
@@ -182,7 +191,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - hypothesis: `sentence_slot_parse`
 - read_audit: **—**
 
-### 7. `color_train:338` — Δ=0.0001 · id_prod=0.98207424
+### 8. `color_train:338` — Δ=0.0001 · id_prod=0.98207424
 
 - text: a black pen and a white notebook
 - fail_class: `identity_ceiling_weak_delta`
@@ -191,7 +200,16 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - hypothesis: `color_swap_or_binding_miss`
 - read_audit: **—**
 
-### 8. `texture_train:567` — Δ=0.0000 · id_prod=0.97990197
+### 9. `color_train:607` — Δ=0.0000 · id_prod=0.98029765
+
+- text: A white dog standing in front of brown cabinets.
+- fail_class: `best_equals_identity`
+- split/cat/stream: train / color / 0
+- paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_607_s0_A/k00.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_607_s0_A/k00.png`
+- hypothesis: `other_or_surreal_merge`
+- read_audit: **—**
+
+### 10. `texture_train:567` — Δ=0.0000 · id_prod=0.97990197
 
 - text: The fluffy towel hangs on the glass shower door.
 - fail_class: `best_equals_identity`
@@ -200,7 +218,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - hypothesis: `texture_material`
 - read_audit: **—**
 
-### 9. `texture_train:34` — Δ=0.0000 · id_prod=0.9796046399999999
+### 11. `texture_train:34` — Δ=0.0000 · id_prod=0.9796046399999999
 
 - text: a wooden chair and a fluffy towel
 - fail_class: `best_equals_identity`
@@ -209,7 +227,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - hypothesis: `texture_material`
 - read_audit: **—**
 
-### 10. `shape_train:61` — Δ=0.0000 · id_prod=0.979308
+### 12. `shape_train:61` — Δ=0.0000 · id_prod=0.979308
 
 - text: a pentagonal clock and a pyramidal clock base
 - fail_class: `best_equals_identity`
@@ -218,7 +236,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - hypothesis: `shape_geometry_binding`
 - read_audit: **—**
 
-### 11. `texture_train:312` — Δ=0.0000 · id_prod=0.9793071600000001
+### 13. `texture_train:312` — Δ=0.0000 · id_prod=0.9793071600000001
 
 - text: a plastic bottle and a fabric blanket
 - fail_class: `best_equals_identity`
@@ -227,7 +245,7 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - hypothesis: `texture_material`
 - read_audit: **—**
 
-### 12. `texture_train:556` — Δ=0.0000 · id_prod=0.97870824
+### 14. `texture_train:556` — Δ=0.0000 · id_prod=0.97870824
 
 - text: a wooden spoon and a fluffy rug
 - fail_class: `best_equals_identity`
@@ -236,30 +254,12 @@ Generated: `2026-12-03T11:38:55.317993+00:00`
 - hypothesis: `texture_material`
 - read_audit: **—**
 
-### 13. `shape_train:451` — Δ=0.0000 · id_prod=0.97865673
+### 15. `shape_train:451` — Δ=0.0000 · id_prod=0.97865673
 
 - text: a pyramidal paperweight and a teardrop pen holder
 - fail_class: `best_equals_identity`
 - split/cat/stream: train / shape / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_451_s0_A/k00.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_451_s0_A/k00.png`
-- hypothesis: `shape_geometry_binding`
-- read_audit: **—**
-
-### 14. `color_train:404` — Δ=0.0000 · id_prod=0.97851543
-
-- text: a green jacket and a blue scarf
-- fail_class: `best_equals_identity`
-- split/cat/stream: train / color / 0
-- paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_404_s0_A/k00.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_404_s0_A/k00.png`
-- hypothesis: `color_swap_or_binding_miss`
-- read_audit: **—**
-
-### 15. `shape_train:198` — Δ=0.0000 · id_prod=0.9784096
-
-- text: a pyramidal tea box and a triangular tea bag
-- fail_class: `best_equals_identity`
-- split/cat/stream: train / shape / 0
-- paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_198_s0_A/k00.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_198_s0_A/k00.png`
 - hypothesis: `shape_geometry_binding`
 - read_audit: **—**
 

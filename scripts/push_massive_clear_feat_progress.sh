@@ -40,6 +40,12 @@ print("n_success", st.get("n_success"))
 PY
 
 git add "$OUT/REPORT.md" "$OUT/status.json" "$OUT/ledger.jsonl" "$OUT/eval" || true
+# Parallel-agent analysis (md/json only — no PNGs)
+if [[ -d "$OUT/analysis" ]]; then
+  git add "$OUT/analysis/"*.md "$OUT/analysis/"*.json 2>/dev/null || true
+fi
+# Keep push helper itself current when analysis staging changes
+git add scripts/push_massive_clear_feat_progress.sh 2>/dev/null || true
 if git diff --cached --quiet; then
   echo "no progress changes"
   exit 0

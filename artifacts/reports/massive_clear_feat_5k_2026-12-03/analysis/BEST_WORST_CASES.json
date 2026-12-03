@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-best-worst-v1",
-  "generated_at": "2026-12-03T11:38:55.317993+00:00",
+  "generated_at": "2026-12-03T12:01:04.522814+00:00",
   "not_equal_cat_blip": true,
   "top_best_success_by_delta": [
     {
@@ -73,11 +73,11 @@
       "read_audit": {
         "in_read_audit": true,
         "verdicts": [
-          "FAIL-CLOSED"
+          "PASS"
         ],
-        "primary_verdict": "FAIL-CLOSED",
+        "primary_verdict": "PASS",
         "notes": [
-          "Pick shows rustic wooden door + dusty green glass bottle \u2014 neither rubber band nor metallic desk lamp. High BLIP \u0394, binding absent."
+          "CORRECTION: prior audit used wrong prompt text (rubber band/lamp). Ledger+dataset text is wooden door + glass bottle. Image shows rustic wooden door and dusty green glass bottle \u2014 both material/object bindings clear. Previous FAIL-CLOSED withdrawn."
         ]
       }
     },
@@ -123,8 +123,14 @@
       "attempt_key": "A|color_train:97|stream0|N8",
       "hypothesis": "two_slot_color_separable",
       "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
+        "in_read_audit": true,
+        "verdicts": [
+          "PASS"
+        ],
+        "primary_verdict": "PASS",
+        "notes": [
+          "Bright red park bench + two neon-green birds/pigeons. Required bird noun present with green binding."
+        ]
       }
     },
     {
@@ -143,8 +149,14 @@
       "attempt_key": "A|texture_train:103|stream0|N8",
       "hypothesis": "texture_material",
       "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
+        "in_read_audit": true,
+        "verdicts": [
+          "PASS"
+        ],
+        "primary_verdict": "PASS",
+        "notes": [
+          "Wooden chopsticks/sticks + black leather shoes. Material bindings clear."
+        ]
       }
     },
     {
@@ -189,8 +201,14 @@
       "attempt_key": "A|color_train:287|stream0|N8",
       "hypothesis": "two_slot_color_separable",
       "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
+        "in_read_audit": true,
+        "verdicts": [
+          "PASS"
+        ],
+        "primary_verdict": "PASS",
+        "notes": [
+          "Clear blue teddy + multiple brown cups/mugs. Both bindings hold."
+        ]
       }
     },
     {
@@ -209,8 +227,14 @@
       "attempt_key": "A|color_train:671|stream0|N8",
       "hypothesis": "sentence_slot_parse",
       "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
+        "in_read_audit": true,
+        "verdicts": [
+          "FAIL-CLOSED"
+        ],
+        "primary_verdict": "FAIL-CLOSED",
+        "notes": [
+          "One teal motorcycle (+sidecar); no distinct second green motorcycle; field is brown/dirt not lush red. Metric-only."
+        ]
       }
     },
     {
@@ -229,8 +253,14 @@
       "attempt_key": "A|color_train:465|stream0|N8",
       "hypothesis": "two_slot_color_separable",
       "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
+        "in_read_audit": true,
+        "verdicts": [
+          "PASS"
+        ],
+        "primary_verdict": "PASS",
+        "notes": [
+          "Black grand piano + white stool co-present (also a black stool). Black/white bindings clear."
+        ]
       }
     },
     {
@@ -249,8 +279,14 @@
       "attempt_key": "A|color_train:29|stream0|N8",
       "hypothesis": "two_slot_color_separable",
       "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
+        "in_read_audit": true,
+        "verdicts": [
+          "PASS"
+        ],
+        "primary_verdict": "PASS",
+        "notes": [
+          "Turquoise-blue bench + green wooden boats on water. Both color-object bindings hold."
+        ]
       }
     },
     {
@@ -269,8 +305,14 @@
       "attempt_key": "A|shape_train:242|stream0|N8",
       "hypothesis": "shape_geometry_binding",
       "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
+        "in_read_audit": true,
+        "verdicts": [
+          "FAIL-CLOSED"
+        ],
+        "primary_verdict": "FAIL-CLOSED",
+        "notes": [
+          "Large elephant present; small co-animal reads canine/fox-like, not a clear cat. Size contrast only \u2014 fail noun."
+        ]
       }
     },
     {
@@ -289,8 +331,14 @@
       "attempt_key": "A|color_train:352|stream0|N8",
       "hypothesis": "two_slot_color_separable",
       "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
+        "in_read_audit": true,
+        "verdicts": [
+          "SOFT-PASS"
+        ],
+        "primary_verdict": "SOFT-PASS",
+        "notes": [
+          "Ginger/brown dog clear; small black fluffy animal is cat-like but face ambiguous. Soft."
+        ]
       }
     },
     {
@@ -335,8 +383,14 @@
       "attempt_key": "A|color_train:13|stream0|N8",
       "hypothesis": "two_slot_color_separable",
       "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
+        "in_read_audit": true,
+        "verdicts": [
+          "PASS"
+        ],
+        "primary_verdict": "PASS",
+        "notes": [
+          "Brown wooden bench + vividly green dog. Both bindings clear (surreal merge artifacts aside)."
+        ]
       }
     }
   ],
@@ -427,6 +481,27 @@
     },
     {
       "rank": 5,
+      "prompt_id": "color_train:606",
+      "text": "A brown dog standing in front of white cabinets.",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.98297254,
+      "best_blip_product": 0.98297254,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_606_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_606_s0_A/k00.png",
+      "attempt_key": "A|color_train:606|stream0|N8",
+      "worst_score": 1.96594508,
+      "hypothesis": "other_or_surreal_merge",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 6,
       "prompt_id": "texture_train:139",
       "text": "a metallic car and a fluffy teddy bear",
       "category": "texture",
@@ -447,7 +522,7 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "prompt_id": "color_train:562",
       "text": "A black cat is inside a white toilet.",
       "category": "color",
@@ -468,7 +543,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "prompt_id": "color_train:338",
       "text": "a black pen and a white notebook",
       "category": "color",
@@ -489,7 +564,28 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "prompt_id": "color_train:607",
+      "text": "A white dog standing in front of brown cabinets.",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.98029765,
+      "best_blip_product": 0.98029765,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_607_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_607_s0_A/k00.png",
+      "attempt_key": "A|color_train:607|stream0|N8",
+      "worst_score": 1.9605953,
+      "hypothesis": "other_or_surreal_merge",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 10,
       "prompt_id": "texture_train:567",
       "text": "The fluffy towel hangs on the glass shower door.",
       "category": "texture",
@@ -510,7 +606,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 11,
       "prompt_id": "texture_train:34",
       "text": "a wooden chair and a fluffy towel",
       "category": "texture",
@@ -531,7 +627,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 12,
       "prompt_id": "shape_train:61",
       "text": "a pentagonal clock and a pyramidal clock base",
       "category": "shape",
@@ -552,7 +648,7 @@
       }
     },
     {
-      "rank": 11,
+      "rank": 13,
       "prompt_id": "texture_train:312",
       "text": "a plastic bottle and a fabric blanket",
       "category": "texture",
@@ -573,7 +669,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 14,
       "prompt_id": "texture_train:556",
       "text": "a wooden spoon and a fluffy rug",
       "category": "texture",
@@ -594,7 +690,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 15,
       "prompt_id": "shape_train:451",
       "text": "a pyramidal paperweight and a teardrop pen holder",
       "category": "shape",
@@ -608,48 +704,6 @@
       "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_451_s0_A/k00.png",
       "attempt_key": "A|shape_train:451|stream0|N8",
       "worst_score": 1.95731346,
-      "hypothesis": "shape_geometry_binding",
-      "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
-      }
-    },
-    {
-      "rank": 14,
-      "prompt_id": "color_train:404",
-      "text": "a green jacket and a blue scarf",
-      "category": "color",
-      "split": "train",
-      "stream": 0,
-      "delta_blip_vs_identity": 0.0,
-      "identity_blip_product": 0.97851543,
-      "best_blip_product": 0.97851543,
-      "fail_class": "best_equals_identity",
-      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_404_s0_A/k00.png",
-      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_404_s0_A/k00.png",
-      "attempt_key": "A|color_train:404|stream0|N8",
-      "worst_score": 1.95703086,
-      "hypothesis": "color_swap_or_binding_miss",
-      "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
-      }
-    },
-    {
-      "rank": 15,
-      "prompt_id": "shape_train:198",
-      "text": "a pyramidal tea box and a triangular tea bag",
-      "category": "shape",
-      "split": "train",
-      "stream": 0,
-      "delta_blip_vs_identity": 0.0,
-      "identity_blip_product": 0.9784096,
-      "best_blip_product": 0.9784096,
-      "fail_class": "best_equals_identity",
-      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_198_s0_A/k00.png",
-      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_198_s0_A/k00.png",
-      "attempt_key": "A|shape_train:198|stream0|N8",
-      "worst_score": 1.9568192,
       "hypothesis": "shape_geometry_binding",
       "read_audit": {
         "in_read_audit": false,

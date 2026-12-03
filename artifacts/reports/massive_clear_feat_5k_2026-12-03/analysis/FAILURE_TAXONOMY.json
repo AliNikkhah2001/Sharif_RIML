@@ -1,22 +1,22 @@
 {
   "schema": "massive-clear-feat-failure-taxonomy-v1",
-  "generated_at": "2026-12-03T11:38:55.316089+00:00",
+  "generated_at": "2026-12-03T12:01:04.519211+00:00",
   "not_equal_cat_blip": true,
-  "n_rows": 2874,
-  "n_failure_rows": 1578,
+  "n_rows": 3003,
+  "n_failure_rows": 1642,
   "classes": [
     {
       "class": "best_equals_identity",
-      "count": 662,
+      "count": 681,
       "n_thin": false,
       "by_category": {
-        "color": 320,
+        "color": 331,
         "shape": 199,
-        "texture": 143
+        "texture": 151
       },
       "by_split": {
-        "train": 563,
-        "val": 99
+        "train": 574,
+        "val": 107
       },
       "example_prompt_ids": [
         "color_train:1",
@@ -33,16 +33,16 @@
     },
     {
       "class": "identity_ceiling_weak_delta",
-      "count": 338,
+      "count": 360,
       "n_thin": false,
       "by_category": {
-        "color": 160,
-        "texture": 114,
+        "color": 173,
+        "texture": 123,
         "shape": 64
       },
       "by_split": {
-        "train": 289,
-        "val": 49
+        "train": 302,
+        "val": 58
       },
       "example_prompt_ids": [
         "color_train:6",
@@ -59,16 +59,16 @@
     },
     {
       "class": "slot_gate_fail_despite_delta",
-      "count": 319,
+      "count": 334,
       "n_thin": false,
       "by_category": {
-        "color": 133,
-        "texture": 69,
+        "color": 144,
+        "texture": 73,
         "shape": 117
       },
       "by_split": {
-        "train": 279,
-        "val": 40
+        "train": 290,
+        "val": 44
       },
       "example_prompt_ids": [
         "color_train:5",
@@ -85,14 +85,14 @@
     },
     {
       "class": "cannot_derive_slots",
-      "count": 137,
+      "count": 144,
       "n_thin": false,
       "by_category": {
-        "color": 119,
-        "texture": 18
+        "color": 125,
+        "texture": 19
       },
       "by_split": {
-        "train": 116,
+        "train": 123,
         "val": 21
       },
       "example_prompt_ids": [
@@ -114,16 +114,16 @@
     },
     {
       "class": "slot_gate_fail",
-      "count": 109,
+      "count": 110,
       "n_thin": false,
       "by_category": {
         "shape": 44,
-        "color": 39,
+        "color": 40,
         "texture": 26
       },
       "by_split": {
         "val": 15,
-        "train": 94
+        "train": 95
       },
       "example_prompt_ids": [
         "shape_val:297",

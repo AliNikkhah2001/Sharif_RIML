@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-prompt-cluster-performance-v1",
-  "generated_at": "2026-12-03T11:38:55.311455+00:00",
+  "generated_at": "2026-12-03T12:01:04.511240+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "baseline_honesty": {
@@ -9,49 +9,49 @@
     "disclosure": "not_equal_cat_blip \u2014 do not compare campaign rates to 0.6135 as Equal-cat"
   },
   "snapshot": {
-    "n_ledger_rows": 2874,
-    "status_n_success": 1130,
+    "n_ledger_rows": 3003,
+    "status_n_success": 1174,
     "status_counts": {
-      "success_total": 1296,
-      "success_train": 1130,
-      "success_val": 166,
-      "major_total": 825,
-      "major_train": 714,
-      "major_val": 111,
-      "attempts": 2874,
-      "errors": 143,
-      "train_attempts": 2481,
-      "val_attempts": 393
+      "success_total": 1361,
+      "success_train": 1174,
+      "success_val": 187,
+      "major_total": 864,
+      "major_train": 738,
+      "major_val": 126,
+      "attempts": 3003,
+      "errors": 150,
+      "train_attempts": 2568,
+      "val_attempts": 435
     },
     "idea": "A",
     "streams_observed": {
-      "0": 2584,
-      "1": 283,
+      "0": 2653,
+      "1": 343,
       "2": 7
     },
     "error_type_counts": {
-      "none": 2731,
+      "none": 2853,
       "runtime": 6,
-      "cannot_derive_slots": 137
+      "cannot_derive_slots": 144
     },
     "dataset": "official CompBench examples only (color/shape/texture_{train,val}.txt); streams resample same prompts"
   },
   "yield_table": {
     "train": {
       "color": {
-        "attempts": 1064,
-        "completed": 961,
-        "successes": 466,
-        "majors": 314,
-        "errors": 103,
-        "success_rate": 0.43796992481203006,
-        "success_rate_completed": 0.48491155046826223,
-        "major_rate": 0.2951127819548872,
-        "major_among_success_rate": 0.6738197424892703,
+        "attempts": 1150,
+        "completed": 1041,
+        "successes": 510,
+        "majors": 338,
+        "errors": 109,
+        "success_rate": 0.4434782608695652,
+        "success_rate_completed": 0.4899135446685879,
+        "major_rate": 0.29391304347826086,
+        "major_among_success_rate": 0.6627450980392157,
         "n_thin": false,
-        "delta_mean": 0.2262806235796046,
-        "delta_median": 0.10216643000000003,
-        "delta_n": 961,
+        "delta_mean": 0.22492024914505282,
+        "delta_median": 0.10242681999999997,
+        "delta_n": 1041,
         "category": "color",
         "split": "train"
       },
@@ -73,14 +73,14 @@
         "split": "train"
       },
       "texture": {
-        "attempts": 717,
+        "attempts": 718,
         "completed": 699,
         "successes": 351,
         "majors": 201,
-        "errors": 18,
-        "success_rate": 0.4895397489539749,
+        "errors": 19,
+        "success_rate": 0.48885793871866295,
         "success_rate_completed": 0.5021459227467812,
-        "major_rate": 0.2803347280334728,
+        "major_rate": 0.2799442896935933,
         "major_among_success_rate": 0.5726495726495726,
         "n_thin": false,
         "delta_mean": 0.18272806092989988,
@@ -90,19 +90,19 @@
         "split": "train"
       },
       "_all": {
-        "attempts": 2481,
-        "completed": 2360,
-        "successes": 1130,
-        "majors": 714,
-        "errors": 121,
-        "success_rate": 0.4554615074566707,
-        "success_rate_completed": 0.4788135593220339,
-        "major_rate": 0.2877871825876663,
-        "major_among_success_rate": 0.631858407079646,
+        "attempts": 2568,
+        "completed": 2440,
+        "successes": 1174,
+        "majors": 738,
+        "errors": 128,
+        "success_rate": 0.45716510903426794,
+        "success_rate_completed": 0.48114754098360657,
+        "major_rate": 0.28738317757009346,
+        "major_among_success_rate": 0.6286201022146508,
         "n_thin": false,
-        "delta_mean": 0.19614597160169492,
-        "delta_median": 0.09635748,
-        "delta_n": 2360
+        "delta_mean": 0.19655360372131148,
+        "delta_median": 0.09799137000000002,
+        "delta_n": 2440
       }
     },
     "val": {
@@ -141,79 +141,72 @@
         "split": "val"
       },
       "texture": {
-        "attempts": 8,
-        "completed": 7,
-        "successes": 3,
-        "majors": 2,
+        "attempts": 50,
+        "completed": 49,
+        "successes": 24,
+        "majors": 17,
         "errors": 1,
-        "success_rate": 0.375,
-        "success_rate_completed": 0.42857142857142855,
-        "major_rate": 0.25,
-        "major_among_success_rate": 0.6666666666666666,
-        "n_thin": true,
-        "delta_mean": 0.22451923571428573,
-        "delta_median": 0.08626908,
-        "delta_n": 7,
+        "success_rate": 0.48,
+        "success_rate_completed": 0.4897959183673469,
+        "major_rate": 0.34,
+        "major_among_success_rate": 0.7083333333333334,
+        "n_thin": false,
+        "delta_mean": 0.23810473367346938,
+        "delta_median": 0.10065506000000002,
+        "delta_n": 49,
         "category": "texture",
         "split": "val"
       },
       "_all": {
-        "attempts": 393,
-        "completed": 371,
-        "successes": 166,
-        "majors": 111,
+        "attempts": 435,
+        "completed": 413,
+        "successes": 187,
+        "majors": 126,
         "errors": 22,
-        "success_rate": 0.4223918575063613,
-        "success_rate_completed": 0.4474393530997305,
-        "major_rate": 0.2824427480916031,
-        "major_among_success_rate": 0.6686746987951807,
+        "success_rate": 0.4298850574712644,
+        "success_rate_completed": 0.45278450363196127,
+        "major_rate": 0.2896551724137931,
+        "major_among_success_rate": 0.6737967914438503,
         "n_thin": false,
-        "delta_mean": 0.19533555919137466,
-        "delta_median": 0.07912825999999995,
-        "delta_n": 371
+        "delta_mean": 0.19991522944309928,
+        "delta_median": 0.08284583000000001,
+        "delta_n": 413
       }
     },
     "_all": {
-      "attempts": 2874,
-      "completed": 2731,
-      "successes": 1296,
-      "majors": 825,
-      "errors": 143,
-      "success_rate": 0.4509394572025052,
-      "success_rate_completed": 0.4745514463566459,
-      "major_rate": 0.2870563674321503,
-      "major_among_success_rate": 0.6365740740740741,
+      "attempts": 3003,
+      "completed": 2853,
+      "successes": 1361,
+      "majors": 864,
+      "errors": 150,
+      "success_rate": 0.4532134532134532,
+      "success_rate_completed": 0.4770417104801963,
+      "major_rate": 0.28771228771228774,
+      "major_among_success_rate": 0.6348273328434975,
       "n_thin": false,
-      "delta_mean": 0.19603587896008787,
-      "delta_median": 0.09319391000000005,
-      "delta_n": 2731
+      "delta_mean": 0.19704023233087978,
+      "delta_median": 0.09489031999999997,
+      "delta_n": 2853
     },
-    "flags": [
-      {
-        "id": "texture_val_starvation",
-        "observed_attempts": 8,
-        "observed_successes": 3,
-        "note": "val/texture n<<30; do not treat rates as stable transfer evidence"
-      }
-    ]
+    "flags": []
   },
   "transfer": {
     "by_category": {
       "color": {
         "train": {
-          "attempts": 1064,
-          "completed": 961,
-          "successes": 466,
-          "majors": 314,
-          "errors": 103,
-          "success_rate": 0.43796992481203006,
-          "success_rate_completed": 0.48491155046826223,
-          "major_rate": 0.2951127819548872,
-          "major_among_success_rate": 0.6738197424892703,
+          "attempts": 1150,
+          "completed": 1041,
+          "successes": 510,
+          "majors": 338,
+          "errors": 109,
+          "success_rate": 0.4434782608695652,
+          "success_rate_completed": 0.4899135446685879,
+          "major_rate": 0.29391304347826086,
+          "major_among_success_rate": 0.6627450980392157,
           "n_thin": false,
-          "delta_mean": 0.2262806235796046,
-          "delta_median": 0.10216643000000003,
-          "delta_n": 961
+          "delta_mean": 0.22492024914505282,
+          "delta_median": 0.10242681999999997,
+          "delta_n": 1041
         },
         "val": {
           "attempts": 300,
@@ -230,8 +223,8 @@
           "delta_median": 0.07296159999999985,
           "delta_n": 279
         },
-        "val_minus_train_success_rate": -0.04463659147869675,
-        "val_minus_train_major_rate": -0.025112781954887198,
+        "val_minus_train_success_rate": -0.0501449275362319,
+        "val_minus_train_major_rate": -0.023913043478260843,
         "val_n_thin": false
       },
       "shape": {
@@ -271,14 +264,14 @@
       },
       "texture": {
         "train": {
-          "attempts": 717,
+          "attempts": 718,
           "completed": 699,
           "successes": 351,
           "majors": 201,
-          "errors": 18,
-          "success_rate": 0.4895397489539749,
+          "errors": 19,
+          "success_rate": 0.48885793871866295,
           "success_rate_completed": 0.5021459227467812,
-          "major_rate": 0.2803347280334728,
+          "major_rate": 0.2799442896935933,
           "major_among_success_rate": 0.5726495726495726,
           "n_thin": false,
           "delta_mean": 0.18272806092989988,
@@ -286,23 +279,23 @@
           "delta_n": 699
         },
         "val": {
-          "attempts": 8,
-          "completed": 7,
-          "successes": 3,
-          "majors": 2,
+          "attempts": 50,
+          "completed": 49,
+          "successes": 24,
+          "majors": 17,
           "errors": 1,
-          "success_rate": 0.375,
-          "success_rate_completed": 0.42857142857142855,
-          "major_rate": 0.25,
-          "major_among_success_rate": 0.6666666666666666,
-          "n_thin": true,
-          "delta_mean": 0.22451923571428573,
-          "delta_median": 0.08626908,
-          "delta_n": 7
+          "success_rate": 0.48,
+          "success_rate_completed": 0.4897959183673469,
+          "major_rate": 0.34,
+          "major_among_success_rate": 0.7083333333333334,
+          "n_thin": false,
+          "delta_mean": 0.23810473367346938,
+          "delta_median": 0.10065506000000002,
+          "delta_n": 49
         },
-        "val_minus_train_success_rate": -0.1145397489539749,
-        "val_minus_train_major_rate": -0.030334728033472813,
-        "val_n_thin": true
+        "val_minus_train_success_rate": -0.008857938718662972,
+        "val_minus_train_major_rate": 0.06005571030640672,
+        "val_n_thin": false
       }
     },
     "persistence_summary": {
@@ -311,15 +304,15 @@
       "fail_closed": false,
       "not_equal_cat_blip": true,
       "equal_cat_blip_claimed": false,
-      "train_success_rate": 0.4560194568301581,
-      "val_success_rate": 0.4205128205128205,
-      "train_major_rate": 0.2877989460883664,
-      "val_major_rate": 0.28205128205128205,
+      "train_success_rate": 0.45695364238410596,
+      "val_success_rate": 0.4298850574712644,
+      "train_major_rate": 0.28710557070510323,
+      "val_major_rate": 0.2896551724137931,
       "gates": [
         {
           "id": "G1_min_val_attempts",
           "required": 30,
-          "observed": 390,
+          "observed": 435,
           "pass": true
         },
         {
@@ -330,19 +323,19 @@
         {
           "id": "G3_min_val_majors",
           "required": 3,
-          "observed": 110,
+          "observed": 126,
           "pass": true
         },
         {
           "id": "G4_val_success_rate_floor",
           "required": 0.15,
-          "observed": 0.4205128205128205,
+          "observed": 0.4298850574712644,
           "pass": true
         },
         {
           "id": "G5_val_major_rate_vs_train",
-          "train_major_rate": 0.2877989460883664,
-          "val_major_rate": 0.28205128205128205,
+          "train_major_rate": 0.28710557070510323,
+          "val_major_rate": 0.2896551724137931,
           "ratio_floor": 0.25,
           "pass": true,
           "skipped_compare": false
@@ -351,8 +344,8 @@
           "id": "G6_val_major_bootstrap_ci_lb_gt_0",
           "pass": true,
           "ci_95": [
-            0.23846153846153847,
-            0.32564102564102565
+            0.2482758620689655,
+            0.3310344827586207
           ],
           "skipped_bootstrap": false
         }
@@ -368,11 +361,11 @@
         "dims": {
           "error_type": "none"
         },
-        "attempts": 2731,
-        "successes": 1296,
-        "majors": 825,
+        "attempts": 2853,
+        "successes": 1361,
+        "majors": 864,
         "errors": 0,
-        "success_rate": 0.4745514463566459,
+        "success_rate": 0.4770417104801963,
         "n_thin": false
       },
       {
@@ -380,11 +373,11 @@
         "dims": {
           "stream": 0
         },
-        "attempts": 2584,
-        "successes": 1147,
-        "majors": 725,
-        "errors": 140,
-        "success_rate": 0.4438854489164087,
+        "attempts": 2653,
+        "successes": 1177,
+        "majors": 745,
+        "errors": 147,
+        "success_rate": 0.44364869958537506,
         "n_thin": false
       },
       {
@@ -392,9 +385,9 @@
         "dims": {
           "fail_class": "success"
         },
-        "attempts": 1296,
-        "successes": 1296,
-        "majors": 825,
+        "attempts": 1361,
+        "successes": 1361,
+        "majors": 864,
         "errors": 0,
         "success_rate": 1.0,
         "n_thin": false
@@ -404,7 +397,7 @@
         "dims": {
           "delta_bucket": "0_to_0.05"
         },
-        "attempts": 1116,
+        "attempts": 1158,
         "successes": 0,
         "majors": 0,
         "errors": 0,
@@ -417,11 +410,11 @@
           "category": "color",
           "split": "train"
         },
-        "attempts": 1064,
-        "successes": 466,
-        "majors": 314,
-        "errors": 103,
-        "success_rate": 0.43796992481203006,
+        "attempts": 1150,
+        "successes": 510,
+        "majors": 338,
+        "errors": 109,
+        "success_rate": 0.4434782608695652,
         "n_thin": false
       },
       {
@@ -431,11 +424,11 @@
           "split": "train",
           "stream": 0
         },
-        "attempts": 774,
-        "successes": 317,
-        "majors": 214,
-        "errors": 100,
-        "success_rate": 0.4095607235142119,
+        "attempts": 800,
+        "successes": 326,
+        "majors": 219,
+        "errors": 106,
+        "success_rate": 0.4075,
         "n_thin": false
       },
       {
@@ -444,11 +437,11 @@
           "category": "texture",
           "split": "train"
         },
-        "attempts": 717,
+        "attempts": 718,
         "successes": 351,
         "majors": 201,
-        "errors": 18,
-        "success_rate": 0.4895397489539749,
+        "errors": 19,
+        "success_rate": 0.48885793871866295,
         "n_thin": false
       },
       {
@@ -458,11 +451,11 @@
           "split": "train",
           "stream": 0
         },
-        "attempts": 717,
+        "attempts": 718,
         "successes": 351,
         "majors": 201,
-        "errors": 18,
-        "success_rate": 0.4895397489539749,
+        "errors": 19,
+        "success_rate": 0.48885793871866295,
         "n_thin": false
       },
       {
@@ -497,7 +490,7 @@
         "dims": {
           "fail_class": "best_equals_identity"
         },
-        "attempts": 662,
+        "attempts": 681,
         "successes": 0,
         "majors": 0,
         "errors": 0,
@@ -509,11 +502,11 @@
         "dims": {
           "delta_bucket": "0.05_to_0.20"
         },
-        "attempts": 645,
-        "successes": 471,
+        "attempts": 678,
+        "successes": 497,
         "majors": 0,
         "errors": 0,
-        "success_rate": 0.7302325581395349,
+        "success_rate": 0.7330383480825958,
         "n_thin": false
       },
       {
@@ -521,11 +514,11 @@
         "dims": {
           "delta_bucket": "0.20_to_0.50"
         },
-        "attempts": 592,
-        "successes": 447,
-        "majors": 447,
+        "attempts": 618,
+        "successes": 465,
+        "majors": 465,
         "errors": 0,
-        "success_rate": 0.7550675675675675,
+        "success_rate": 0.7524271844660194,
         "n_thin": false
       },
       {
@@ -536,7 +529,7 @@
           "major": false,
           "outcome": "fail"
         },
-        "attempts": 495,
+        "attempts": 531,
         "successes": 0,
         "majors": 0,
         "errors": 0,
@@ -550,7 +543,7 @@
           "split": "train",
           "outcome": "fail"
         },
-        "attempts": 495,
+        "attempts": 531,
         "successes": 0,
         "majors": 0,
         "errors": 0,
@@ -564,9 +557,21 @@
           "split": "train",
           "outcome": "success"
         },
-        "attempts": 466,
-        "successes": 466,
-        "majors": 314,
+        "attempts": 510,
+        "successes": 510,
+        "majors": 338,
+        "errors": 0,
+        "success_rate": 1.0,
+        "n_thin": false
+      },
+      {
+        "key": "delta_bucket=ge_0.50",
+        "dims": {
+          "delta_bucket": "ge_0.50"
+        },
+        "attempts": 399,
+        "successes": 399,
+        "majors": 399,
         "errors": 0,
         "success_rate": 1.0,
         "n_thin": false
@@ -601,15 +606,15 @@
         "n_thin": false
       },
       {
-        "key": "delta_bucket=ge_0.50",
+        "key": "fail_class=identity_ceiling_weak_delta",
         "dims": {
-          "delta_bucket": "ge_0.50"
+          "fail_class": "identity_ceiling_weak_delta"
         },
-        "attempts": 378,
-        "successes": 378,
-        "majors": 378,
+        "attempts": 360,
+        "successes": 0,
+        "majors": 0,
         "errors": 0,
-        "success_rate": 1.0,
+        "success_rate": 0.0,
         "n_thin": false
       },
       {
@@ -656,27 +661,29 @@
         "n_thin": false
       },
       {
-        "key": "fail_class=identity_ceiling_weak_delta",
+        "key": "category=color|split=train|stream=1",
         "dims": {
-          "fail_class": "identity_ceiling_weak_delta"
+          "category": "color",
+          "split": "train",
+          "stream": 1
         },
-        "attempts": 338,
-        "successes": 0,
-        "majors": 0,
-        "errors": 0,
-        "success_rate": 0.0,
+        "attempts": 343,
+        "successes": 179,
+        "majors": 115,
+        "errors": 1,
+        "success_rate": 0.521865889212828,
         "n_thin": false
       },
       {
-        "key": "fail_class=slot_gate_fail_despite_delta",
+        "key": "stream=1",
         "dims": {
-          "fail_class": "slot_gate_fail_despite_delta"
+          "stream": 1
         },
-        "attempts": 319,
-        "successes": 0,
-        "majors": 0,
-        "errors": 0,
-        "success_rate": 0.0,
+        "attempts": 343,
+        "successes": 179,
+        "majors": 115,
+        "errors": 1,
+        "success_rate": 0.521865889212828,
         "n_thin": false
       },
       {
@@ -687,11 +694,23 @@
           "major": true,
           "outcome": "success"
         },
-        "attempts": 314,
-        "successes": 314,
-        "majors": 314,
+        "attempts": 338,
+        "successes": 338,
+        "majors": 338,
         "errors": 0,
         "success_rate": 1.0,
+        "n_thin": false
+      },
+      {
+        "key": "fail_class=slot_gate_fail_despite_delta",
+        "dims": {
+          "fail_class": "slot_gate_fail_despite_delta"
+        },
+        "attempts": 334,
+        "successes": 0,
+        "majors": 0,
+        "errors": 0,
+        "success_rate": 0.0,
         "n_thin": false
       },
       {
@@ -736,32 +755,6 @@
         "n_thin": false
       },
       {
-        "key": "category=color|split=train|stream=1",
-        "dims": {
-          "category": "color",
-          "split": "train",
-          "stream": 1
-        },
-        "attempts": 283,
-        "successes": 144,
-        "majors": 96,
-        "errors": 1,
-        "success_rate": 0.508833922261484,
-        "n_thin": false
-      },
-      {
-        "key": "stream=1",
-        "dims": {
-          "stream": 1
-        },
-        "attempts": 283,
-        "successes": 144,
-        "majors": 96,
-        "errors": 1,
-        "success_rate": 0.508833922261484,
-        "n_thin": false
-      },
-      {
         "key": "category=texture|major=True|outcome=success|split=train",
         "dims": {
           "category": "texture",
@@ -787,6 +780,21 @@
         "attempts": 199,
         "successes": 199,
         "majors": 199,
+        "errors": 0,
+        "success_rate": 1.0,
+        "n_thin": false
+      },
+      {
+        "key": "category=color|major=False|outcome=success|split=train",
+        "dims": {
+          "category": "color",
+          "split": "train",
+          "major": false,
+          "outcome": "success"
+        },
+        "attempts": 172,
+        "successes": 172,
+        "majors": 0,
         "errors": 0,
         "success_rate": 1.0,
         "n_thin": false
@@ -821,21 +829,6 @@
         "n_thin": false
       },
       {
-        "key": "category=color|major=False|outcome=success|split=train",
-        "dims": {
-          "category": "color",
-          "split": "train",
-          "major": false,
-          "outcome": "success"
-        },
-        "attempts": 152,
-        "successes": 152,
-        "majors": 0,
-        "errors": 0,
-        "success_rate": 1.0,
-        "n_thin": false
-      },
-      {
         "key": "category=texture|major=False|outcome=success|split=train",
         "dims": {
           "category": "texture",
@@ -855,10 +848,10 @@
         "dims": {
           "delta_bucket": "null"
         },
-        "attempts": 143,
+        "attempts": 150,
         "successes": 0,
         "majors": 0,
-        "errors": 143,
+        "errors": 150,
         "success_rate": 0.0,
         "n_thin": false
       },
@@ -867,10 +860,10 @@
         "dims": {
           "error_type": "cannot_derive_slots"
         },
-        "attempts": 137,
+        "attempts": 144,
         "successes": 0,
         "majors": 0,
-        "errors": 137,
+        "errors": 144,
         "success_rate": 0.0,
         "n_thin": false
       },
@@ -879,10 +872,10 @@
         "dims": {
           "fail_class": "cannot_derive_slots"
         },
-        "attempts": 137,
+        "attempts": 144,
         "successes": 0,
         "majors": 0,
-        "errors": 137,
+        "errors": 144,
         "success_rate": 0.0,
         "n_thin": false
       },
@@ -920,7 +913,7 @@
         "dims": {
           "fail_class": "slot_gate_fail"
         },
-        "attempts": 109,
+        "attempts": 110,
         "successes": 0,
         "majors": 0,
         "errors": 0,
@@ -935,10 +928,10 @@
           "major": false,
           "outcome": "error"
         },
-        "attempts": 103,
+        "attempts": 109,
         "successes": 0,
         "majors": 0,
-        "errors": 103,
+        "errors": 109,
         "success_rate": 0.0,
         "n_thin": false
       },
@@ -949,10 +942,10 @@
           "split": "train",
           "outcome": "error"
         },
-        "attempts": 103,
+        "attempts": 109,
         "successes": 0,
         "majors": 0,
-        "errors": 103,
+        "errors": 109,
         "success_rate": 0.0,
         "n_thin": false
       },
@@ -996,6 +989,33 @@
         "majors": 81,
         "errors": 0,
         "success_rate": 1.0,
+        "n_thin": false
+      },
+      {
+        "key": "category=texture|split=val",
+        "dims": {
+          "category": "texture",
+          "split": "val"
+        },
+        "attempts": 50,
+        "successes": 24,
+        "majors": 17,
+        "errors": 1,
+        "success_rate": 0.48,
+        "n_thin": false
+      },
+      {
+        "key": "category=texture|split=val|stream=0",
+        "dims": {
+          "category": "texture",
+          "split": "val",
+          "stream": 0
+        },
+        "attempts": 50,
+        "successes": 24,
+        "majors": 17,
+        "errors": 1,
+        "success_rate": 0.48,
         "n_thin": false
       },
       {
@@ -1072,6 +1092,49 @@
         "n_thin": true
       },
       {
+        "key": "category=texture|major=False|outcome=fail|split=val",
+        "dims": {
+          "category": "texture",
+          "split": "val",
+          "major": false,
+          "outcome": "fail"
+        },
+        "attempts": 25,
+        "successes": 0,
+        "majors": 0,
+        "errors": 0,
+        "success_rate": 0.0,
+        "n_thin": true
+      },
+      {
+        "key": "category=texture|outcome=fail|split=val",
+        "dims": {
+          "category": "texture",
+          "split": "val",
+          "outcome": "fail"
+        },
+        "attempts": 25,
+        "successes": 0,
+        "majors": 0,
+        "errors": 0,
+        "success_rate": 0.0,
+        "n_thin": true
+      },
+      {
+        "key": "category=texture|outcome=success|split=val",
+        "dims": {
+          "category": "texture",
+          "split": "val",
+          "outcome": "success"
+        },
+        "attempts": 24,
+        "successes": 24,
+        "majors": 17,
+        "errors": 0,
+        "success_rate": 1.0,
+        "n_thin": true
+      },
+      {
         "key": "category=color|major=False|outcome=error|split=val",
         "dims": {
           "category": "color",
@@ -1108,10 +1171,10 @@
           "major": false,
           "outcome": "error"
         },
-        "attempts": 18,
+        "attempts": 19,
         "successes": 0,
         "majors": 0,
-        "errors": 18,
+        "errors": 19,
         "success_rate": 0.0,
         "n_thin": true
       },
@@ -1122,10 +1185,10 @@
           "split": "train",
           "outcome": "error"
         },
-        "attempts": 18,
+        "attempts": 19,
         "successes": 0,
         "majors": 0,
-        "errors": 18,
+        "errors": 19,
         "success_rate": 0.0,
         "n_thin": true
       },
@@ -1145,30 +1208,18 @@
         "n_thin": true
       },
       {
-        "key": "category=texture|split=val",
-        "dims": {
-          "category": "texture",
-          "split": "val"
-        },
-        "attempts": 8,
-        "successes": 3,
-        "majors": 2,
-        "errors": 1,
-        "success_rate": 0.375,
-        "n_thin": true
-      },
-      {
-        "key": "category=texture|split=val|stream=0",
+        "key": "category=texture|major=True|outcome=success|split=val",
         "dims": {
           "category": "texture",
           "split": "val",
-          "stream": 0
+          "major": true,
+          "outcome": "success"
         },
-        "attempts": 8,
-        "successes": 3,
-        "majors": 2,
-        "errors": 1,
-        "success_rate": 0.375,
+        "attempts": 17,
+        "successes": 17,
+        "majors": 17,
+        "errors": 0,
+        "success_rate": 1.0,
         "n_thin": true
       },
       {
@@ -1183,6 +1234,21 @@
         "majors": 4,
         "errors": 2,
         "success_rate": 0.7142857142857143,
+        "n_thin": true
+      },
+      {
+        "key": "category=texture|major=False|outcome=success|split=val",
+        "dims": {
+          "category": "texture",
+          "split": "val",
+          "major": false,
+          "outcome": "success"
+        },
+        "attempts": 7,
+        "successes": 7,
+        "majors": 0,
+        "errors": 0,
+        "success_rate": 1.0,
         "n_thin": true
       },
       {
@@ -1234,64 +1300,6 @@
         "n_thin": true
       },
       {
-        "key": "category=texture|major=False|outcome=fail|split=val",
-        "dims": {
-          "category": "texture",
-          "split": "val",
-          "major": false,
-          "outcome": "fail"
-        },
-        "attempts": 4,
-        "successes": 0,
-        "majors": 0,
-        "errors": 0,
-        "success_rate": 0.0,
-        "n_thin": true
-      },
-      {
-        "key": "category=texture|outcome=fail|split=val",
-        "dims": {
-          "category": "texture",
-          "split": "val",
-          "outcome": "fail"
-        },
-        "attempts": 4,
-        "successes": 0,
-        "majors": 0,
-        "errors": 0,
-        "success_rate": 0.0,
-        "n_thin": true
-      },
-      {
-        "key": "category=texture|outcome=success|split=val",
-        "dims": {
-          "category": "texture",
-          "split": "val",
-          "outcome": "success"
-        },
-        "attempts": 3,
-        "successes": 3,
-        "majors": 2,
-        "errors": 0,
-        "success_rate": 1.0,
-        "n_thin": true
-      },
-      {
-        "key": "category=texture|major=True|outcome=success|split=val",
-        "dims": {
-          "category": "texture",
-          "split": "val",
-          "major": true,
-          "outcome": "success"
-        },
-        "attempts": 2,
-        "successes": 2,
-        "majors": 2,
-        "errors": 0,
-        "success_rate": 1.0,
-        "n_thin": true
-      },
-      {
         "key": "category=texture|major=False|outcome=error|split=val",
         "dims": {
           "category": "texture",
@@ -1304,21 +1312,6 @@
         "majors": 0,
         "errors": 1,
         "success_rate": 0.0,
-        "n_thin": true
-      },
-      {
-        "key": "category=texture|major=False|outcome=success|split=val",
-        "dims": {
-          "category": "texture",
-          "split": "val",
-          "major": false,
-          "outcome": "success"
-        },
-        "attempts": 1,
-        "successes": 1,
-        "majors": 0,
-        "errors": 0,
-        "success_rate": 1.0,
         "n_thin": true
       },
       {
@@ -1338,10 +1331,10 @@
     ]
   },
   "delta_bucket_counts": {
-    "ge_0.50": 378,
-    "0.05_to_0.20": 645,
-    "0_to_0.05": 1116,
-    "null": 143,
-    "0.20_to_0.50": 592
+    "ge_0.50": 399,
+    "0.05_to_0.20": 678,
+    "0_to_0.05": 1158,
+    "null": 150,
+    "0.20_to_0.50": 618
   }
 }

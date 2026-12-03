@@ -1,52 +1,52 @@
 # Prompt cluster performance — massive clear-feat 5k
 
-Generated: `2026-12-03T11:38:55.311455+00:00`
+Generated: `2026-12-03T12:01:04.511240+00:00`
 
 **Metric disclosure:** local BLIP slot-product / Idea A (SD-Turbo×N→CLIP shortlist→BLIP). `not_equal_cat_blip=true`. Do **not** claim Equal-cat; sealed random Equal-cat **0.6135** is baseline honesty only.
 
-Ledger rows: **2874**. Status successes: **1130**.
+Ledger rows: **3003**. Status successes: **1174**.
 
 ## Yield table (train vs val × category)
 
 | split | category | attempts | successes | majors | success_rate | major_rate | n_thin |
 |-------|----------|---------:|----------:|-------:|-------------:|-----------:|:------:|
-| train | color | 1064 | 466 | 314 | 0.4380 | 0.2951 | no |
+| train | color | 1150 | 510 | 338 | 0.4435 | 0.2939 | no |
 | train | shape | 700 | 313 | 199 | 0.4471 | 0.2843 | no |
-| train | texture | 717 | 351 | 201 | 0.4895 | 0.2803 | no |
-| train | ALL | 2481 | 1130 | 714 | 0.4555 | 0.2878 | no |
+| train | texture | 718 | 351 | 201 | 0.4889 | 0.2799 | no |
+| train | ALL | 2568 | 1174 | 738 | 0.4572 | 0.2874 | no |
 | val | color | 300 | 118 | 81 | 0.3933 | 0.2700 | no |
 | val | shape | 85 | 45 | 28 | 0.5294 | 0.3294 | no |
-| val | texture | 8 | 3 | 2 | 0.3750 | 0.2500 | yes |
-| val | ALL | 393 | 166 | 111 | 0.4224 | 0.2824 | no |
+| val | texture | 50 | 24 | 17 | 0.4800 | 0.3400 | no |
+| val | ALL | 435 | 187 | 126 | 0.4299 | 0.2897 | no |
 
 ### Starvation / thin-n flags
 
-- **texture_val_starvation**: attempts=8, successes=3 — val/texture n<<30; do not treat rates as stable transfer evidence
+- none
 
 ## Train → val transfer (by category)
 
 | category | train succ | val succ | Δ succ (val−train) | train major | val major | Δ major | val n_thin |
 |----------|-----------:|---------:|-------------------:|------------:|----------:|--------:|:----------:|
-| color | 0.4380 | 0.3933 | -0.0446 | 0.2951 | 0.2700 | -0.0251 | no |
+| color | 0.4435 | 0.3933 | -0.0501 | 0.2939 | 0.2700 | -0.0239 | no |
 | shape | 0.4471 | 0.5294 | 0.0823 | 0.2843 | 0.3294 | 0.0451 | no |
-| texture | 0.4895 | 0.3750 | -0.1145 | 0.2803 | 0.2500 | -0.0303 | yes |
+| texture | 0.4889 | 0.4800 | -0.0089 | 0.2799 | 0.3400 | 0.0601 | no |
 
 ## Held-out persistence (from `eval/persistence_report.json`)
 
 - verdict: **supported** (supported=True)
 - fail_closed: False
-- train success/major: 0.4560 / 0.2878
-- val success/major: 0.4205 / 0.2821
+- train success/major: 0.4570 / 0.2871
+- val success/major: 0.4299 / 0.2897
 - note: Held-out persistence is for BLIP-rr / local slot-product labels only; not Equal-cat.
 
 ## Error type × stream snapshot
 
-- error_type_counts: `{'none': 2731, 'runtime': 6, 'cannot_derive_slots': 137}`
-- streams_observed: `{'0': 2584, '1': 283, '2': 7}`
+- error_type_counts: `{'none': 2853, 'runtime': 6, 'cannot_derive_slots': 144}`
+- streams_observed: `{'0': 2653, '1': 343, '2': 7}`
 
 ## Delta buckets (all rows)
 
-`{'ge_0.50': 378, '0.05_to_0.20': 645, '0_to_0.05': 1116, 'null': 143, '0.20_to_0.50': 592}`
+`{'ge_0.50': 399, '0.05_to_0.20': 678, '0_to_0.05': 1158, 'null': 150, '0.20_to_0.50': 618}`
 
 ## Cluster axes
 
