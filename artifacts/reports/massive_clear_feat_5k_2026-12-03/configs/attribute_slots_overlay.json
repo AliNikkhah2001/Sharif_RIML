@@ -1,75 +1,15 @@
 {
   "schema": "attribute-slots-overlay-v1",
-  "description": "Extend gate-15 ATTRIBUTE_SLOTS for CompBench lines without hand labels. Implementation merges: gate dict > overlay manual > auto_low_confidence.",
-  "question_template": "{slot}?",
-  "scoring": "product(max(yes_prob, 1e-8) per slot)",
-  "manual_overrides": {
-    "shape_val:181": {
-      "slots": ["pyramidal mountain", "conical volcano"],
-      "required_nouns_for_read": ["conical volcano"],
-      "gen_text_augment_optional": "a pyramidal mountain and a separate conical erupting volcano with a crater",
-      "method_allowlist": ["blip_rerank", "volcano_augprompt"],
-      "source_note": "src/volcano_augprompt_bon.py"
-    },
-    "shape_val:96": {
-      "slots": ["big elephant", "small cricket"],
-      "required_nouns_for_read": ["small cricket"],
-      "read_policy": "cricket — metric-only wins fail read_reject_cricket",
-      "source_note": "artifacts/reports/blip_rerank_merged_2026-12-02/REPORT.md"
-    },
-    "color_val:136": {
-      "slots": ["brown bird", "blue bear"],
-      "required_nouns_for_read": ["bird"]
-    },
-    "shape_val:83": {
-      "slots": ["round cookie", "square tin"],
-      "required_nouns_for_read": ["square tin"]
+  "note": "Idea B narrow overlays; score original CompBench slots",
+  "overlays": {
+    "shape_val:180": {
+      "gate_alias": "shape_val:181",
+      "note": "CompBench 0-based line 180 == historical gate shape_val:181 (1-based)",
+      "original_text": "a pyramidal mountain and a conical volcano",
+      "gen_text": "a pyramidal mountain next to a separate conical volcano with a crater cone, distinct peaks",
+      "score_slots_from": "original",
+      "idea": "B",
+      "kill": "wrong_object_read"
     }
-  },
-  "auto_slot_rules": {
-    "pattern_two_conjuncts": {
-      "regex": "^(.+?)\\s+and\\s+(.+?)\\.?$",
-      "slot_from_group": ["full_conjunct_1", "full_conjunct_2"],
-      "strip_leading_article": true,
-      "confidence": "medium"
-    },
-    "color_category_heuristic": {
-      "attribute_tokens": [
-        "red", "blue", "green", "yellow", "brown", "black", "white", "orange", "pink",
-        "purple", "gold", "golden", "silver", "gray", "grey"
-      ],
-      "rule": "Each conjunct should contain one color token + head noun phrase; slot = '{color} {noun}'",
-      "confidence": "medium"
-    },
-    "shape_category_heuristic": {
-      "attribute_tokens": [
-        "round", "square", "circular", "triangular", "rectangular", "oval", "spherical",
-        "cubic", "cylindrical", "conical", "pyramidal", "big", "small", "large", "long"
-      ],
-      "rule": "Slot = leading shape/size adjectives + head noun per conjunct",
-      "confidence": "medium"
-    },
-    "texture_category_heuristic": {
-      "attribute_tokens": [
-        "wooden", "wood", "metallic", "metal", "plastic", "glass", "rubber", "leather",
-        "fabric", "fluffy", "fuzzy", "woolen", "stone", "marble", "ceramic", "cotton",
-        "silk", "velvet", "smooth", "rough", "shiny"
-      ],
-      "rule": "Slot = material/texture adjective phrase + head noun",
-      "confidence": "medium"
-    }
-  },
-  "reject_auto_slot": {
-    "fail_closed_reason": "slot_spec_low_confidence",
-    "triggers": [
-      "no 'and' conjunct",
-      "more than two conjuncts without manual override",
-      "conjunct token count < 2",
-      "duplicate normalized slots"
-    ]
-  },
-  "implementation_hooks": {
-    "reuse_gate_slots": "notebooks/kaggle_short_reno_gate/short_reno_gate_entry.py:ATTRIBUTE_SLOTS",
-    "nlp_helper_optional": "spacy en_core_web_sm for noun chunks — official Equal-cat path later; auto slots may stay regex-first"
   }
 }

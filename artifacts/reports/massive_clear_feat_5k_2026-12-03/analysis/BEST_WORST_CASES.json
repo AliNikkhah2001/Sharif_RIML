@@ -1,0 +1,665 @@
+{
+  "schema": "massive-clear-feat-best-worst-v1",
+  "generated_at": "2026-12-03T11:38:55.317993+00:00",
+  "not_equal_cat_blip": true,
+  "top_best_success_by_delta": [
+    {
+      "rank": 1,
+      "prompt_id": "color_train:437",
+      "text": "a green shirt and a blue tie",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.9609685600000001,
+      "major_improvement": true,
+      "identity_blip_product": 0.024775000000000002,
+      "best_blip_product": 0.9857435600000001,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_437_s0_A_d0.961_k2.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_437_s0_A/k00.png",
+      "attempt_key": "A|color_train:437|stream0|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": true,
+        "verdicts": [
+          "PASS"
+        ],
+        "primary_verdict": "PASS",
+        "notes": [
+          "Teal/green dress shirt + blue patterned necktie clear. Both bindings hold."
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "prompt_id": "color_train:0",
+      "text": "a green bench and a red car",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.95895046,
+      "major_improvement": true,
+      "identity_blip_product": 0.02124672,
+      "best_blip_product": 0.98019718,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_0_s0_A_d0.959_k5.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_0_s0_A/k00.png",
+      "attempt_key": "A|color_train:0|stream0|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": true,
+        "verdicts": [
+          "SOFT-PASS"
+        ],
+        "primary_verdict": "SOFT-PASS",
+        "notes": [
+          "Identity: red car fused with green bench. Pick: distinct green park bench + red car(s) in scene (surreal extras). Color objects more separable; surreal artifacts remain."
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "prompt_id": "texture_train:161",
+      "text": "a wooden door and a glass bottle",
+      "category": "texture",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.95782004,
+      "major_improvement": true,
+      "identity_blip_product": 0.02455696,
+      "best_blip_product": 0.982377,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/texture/texture_train_161_s0_A_d0.958_k2.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_161_s0_A/k00.png",
+      "attempt_key": "A|texture_train:161|stream0|N8",
+      "hypothesis": "texture_material",
+      "read_audit": {
+        "in_read_audit": true,
+        "verdicts": [
+          "FAIL-CLOSED"
+        ],
+        "primary_verdict": "FAIL-CLOSED",
+        "notes": [
+          "Pick shows rustic wooden door + dusty green glass bottle \u2014 neither rubber band nor metallic desk lamp. High BLIP \u0394, binding absent."
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "prompt_id": "color_train:98",
+      "text": "a green bench and a red book",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.95662971,
+      "major_improvement": true,
+      "identity_blip_product": 0.0036436700000000003,
+      "best_blip_product": 0.96027338,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_98_s0_A_d0.957_k7.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_98_s0_A/k00.png",
+      "attempt_key": "A|color_train:98|stream0|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": true,
+        "verdicts": [
+          "FAIL-CLOSED"
+        ],
+        "primary_verdict": "FAIL-CLOSED",
+        "notes": [
+          "Green bench clear; red object is wedge/log, not a readable book. Metric-only."
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "prompt_id": "color_train:97",
+      "text": "a red bench and a green bird",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.9565813999999999,
+      "major_improvement": true,
+      "identity_blip_product": 0.0054798,
+      "best_blip_product": 0.9620612,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_97_s0_A_d0.957_k4.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_97_s0_A/k00.png",
+      "attempt_key": "A|color_train:97|stream0|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 6,
+      "prompt_id": "texture_train:103",
+      "text": "wooden chopsticks and a leather shoes",
+      "category": "texture",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.9543822900000001,
+      "major_improvement": true,
+      "identity_blip_product": 0.03086806,
+      "best_blip_product": 0.98525035,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/texture/texture_train_103_s0_A_d0.954_k4.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_103_s0_A/k00.png",
+      "attempt_key": "A|texture_train:103|stream0|N8",
+      "hypothesis": "texture_material",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 7,
+      "prompt_id": "color_train:407",
+      "text": "a red umbrella and a yellow raincoat",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.95118891,
+      "major_improvement": true,
+      "identity_blip_product": 0.00184509,
+      "best_blip_product": 0.953034,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_407_s0_A_d0.951_k5.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_407_s0_A/k00.png",
+      "attempt_key": "A|color_train:407|stream0|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": true,
+        "verdicts": [
+          "PASS"
+        ],
+        "primary_verdict": "PASS",
+        "notes": [
+          "Large red umbrella + yellow raincoat on child. Both color-object bindings clear."
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "prompt_id": "color_train:287",
+      "text": "a blue bear and a brown cup",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.94531012,
+      "major_improvement": true,
+      "identity_blip_product": 0.0060812800000000005,
+      "best_blip_product": 0.9513914,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_287_s0_A_d0.945_k6.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_287_s0_A/k00.png",
+      "attempt_key": "A|color_train:287|stream0|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 9,
+      "prompt_id": "color_train:671",
+      "text": "A blue motorcycle parked next to a green motorcycle on a lush red field.",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.94456246,
+      "major_improvement": true,
+      "identity_blip_product": 0.026437739999999998,
+      "best_blip_product": 0.9710002,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_671_s0_A_d0.945_k1.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_671_s0_A/k00.png",
+      "attempt_key": "A|color_train:671|stream0|N8",
+      "hypothesis": "sentence_slot_parse",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 10,
+      "prompt_id": "color_train:465",
+      "text": "a black piano and a white stool",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.9445056399999999,
+      "major_improvement": true,
+      "identity_blip_product": 0.00621684,
+      "best_blip_product": 0.9507224799999999,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_465_s0_A_d0.945_k1.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_465_s0_A/k00.png",
+      "attempt_key": "A|color_train:465|stream0|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 11,
+      "prompt_id": "color_train:29",
+      "text": "a blue bench and a green boat",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.9415647800000001,
+      "major_improvement": true,
+      "identity_blip_product": 0.02728002,
+      "best_blip_product": 0.9688448000000001,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_29_s0_A_d0.942_k1.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_29_s0_A/k00.png",
+      "attempt_key": "A|color_train:29|stream0|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 12,
+      "prompt_id": "shape_train:242",
+      "text": "a big elephant and a small cat",
+      "category": "shape",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.94071598,
+      "major_improvement": true,
+      "identity_blip_product": 0.03433912,
+      "best_blip_product": 0.9750551,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_242_s0_A_d0.941_k2.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_242_s0_A/k00.png",
+      "attempt_key": "A|shape_train:242|stream0|N8",
+      "hypothesis": "shape_geometry_binding",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 13,
+      "prompt_id": "color_train:352",
+      "text": "a brown dog and a black cat",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.9357278099999999,
+      "major_improvement": true,
+      "identity_blip_product": 0.0029510400000000003,
+      "best_blip_product": 0.93867885,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_352_s0_A_d0.936_k2.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_352_s0_A/k00.png",
+      "attempt_key": "A|color_train:352|stream0|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 14,
+      "prompt_id": "shape_val:8",
+      "text": "a pentagonal speed limit sign and a pyramidal paperweight",
+      "category": "shape",
+      "split": "val",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.93460968,
+      "major_improvement": true,
+      "identity_blip_product": 0.04725792,
+      "best_blip_product": 0.9818676,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_8_s0_A_d0.935_k6.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_8_s0_A/k00.png",
+      "attempt_key": "A|shape_val:8|stream0|N8",
+      "hypothesis": "shape_geometry_binding",
+      "read_audit": {
+        "in_read_audit": true,
+        "verdicts": [
+          "FAIL-CLOSED"
+        ],
+        "primary_verdict": "FAIL-CLOSED",
+        "notes": [
+          "Pick shows orange diamond glyph + hexagonal frame with pyramid motif \u2014 not a clear pentagonal speed-limit sign + separate pyramidal paperweight. Metric \u0394 only."
+        ]
+      }
+    },
+    {
+      "rank": 15,
+      "prompt_id": "color_train:13",
+      "text": "a brown bench and a green dog",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.93032617,
+      "major_improvement": true,
+      "identity_blip_product": 0.0022337100000000003,
+      "best_blip_product": 0.93255988,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_13_s0_A_d0.930_k5.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_13_s0_A/k00.png",
+      "attempt_key": "A|color_train:13|stream0|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    }
+  ],
+  "top_worst_fail": [
+    {
+      "rank": 1,
+      "prompt_id": "texture_train:694",
+      "text": "The wooden spoon and glass jar stir the metallic honey on the fabric tablecloth.",
+      "category": "texture",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.9880331099999999,
+      "best_blip_product": 0.9880331099999999,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_694_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_694_s0_A/k00.png",
+      "attempt_key": "A|texture_train:694|stream0|N8",
+      "worst_score": 1.9760662199999999,
+      "hypothesis": "texture_material",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 2,
+      "prompt_id": "shape_train:320",
+      "text": "a diamond cufflink and a pyramidal tie clip",
+      "category": "shape",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.98743965,
+      "best_blip_product": 0.98743965,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_320_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_320_s0_A/k00.png",
+      "attempt_key": "A|shape_train:320|stream0|N8",
+      "worst_score": 1.9748793,
+      "hypothesis": "shape_geometry_binding",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 3,
+      "prompt_id": "shape_val:79",
+      "text": "a pyramidal candle holder and a conical candle",
+      "category": "shape",
+      "split": "val",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.9854312,
+      "best_blip_product": 0.9854312,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_79_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_79_s0_A/k00.png",
+      "attempt_key": "A|shape_val:79|stream0|N8",
+      "worst_score": 1.9708624,
+      "hypothesis": "shape_geometry_binding",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 4,
+      "prompt_id": "color_train:572",
+      "text": "A red truck has a black dog in the drivers chair.",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.9839484,
+      "best_blip_product": 0.9839484,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_572_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_572_s0_A/k00.png",
+      "attempt_key": "A|color_train:572|stream0|N8",
+      "worst_score": 1.9678968,
+      "hypothesis": "other_or_surreal_merge",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 5,
+      "prompt_id": "texture_train:139",
+      "text": "a metallic car and a fluffy teddy bear",
+      "category": "texture",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.98234172,
+      "best_blip_product": 0.98234172,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_139_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_139_s0_A/k00.png",
+      "attempt_key": "A|texture_train:139|stream0|N8",
+      "worst_score": 1.96468344,
+      "hypothesis": "texture_material",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 6,
+      "prompt_id": "color_train:562",
+      "text": "A black cat is inside a white toilet.",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.9822791999999999,
+      "best_blip_product": 0.9822791999999999,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_562_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_562_s0_A/k00.png",
+      "attempt_key": "A|color_train:562|stream0|N8",
+      "worst_score": 1.9645583999999998,
+      "hypothesis": "sentence_slot_parse",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 7,
+      "prompt_id": "color_train:338",
+      "text": "a black pen and a white notebook",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.00010314000000000156,
+      "identity_blip_product": 0.98207424,
+      "best_blip_product": 0.98217738,
+      "fail_class": "identity_ceiling_weak_delta",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_338_s0_A/k02.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_338_s0_A/k00.png",
+      "attempt_key": "A|color_train:338|stream0|N8",
+      "worst_score": 1.96404534,
+      "hypothesis": "color_swap_or_binding_miss",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 8,
+      "prompt_id": "texture_train:567",
+      "text": "The fluffy towel hangs on the glass shower door.",
+      "category": "texture",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.97990197,
+      "best_blip_product": 0.97990197,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_567_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_567_s0_A/k00.png",
+      "attempt_key": "A|texture_train:567|stream0|N8",
+      "worst_score": 1.95980394,
+      "hypothesis": "texture_material",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 9,
+      "prompt_id": "texture_train:34",
+      "text": "a wooden chair and a fluffy towel",
+      "category": "texture",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.9796046399999999,
+      "best_blip_product": 0.9796046399999999,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_34_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_34_s0_A/k00.png",
+      "attempt_key": "A|texture_train:34|stream0|N8",
+      "worst_score": 1.9592092799999998,
+      "hypothesis": "texture_material",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 10,
+      "prompt_id": "shape_train:61",
+      "text": "a pentagonal clock and a pyramidal clock base",
+      "category": "shape",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.979308,
+      "best_blip_product": 0.979308,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_61_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_61_s0_A/k00.png",
+      "attempt_key": "A|shape_train:61|stream0|N8",
+      "worst_score": 1.958616,
+      "hypothesis": "shape_geometry_binding",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 11,
+      "prompt_id": "texture_train:312",
+      "text": "a plastic bottle and a fabric blanket",
+      "category": "texture",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.9793071600000001,
+      "best_blip_product": 0.9793071600000001,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_312_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_312_s0_A/k00.png",
+      "attempt_key": "A|texture_train:312|stream0|N8",
+      "worst_score": 1.9586143200000001,
+      "hypothesis": "texture_material",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 12,
+      "prompt_id": "texture_train:556",
+      "text": "a wooden spoon and a fluffy rug",
+      "category": "texture",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.97870824,
+      "best_blip_product": 0.97870824,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_556_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_556_s0_A/k00.png",
+      "attempt_key": "A|texture_train:556|stream0|N8",
+      "worst_score": 1.95741648,
+      "hypothesis": "texture_material",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 13,
+      "prompt_id": "shape_train:451",
+      "text": "a pyramidal paperweight and a teardrop pen holder",
+      "category": "shape",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.97865673,
+      "best_blip_product": 0.97865673,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_451_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_451_s0_A/k00.png",
+      "attempt_key": "A|shape_train:451|stream0|N8",
+      "worst_score": 1.95731346,
+      "hypothesis": "shape_geometry_binding",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 14,
+      "prompt_id": "color_train:404",
+      "text": "a green jacket and a blue scarf",
+      "category": "color",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.97851543,
+      "best_blip_product": 0.97851543,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_404_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_404_s0_A/k00.png",
+      "attempt_key": "A|color_train:404|stream0|N8",
+      "worst_score": 1.95703086,
+      "hypothesis": "color_swap_or_binding_miss",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 15,
+      "prompt_id": "shape_train:198",
+      "text": "a pyramidal tea box and a triangular tea bag",
+      "category": "shape",
+      "split": "train",
+      "stream": 0,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.9784096,
+      "best_blip_product": 0.9784096,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_198_s0_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_198_s0_A/k00.png",
+      "attempt_key": "A|shape_train:198|stream0|N8",
+      "worst_score": 1.9568192,
+      "hypothesis": "shape_geometry_binding",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    }
+  ],
+  "selection_notes": {
+    "best": "Unique prompt_id, highest delta_blip_vs_identity among success rows",
+    "worst": "Unique prompt_id among fails with identity_blip_product>=0.55 or delta<=0.02; ranked by 2*identity_prod - delta",
+    "read_audit": "Tier A ledger success \u2260 Tier B Read; mark PASS/SOFT-PASS/FAIL-CLOSED when present"
+  }
+}

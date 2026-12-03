@@ -1,0 +1,191 @@
+{
+  "schema": "massive-clear-feat-failure-taxonomy-v1",
+  "generated_at": "2026-12-03T11:38:55.316089+00:00",
+  "not_equal_cat_blip": true,
+  "n_rows": 2874,
+  "n_failure_rows": 1578,
+  "classes": [
+    {
+      "class": "best_equals_identity",
+      "count": 662,
+      "n_thin": false,
+      "by_category": {
+        "color": 320,
+        "shape": 199,
+        "texture": 143
+      },
+      "by_split": {
+        "train": 563,
+        "val": 99
+      },
+      "example_prompt_ids": [
+        "color_train:1",
+        "color_train:6",
+        "color_val:193",
+        "shape_val:181",
+        "shape_val:96",
+        "texture_val:207",
+        "color_val:7",
+        "color_val:8"
+      ],
+      "example_errors": [],
+      "definition": "BoN best k equals identity k (no alternative beat identity)"
+    },
+    {
+      "class": "identity_ceiling_weak_delta",
+      "count": 338,
+      "n_thin": false,
+      "by_category": {
+        "color": 160,
+        "texture": 114,
+        "shape": 64
+      },
+      "by_split": {
+        "train": 289,
+        "val": 49
+      },
+      "example_prompt_ids": [
+        "color_train:6",
+        "color_train:8",
+        "texture_val:15",
+        "color_val:0",
+        "color_val:1",
+        "color_val:3",
+        "color_val:10",
+        "color_val:20"
+      ],
+      "example_errors": [],
+      "definition": "Identity BLIP product already \u2265 slot_min but \u0394 < delta_min"
+    },
+    {
+      "class": "slot_gate_fail_despite_delta",
+      "count": 319,
+      "n_thin": false,
+      "by_category": {
+        "color": 133,
+        "texture": 69,
+        "shape": 117
+      },
+      "by_split": {
+        "train": 279,
+        "val": 40
+      },
+      "example_prompt_ids": [
+        "color_train:5",
+        "color_train:7",
+        "color_val:134",
+        "texture_val:30",
+        "color_val:25",
+        "color_val:29",
+        "color_train:11",
+        "color_train:16"
+      ],
+      "example_errors": [],
+      "definition": "\u0394 \u2265 delta_min but some best slot < slot_min"
+    },
+    {
+      "class": "cannot_derive_slots",
+      "count": 137,
+      "n_thin": false,
+      "by_category": {
+        "color": 119,
+        "texture": 18
+      },
+      "by_split": {
+        "train": 116,
+        "val": 21
+      },
+      "example_prompt_ids": [
+        "color_train:562",
+        "color_train:563",
+        "color_train:564",
+        "color_train:565",
+        "color_train:566",
+        "color_train:567",
+        "color_train:568",
+        "color_train:569"
+      ],
+      "example_errors": [
+        "ValueError: cannot derive slots from prompt: 'A black cat is inside a white toilet.'",
+        "ValueError: cannot derive slots from prompt: 'A white cat is inside a black toilet.'",
+        "ValueError: cannot derive slots from prompt: 'A brown purse is sitting on a green bench.'"
+      ],
+      "definition": "ValueError: cannot derive slots from prompt (sentence/slot parse)"
+    },
+    {
+      "class": "slot_gate_fail",
+      "count": 109,
+      "n_thin": false,
+      "by_category": {
+        "shape": 44,
+        "color": 39,
+        "texture": 26
+      },
+      "by_split": {
+        "val": 15,
+        "train": 94
+      },
+      "example_prompt_ids": [
+        "shape_val:297",
+        "color_train:62",
+        "color_train:70",
+        "color_train:71",
+        "color_train:73",
+        "color_train:93",
+        "color_train:119",
+        "color_train:123"
+      ],
+      "example_errors": [],
+      "definition": "Best candidate fails per-slot threshold"
+    },
+    {
+      "class": "delta_below_min",
+      "count": 7,
+      "n_thin": true,
+      "by_category": {
+        "color": 4,
+        "shape": 3
+      },
+      "by_split": {
+        "val": 2,
+        "train": 5
+      },
+      "example_prompt_ids": [
+        "color_val:118",
+        "color_train:687",
+        "shape_train:296",
+        "color_val:204",
+        "shape_train:684",
+        "shape_train:695",
+        "color_train:203"
+      ],
+      "example_errors": [],
+      "definition": "\u0394 < delta_min and identity not already high"
+    },
+    {
+      "class": "runtime_error",
+      "count": 6,
+      "n_thin": true,
+      "by_category": {
+        "color": 5,
+        "texture": 1
+      },
+      "by_split": {
+        "train": 5,
+        "val": 1
+      },
+      "example_prompt_ids": [
+        "color_train:3",
+        "color_train:4",
+        "color_train:5",
+        "texture_val:132"
+      ],
+      "example_errors": [
+        "RuntimeError: BLIP server failed to start: 'load checkpoint from /home/ali/Documents/sharif_riml/data/external/blip/model_base_vqa_capfilt_large.pth\\n'",
+        "KeyError: 'items'",
+        "KeyError: 4"
+      ],
+      "definition": "Infrastructure/runtime exception (BLIP server, KeyError, OSError, \u2026)"
+    }
+  ]
+}

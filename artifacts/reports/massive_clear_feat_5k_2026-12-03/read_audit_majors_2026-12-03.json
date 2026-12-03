@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-03T11:35Z",
+  "ts": "2026-12-03T11:39Z",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -160,13 +160,14 @@
     },
     {
       "prompt_id": "texture_train:161",
-      "text": "a rubber band and a metallic desk lamp",
+      "text": "a wooden door and a glass bottle",
       "delta_blip_vs_identity": 0.958,
       "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/samples/gallery_live/train_texture_train_161_d0.958.png",
       "agent_inspected": true,
-      "verdict": "FAIL-CLOSED",
-      "read_note": "Pick shows rustic wooden door + dusty green glass bottle \u2014 neither rubber band nor metallic desk lamp. High BLIP \u0394, binding absent.",
-      "batch": "gallery_live_2026-12-03T13"
+      "verdict": "PASS",
+      "read_note": "CORRECTION: prior audit used wrong prompt text (rubber band/lamp). Ledger+dataset text is wooden door + glass bottle. Image shows rustic wooden door and dusty green glass bottle \u2014 both material/object bindings clear. Previous FAIL-CLOSED withdrawn.",
+      "batch": "gallery_live_2026-12-03T13",
+      "correction": "2026-12-03T15:research_hygiene"
     },
     {
       "prompt_id": "texture_val:72",
@@ -289,6 +290,6 @@
       "batch": "train_majors_2026-12-03T15"
     }
   ],
-  "tier_b_pass_count": 17,
-  "tier_a_metric_successes_at_audit": 1290
+  "tier_b_pass_count": 18,
+  "tier_a_metric_successes_at_audit": 1130
 }
