@@ -66,12 +66,14 @@ for p in sorted(root.glob("adapter_*")):
         if f.exists():
             text += f.read_text(errors="ignore") + "\n"
     # Common CompBench patterns
-    m = re.findall(r"(?:mean|avg|Average|score)\s*[:=]\s*([0-9]*\.?[0-9]+)", text, flags=re.I)
+    m = re.findall(r"BLIP-VQA score:\s*([0-9]*\.?[0-9]+)", text)
+    if not m:
+        m = re.findall(r"(?:mean|avg|Average|score)\s*[:=]\s*([0-9]*\.?[0-9]+)", text, flags=re.I)
     nums = [float(x) for x in m]
-    means[p.name] = {"parsed_numbers": nums[-5:], "stdout_tail": text[-800:]}
+    means[p.name] = {"parsed_numbers": nums[-5:], "blip_vqa_score": nums[-1] if nums else None, "stdout_tail": text[-800:]}
 cat_means = {}
 for cat in ("color", "shape", "texture"):
-    hits = [v["parsed_numbers"][-1] for k, v in means.items() if cat in k and v["parsed_numbers"]]
+    hits = [v["blip_vqa_score"] for k, v in means.items() if cat in k and v.get("blip_vqa_score") is not None]
     if hits:
         cat_means[cat] = hits[-1]
 eq = None
