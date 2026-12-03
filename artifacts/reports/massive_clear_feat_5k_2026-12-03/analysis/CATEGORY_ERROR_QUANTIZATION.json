@@ -1,8 +1,8 @@
 {
   "schema": "clear_feat_category_error_quant_v1",
-  "generated_at": "2026-12-03T16:22:22.294826+00:00",
+  "generated_at": "2026-12-03T16:37:43.182267+00:00",
   "not_equal_cat_blip": true,
-  "n_ledger_rows": 4576,
+  "n_ledger_rows": 4665,
   "n_read_audits": 121,
   "by_category": [
     {
@@ -21,47 +21,47 @@
     },
     {
       "key": "color",
-      "attempts": 1826,
+      "attempts": 1828,
       "errors": 148,
-      "success": 797,
+      "success": 798,
       "major": 535,
-      "success_rate": 0.436473165388828,
-      "major_rate": 0.29299014238773274,
-      "error_rate": 0.08105147864184009,
-      "mean_delta": 0.21673960572705578,
+      "success_rate": 0.4365426695842451,
+      "major_rate": 0.2926695842450766,
+      "error_rate": 0.08096280087527352,
+      "mean_delta": 0.21651367139880928,
       "train_success_rate": 0.4853466761972838,
-      "val_success_rate": 0.4229390681003584,
-      "transfer_gap_val_minus_train": -0.06240760809692536
+      "val_success_rate": 0.4234875444839858,
+      "transfer_gap_val_minus_train": -0.06185913171329799
     },
     {
       "key": "texture",
-      "attempts": 1265,
+      "attempts": 1352,
       "errors": 20,
-      "success": 609,
-      "major": 345,
-      "success_rate": 0.48142292490118577,
-      "major_rate": 0.2727272727272727,
-      "error_rate": 0.015810276679841896,
-      "mean_delta": 0.17939721573493986,
-      "train_success_rate": 0.4891304347826087,
+      "success": 654,
+      "major": 371,
+      "success_rate": 0.48372781065088755,
+      "major_rate": 0.2744082840236686,
+      "error_rate": 0.014792899408284023,
+      "mean_delta": 0.180420431921922,
+      "train_success_rate": 0.49103663289166016,
       "val_success_rate": 0.4897959183673469,
-      "transfer_gap_val_minus_train": 0.0006654835847382246
+      "transfer_gap_val_minus_train": -0.0012407145243132356
     }
   ],
   "by_cluster": [
     {
       "key": "color_other",
-      "attempts": 80,
+      "attempts": 82,
       "errors": 35,
-      "success": 15,
+      "success": 16,
       "major": 8,
-      "success_rate": 0.1875,
-      "major_rate": 0.1,
-      "error_rate": 0.4375,
-      "mean_delta": 0.11007638533333333,
+      "success_rate": 0.1951219512195122,
+      "major_rate": 0.0975609756097561,
+      "error_rate": 0.4268292682926829,
+      "mean_delta": 0.10653929531914894,
       "train_success_rate": 0.3181818181818182,
-      "val_success_rate": 1.0,
-      "transfer_gap_val_minus_train": 0.6818181818181819
+      "val_success_rate": 0.6666666666666666,
+      "transfer_gap_val_minus_train": 0.34848484848484845
     },
     {
       "key": "color_sentence_like",
@@ -135,17 +135,17 @@
     },
     {
       "key": "texture_material",
-      "attempts": 1265,
+      "attempts": 1352,
       "errors": 20,
-      "success": 609,
-      "major": 345,
-      "success_rate": 0.48142292490118577,
-      "major_rate": 0.2727272727272727,
-      "error_rate": 0.015810276679841896,
-      "mean_delta": 0.17939721573493986,
-      "train_success_rate": 0.4891304347826087,
+      "success": 654,
+      "major": 371,
+      "success_rate": 0.48372781065088755,
+      "major_rate": 0.2744082840236686,
+      "error_rate": 0.014792899408284023,
+      "mean_delta": 0.180420431921922,
+      "train_success_rate": 0.49103663289166016,
       "val_success_rate": 0.4897959183673469,
-      "transfer_gap_val_minus_train": 0.0006654835847382246
+      "transfer_gap_val_minus_train": -0.0012407145243132356
     },
     {
       "key": "color_rare_noun",
@@ -165,17 +165,17 @@
   "worst_clusters_n30": [
     {
       "key": "color_other",
-      "attempts": 80,
+      "attempts": 82,
       "errors": 35,
-      "success": 15,
+      "success": 16,
       "major": 8,
-      "success_rate": 0.1875,
-      "major_rate": 0.1,
-      "error_rate": 0.4375,
-      "mean_delta": 0.11007638533333333,
+      "success_rate": 0.1951219512195122,
+      "major_rate": 0.0975609756097561,
+      "error_rate": 0.4268292682926829,
+      "mean_delta": 0.10653929531914894,
       "train_success_rate": 0.3181818181818182,
-      "val_success_rate": 1.0,
-      "transfer_gap_val_minus_train": 0.6818181818181819
+      "val_success_rate": 0.6666666666666666,
+      "transfer_gap_val_minus_train": 0.34848484848484845
     },
     {
       "key": "color_sentence_like",
@@ -235,17 +235,17 @@
     },
     {
       "key": "texture_material",
-      "attempts": 1265,
+      "attempts": 1352,
       "errors": 20,
-      "success": 609,
-      "major": 345,
-      "success_rate": 0.48142292490118577,
-      "major_rate": 0.2727272727272727,
-      "error_rate": 0.015810276679841896,
-      "mean_delta": 0.17939721573493986,
-      "train_success_rate": 0.4891304347826087,
+      "success": 654,
+      "major": 371,
+      "success_rate": 0.48372781065088755,
+      "major_rate": 0.2744082840236686,
+      "error_rate": 0.014792899408284023,
+      "mean_delta": 0.180420431921922,
+      "train_success_rate": 0.49103663289166016,
       "val_success_rate": 0.4897959183673469,
-      "transfer_gap_val_minus_train": 0.0006654835847382246
+      "transfer_gap_val_minus_train": -0.0012407145243132356
     },
     {
       "key": "color_rare_noun",
@@ -279,17 +279,17 @@
     },
     {
       "key": "texture_material",
-      "attempts": 1265,
+      "attempts": 1352,
       "errors": 20,
-      "success": 609,
-      "major": 345,
-      "success_rate": 0.48142292490118577,
-      "major_rate": 0.2727272727272727,
-      "error_rate": 0.015810276679841896,
-      "mean_delta": 0.17939721573493986,
-      "train_success_rate": 0.4891304347826087,
+      "success": 654,
+      "major": 371,
+      "success_rate": 0.48372781065088755,
+      "major_rate": 0.2744082840236686,
+      "error_rate": 0.014792899408284023,
+      "mean_delta": 0.180420431921922,
+      "train_success_rate": 0.49103663289166016,
       "val_success_rate": 0.4897959183673469,
-      "transfer_gap_val_minus_train": 0.0006654835847382246
+      "transfer_gap_val_minus_train": -0.0012407145243132356
     },
     {
       "key": "color_two_slot_np",
@@ -349,17 +349,17 @@
     },
     {
       "key": "color_other",
-      "attempts": 80,
+      "attempts": 82,
       "errors": 35,
-      "success": 15,
+      "success": 16,
       "major": 8,
-      "success_rate": 0.1875,
-      "major_rate": 0.1,
-      "error_rate": 0.4375,
-      "mean_delta": 0.11007638533333333,
+      "success_rate": 0.1951219512195122,
+      "major_rate": 0.0975609756097561,
+      "error_rate": 0.4268292682926829,
+      "mean_delta": 0.10653929531914894,
       "train_success_rate": 0.3181818181818182,
-      "val_success_rate": 1.0,
-      "transfer_gap_val_minus_train": 0.6818181818181819
+      "val_success_rate": 0.6666666666666666,
+      "transfer_gap_val_minus_train": 0.34848484848484845
     }
   ],
   "read_by_category": {

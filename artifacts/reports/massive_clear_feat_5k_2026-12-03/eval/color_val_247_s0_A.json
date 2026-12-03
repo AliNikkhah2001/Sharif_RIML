@@ -1,0 +1,65 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T16:35:00.923339+00:00",
+  "attempt_key": "A|color_val:247|stream0|N8",
+  "prompt_id": "color_val:247",
+  "category": "color",
+  "split": "val",
+  "text": "A small brown kitchen with white wood floor.",
+  "gen_text": "A small brown kitchen with white wood floor.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "brown kitchen",
+    "white wood"
+  ],
+  "slots_source": "derived",
+  "overlay_used": false,
+  "gen_text_source": "A",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_247_s0_A/k00.png",
+    "noun_sims": [
+      0.2970699965953827,
+      0.2242593765258789
+    ],
+    "noun_min": 0.2242593765258789,
+    "noun_product": 0.06662073222102549,
+    "blip_slots": [
+      0.7998,
+      0.5917
+    ],
+    "blip_product": 0.47324165999999995
+  },
+  "best": {
+    "k": 4,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_247_s0_A/k04.png",
+    "noun_sims": [
+      0.2913439869880676,
+      0.22333861887454987
+    ],
+    "noun_min": 0.22333861887454987,
+    "noun_product": 0.06506836367131985,
+    "blip_slots": [
+      0.8341,
+      0.632
+    ],
+    "blip_product": 0.5271511999999999
+  },
+  "delta_blip_vs_identity": 0.05390953999999998,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_247_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_247_s0_A/k04.png",
+  "wall_sec": 10.441791296005249,
+  "generated_dir": "generated/color_val_247_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_247_s0_A_d0.054_k4.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_247_s0_A_identity.png"
+}
