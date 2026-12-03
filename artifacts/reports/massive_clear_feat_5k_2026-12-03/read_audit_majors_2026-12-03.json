@@ -717,10 +717,46 @@
       "verdict": "FAIL-CLOSED",
       "note": "No red banana; birds have green wings/red bodies only.",
       "ts": "2026-12-03T12:19:25.908464+00:00"
+    },
+    {
+      "prompt_id": "shape_train:42",
+      "text": "a spherical marble and a conical birthday hat",
+      "delta": 0.681,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_42_s0_A_d0.681_k3.png",
+      "verdict": "PASS",
+      "note": "Marble sphere + conical orange birthday/party hat on top.",
+      "ts": "2026-12-03T12:20:49.778254+00:00"
+    },
+    {
+      "prompt_id": "shape_train:36",
+      "text": "a pentagonal caution sign and a pyramidal trophy",
+      "delta": 0.675,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_36_s0_A_d0.675_k6.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Diamond monument + tiny pyramid; no pentagonal caution sign.",
+      "ts": "2026-12-03T12:20:49.778279+00:00"
+    },
+    {
+      "prompt_id": "color_train:202",
+      "text": "a pink elephant and a brown giraffe",
+      "delta": 0.659,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_202_s0_A_d0.659_k3.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Pink elephants OK; third creature is not a brown giraffe.",
+      "ts": "2026-12-03T12:20:49.778283+00:00"
+    },
+    {
+      "prompt_id": "shape_train:544",
+      "text": "a spherical snowball and a conical hat",
+      "delta": 0.65,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_544_s0_A_d0.650_k7.png",
+      "verdict": "SOFT-PASS",
+      "note": "Snow sphere + conical snow form; hat identity soft.",
+      "ts": "2026-12-03T12:20:49.778286+00:00"
     }
   ],
-  "tier_b_pass_count": 45,
+  "tier_b_pass_count": 47,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 74,
-  "updated_at": "2026-12-03T12:19:25.908474+00:00"
+  "n_audits": 78,
+  "updated_at": "2026-12-03T12:20:49.778297+00:00"
 }
