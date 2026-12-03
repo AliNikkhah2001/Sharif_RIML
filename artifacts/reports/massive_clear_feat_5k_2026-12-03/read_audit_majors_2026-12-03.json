@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-03T20:22:48.191221+00:00",
+  "ts": "2026-12-03T21:11:13.504692+00:00",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -1610,17 +1610,105 @@
       "not_equal_cat_blip": true,
       "verdict": "FAIL-CLOSED",
       "read_note": "Roundish table; bookshelf organic/asymmetrical, not triangular wedge."
+    },
+    {
+      "prompt_id": "color_train:147",
+      "text": "a red bird and a brown cow",
+      "category": "color",
+      "delta_blip_vs_identity": 0.942,
+      "batch": "rare_noun_majors_tierb_2026-12-03T21",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "PASS",
+      "read_note": "Red birds + brown cow both clear (surreal scale). Noun/color slots hold."
+    },
+    {
+      "prompt_id": "color_train:353",
+      "text": "a black dog and a brown cat",
+      "category": "color",
+      "delta_blip_vs_identity": 0.927,
+      "batch": "rare_noun_majors_tierb_2026-12-03T21",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Three distorted black/tan canines; no clear brown cat co-subject."
+    },
+    {
+      "prompt_id": "shape_train:414",
+      "text": "a big elephant and a small ladybug",
+      "category": "shape",
+      "delta_blip_vs_identity": 0.897,
+      "batch": "rare_noun_majors_tierb_2026-12-03T21",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Big elephant clear; small figure is mini-elephant + red blob \u2014 ladybug unmet."
+    },
+    {
+      "prompt_id": "color_train:169",
+      "text": "a red boat and a blue cow",
+      "category": "color",
+      "delta_blip_vs_identity": 0.882,
+      "batch": "rare_noun_majors_tierb_2026-12-03T21",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Red boats + blue-bodied cow present but surreal boat\u2194cow fusion."
+    },
+    {
+      "prompt_id": "color_train:439",
+      "text": "a white coat and a black shirt",
+      "category": "color",
+      "delta_blip_vs_identity": 0.96,
+      "batch": "rare_noun_majors_tierb_2026-12-03T21",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "PASS",
+      "read_note": "White blazer/coat over black shirt \u2014 both slots readable."
+    },
+    {
+      "prompt_id": "color_train:69",
+      "text": "a yellow bowl and a blue cat",
+      "category": "color",
+      "delta_blip_vs_identity": 0.877,
+      "batch": "rare_noun_majors_tierb_2026-12-03T21",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "PASS",
+      "read_note": "Blue cat clearly sitting in yellow bowl."
+    },
+    {
+      "prompt_id": "color_train:42",
+      "text": "a brown cow and a pink sheep",
+      "category": "color",
+      "delta_blip_vs_identity": 0.864,
+      "batch": "rare_noun_majors_tierb_2026-12-03T21",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Brown cow(s) + pinkish woolly small animal; sheep identity soft/hybrid."
+    },
+    {
+      "prompt_id": "texture_train:206",
+      "text": "a wooden picture frame and a leather chair",
+      "category": "texture",
+      "delta_blip_vs_identity": 0.96,
+      "batch": "rare_noun_majors_tierb_2026-12-03T21",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Leather armchair clear; wooden frame borders the chair (picture-frame binding weak)."
     }
   ],
-  "tier_b_pass_count": 80,
+  "tier_b_pass_count": 86,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 143,
+  "n_audits": 151,
   "updated_at": "2026-12-03T12:34:25.584425+00:00",
   "verdict_counts": {
-    "FAIL-CLOSED": 63,
-    "PASS": 48,
-    "SOFT-PASS": 32
+    "FAIL-CLOSED": 65,
+    "PASS": 51,
+    "SOFT-PASS": 35
   },
-  "last_batch": "h5_b1_ideaB_geom_2026-12-03T20",
+  "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding"
 }
