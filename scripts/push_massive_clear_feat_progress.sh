@@ -22,7 +22,7 @@ Updated: {st.get('ts')}
 Idea: `{st.get('idea')}`
 
 ## Live counts
-- successes: **{st.get('n_success')}** / 5000 (train={c.get('success_train')}, val={c.get('success_val')})
+- successes: **{st.get('n_success')}** / 2000 (train={c.get('success_train')}, val={c.get('success_val')}) [retarget]
 - majors (Δ≥0.20): {c.get('major_total')} (train={c.get('major_train')}, val={c.get('major_val')})
 - attempts: {c.get('attempts')} (errors={c.get('errors')})
 - last: `{st.get('last_attempt_key')}` success={st.get('last_success')} Δ={st.get('last_delta')} wall={st.get('last_wall_sec')}s

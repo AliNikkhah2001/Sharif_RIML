@@ -29,7 +29,7 @@ def main() -> int:
         "# Interim status — massive clear-feat (not a breakthrough claim)\n\n"
         f"Updated: {datetime.now(timezone.utc).isoformat()}\n\n"
         "## Tier A (BLIP-rr only — `not_equal_cat_blip`)\n"
-        f"- **Train quota:** **{st.get('n_success')}** / 5000 (val excluded)\n"
+        f"- **Train quota:** **{st.get('n_success')}** / 2000 (val excluded; retarget)\n"
         f"- Majors Δ≥0.20: {counts.get('major_total')}\n"
         f"- Metric val persistence: **{verdict}**\n\n"
         "## Tier B (Read)\n"

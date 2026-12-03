@@ -1,22 +1,20 @@
-# Active goal status (durable)
+# Active goal status (retarget 2000)
 
-Updated: 2026-12-03 after [Evaluator](eb9f5e8d-93c8-4b29-bcfd-d4cd926424b6) audit  
-Source of truth for completion: `analysis/EVALUATOR_GOAL_AUDIT_2026-12-03.md` + live `status.json`
+Updated: 2026-12-03 after user retarget + agent-findings eval plan
 
-## Overall: **NOT COMPLETE (FAIL)**
+## Target change
+Train-quota gate: **2000** (was 5000). Enough for Tier A bank + H1–H5 probes.
 
-| Requirement | Evaluator | Live note |
-|-------------|-----------|-----------|
-| ≥5000 train-quota labeled improved samples | **FAIL** (~1213/5000) | still climbing; leave Idea A running |
-| Distinct major-improvement cases | **PARTIAL** | Tier A majors abundant; Tier B Read sparse |
-| Persist on held-out eval | **PARTIAL** | Tier A metric **supported**; Tier B weak |
-| Continuous push/report | **PASS** | ongoing |
-| Sealed Equal-cat > 0.6135 + Read binding | **FAIL** | dry-run only; `clears_random_0_6135=false` |
+## Overall: **NOT COMPLETE**
 
-## Blockers (do not declare done)
-1. No sealed Equal-cat score  
-2. Train quota unmet  
-3. Read-validated binding not campaign-scale  
+| Requirement | Status |
+|-------------|--------|
+| ≥2000 train-quota labeled improved samples | **IN PROGRESS** (~1360/2000) |
+| Per-category / cluster error quantization | **DONE** → `analysis/CATEGORY_ERROR_QUANTIZATION.*` |
+| Post-2000 agent-findings eval (H1→H5, worst-cat optimize) | **ARMED** (`wait-a1` at quota≥2000) |
+| Distinct majors + Tier B Read | **PARTIAL** — growing |
+| Val metric persistence | **supported** (Tier A only) |
+| Sealed Equal-cat > 0.6135 | **MISSING** |
 
 ## Safe claim
-Idea A produces real Tier A labels with metric val persistence; some Read PASS/SOFT exist; Equal-cat gate **open**.
+Idea A continues to 2000; then A1 N=32 / H2 / B1 volcano per agents. No Equal-cat claim from BLIP-rr.
