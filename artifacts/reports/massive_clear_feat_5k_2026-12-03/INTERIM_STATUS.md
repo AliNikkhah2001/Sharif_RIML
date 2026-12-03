@@ -1,14 +1,14 @@
 # Interim status — massive clear-feat (not a breakthrough claim)
 
-Updated: 2026-12-03T12:17:11.381200+00:00
+Updated: 2026-12-03T12:18:20.440936+00:00
 
 ## Tier A (BLIP-rr only — `not_equal_cat_blip`)
-- **Train quota:** **1229** / 5000 (val excluded)
-- Majors Δ≥0.20: 906
+- **Train quota:** **1233** / 5000 (val excluded)
+- Majors Δ≥0.20: 909
 - Metric val persistence: **supported**
 
 ## Tier B (Read)
-- PASS/SOFT: **41** / 66 audits
+- PASS/SOFT: **44** / 70 audits
 
 ## Equal-cat
 **Not measured** until sealed CompBench BLIP-VQA run (Kaggle GPU).

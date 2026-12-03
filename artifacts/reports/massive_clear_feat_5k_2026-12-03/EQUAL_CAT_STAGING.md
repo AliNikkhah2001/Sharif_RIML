@@ -38,3 +38,9 @@ Campaign Tier A/B under `massive_clear_feat_5k_2026-12-03` is **not** Equal-cat.
 - primary `kaggle quota`: **403 Forbidden**
 - tertiary/quaternary: `kaggle.json` missing on host
 - Still no sealed Equal-cat score; do not launch follow-on yet.
+
+## Key inventory (2026-12-03T12:18:20.072362+00:00)
+- Host has `~/.kaggle/accounts/{primary,secondary}` only (secondary: access_token, no kaggle.json).
+- `tertiary`/`quaternary` paths from `artifacts/kaggle_accounts/registry.json` are **missing** on this Linux host (`~/.kaggle/accounts/tertiary|quaternary/kaggle.json`).
+- Quota API 403 on primary+secondary — sealed Equal-cat still blocked; restore meysam/cyrus keys or wait GPU refresh ~2026-12-05.
+

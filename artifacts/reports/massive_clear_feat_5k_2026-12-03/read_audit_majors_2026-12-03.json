@@ -645,10 +645,46 @@
       "verdict": "FAIL-CLOSED",
       "note": "Bird ok-ish brown/red wash; car is magenta/pink \u2014 not red.",
       "ts": "2026-12-03T12:16:45.843394+00:00"
+    },
+    {
+      "prompt_id": "color_train:493",
+      "text": "a yellow cat and a black mouse",
+      "delta": 0.741,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_493_s0_A_d0.741_k2.png",
+      "verdict": "PASS",
+      "note": "Yellow-orange cat + black mice both clear.",
+      "ts": "2026-12-03T12:18:20.050982+00:00"
+    },
+    {
+      "prompt_id": "shape_val:9",
+      "text": "a diamond ring and a pyramidal ring box",
+      "delta": 0.731,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_9_s0_A_d0.731_k3.png",
+      "verdict": "SOFT-PASS",
+      "note": "Diamond ring clear; gold cone only weakly reads as pyramidal ring box.",
+      "ts": "2026-12-03T12:18:20.050999+00:00"
+    },
+    {
+      "prompt_id": "shape_train:270",
+      "text": "a conical tree and a triangular tree topper",
+      "delta": 0.727,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_270_s0_A_d0.727_k1.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Conical decorative trees present; no distinct triangular tree topper.",
+      "ts": "2026-12-03T12:18:20.051001+00:00"
+    },
+    {
+      "prompt_id": "color_val:130",
+      "text": "a blue bird and a brown bear",
+      "delta": 0.72,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_130_s0_A_d0.720_k6.png",
+      "verdict": "PASS",
+      "note": "Blue birds + brown bears both present (surreal plumage on one bear ignored).",
+      "ts": "2026-12-03T12:18:20.051003+00:00"
     }
   ],
-  "tier_b_pass_count": 41,
+  "tier_b_pass_count": 44,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 66,
-  "updated_at": "2026-12-03T12:16:45.843404+00:00"
+  "n_audits": 70,
+  "updated_at": "2026-12-03T12:18:20.051010+00:00"
 }
