@@ -217,7 +217,17 @@ def main() -> int:
     lines += [
         "\n## Tier B Read by category\n\n```json\n",
         json.dumps(report["read_by_category"], indent=2),
-        "\n```\n\n## Optimize next (aligned to agents)\n",
+        "\n```\n\n## Tier B Read by cluster\n\n",
+        "| cluster | PASS | SOFT-PASS | FAIL-CLOSED | P+S rate |\n",
+        "|---|---:|---:|---:|---:|\n",
+    ]
+    for cl, vc in sorted(report["read_by_cluster"].items(), key=lambda kv: -(kv[1].get("FAIL-CLOSED", 0))):
+        p, s, f = vc.get("PASS", 0), vc.get("SOFT-PASS", 0), vc.get("FAIL-CLOSED", 0)
+        n = p + s + f
+        ps = (p + s) / n if n else 0.0
+        lines.append(f"| `{cl}` | {p} | {s} | {f} | {ps:.2f} |\n")
+    lines += [
+        "\n## Optimize next (aligned to agents)\n",
         "1. Worst clusters → H1 N=32 / H2 shortlist (rare noun + fine geometry).\n",
         "2. Shape fine geometry → H5 Idea B overlay after H1.\n",
         "3. Color transfer gap → H4 parser re-queue after natural restart.\n",
