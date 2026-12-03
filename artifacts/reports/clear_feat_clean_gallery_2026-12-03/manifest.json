@@ -1,11 +1,11 @@
 {
   "schema": "clear-feat-clean-gallery-v1",
-  "generated_at": "2026-12-03T21:53:57.834692+00:00",
+  "generated_at": "2026-12-03T22:15:23.412958+00:00",
   "not_equal_cat_blip": true,
   "claim_fence": "Local BLIP slot-product vs identity + agent Read. NOT sealed Equal-cat BLIP-VQA (random 0.6135). NOT M1/M2/M3 Equal-cat claim.",
-  "n_samples": 23,
+  "n_samples": 24,
   "counts": {
-    "pass": 10,
+    "pass": 11,
     "soft_pass": 6,
     "fail_closed": 7
   },
@@ -400,6 +400,23 @@
       "idea": "B",
       "not_equal_cat_blip": true,
       "sha256_16": "51dddf00e150c6fe"
+    },
+    {
+      "prompt_id": "texture_train:217",
+      "text": "a wooden door and a leather chair",
+      "category": "texture",
+      "split": "train",
+      "role": "pass",
+      "verdict": "PASS",
+      "delta_blip_vs_identity": 0.954,
+      "caption": "Wooden door + leather armchair both clear \u2014 strong texture material binding (Tier B PASS).",
+      "sample_relpath": "artifacts/reports/clear_feat_clean_gallery_2026-12-03/samples/pass/texture_train_217.png",
+      "figure_relpath": "reports/figures/clear_feat_massive_2026-12-03/texture_train_217.png",
+      "identity_relpath": "artifacts/reports/clear_feat_clean_gallery_2026-12-03/samples/pass/texture_train_217_identity.png",
+      "source_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/texture/texture_train_217_s1_A_d0.954_k3.png",
+      "not_equal_cat_blip": true,
+      "audit_note": "Wood door + leather chair clear.",
+      "sha256_16": "ea5bbebf82546697"
     }
   ],
   "source_campaign": "artifacts/reports/massive_clear_feat_5k_2026-12-03",
