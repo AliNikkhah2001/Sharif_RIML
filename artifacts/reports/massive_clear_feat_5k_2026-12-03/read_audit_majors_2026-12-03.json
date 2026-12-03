@@ -681,10 +681,46 @@
       "verdict": "PASS",
       "note": "Blue birds + brown bears both present (surreal plumage on one bear ignored).",
       "ts": "2026-12-03T12:18:20.051003+00:00"
+    },
+    {
+      "prompt_id": "shape_val:11",
+      "text": "a pentagonal postbox and a pyramidal obelisk",
+      "delta": 0.705,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_11_s0_A_d0.705_k1.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Stone towers/obelisks; no pentagonal postbox.",
+      "ts": "2026-12-03T12:19:25.908414+00:00"
+    },
+    {
+      "prompt_id": "shape_train:354",
+      "text": "a pentagonal stop sign and a pyramidal tomb",
+      "delta": 0.693,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_354_s0_A_d0.693_k4.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Abstract red diamond sculpture + distant pyramids; no stop sign.",
+      "ts": "2026-12-03T12:19:25.908458+00:00"
+    },
+    {
+      "prompt_id": "shape_train:350",
+      "text": "a spherical baseball and a conical party hat",
+      "delta": 0.686,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_350_s0_A_d0.686_k3.png",
+      "verdict": "SOFT-PASS",
+      "note": "Baseball-like sphere + red cone; party-hat identity weak.",
+      "ts": "2026-12-03T12:19:25.908462+00:00"
+    },
+    {
+      "prompt_id": "color_train:109",
+      "text": "a red banana and a green bird",
+      "delta": 0.685,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_109_s0_A_d0.685_k2.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "No red banana; birds have green wings/red bodies only.",
+      "ts": "2026-12-03T12:19:25.908464+00:00"
     }
   ],
-  "tier_b_pass_count": 44,
+  "tier_b_pass_count": 45,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 70,
-  "updated_at": "2026-12-03T12:18:20.051010+00:00"
+  "n_audits": 74,
+  "updated_at": "2026-12-03T12:19:25.908474+00:00"
 }

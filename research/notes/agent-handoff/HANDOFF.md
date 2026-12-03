@@ -1,5 +1,17 @@
 # Agent handoff — Sharif RIML Intro
 
+## Massive clear-feat campaign (2026-12-03 — ACTIVE)
+
+- **Live Idea A** on laptop CUDA: `artifacts/reports/massive_clear_feat_5k_2026-12-03/` (flock `/tmp/riml_massive_clear_feat.lock`).
+- Train quota climbing toward **5000** (val excluded); dashboard `:8765`, TB `:6006`.
+- Stock CompBench only — streams ≠ dataset extension.
+- Tier A val metric persistence **supported**; Tier B Read growing (`read_audit_majors_*.json`).
+- Evaluator: ACTIVE GOAL **NOT COMPLETE** (`analysis/EVALUATOR_GOAL_AUDIT_2026-12-03.md`) — no sealed Equal-cat.
+- Idle GPU queue: bird N=32 then volcano Idea B (`analysis/GPU_IDLE_QUEUE.md`) — **do not** preempt live A.
+- Equal-cat: staging dry-run only; Kaggle quota API 403; tertiary/quaternary `kaggle.json` **missing** on this Linux host.
+- Push: `scripts/push_massive_clear_feat_progress.sh` (auto `INTERIM_STATUS.md`).
+- Skill: `.cursor/skills/riml-continue/SKILL.md`
+
 ## Tertiary account gate (2026-12-02)
 - Fresh account **cyrusgreatpowerful** → `kaggle_as.sh tertiary` → **30h GPU**.
 - Gate pushed: `cyrusgreatpowerful/reno-short-multireward-gate-v1` (was QUEUED at push).

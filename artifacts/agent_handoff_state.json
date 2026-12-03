@@ -6,7 +6,7 @@
     "branch": "main",
     "remote_origin": "https://github.com/AliNikkhah2001/Sharif_RIML.git",
     "remote_was_empty_at_handoff": false,
-    "note": "Lean publish on GitHub; large weights omitted — see LARGE_FILES_NOT_IN_GIT.md and LAPTOP_GPU_CONTINUE.md"
+    "note": "Lean publish on GitHub; large weights omitted \u2014 see LARGE_FILES_NOT_IN_GIT.md and LAPTOP_GPU_CONTINUE.md"
   },
   "goal": {
     "description": "Sealed Equal-cat Disentangled BLIP-VQA beat random baseline; Read-validated binding samples",
@@ -164,5 +164,15 @@
   "gpu_remaining": "0.00h",
   "offline_focus": "laptop clear-feat amplify + attr-decompose; fail-closed where Read fails",
   "goal_complete": false,
-  "clears_random_0_6135": false
+  "clears_random_0_6135": false,
+  "updated_at": "2026-12-03T12:19:45.779977+00:00",
+  "massive_clear_feat": {
+    "out": "artifacts/reports/massive_clear_feat_5k_2026-12-03",
+    "train_quota": 1233,
+    "target": 5000,
+    "tier_b_pass_soft": 45,
+    "n_audits": 74,
+    "equal_cat": "blocked_kaggle_403_missing_tertiary_quaternary_keys",
+    "goal": "NOT_COMPLETE"
+  }
 }
