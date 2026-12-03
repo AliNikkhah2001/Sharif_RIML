@@ -1,13 +1,13 @@
 # Category / cluster error quantization
 
-Generated: `2026-12-03T14:35:27.600126+00:00` · `not_equal_cat_blip`
+Generated: `2026-12-03T14:50:32.201291+00:00` · `not_equal_cat_blip`
 
 ## By category (Tier A)
 
 | category | attempts | succ_rate | major_rate | err_rate | meanΔ | train_succ | val_succ | val−train |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | color | 1826 | 0.436 | 0.293 | 0.081 | 0.217 | 0.485 | 0.423 | -0.062 |
-| shape | 1266 | 0.460 | 0.289 | 0.000 | 0.175 | 0.455 | 0.529 | +0.075 |
+| shape | 1338 | 0.460 | 0.291 | 0.000 | 0.176 | 0.455 | 0.529 | +0.075 |
 | texture | 769 | 0.488 | 0.283 | 0.026 | 0.186 | 0.501 | 0.490 | -0.012 |
 
 ## Worst clusters (n≥30 attempts)
@@ -16,9 +16,9 @@ Generated: `2026-12-03T14:35:27.600126+00:00` · `not_equal_cat_blip`
 |---|---:|---:|---:|---:|
 | `color_other` | 80 | 0.188 | 0.100 | 0.110 |
 | `color_sentence_like` | 330 | 0.315 | 0.206 | 0.195 |
-| `shape_two_slot_np` | 358 | 0.416 | 0.263 | 0.188 |
+| `shape_two_slot_np` | 385 | 0.403 | 0.255 | 0.184 |
 | `color_two_slot_np` | 1132 | 0.467 | 0.316 | 0.216 |
-| `shape_fine_geometry` | 906 | 0.478 | 0.300 | 0.171 |
+| `shape_fine_geometry` | 950 | 0.483 | 0.306 | 0.172 |
 | `texture_material` | 769 | 0.488 | 0.283 | 0.186 |
 | `color_rare_noun` | 284 | 0.525 | 0.356 | 0.252 |
 
@@ -28,9 +28,9 @@ Generated: `2026-12-03T14:35:27.600126+00:00` · `not_equal_cat_blip`
 |---|---:|---:|---:|
 | `color_rare_noun` | 284 | 0.525 | 0.356 |
 | `texture_material` | 769 | 0.488 | 0.283 |
-| `shape_fine_geometry` | 906 | 0.478 | 0.300 |
+| `shape_fine_geometry` | 950 | 0.483 | 0.306 |
 | `color_two_slot_np` | 1132 | 0.467 | 0.316 |
-| `shape_two_slot_np` | 358 | 0.416 | 0.263 |
+| `shape_two_slot_np` | 385 | 0.403 | 0.255 |
 | `color_sentence_like` | 330 | 0.315 | 0.206 |
 | `color_other` | 80 | 0.188 | 0.100 |
 

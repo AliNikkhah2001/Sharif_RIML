@@ -1,8 +1,8 @@
 {
   "schema": "clear_feat_category_error_quant_v1",
-  "generated_at": "2026-12-03T14:35:27.600126+00:00",
+  "generated_at": "2026-12-03T14:50:32.201291+00:00",
   "not_equal_cat_blip": true,
-  "n_ledger_rows": 3861,
+  "n_ledger_rows": 3933,
   "n_read_audits": 121,
   "by_category": [
     {
@@ -21,17 +21,17 @@
     },
     {
       "key": "shape",
-      "attempts": 1266,
+      "attempts": 1338,
       "errors": 0,
-      "success": 582,
-      "major": 366,
-      "success_rate": 0.4597156398104265,
-      "major_rate": 0.2890995260663507,
+      "success": 615,
+      "major": 390,
+      "success_rate": 0.45964125560538116,
+      "major_rate": 0.2914798206278027,
       "error_rate": 0.0,
-      "mean_delta": 0.175450225671406,
-      "train_success_rate": 0.45469940728196445,
+      "mean_delta": 0.17563137649476834,
+      "train_success_rate": 0.45490822027134875,
       "val_success_rate": 0.5294117647058824,
-      "transfer_gap_val_minus_train": 0.07471235742391791
+      "transfer_gap_val_minus_train": 0.07450354443453361
     },
     {
       "key": "texture",
@@ -49,20 +49,6 @@
     }
   ],
   "by_cluster": [
-    {
-      "key": "shape_sentence_like",
-      "attempts": 2,
-      "errors": 0,
-      "success": 0,
-      "major": 0,
-      "success_rate": 0.0,
-      "major_rate": 0.0,
-      "error_rate": 0.0,
-      "mean_delta": 0.13022092999999998,
-      "train_success_rate": 0.0,
-      "val_success_rate": 0.0,
-      "transfer_gap_val_minus_train": 0.0
-    },
     {
       "key": "color_other",
       "attempts": 80,
@@ -92,18 +78,32 @@
       "transfer_gap_val_minus_train": -0.08964646464646464
     },
     {
-      "key": "shape_two_slot_np",
-      "attempts": 358,
+      "key": "shape_sentence_like",
+      "attempts": 3,
       "errors": 0,
-      "success": 149,
-      "major": 94,
-      "success_rate": 0.41620111731843573,
-      "major_rate": 0.26256983240223464,
+      "success": 1,
+      "major": 1,
+      "success_rate": 0.3333333333333333,
+      "major_rate": 0.3333333333333333,
       "error_rate": 0.0,
-      "mean_delta": 0.18755919198324014,
-      "train_success_rate": 0.4194528875379939,
+      "mean_delta": 0.19782221666666663,
+      "train_success_rate": 0.5,
+      "val_success_rate": 0.0,
+      "transfer_gap_val_minus_train": -0.5
+    },
+    {
+      "key": "shape_two_slot_np",
+      "attempts": 385,
+      "errors": 0,
+      "success": 155,
+      "major": 98,
+      "success_rate": 0.4025974025974026,
+      "major_rate": 0.2545454545454545,
+      "error_rate": 0.0,
+      "mean_delta": 0.18378614049350636,
+      "train_success_rate": 0.4044943820224719,
       "val_success_rate": 0.3793103448275862,
-      "transfer_gap_val_minus_train": -0.040142542710407736
+      "transfer_gap_val_minus_train": -0.02518403719488571
     },
     {
       "key": "color_two_slot_np",
@@ -121,17 +121,17 @@
     },
     {
       "key": "shape_fine_geometry",
-      "attempts": 906,
+      "attempts": 950,
       "errors": 0,
-      "success": 433,
-      "major": 272,
-      "success_rate": 0.47792494481236203,
-      "major_rate": 0.30022075055187636,
+      "success": 459,
+      "major": 291,
+      "success_rate": 0.4831578947368421,
+      "major_rate": 0.3063157894736842,
       "error_rate": 0.0,
-      "mean_delta": 0.1707652904083884,
-      "train_success_rate": 0.4688601645123384,
+      "mean_delta": 0.17225647474736833,
+      "train_success_rate": 0.4748603351955307,
       "val_success_rate": 0.6181818181818182,
-      "transfer_gap_val_minus_train": 0.14932165366947975
+      "transfer_gap_val_minus_train": 0.14332148298628744
     },
     {
       "key": "texture_material",
@@ -193,17 +193,17 @@
     },
     {
       "key": "shape_two_slot_np",
-      "attempts": 358,
+      "attempts": 385,
       "errors": 0,
-      "success": 149,
-      "major": 94,
-      "success_rate": 0.41620111731843573,
-      "major_rate": 0.26256983240223464,
+      "success": 155,
+      "major": 98,
+      "success_rate": 0.4025974025974026,
+      "major_rate": 0.2545454545454545,
       "error_rate": 0.0,
-      "mean_delta": 0.18755919198324014,
-      "train_success_rate": 0.4194528875379939,
+      "mean_delta": 0.18378614049350636,
+      "train_success_rate": 0.4044943820224719,
       "val_success_rate": 0.3793103448275862,
-      "transfer_gap_val_minus_train": -0.040142542710407736
+      "transfer_gap_val_minus_train": -0.02518403719488571
     },
     {
       "key": "color_two_slot_np",
@@ -221,17 +221,17 @@
     },
     {
       "key": "shape_fine_geometry",
-      "attempts": 906,
+      "attempts": 950,
       "errors": 0,
-      "success": 433,
-      "major": 272,
-      "success_rate": 0.47792494481236203,
-      "major_rate": 0.30022075055187636,
+      "success": 459,
+      "major": 291,
+      "success_rate": 0.4831578947368421,
+      "major_rate": 0.3063157894736842,
       "error_rate": 0.0,
-      "mean_delta": 0.1707652904083884,
-      "train_success_rate": 0.4688601645123384,
+      "mean_delta": 0.17225647474736833,
+      "train_success_rate": 0.4748603351955307,
       "val_success_rate": 0.6181818181818182,
-      "transfer_gap_val_minus_train": 0.14932165366947975
+      "transfer_gap_val_minus_train": 0.14332148298628744
     },
     {
       "key": "texture_material",
@@ -293,17 +293,17 @@
     },
     {
       "key": "shape_fine_geometry",
-      "attempts": 906,
+      "attempts": 950,
       "errors": 0,
-      "success": 433,
-      "major": 272,
-      "success_rate": 0.47792494481236203,
-      "major_rate": 0.30022075055187636,
+      "success": 459,
+      "major": 291,
+      "success_rate": 0.4831578947368421,
+      "major_rate": 0.3063157894736842,
       "error_rate": 0.0,
-      "mean_delta": 0.1707652904083884,
-      "train_success_rate": 0.4688601645123384,
+      "mean_delta": 0.17225647474736833,
+      "train_success_rate": 0.4748603351955307,
       "val_success_rate": 0.6181818181818182,
-      "transfer_gap_val_minus_train": 0.14932165366947975
+      "transfer_gap_val_minus_train": 0.14332148298628744
     },
     {
       "key": "color_two_slot_np",
@@ -321,17 +321,17 @@
     },
     {
       "key": "shape_two_slot_np",
-      "attempts": 358,
+      "attempts": 385,
       "errors": 0,
-      "success": 149,
-      "major": 94,
-      "success_rate": 0.41620111731843573,
-      "major_rate": 0.26256983240223464,
+      "success": 155,
+      "major": 98,
+      "success_rate": 0.4025974025974026,
+      "major_rate": 0.2545454545454545,
       "error_rate": 0.0,
-      "mean_delta": 0.18755919198324014,
-      "train_success_rate": 0.4194528875379939,
+      "mean_delta": 0.18378614049350636,
+      "train_success_rate": 0.4044943820224719,
       "val_success_rate": 0.3793103448275862,
-      "transfer_gap_val_minus_train": -0.040142542710407736
+      "transfer_gap_val_minus_train": -0.02518403719488571
     },
     {
       "key": "color_sentence_like",
