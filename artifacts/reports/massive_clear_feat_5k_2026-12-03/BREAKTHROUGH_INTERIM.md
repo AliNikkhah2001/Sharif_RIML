@@ -1,17 +1,10 @@
-# Breakthrough interim — massive clear-feat (not Equal-cat)
+# Redirect — do not cite as breakthrough
 
-Updated: 2026-12-03T12:00Z
+**Evaluator S1 remediation:** this filename is misleading.
 
-## Tier A
-- **Train quota:** **1173 / 5000** (val excluded)
-- Total labeled: 1360 · majors 863 · val succ 187
-- Metric persistence: supported (see eval/). texture_val wave H5 not killed.
+Authoritative interim notes:
+- `INTERIM_STATUS.md`
+- `GOAL_STATUS.md`
+- `analysis/EVALUATOR_GOAL_AUDIT_2026-12-03.md` (overall **NOT COMPLETE / FAIL**)
 
-## Tier B
-- PASS/SOFT: **30** / 43 audits
-
-## Equal-cat
-Not measured. Staging dry_run_ok. Target GPU return 2026-12-05.
-
-## Honesty
-`not_equal_cat_blip`. Dashboard http://127.0.0.1:8765/
+Equal-cat > 0.6135 is **not** measured. Tier A BLIP-rr ≠ sealed CompBench BLIP-VQA.

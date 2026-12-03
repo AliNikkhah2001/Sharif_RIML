@@ -1,20 +1,22 @@
-# Active goal status (durable — not overwritten by live REPORT writer)
+# Active goal status (durable)
 
-Updated: 2026-12-03 (manual; refresh from `status.json` + audits)
+Updated: 2026-12-03 after [Evaluator](eb9f5e8d-93c8-4b29-bcfd-d4cd926424b6) audit  
+Source of truth for completion: `analysis/EVALUATOR_GOAL_AUDIT_2026-12-03.md` + live `status.json`
 
-## Requirements
+## Overall: **NOT COMPLETE (FAIL)**
 
-| Requirement | Evidence | Status |
-|-------------|----------|--------|
-| ≥5000 train-quota labeled improved samples | `status.json` `n_success` | **INCOMPLETE** (~1213/5000) |
-| Distinct major-improvement cases | ledger majors Δ≥0.20 | **PARTIAL** (~894 majors; still growing) |
-| Persist on held-out eval | `eval/persistence_report.json` | **PARTIAL** — verdict **supported** (BLIP-rr only) |
-| Continuous push/report | git `research/laptop-cuda-continue-2026-12-02` | **PASS** (ongoing) |
-| Multi-agent idea exploration → expand best | Idea A kept; analysis/* | **PASS** (Idea A mainline) |
-| Stock CompBench only (no dataset extension) | REPORT / PARALLEL_AGENTS_STATUS | **PASS** |
-| Read-validated binding gains (Tier B) | `read_audit_majors_*.json` | **PARTIAL** — 36 PASS/SOFT / 54 audited |
-| Sealed Equal-cat BLIP-VQA > 0.6135 | sealed CompBench run | **MISSING** (staged; GPU ~2026-12-05) |
-| Verified breakthrough vs baselines | Equal-cat + Read | **NOT CLAIMED** |
+| Requirement | Evaluator | Live note |
+|-------------|-----------|-----------|
+| ≥5000 train-quota labeled improved samples | **FAIL** (~1213/5000) | still climbing; leave Idea A running |
+| Distinct major-improvement cases | **PARTIAL** | Tier A majors abundant; Tier B Read sparse |
+| Persist on held-out eval | **PARTIAL** | Tier A metric **supported**; Tier B weak |
+| Continuous push/report | **PASS** | ongoing |
+| Sealed Equal-cat > 0.6135 + Read binding | **FAIL** | dry-run only; `clears_random_0_6135=false` |
 
-## Overall
-Goal **not complete**. Main lever now: keep Idea A filling train quota; grow Tier B; idle N=32 when flock free; Equal-cat after quota day.
+## Blockers (do not declare done)
+1. No sealed Equal-cat score  
+2. Train quota unmet  
+3. Read-validated binding not campaign-scale  
+
+## Safe claim
+Idea A produces real Tier A labels with metric val persistence; some Read PASS/SOFT exist; Equal-cat gate **open**.
