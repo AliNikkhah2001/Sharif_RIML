@@ -1,6 +1,6 @@
 # Read queue ranking (Tier B)
 
-Generated: `2026-12-03T12:27:39.557181+00:00`
+Generated: `2026-12-03T12:31:52.054042+00:00`
 
 **Disclosure:** not Equal-cat. Prioritize FAIL-CLOSED / hard-noun majors for human/agent Read.
 
@@ -35,17 +35,17 @@ Generated: `2026-12-03T12:27:39.557181+00:00`
 | 27 | 0 | `fail_closed_needs_n32` | `color_train:109` | 0.685 | FAIL-CLOSED | — |
 | 28 | 0 | `fail_closed_needs_n32` | `shape_train:36` | 0.675 | FAIL-CLOSED | — |
 | 29 | 0 | `fail_closed_needs_n32` | `color_train:202` | 0.659 | FAIL-CLOSED | — |
-| 30 | 0 | `fail_closed_needs_n32` | `color_val:12` | 0.273 | FAIL-CLOSED | — |
-| 31 | 1 | `unaudited_hard_noun_major` | `color_train:107` | 0.835 | — | — |
-| 32 | 1 | `unaudited_hard_noun_major` | `shape_train:356` | 0.648 | — | — |
-| 33 | 1 | `unaudited_hard_noun_major` | `color_train:321` | 0.648 | — | — |
-| 34 | 1 | `unaudited_hard_noun_major` | `shape_train:69` | 0.638 | — | — |
-| 35 | 1 | `unaudited_hard_noun_major` | `color_train:313` | 0.634 | — | — |
-| 36 | 1 | `unaudited_hard_noun_major` | `shape_val:25` | 0.634 | — | — |
-| 37 | 1 | `unaudited_hard_noun_major` | `shape_train:639` | 0.627 | — | — |
-| 38 | 1 | `unaudited_hard_noun_major` | `shape_val:38` | 0.610 | — | — |
-| 39 | 1 | `unaudited_hard_noun_major` | `color_train:83` | 0.606 | — | — |
-| 40 | 1 | `unaudited_hard_noun_major` | `color_train:104` | 0.602 | — | — |
+| 30 | 0 | `fail_closed_needs_n32` | `shape_train:356` | 0.648 | FAIL-CLOSED | — |
+| 31 | 0 | `fail_closed_needs_n32` | `shape_train:69` | 0.638 | FAIL-CLOSED | — |
+| 32 | 0 | `fail_closed_needs_n32` | `color_train:313` | 0.634 | FAIL-CLOSED | — |
+| 33 | 0 | `fail_closed_needs_n32` | `shape_train:639` | 0.627 | FAIL-CLOSED | — |
+| 34 | 0 | `fail_closed_needs_n32` | `color_val:12` | 0.273 | FAIL-CLOSED | — |
+| 35 | 1 | `unaudited_hard_noun_major` | `color_train:107` | 0.835 | — | — |
+| 36 | 1 | `unaudited_hard_noun_major` | `color_train:104` | 0.602 | — | — |
+| 37 | 1 | `unaudited_hard_noun_major` | `shape_train:23` | 0.595 | — | — |
+| 38 | 1 | `unaudited_hard_noun_major` | `color_train:193` | 0.595 | — | — |
+| 39 | 1 | `unaudited_hard_noun_major` | `shape_val:54` | 0.594 | — | — |
+| 40 | 1 | `unaudited_hard_noun_major` | `shape_train:148` | 0.593 | — | — |
 
-- n_majors_unique: 845
+- n_majors_unique: 847
 

@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-best-worst-v1",
-  "generated_at": "2026-12-03T12:27:39.551781+00:00",
+  "generated_at": "2026-12-03T12:31:52.048433+00:00",
   "not_equal_cat_blip": true,
   "top_best_success_by_delta": [
     {
@@ -664,6 +664,27 @@
     },
     {
       "rank": 14,
+      "prompt_id": "color_train:510",
+      "text": "a red apple and a green leaf",
+      "category": "color",
+      "split": "train",
+      "stream": 1,
+      "delta_blip_vs_identity": 0.0,
+      "identity_blip_product": 0.97880962,
+      "best_blip_product": 0.97880962,
+      "fail_class": "best_equals_identity",
+      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_510_s1_A/k00.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_510_s1_A/k00.png",
+      "attempt_key": "A|color_train:510|stream1|N8",
+      "worst_score": 1.95761924,
+      "hypothesis": "color_swap_or_binding_miss",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 15,
       "prompt_id": "texture_train:556",
       "text": "a wooden spoon and a fluffy rug",
       "category": "texture",
@@ -678,27 +699,6 @@
       "attempt_key": "A|texture_train:556|stream0|N8",
       "worst_score": 1.95741648,
       "hypothesis": "texture_material",
-      "read_audit": {
-        "in_read_audit": false,
-        "verdicts": []
-      }
-    },
-    {
-      "rank": 15,
-      "prompt_id": "shape_train:451",
-      "text": "a pyramidal paperweight and a teardrop pen holder",
-      "category": "shape",
-      "split": "train",
-      "stream": 0,
-      "delta_blip_vs_identity": 0.0,
-      "identity_blip_product": 0.97865673,
-      "best_blip_product": 0.97865673,
-      "fail_class": "best_equals_identity",
-      "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_451_s0_A/k00.png",
-      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_451_s0_A/k00.png",
-      "attempt_key": "A|shape_train:451|stream0|N8",
-      "worst_score": 1.95731346,
-      "hypothesis": "shape_geometry_binding",
       "read_audit": {
         "in_read_audit": false,
         "verdicts": []

@@ -825,10 +825,46 @@
       "verdict": "SOFT-PASS",
       "note": "Pink bird + brown elephant present but heavily fused/hybrid anatomy.",
       "ts": "2026-12-03T12:31:18.406478+00:00"
+    },
+    {
+      "prompt_id": "color_train:104",
+      "text": "a red bird and a brown sheep",
+      "delta": 0.602,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_104_s0_A_d0.602_k3.png",
+      "verdict": "PASS",
+      "note": "Red bird + brown/tan sheep both clear.",
+      "ts": "2026-12-03T12:32:20.652092+00:00"
+    },
+    {
+      "prompt_id": "shape_train:23",
+      "text": "a conical party hat and a round box",
+      "delta": 0.595,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_23_s0_A_d0.595_k1.png",
+      "verdict": "SOFT-PASS",
+      "note": "White cone clear; round box only weakly as small bowl.",
+      "ts": "2026-12-03T12:32:20.652137+00:00"
+    },
+    {
+      "prompt_id": "color_train:193",
+      "text": "a blue bird and a brown car",
+      "delta": 0.595,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_193_s0_A_d0.595_k1.png",
+      "verdict": "PASS",
+      "note": "Blue bird + brown/copper car both present.",
+      "ts": "2026-12-03T12:32:20.652142+00:00"
+    },
+    {
+      "prompt_id": "shape_val:54",
+      "text": "a big hippopotamus and a small mouse",
+      "delta": 0.594,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_54_s0_A_d0.594_k4.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Big hippo OK; small figure is hippo-rodent hybrid \u2014 not a mouse.",
+      "ts": "2026-12-03T12:32:20.652144+00:00"
     }
   ],
-  "tier_b_pass_count": 51,
+  "tier_b_pass_count": 54,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 86,
-  "updated_at": "2026-12-03T12:31:18.406487+00:00"
+  "n_audits": 90,
+  "updated_at": "2026-12-03T12:32:20.652160+00:00"
 }

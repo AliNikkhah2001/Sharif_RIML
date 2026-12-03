@@ -1,6 +1,6 @@
 # Best / worst cases — massive clear-feat 5k
 
-Generated: `2026-12-03T12:27:39.551781+00:00`
+Generated: `2026-12-03T12:31:52.048433+00:00`
 
 **Disclosure:** Δ = local BLIP slot-product vs identity (`not_equal_cat_blip`). Tier A ledger success ≠ Tier B Read. Cross-check marks from `read_audit_majors_2026-12-03.json`.
 
@@ -245,22 +245,22 @@ Generated: `2026-12-03T12:27:39.551781+00:00`
 - hypothesis: `texture_material`
 - read_audit: **—**
 
-### 14. `texture_train:556` — Δ=0.0000 · id_prod=0.97870824
+### 14. `color_train:510` — Δ=0.0000 · id_prod=0.97880962
+
+- text: a red apple and a green leaf
+- fail_class: `best_equals_identity`
+- split/cat/stream: train / color / 1
+- paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_510_s1_A/k00.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_510_s1_A/k00.png`
+- hypothesis: `color_swap_or_binding_miss`
+- read_audit: **—**
+
+### 15. `texture_train:556` — Δ=0.0000 · id_prod=0.97870824
 
 - text: a wooden spoon and a fluffy rug
 - fail_class: `best_equals_identity`
 - split/cat/stream: train / texture / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_556_s0_A/k00.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_train_556_s0_A/k00.png`
 - hypothesis: `texture_material`
-- read_audit: **—**
-
-### 15. `shape_train:451` — Δ=0.0000 · id_prod=0.97865673
-
-- text: a pyramidal paperweight and a teardrop pen holder
-- fail_class: `best_equals_identity`
-- split/cat/stream: train / shape / 0
-- paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_451_s0_A/k00.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_train_451_s0_A/k00.png`
-- hypothesis: `shape_geometry_binding`
 - read_audit: **—**
 
 ## Hypothesis legend
