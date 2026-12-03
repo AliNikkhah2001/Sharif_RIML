@@ -6,6 +6,8 @@
 #   scripts/run_agent_idle_probes.sh a2-sl4      # H2 shortlist=4 arm
 #   scripts/run_agent_idle_probes.sh b1          # H5/Idea B volcano panel
 #   scripts/run_agent_idle_probes.sh t1          # texture identity micro-wave
+#   scripts/run_agent_idle_probes.sh r2|wait-r2  # Researcher FAIL-CLOSED R2 (N=32)
+#   scripts/run_agent_idle_probes.sh milestone-shape [TAG]
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
@@ -75,6 +77,32 @@ run_t1() {
     --out "$dest"
 }
 
+# Researcher 2026-12-04: N=32 R2 on pri-0 FAIL-CLOSED val majors (idle only).
+run_r2() {
+  local dest="$OUT/amplify_n32/READ_FAILCLOSED_WAVE_R2"
+  mkdir -p "$dest"
+  record_git "$dest"
+  flock -n "$LOCK" "$PY" -u src/massive_clear_feat_campaign.py \
+    --split all --streams 1 --n 32 --shortlist 8 --idea A \
+    --prompt-ids "color_val:135,color_val:136,color_val:174,color_val:19,color_val:12,color_val:51,shape_val:83,shape_val:8" \
+    --blip-device cpu --device cuda --target-successes 9999 \
+    --out "$dest"
+}
+
+# ML expand-best: ≤3-prompt shape val micro-wave (~3–4 min) at milestones.
+run_milestone_shape() {
+  local tag="${1:-MANUAL}"
+  local dest="$OUT/amplify_n32/MILESTONE_${tag}_SHAPE_VAL"
+  mkdir -p "$dest"
+  record_git "$dest"
+  flock -n "$LOCK" "$PY" -u src/massive_clear_feat_campaign.py \
+    --split val --streams 1 --n 32 --shortlist 8 --idea A \
+    --prompt-ids "shape_val:8,shape_val:14,shape_val:83" \
+    --max-prompts 3 \
+    --blip-device cpu --device cuda --target-successes 9999 \
+    --out "$dest"
+}
+
 quota_now() {
   python3 -c "import json; print(int(json.load(open('$OUT/status.json')).get('n_success') or 0))" 2>/dev/null || echo 0
 }
@@ -118,12 +146,18 @@ case "$cmd" in
     wait_flock
     run_a1
     ;;
+  wait-r2)
+    wait_flock
+    run_r2
+    ;;
   a1) run_a1 || { echo "BUSY or failed (exit $?)"; exit 75; } ;;
   a2-sl4) run_a2_sl4 || exit 75 ;;
   b1) run_b1 || exit 75 ;;
   t1) run_t1 || exit 75 ;;
+  r2) run_r2 || { echo "BUSY or failed (exit $?)"; exit 75; } ;;
+  milestone-shape) run_milestone_shape "${2:-MANUAL}" || exit 75 ;;
   *)
-    echo "usage: $0 {wait-a1|a1|a2-sl4|b1|t1}"
+    echo "usage: $0 {wait-a1|wait-r2|a1|a2-sl4|b1|t1|r2|milestone-shape}"
     exit 2
     ;;
 esac
