@@ -1,21 +1,21 @@
 {
   "schema": "massive-clear-feat-failure-taxonomy-v1",
-  "generated_at": "2026-12-03T12:11:55.294464+00:00",
+  "generated_at": "2026-12-03T12:20:10.480197+00:00",
   "not_equal_cat_blip": true,
-  "n_rows": 3065,
-  "n_failure_rows": 1667,
+  "n_rows": 3112,
+  "n_failure_rows": 1692,
   "classes": [
     {
       "class": "best_equals_identity",
-      "count": 690,
+      "count": 700,
       "n_thin": false,
       "by_category": {
-        "color": 340,
+        "color": 350,
         "shape": 199,
         "texture": 151
       },
       "by_split": {
-        "train": 583,
+        "train": 593,
         "val": 107
       },
       "example_prompt_ids": [
@@ -33,15 +33,15 @@
     },
     {
       "class": "identity_ceiling_weak_delta",
-      "count": 368,
+      "count": 374,
       "n_thin": false,
       "by_category": {
-        "color": 181,
+        "color": 187,
         "texture": 123,
         "shape": 64
       },
       "by_split": {
-        "train": 310,
+        "train": 316,
         "val": 58
       },
       "example_prompt_ids": [
@@ -59,15 +59,15 @@
     },
     {
       "class": "slot_gate_fail_despite_delta",
-      "count": 340,
+      "count": 348,
       "n_thin": false,
       "by_category": {
-        "color": 150,
+        "color": 158,
         "texture": 73,
         "shape": 117
       },
       "by_split": {
-        "train": 296,
+        "train": 304,
         "val": 44
       },
       "example_prompt_ids": [
@@ -114,16 +114,16 @@
     },
     {
       "class": "slot_gate_fail",
-      "count": 112,
+      "count": 113,
       "n_thin": false,
       "by_category": {
         "shape": 44,
-        "color": 42,
+        "color": 43,
         "texture": 26
       },
       "by_split": {
         "val": 15,
-        "train": 97
+        "train": 98
       },
       "example_prompt_ids": [
         "shape_val:297",

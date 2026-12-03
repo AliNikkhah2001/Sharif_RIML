@@ -1,6 +1,6 @@
 # Read queue ranking (Tier B)
 
-Generated: `2026-12-03T12:11:55.303659+00:00`
+Generated: `2026-12-03T12:20:10.489474+00:00`
 
 **Disclosure:** not Equal-cat. Prioritize FAIL-CLOSED / hard-noun majors for human/agent Read.
 
@@ -19,33 +19,33 @@ Generated: `2026-12-03T12:11:55.303659+00:00`
 | 11 | 0 | `fail_closed_needs_n32` | `color_train:102` | 0.874 | FAIL-CLOSED | — |
 | 12 | 0 | `fail_closed_needs_n32` | `color_train:148` | 0.844 | FAIL-CLOSED | — |
 | 13 | 0 | `fail_closed_needs_n32` | `color_val:135` | 0.831 | FAIL-CLOSED | — |
-| 14 | 0 | `fail_closed_needs_n32` | `color_val:19` | 0.817 | FAIL-CLOSED | — |
-| 15 | 0 | `fail_closed_needs_n32` | `color_val:198` | 0.794 | FAIL-CLOSED | — |
-| 16 | 0 | `fail_closed_needs_n32` | `color_val:51` | 0.794 | FAIL-CLOSED | — |
-| 17 | 0 | `fail_closed_needs_n32` | `color_val:12` | 0.273 | FAIL-CLOSED | — |
-| 18 | 1 | `unaudited_hard_noun_major` | `color_train:107` | 0.835 | — | — |
-| 19 | 1 | `unaudited_hard_noun_major` | `color_train:103` | 0.829 | — | — |
-| 20 | 1 | `unaudited_hard_noun_major` | `shape_train:38` | 0.818 | — | — |
-| 21 | 1 | `unaudited_hard_noun_major` | `shape_train:156` | 0.808 | — | — |
-| 22 | 1 | `unaudited_hard_noun_major` | `shape_train:538` | 0.806 | — | — |
-| 23 | 1 | `unaudited_hard_noun_major` | `shape_train:16` | 0.789 | — | — |
-| 24 | 1 | `unaudited_hard_noun_major` | `color_train:145` | 0.780 | — | — |
-| 25 | 1 | `unaudited_hard_noun_major` | `shape_train:524` | 0.755 | — | — |
-| 26 | 1 | `unaudited_hard_noun_major` | `color_val:2` | 0.751 | — | — |
-| 27 | 1 | `unaudited_hard_noun_major` | `color_train:224` | 0.750 | — | — |
-| 28 | 1 | `unaudited_hard_noun_major` | `color_train:369` | 0.749 | — | — |
-| 29 | 1 | `unaudited_hard_noun_major` | `shape_train:253` | 0.744 | — | — |
-| 30 | 1 | `unaudited_hard_noun_major` | `color_train:190` | 0.744 | — | — |
-| 31 | 1 | `unaudited_hard_noun_major` | `color_train:493` | 0.741 | — | — |
-| 32 | 1 | `unaudited_hard_noun_major` | `shape_val:9` | 0.731 | — | — |
-| 33 | 1 | `unaudited_hard_noun_major` | `shape_train:270` | 0.727 | — | — |
-| 34 | 1 | `unaudited_hard_noun_major` | `color_val:130` | 0.720 | — | — |
-| 35 | 1 | `unaudited_hard_noun_major` | `shape_val:11` | 0.705 | — | — |
-| 36 | 1 | `unaudited_hard_noun_major` | `shape_train:354` | 0.693 | — | — |
-| 37 | 1 | `unaudited_hard_noun_major` | `shape_train:350` | 0.686 | — | — |
-| 38 | 1 | `unaudited_hard_noun_major` | `color_train:109` | 0.685 | — | — |
-| 39 | 1 | `unaudited_hard_noun_major` | `shape_train:42` | 0.681 | — | — |
-| 40 | 1 | `unaudited_hard_noun_major` | `shape_train:36` | 0.675 | — | — |
+| 14 | 0 | `fail_closed_needs_n32` | `shape_train:38` | 0.818 | FAIL-CLOSED | — |
+| 15 | 0 | `fail_closed_needs_n32` | `color_val:19` | 0.817 | FAIL-CLOSED | — |
+| 16 | 0 | `fail_closed_needs_n32` | `shape_train:156` | 0.808 | FAIL-CLOSED | — |
+| 17 | 0 | `fail_closed_needs_n32` | `color_val:198` | 0.794 | FAIL-CLOSED | — |
+| 18 | 0 | `fail_closed_needs_n32` | `color_val:51` | 0.794 | FAIL-CLOSED | — |
+| 19 | 0 | `fail_closed_needs_n32` | `shape_train:16` | 0.789 | FAIL-CLOSED | — |
+| 20 | 0 | `fail_closed_needs_n32` | `color_train:145` | 0.780 | FAIL-CLOSED | — |
+| 21 | 0 | `fail_closed_needs_n32` | `shape_train:524` | 0.755 | FAIL-CLOSED | — |
+| 22 | 0 | `fail_closed_needs_n32` | `shape_train:253` | 0.744 | FAIL-CLOSED | — |
+| 23 | 0 | `fail_closed_needs_n32` | `color_train:190` | 0.744 | FAIL-CLOSED | — |
+| 24 | 0 | `fail_closed_needs_n32` | `shape_train:270` | 0.727 | FAIL-CLOSED | — |
+| 25 | 0 | `fail_closed_needs_n32` | `shape_val:11` | 0.705 | FAIL-CLOSED | — |
+| 26 | 0 | `fail_closed_needs_n32` | `shape_train:354` | 0.693 | FAIL-CLOSED | — |
+| 27 | 0 | `fail_closed_needs_n32` | `color_train:109` | 0.685 | FAIL-CLOSED | — |
+| 28 | 0 | `fail_closed_needs_n32` | `color_val:12` | 0.273 | FAIL-CLOSED | — |
+| 29 | 1 | `unaudited_hard_noun_major` | `color_train:107` | 0.835 | — | — |
+| 30 | 1 | `unaudited_hard_noun_major` | `shape_train:42` | 0.681 | — | — |
+| 31 | 1 | `unaudited_hard_noun_major` | `shape_train:36` | 0.675 | — | — |
+| 32 | 1 | `unaudited_hard_noun_major` | `color_train:202` | 0.659 | — | — |
+| 33 | 1 | `unaudited_hard_noun_major` | `shape_train:544` | 0.650 | — | — |
+| 34 | 1 | `unaudited_hard_noun_major` | `shape_train:356` | 0.648 | — | — |
+| 35 | 1 | `unaudited_hard_noun_major` | `color_train:321` | 0.648 | — | — |
+| 36 | 1 | `unaudited_hard_noun_major` | `shape_train:69` | 0.638 | — | — |
+| 37 | 1 | `unaudited_hard_noun_major` | `color_train:313` | 0.634 | — | — |
+| 38 | 1 | `unaudited_hard_noun_major` | `shape_val:25` | 0.634 | — | — |
+| 39 | 1 | `unaudited_hard_noun_major` | `shape_train:639` | 0.627 | — | — |
+| 40 | 1 | `unaudited_hard_noun_major` | `shape_val:38` | 0.610 | — | — |
 
-- n_majors_unique: 826
+- n_majors_unique: 836
 

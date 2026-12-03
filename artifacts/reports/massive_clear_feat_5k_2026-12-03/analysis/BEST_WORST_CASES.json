@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-best-worst-v1",
-  "generated_at": "2026-12-03T12:11:55.298244+00:00",
+  "generated_at": "2026-12-03T12:20:10.484095+00:00",
   "not_equal_cat_blip": true,
   "top_best_success_by_delta": [
     {
@@ -31,6 +31,26 @@
     },
     {
       "rank": 2,
+      "prompt_id": "color_train:439",
+      "text": "a white coat and a black shirt",
+      "category": "color",
+      "split": "train",
+      "stream": 1,
+      "delta_blip_vs_identity": 0.96018945,
+      "major_improvement": true,
+      "identity_blip_product": 0.00154704,
+      "best_blip_product": 0.96173649,
+      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_439_s1_A_d0.960_k4.png",
+      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_439_s1_A/k00.png",
+      "attempt_key": "A|color_train:439|stream1|N8",
+      "hypothesis": "two_slot_color_separable",
+      "read_audit": {
+        "in_read_audit": false,
+        "verdicts": []
+      }
+    },
+    {
+      "rank": 3,
       "prompt_id": "color_train:0",
       "text": "a green bench and a red car",
       "category": "color",
@@ -56,7 +76,7 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "prompt_id": "texture_train:161",
       "text": "a wooden door and a glass bottle",
       "category": "texture",
@@ -82,7 +102,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "prompt_id": "color_train:98",
       "text": "a green bench and a red book",
       "category": "color",
@@ -108,7 +128,7 @@
       }
     },
     {
-      "rank": 5,
+      "rank": 6,
       "prompt_id": "color_train:97",
       "text": "a red bench and a green bird",
       "category": "color",
@@ -134,7 +154,7 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "prompt_id": "texture_train:103",
       "text": "wooden chopsticks and a leather shoes",
       "category": "texture",
@@ -160,7 +180,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "prompt_id": "color_train:407",
       "text": "a red umbrella and a yellow raincoat",
       "category": "color",
@@ -186,7 +206,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
       "prompt_id": "color_train:287",
       "text": "a blue bear and a brown cup",
       "category": "color",
@@ -212,7 +232,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "prompt_id": "color_train:671",
       "text": "A blue motorcycle parked next to a green motorcycle on a lush red field.",
       "category": "color",
@@ -238,7 +258,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "prompt_id": "color_train:465",
       "text": "a black piano and a white stool",
       "category": "color",
@@ -264,7 +284,7 @@
       }
     },
     {
-      "rank": 11,
+      "rank": 12,
       "prompt_id": "color_train:29",
       "text": "a blue bench and a green boat",
       "category": "color",
@@ -290,7 +310,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "prompt_id": "shape_train:242",
       "text": "a big elephant and a small cat",
       "category": "shape",
@@ -316,7 +336,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 14,
       "prompt_id": "color_train:352",
       "text": "a brown dog and a black cat",
       "category": "color",
@@ -342,7 +362,7 @@
       }
     },
     {
-      "rank": 14,
+      "rank": 15,
       "prompt_id": "shape_val:8",
       "text": "a pentagonal speed limit sign and a pyramidal paperweight",
       "category": "shape",
@@ -364,32 +384,6 @@
         "primary_verdict": "FAIL-CLOSED",
         "notes": [
           "Pick shows orange diamond glyph + hexagonal frame with pyramid motif \u2014 not a clear pentagonal speed-limit sign + separate pyramidal paperweight. Metric \u0394 only."
-        ]
-      }
-    },
-    {
-      "rank": 15,
-      "prompt_id": "color_train:13",
-      "text": "a brown bench and a green dog",
-      "category": "color",
-      "split": "train",
-      "stream": 0,
-      "delta_blip_vs_identity": 0.93032617,
-      "major_improvement": true,
-      "identity_blip_product": 0.0022337100000000003,
-      "best_blip_product": 0.93255988,
-      "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_13_s0_A_d0.930_k5.png",
-      "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_13_s0_A/k00.png",
-      "attempt_key": "A|color_train:13|stream0|N8",
-      "hypothesis": "two_slot_color_separable",
-      "read_audit": {
-        "in_read_audit": true,
-        "verdicts": [
-          "PASS"
-        ],
-        "primary_verdict": "PASS",
-        "notes": [
-          "Brown wooden bench + vividly green dog. Both bindings clear (surreal merge artifacts aside)."
         ]
       }
     }

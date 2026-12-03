@@ -1,19 +1,19 @@
 # Prompt cluster performance — massive clear-feat 5k
 
-Generated: `2026-12-03T12:11:55.286452+00:00`
+Generated: `2026-12-03T12:20:10.471980+00:00`
 
 **Metric disclosure:** local BLIP slot-product / Idea A (SD-Turbo×N→CLIP shortlist→BLIP). `not_equal_cat_blip=true`. Do **not** claim Equal-cat; sealed random Equal-cat **0.6135** is baseline honesty only.
 
-Ledger rows: **3065**. Status successes: **1211**.
+Ledger rows: **3112**. Status successes: **1233**.
 
 ## Yield table (train vs val × category)
 
 | split | category | attempts | successes | majors | success_rate | major_rate | n_thin |
 |-------|----------|---------:|----------:|-------:|-------------:|-----------:|:------:|
-| train | color | 1212 | 547 | 366 | 0.4513 | 0.3020 | no |
+| train | color | 1259 | 569 | 383 | 0.4519 | 0.3042 | no |
 | train | shape | 700 | 313 | 199 | 0.4471 | 0.2843 | no |
 | train | texture | 718 | 351 | 201 | 0.4889 | 0.2799 | no |
-| train | ALL | 2630 | 1211 | 766 | 0.4605 | 0.2913 | no |
+| train | ALL | 2677 | 1233 | 783 | 0.4606 | 0.2925 | no |
 | val | color | 300 | 118 | 81 | 0.3933 | 0.2700 | no |
 | val | shape | 85 | 45 | 28 | 0.5294 | 0.3294 | no |
 | val | texture | 50 | 24 | 17 | 0.4800 | 0.3400 | no |
@@ -27,7 +27,7 @@ Ledger rows: **3065**. Status successes: **1211**.
 
 | category | train succ | val succ | Δ succ (val−train) | train major | val major | Δ major | val n_thin |
 |----------|-----------:|---------:|-------------------:|------------:|----------:|--------:|:----------:|
-| color | 0.4513 | 0.3933 | -0.0580 | 0.3020 | 0.2700 | -0.0320 | no |
+| color | 0.4519 | 0.3933 | -0.0586 | 0.3042 | 0.2700 | -0.0342 | no |
 | shape | 0.4471 | 0.5294 | 0.0823 | 0.2843 | 0.3294 | 0.0451 | no |
 | texture | 0.4889 | 0.4800 | -0.0089 | 0.2799 | 0.3400 | 0.0601 | no |
 
@@ -35,18 +35,18 @@ Ledger rows: **3065**. Status successes: **1211**.
 
 - verdict: **supported** (supported=True)
 - fail_closed: False
-- train success/major: 0.4598 / 0.2907
+- train success/major: 0.4609 / 0.2927
 - val success/major: 0.4299 / 0.2897
 - note: Held-out persistence is for BLIP-rr / local slot-product labels only; not Equal-cat.
 
 ## Error type × stream snapshot
 
-- error_type_counts: `{'none': 2915, 'runtime': 6, 'cannot_derive_slots': 144}`
-- streams_observed: `{'0': 2653, '1': 405, '2': 7}`
+- error_type_counts: `{'none': 2962, 'runtime': 6, 'cannot_derive_slots': 144}`
+- streams_observed: `{'0': 2653, '1': 452, '2': 7}`
 
 ## Delta buckets (all rows)
 
-`{'ge_0.50': 420, '0.05_to_0.20': 691, '0_to_0.05': 1177, 'null': 150, '0.20_to_0.50': 627}`
+`{'ge_0.50': 427, '0.05_to_0.20': 700, '0_to_0.05': 1194, 'null': 150, '0.20_to_0.50': 641}`
 
 ## Cluster axes
 

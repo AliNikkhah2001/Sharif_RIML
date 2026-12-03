@@ -1,6 +1,6 @@
 # Best / worst cases — massive clear-feat 5k
 
-Generated: `2026-12-03T12:11:55.298244+00:00`
+Generated: `2026-12-03T12:20:10.484095+00:00`
 
 **Disclosure:** Δ = local BLIP slot-product vs identity (`not_equal_cat_blip`). Tier A ledger success ≠ Tier B Read. Cross-check marks from `read_audit_majors_2026-12-03.json`.
 
@@ -14,7 +14,15 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `two_slot_color_separable`
 - read_audit: **PASS**
 
-### 2. `color_train:0` — Δ=0.9590
+### 2. `color_train:439` — Δ=0.9602
+
+- text: a white coat and a black shirt
+- split/cat/stream: train / color / 1
+- paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_439_s1_A_d0.960_k4.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_439_s1_A/k00.png`
+- hypothesis: `two_slot_color_separable`
+- read_audit: **—**
+
+### 3. `color_train:0` — Δ=0.9590
 
 - text: a green bench and a red car
 - split/cat/stream: train / color / 0
@@ -22,7 +30,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `two_slot_color_separable`
 - read_audit: **SOFT-PASS**
 
-### 3. `texture_train:161` — Δ=0.9578
+### 4. `texture_train:161` — Δ=0.9578
 
 - text: a wooden door and a glass bottle
 - split/cat/stream: train / texture / 0
@@ -30,7 +38,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `texture_material`
 - read_audit: **PASS**
 
-### 4. `color_train:98` — Δ=0.9566
+### 5. `color_train:98` — Δ=0.9566
 
 - text: a green bench and a red book
 - split/cat/stream: train / color / 0
@@ -38,7 +46,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `two_slot_color_separable`
 - read_audit: **FAIL-CLOSED**
 
-### 5. `color_train:97` — Δ=0.9566
+### 6. `color_train:97` — Δ=0.9566
 
 - text: a red bench and a green bird
 - split/cat/stream: train / color / 0
@@ -46,7 +54,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `two_slot_color_separable`
 - read_audit: **PASS**
 
-### 6. `texture_train:103` — Δ=0.9544
+### 7. `texture_train:103` — Δ=0.9544
 
 - text: wooden chopsticks and a leather shoes
 - split/cat/stream: train / texture / 0
@@ -54,7 +62,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `texture_material`
 - read_audit: **PASS**
 
-### 7. `color_train:407` — Δ=0.9512
+### 8. `color_train:407` — Δ=0.9512
 
 - text: a red umbrella and a yellow raincoat
 - split/cat/stream: train / color / 0
@@ -62,7 +70,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `two_slot_color_separable`
 - read_audit: **PASS**
 
-### 8. `color_train:287` — Δ=0.9453
+### 9. `color_train:287` — Δ=0.9453
 
 - text: a blue bear and a brown cup
 - split/cat/stream: train / color / 0
@@ -70,7 +78,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `two_slot_color_separable`
 - read_audit: **PASS**
 
-### 9. `color_train:671` — Δ=0.9446
+### 10. `color_train:671` — Δ=0.9446
 
 - text: A blue motorcycle parked next to a green motorcycle on a lush red field.
 - split/cat/stream: train / color / 0
@@ -78,7 +86,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `sentence_slot_parse`
 - read_audit: **FAIL-CLOSED**
 
-### 10. `color_train:465` — Δ=0.9445
+### 11. `color_train:465` — Δ=0.9445
 
 - text: a black piano and a white stool
 - split/cat/stream: train / color / 0
@@ -86,7 +94,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `two_slot_color_separable`
 - read_audit: **PASS**
 
-### 11. `color_train:29` — Δ=0.9416
+### 12. `color_train:29` — Δ=0.9416
 
 - text: a blue bench and a green boat
 - split/cat/stream: train / color / 0
@@ -94,7 +102,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `two_slot_color_separable`
 - read_audit: **PASS**
 
-### 12. `shape_train:242` — Δ=0.9407
+### 13. `shape_train:242` — Δ=0.9407
 
 - text: a big elephant and a small cat
 - split/cat/stream: train / shape / 0
@@ -102,7 +110,7 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `shape_geometry_binding`
 - read_audit: **FAIL-CLOSED**
 
-### 13. `color_train:352` — Δ=0.9357
+### 14. `color_train:352` — Δ=0.9357
 
 - text: a brown dog and a black cat
 - split/cat/stream: train / color / 0
@@ -110,21 +118,13 @@ Generated: `2026-12-03T12:11:55.298244+00:00`
 - hypothesis: `two_slot_color_separable`
 - read_audit: **SOFT-PASS**
 
-### 14. `shape_val:8` — Δ=0.9346
+### 15. `shape_val:8` — Δ=0.9346
 
 - text: a pentagonal speed limit sign and a pyramidal paperweight
 - split/cat/stream: val / shape / 0
 - paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_8_s0_A_d0.935_k6.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_8_s0_A/k00.png`
 - hypothesis: `shape_geometry_binding`
 - read_audit: **FAIL-CLOSED**
-
-### 15. `color_train:13` — Δ=0.9303
-
-- text: a brown bench and a green dog
-- split/cat/stream: train / color / 0
-- paths: best=`artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_13_s0_A_d0.930_k5.png` · identity=`artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_train_13_s0_A/k00.png`
-- hypothesis: `two_slot_color_separable`
-- read_audit: **PASS**
 
 ## Top 15 worst (fail: high identity and/or ≤0 Δ)
 
