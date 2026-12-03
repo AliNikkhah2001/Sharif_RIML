@@ -1,0 +1,65 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T17:06:55.420955+00:00",
+  "attempt_key": "A|color_val:282|stream0|N8",
+  "prompt_id": "color_val:282",
+  "category": "color",
+  "split": "val",
+  "text": "A blue scooter is parked near a curb in front of a green vintage car.",
+  "gen_text": "A blue scooter is parked near a curb in front of a green vintage car.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "blue scooter",
+    "green vintage"
+  ],
+  "slots_source": "derived",
+  "overlay_used": false,
+  "gen_text_source": "A",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_282_s0_A/k00.png",
+    "noun_sims": [
+      0.3419731557369232,
+      0.230325385928154
+    ],
+    "noun_min": 0.230325385928154,
+    "noun_product": 0.07876509907217555,
+    "blip_slots": [
+      0.9662,
+      0.1153
+    ],
+    "blip_product": 0.11140285999999999
+  },
+  "best": {
+    "k": 6,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_282_s0_A/k06.png",
+    "noun_sims": [
+      0.334872305393219,
+      0.25811535120010376
+    ],
+    "noun_min": 0.25811535120010376,
+    "noun_product": 0.08643568271375912,
+    "blip_slots": [
+      0.9899,
+      0.9344
+    ],
+    "blip_product": 0.92496256
+  },
+  "delta_blip_vs_identity": 0.8135597,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_282_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_282_s0_A/k06.png",
+  "wall_sec": 10.188955783843994,
+  "generated_dir": "generated/color_val_282_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_282_s0_A_d0.814_k6.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_282_s0_A_identity.png"
+}

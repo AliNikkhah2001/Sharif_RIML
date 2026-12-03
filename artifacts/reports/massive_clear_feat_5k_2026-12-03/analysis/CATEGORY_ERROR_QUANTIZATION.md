@@ -1,38 +1,38 @@
 # Category / cluster error quantization
 
-Generated: `2026-12-03T16:53:04.466581+00:00` · `not_equal_cat_blip`
+Generated: `2026-12-03T17:08:12.882004+00:00` · `not_equal_cat_blip`
 
 ## By category (Tier A)
 
 | category | attempts | succ_rate | major_rate | err_rate | meanΔ | train_succ | val_succ | val−train |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| color | 1831 | 0.436 | 0.293 | 0.081 | 0.216 | 0.485 | 0.423 | -0.063 |
+| color | 1888 | 0.438 | 0.294 | 0.079 | 0.218 | 0.487 | 0.419 | -0.068 |
 | shape | 1485 | 0.416 | 0.264 | 0.093 | 0.175 | 0.454 | 0.529 | +0.075 |
-| texture | 1437 | 0.481 | 0.274 | 0.014 | 0.181 | 0.488 | 0.490 | +0.002 |
+| texture | 1469 | 0.477 | 0.273 | 0.014 | 0.181 | 0.484 | 0.490 | +0.006 |
 
 ## Worst clusters (n≥30 attempts)
 
 | cluster | attempts | succ_rate | major_rate | meanΔ |
 |---|---:|---:|---:|---:|
-| `color_other` | 82 | 0.195 | 0.098 | 0.107 |
-| `color_sentence_like` | 333 | 0.315 | 0.207 | 0.194 |
+| `color_other` | 85 | 0.200 | 0.094 | 0.104 |
+| `color_sentence_like` | 338 | 0.314 | 0.207 | 0.197 |
 | `shape_two_slot_np` | 387 | 0.401 | 0.253 | 0.183 |
 | `shape_fine_geometry` | 1095 | 0.422 | 0.268 | 0.172 |
-| `color_two_slot_np` | 1132 | 0.467 | 0.316 | 0.216 |
-| `texture_material` | 1437 | 0.481 | 0.274 | 0.181 |
-| `color_rare_noun` | 284 | 0.525 | 0.356 | 0.252 |
+| `color_two_slot_np` | 1171 | 0.469 | 0.318 | 0.218 |
+| `texture_material` | 1469 | 0.477 | 0.273 | 0.181 |
+| `color_rare_noun` | 294 | 0.527 | 0.361 | 0.255 |
 
 ## Best clusters (n≥30)
 
 | cluster | attempts | succ_rate | major_rate |
 |---|---:|---:|---:|
-| `color_rare_noun` | 284 | 0.525 | 0.356 |
-| `texture_material` | 1437 | 0.481 | 0.274 |
-| `color_two_slot_np` | 1132 | 0.467 | 0.316 |
+| `color_rare_noun` | 294 | 0.527 | 0.361 |
+| `texture_material` | 1469 | 0.477 | 0.273 |
+| `color_two_slot_np` | 1171 | 0.469 | 0.318 |
 | `shape_fine_geometry` | 1095 | 0.422 | 0.268 |
 | `shape_two_slot_np` | 387 | 0.401 | 0.253 |
-| `color_sentence_like` | 333 | 0.315 | 0.207 |
-| `color_other` | 82 | 0.195 | 0.098 |
+| `color_sentence_like` | 338 | 0.314 | 0.207 |
+| `color_other` | 85 | 0.200 | 0.094 |
 
 ## Tier B Read by category
 
