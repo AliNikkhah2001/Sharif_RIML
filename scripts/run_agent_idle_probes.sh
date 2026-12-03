@@ -74,18 +74,41 @@ run_t1() {
     --out "$dest"
 }
 
+quota_now() {
+  python3 -c "import json; print(int(json.load(open('$OUT/status.json')).get('n_success') or 0))" 2>/dev/null || echo 0
+}
+
+# Only start idle probes when Idea A quota met OR operator arm-file exists.
+# Prevents racing the watchdog's 15s restart gap (would steal CUDA from 5k).
+idle_armed() {
+  local q
+  q="$(quota_now)"
+  if [[ -f /tmp/riml_allow_idle_probes ]]; then
+    echo "armed via /tmp/riml_allow_idle_probes (quota=$q)"
+    return 0
+  fi
+  if [[ "$q" -ge 5000 ]]; then
+    echo "armed via train-quota>=5000 (quota=$q)"
+    return 0
+  fi
+  return 1
+}
+
 wait_flock() {
-  echo "Waiting for flock $LOCK (Idea A must finish/pause; do not kill campaign manually unless intentional)…"
-  while ! flock -n "$LOCK" true 2>/dev/null; do
-    if pgrep -f massive_clear_feat_campaign.py >/dev/null; then
-      q=$(python3 -c "import json; print(json.load(open('$OUT/status.json')).get('n_success'))" 2>/dev/null || echo '?')
-      echo "$(date -u +%FT%TZ) still busy quota=$q"
+  echo "Waiting for Idea A completion (quota>=5000) OR /tmp/riml_allow_idle_probes — then flock…"
+  while true; do
+    q="$(quota_now)"
+    if idle_armed; then
+      if flock -n "$LOCK" true 2>/dev/null; then
+        echo "flock free and armed (quota=$q)"
+        return 0
+      fi
+      echo "$(date -u +%FT%TZ) armed but flock busy (quota=$q)"
     else
-      echo "$(date -u +%FT%TZ) no campaign PID but lock held; waiting"
+      echo "$(date -u +%FT%TZ) not armed yet quota=$q/5000 (touch /tmp/riml_allow_idle_probes to pause-A and run probes)"
     fi
     sleep 120
   done
-  echo "flock free"
 }
 
 cmd="${1:-}"
