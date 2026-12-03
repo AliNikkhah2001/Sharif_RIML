@@ -33,3 +33,8 @@ Updated: 2026-12-03T10:01Z
 ## Honesty
 
 Campaign Tier A/B under `massive_clear_feat_5k_2026-12-03` is **not** Equal-cat. Staging only proves the follow-on can start when GPU is available.
+
+## Quota recheck (2026-12-03T12:15:30.808710+00:00)
+- primary `kaggle quota`: **403 Forbidden**
+- tertiary/quaternary: `kaggle.json` missing on host
+- Still no sealed Equal-cat score; do not launch follow-on yet.
