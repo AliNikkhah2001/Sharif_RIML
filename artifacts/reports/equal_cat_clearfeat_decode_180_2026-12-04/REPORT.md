@@ -1,6 +1,6 @@
 # Equal-cat clear-feat decode REPORT
 
-Updated: `2026-12-03T21:44:07.491497+00:00`
+Updated: `2026-12-03T21:47:58.601811+00:00`
 
 **Fence:** `not_equal_cat_blip`. Do **not** claim sealed Equal-cat > 0.6135 until official CUDA BLIP-VQA mean is in.
 
@@ -8,8 +8,8 @@ Updated: `2026-12-03T21:44:07.491497+00:00`
 - Protocol deviation: clear-feat BoN ≠ joint ReNO 50-pt teacher.
 
 ## Stage-from-bank (partial)
-- staged_rows=120 / grid=180
-- missing prompt_ids≈5
+- staged_rows=180 / grid=180
+- missing prompt_ids≈0
 
 ## Next (CUDA)
 ```bash
