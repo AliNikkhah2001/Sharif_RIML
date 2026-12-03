@@ -52,14 +52,18 @@ echo "Next: run printed CUDA BLIP_vqa commands from REPORT.md (or equal_cat_blip
 # After adapter dirs exist, print and attempt official CUDA BLIP-VQA per category.
 # Fence: only promote if mean > 0.6135 AND Read audit.
 echo "$(date -u +%FT%TZ) AUTO_OFFICIAL_BLIP: printing score commands"
-"$PY" src/equal_cat_blip_vqa_followon.py --print-score-command | tee -a "$DECODE_OUT/OFFICIAL_BLIP_COMMANDS.sh" || true
-# If adapters were written under DECODE_OUT, score each category adapter_* dir.
+"$PY" src/equal_cat_blip_vqa_followon.py --print-score-command | tee "$DECODE_OUT/OFFICIAL_BLIP_COMMANDS.sh" || true
 for d in "$DECODE_OUT"/adapter_color_* "$DECODE_OUT"/adapter_shape_* "$DECODE_OUT"/adapter_texture_*; do
   [[ -d "$d" ]] || continue
-  echo "$(date -u +%FT%TZ) scoring $d"
-  # Replace <OUT> in printed recipe via env OUT_DIR
   OUT_ABS=$(readlink -f "$d")
-  bash -c "$( "$PY" src/equal_cat_blip_vqa_followon.py --print-score-command | sed "s|<OUT>|$OUT_ABS|g" | grep -v '^#' )" \
-    >"$d/blip_vqa_stdout.txt" 2>"$d/blip_vqa_stderr.txt" || echo "BLIP_FAIL $d" | tee -a "$DECODE_OUT/LAUNCH_META.txt"
+  echo "$(date -u +%FT%TZ) scoring $OUT_ABS"
+  RUNNER="$d/run_official_blip.sh"
+  sed "s|<OUT>|$OUT_ABS|g" "$DECODE_OUT/OFFICIAL_BLIP_COMMANDS.sh" >"$RUNNER"
+  chmod +x "$RUNNER"
+  if bash "$RUNNER" >"$d/blip_vqa_stdout.txt" 2>"$d/blip_vqa_stderr.txt"; then
+    echo "BLIP_OK $d" | tee -a "$DECODE_OUT/LAUNCH_META.txt"
+  else
+    echo "BLIP_FAIL $d" | tee -a "$DECODE_OUT/LAUNCH_META.txt"
+  fi
 done
 echo "$(date -u +%FT%TZ) AUTO_OFFICIAL_BLIP done; inspect category means before any >0.6135 claim"
