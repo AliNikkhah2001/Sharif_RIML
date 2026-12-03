@@ -1589,26 +1589,153 @@
       "read_note": "Fully green banana + brown dog present (extra yellow banana OK).",
       "not_equal_cat_blip": true,
       "wave": "tierb_val_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:235",
+      "text": "a red rabbit and a yellow rat",
+      "required_nouns": [
+        "a red rabbit",
+        "a yellow rat"
+      ],
+      "delta_blip_vs_identity": 0.634,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_235_s0_A_d0.634_k4.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Yellowish rabbits/rodents; red is a floating shape \u2014 no red rabbit + yellow rat binding.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w2"
+    },
+    {
+      "prompt_id": "texture_val:22",
+      "text": "a rubber band and a wooden spoon",
+      "required_nouns": [
+        "a rubber band",
+        "a wooden spoon"
+      ],
+      "delta_blip_vs_identity": 0.616,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_22_s0_A_d0.616_k5.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Wooden spoon/handle clear; thin curved piece plausibly rubber band but ambiguous.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w2"
+    },
+    {
+      "prompt_id": "color_val:68",
+      "text": "a red cup and a blue orange",
+      "required_nouns": [
+        "a red cup",
+        "a blue orange"
+      ],
+      "delta_blip_vs_identity": 0.604,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_68_s0_A_d0.604_k5.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Orange/red cups with blue paint patches; no blue orange fruit.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w2"
+    },
+    {
+      "prompt_id": "color_val:80",
+      "text": "a red giraffe and a brown train",
+      "required_nouns": [
+        "a red giraffe",
+        "a brown train"
+      ],
+      "delta_blip_vs_identity": 0.583,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_80_s0_A_d0.583_k5.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Red giraffe present; brown train missing (tracks/red boxy figures only).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w2"
+    },
+    {
+      "prompt_id": "color_val:289",
+      "text": "A traffic light with a smile red light above a green sign.",
+      "required_nouns": [
+        "A traffic light with a smile red light above a green sign"
+      ],
+      "delta_blip_vs_identity": 0.58,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_289_s0_A_d0.580_k6.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Illuminated red light + green sign panel; smiley-like graphic in signal.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w2"
+    },
+    {
+      "prompt_id": "color_val:179",
+      "text": "a green frog and a yellow fly",
+      "required_nouns": [
+        "a green frog",
+        "a yellow fly"
+      ],
+      "delta_blip_vs_identity": 0.577,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_179_s0_A_d0.577_k6.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Green frog + yellow frog; fly missing (blurry insect not a clear yellow fly).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w2"
+    },
+    {
+      "prompt_id": "shape_val:51",
+      "text": "a spherical ornament and a triangular tree topper",
+      "required_nouns": [
+        "a spherical ornament",
+        "a triangular tree topper"
+      ],
+      "delta_blip_vs_identity": 0.576,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_51_s0_A_d0.576_k4.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Spherical ornament clear; no distinct triangular tree topper (lattice triangles \u2260 topper).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w2"
+    },
+    {
+      "prompt_id": "shape_val:73",
+      "text": "a cubic block and a cylindrical paper towel roll",
+      "required_nouns": [
+        "a cubic block",
+        "a cylindrical paper towel roll"
+      ],
+      "delta_blip_vs_identity": 0.574,
+      "identity_image": null,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_73_s0_A_d0.574_k2.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Cubic textured roll + cylindrical paper roll; paper-towel vs toilet-paper soft.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w2"
     }
   ],
-  "tier_b_pass_count": 91,
+  "tier_b_pass_count": 94,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 138,
-  "updated_at": "2026-12-03T21:29:20.896850+00:00",
+  "n_audits": 146,
+  "updated_at": "2026-12-03T21:31:55.834355+00:00",
   "verdict_counts": {
-    "PASS": 54,
-    "SOFT-PASS": 37,
-    "FAIL-CLOSED": 47
+    "PASS": 55,
+    "SOFT-PASS": 39,
+    "FAIL-CLOSED": 52
   },
   "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding",
   "tier_b_val_summary": {
-    "n": 47,
+    "n": 55,
     "verdicts": {
-      "PASS": 19,
-      "SOFT-PASS": 14,
-      "FAIL-CLOSED": 14
+      "PASS": 20,
+      "SOFT-PASS": 16,
+      "FAIL-CLOSED": 19
     },
-    "pass_soft": 33
+    "pass_soft": 36
   }
 }
