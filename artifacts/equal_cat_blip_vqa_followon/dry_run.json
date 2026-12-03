@@ -1,6 +1,6 @@
 {
   "schema": "equal-cat-blip-vqa-dry-run-v1",
-  "ts": "2026-12-01T15:00:23.546695+00:00",
+  "ts": "2026-12-03T10:00:55.533374+00:00",
   "ok": true,
   "ran_vqa": false,
   "clears_random_0_6135": false,
@@ -10,7 +10,7 @@
   "torch_note": "Importing spaCy also imports torch when it is installed. This check does not allocate a tensor and does not call to('mps') or to('cuda').",
   "blip_vqa_imported": false,
   "checkpoint": {
-    "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth",
+    "path": "/home/ali/Documents/sharif_riml/data/external/blip/model_base_vqa_capfilt_large.pth",
     "torch_load_called": false,
     "tensors_materialized": false,
     "device": "none",
@@ -70,6 +70,6 @@
     "hashed_file_left_unedited": true,
     "local_substitute": "data/external/blip/model_base_vqa_capfilt_large.pth"
   },
-  "post_gate_score_command": "# Post-gate official BLIP-VQA. Do not run this until Phase A binds\n# (bird on color_val:136, square tin on shape_val:83, separate volcano on shape_val:181)\n# and the 12 manifest seeds have been decoded to 180 PNGs.\n# CUDA only. Do not run it on MPS, and do not run it while short_tto_mps_v3 is alive.\n# Do not edit the hashed checkout file configs/vqa.yaml. This copy is disposable.\n# <OUT> is a new absolute directory from src/t2i_blip_vqa_adapter.py prepare_run\n# (one category and one method). Repeat for color, shape, and texture.\n# Equal-cat is the mean of those three category means. It clears 0.6135 only if\n# that mean is above 0.6135. Fifteen Phase A images are not this mean.\nset -euo pipefail\nROOT=\"/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro\"\nWEIGHT=\"/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth\"\nSRC=\"$ROOT/data/external/T2I-CompBench/BLIPvqa_eval\"\nWORK=\"$(mktemp -d)/BLIPvqa_eval\"\ncp -R \"$SRC\" \"$WORK\"\npython3 -c 'from pathlib import Path; import sys; p=Path(sys.argv[1]); t=p.read_text(); old=sys.argv[2]; new=sys.argv[3];\nassert t.count(old)==1, \"pretrained URL missing\"; p.write_text(t.replace(old, new))' \\\n  \"$WORK/configs/vqa.yaml\" \\\n  'https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth' \\\n  \"$WEIGHT\"\ncd \"$WORK\" && python3 BLIP_vqa.py --out_dir \"<OUT>\" --np_num 8\n",
+  "post_gate_score_command": "# Post-gate official BLIP-VQA. Do not run this until Phase A binds\n# (bird on color_val:136, square tin on shape_val:83, separate volcano on shape_val:181)\n# and the 12 manifest seeds have been decoded to 180 PNGs.\n# CUDA only. Do not run it on MPS, and do not run it while short_tto_mps_v3 is alive.\n# Do not edit the hashed checkout file configs/vqa.yaml. This copy is disposable.\n# <OUT> is a new absolute directory from src/t2i_blip_vqa_adapter.py prepare_run\n# (one category and one method). Repeat for color, shape, and texture.\n# Equal-cat is the mean of those three category means. It clears 0.6135 only if\n# that mean is above 0.6135. Fifteen Phase A images are not this mean.\nset -euo pipefail\nROOT=\"/home/ali/Documents/sharif_riml\"\nWEIGHT=\"/home/ali/Documents/sharif_riml/data/external/blip/model_base_vqa_capfilt_large.pth\"\nSRC=\"$ROOT/data/external/T2I-CompBench/BLIPvqa_eval\"\nWORK=\"$(mktemp -d)/BLIPvqa_eval\"\ncp -R \"$SRC\" \"$WORK\"\npython3 -c 'from pathlib import Path; import sys; p=Path(sys.argv[1]); t=p.read_text(); old=sys.argv[2]; new=sys.argv[3];\nassert t.count(old)==1, \"pretrained URL missing\"; p.write_text(t.replace(old, new))' \\\n  \"$WORK/configs/vqa.yaml\" \\\n  'https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth' \\\n  \"$WEIGHT\"\ncd \"$WORK\" && python3 BLIP_vqa.py --out_dir \"<OUT>\" --np_num 8\n",
   "dry_run_command": ".venv-tto/bin/python src/equal_cat_blip_vqa_followon.py --dry-run"
 }

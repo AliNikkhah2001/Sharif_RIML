@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-03T09:09:38Z",
+  "ts": "2026-12-03T10:02Z",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -114,8 +114,61 @@
       "read_note": "Pick has cylindrical candles but holders are octagonal/round glass \u2014 not clear pentagonal candle holder. Metric-only.",
       "agent_inspected": true,
       "batch": "val_majors_2026-12-03T12b"
+    },
+    {
+      "prompt_id": "color_val:245",
+      "text": "a black white and gold vase sitting on a counter",
+      "delta_blip_vs_identity": 0.855,
+      "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_245_s0_A_identity.png",
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_245_s0_A_d0.855_k4.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Identity: white/gray patterned vase with flowers, no gold. Pick: white neck + black/white mosaic body + clear polished gold base on marble counter. Black/white/gold bindings present.",
+      "batch": "val_majors_2026-12-03T13"
+    },
+    {
+      "prompt_id": "color_val:106",
+      "text": "a blue train and a red vase",
+      "delta_blip_vs_identity": 0.833,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_106_s0_A_d0.833_k1.png",
+      "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_106_s0_A_identity.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Identity: two vases only, no train. Pick: clear blue train + reddish-brown/red vase co-subject (plus distractors). Train binding strong; vase red imperfect.",
+      "batch": "val_majors_2026-12-03T13"
+    },
+    {
+      "prompt_id": "color_val:135",
+      "text": "a brown bird and a blue bear",
+      "delta_blip_vs_identity": 0.831,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_135_s0_A_d0.831_k4.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Blue bear clear; co-subjects are tan mammal + hybrid \u2014 no clear brown bird. Same bird-binding failure mode as color_val:136 N=8.",
+      "batch": "val_majors_2026-12-03T13"
+    },
+    {
+      "prompt_id": "color_val:239",
+      "text": "a green bag and a blue water bottle",
+      "delta_blip_vs_identity": 0.829,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_239_s0_A_d0.829_k3.png",
+      "identity_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_239_s0_A_identity.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Identity: green bottles + tan fabric bag. Pick: teal/blue bottle clear + green cloth/bag-like fabric (not a structured bag). Bottle color improved; bag soft.",
+      "batch": "val_majors_2026-12-03T13"
+    },
+    {
+      "prompt_id": "texture_train:161",
+      "text": "a rubber band and a metallic desk lamp",
+      "delta_blip_vs_identity": 0.958,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/samples/gallery_live/train_texture_train_161_d0.958.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Pick shows rustic wooden door + dusty green glass bottle \u2014 neither rubber band nor metallic desk lamp. High BLIP \u0394, binding absent.",
+      "batch": "gallery_live_2026-12-03T13"
     }
   ],
-  "tier_b_pass_count": 6,
-  "tier_a_metric_successes_at_audit": 959
+  "tier_b_pass_count": 9,
+  "tier_a_metric_successes_at_audit": 1046
 }
