@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T09:06:41.138974+00:00",
+  "attempt_key": "A|shape_val:49|stream0|N8",
+  "prompt_id": "shape_val:49",
+  "category": "shape",
+  "split": "val",
+  "text": "a big hippopotamus and a small rabbit",
+  "gen_text": "a big hippopotamus and a small rabbit",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "big hippopotamus",
+    "small rabbit"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_49_s0_A/k00.png",
+    "noun_sims": [
+      0.2594282031059265,
+      0.18336987495422363
+    ],
+    "noun_min": 0.18336987495422363,
+    "noun_product": 0.047571317163132676,
+    "blip_slots": [
+      0.9137,
+      0.8756
+    ],
+    "blip_product": 0.80003572
+  },
+  "best": {
+    "k": 6,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_49_s0_A/k06.png",
+    "noun_sims": [
+      0.28755173087120056,
+      0.2226806879043579
+    ],
+    "noun_min": 0.2226806879043579,
+    "noun_product": 0.06403221723848773,
+    "blip_slots": [
+      0.9873,
+      0.9628
+    ],
+    "blip_product": 0.95057244
+  },
+  "delta_blip_vs_identity": 0.15053671999999996,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_49_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_49_s0_A/k06.png",
+  "wall_sec": 18.89701819419861,
+  "generated_dir": "generated/shape_val_49_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_49_s0_A_d0.151_k6.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_49_s0_A_identity.png"
+}
