@@ -879,10 +879,46 @@
       "verdict": "FAIL-CLOSED",
       "note": "Diamond stone/yellow glyph + books; not pentagonal warning / pyramidal bookend.",
       "ts": "2026-12-03T12:33:28.672688+00:00"
+    },
+    {
+      "prompt_id": "color_train:381",
+      "text": "a white horse and a brown cow",
+      "delta": 0.912,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_381_s1_A_d0.912_k2.png",
+      "verdict": "SOFT-PASS",
+      "note": "White horse + brown cow present; extra horse/cow hybrid artifact.",
+      "ts": "2026-12-03T12:34:25.584394+00:00"
+    },
+    {
+      "prompt_id": "color_train:30",
+      "text": "a green bench and a red boat",
+      "delta": 0.909,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_30_s1_A_d0.909_k7.png",
+      "verdict": "PASS",
+      "note": "Green bench + red boats both clear.",
+      "ts": "2026-12-03T12:34:25.584412+00:00"
+    },
+    {
+      "prompt_id": "color_train:464",
+      "text": "a white piano and a black stool",
+      "delta": 0.908,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_464_s0_A_d0.908_k2.png",
+      "verdict": "PASS",
+      "note": "White piano + black stool both clear.",
+      "ts": "2026-12-03T12:34:25.584415+00:00"
+    },
+    {
+      "prompt_id": "texture_train:417",
+      "text": "a metallic key and a leather jacket",
+      "delta": 0.903,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/texture/texture_train_417_s0_A_d0.903_k4.png",
+      "verdict": "PASS",
+      "note": "Metallic key on leather garment/surface \u2014 both materials clear.",
+      "ts": "2026-12-03T12:34:25.584416+00:00"
     }
   ],
-  "tier_b_pass_count": 54,
+  "tier_b_pass_count": 58,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 92,
-  "updated_at": "2026-12-03T12:33:28.672702+00:00"
+  "n_audits": 96,
+  "updated_at": "2026-12-03T12:34:25.584425+00:00"
 }
