@@ -109,12 +109,15 @@ _MATERIAL_NOUN = re.compile(
     r"([a-zA-Z][a-zA-Z\-]*)",
     re.IGNORECASE,
 )
+_COLOR = (
+    r"black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver"
+)
 _COLOR_SPATIAL = re.compile(
-    r"\b(?:a|an|some|the)\s+"
-    r"((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold)\s+[a-zA-Z\-]+)"
-    r".{0,40}?"
-    r"(?:a|an|the)\s+"
-    r"((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold)\s+[a-zA-Z\-]+)",
+    rf"\b(?:a|an|some|the|a large|a very small)\s+"
+    rf"((?:{_COLOR})\s+(?:colored\s+)?[a-zA-Z\-]+)"
+    rf".{{0,80}}?"
+    rf"(?:a|an|the|an?\s+upside\s+down)?\s*"
+    rf"((?:{_COLOR})\s+(?:colored\s+)?[a-zA-Z\-]+)",
     re.IGNORECASE,
 )
 _STOP_NOUNS = {
@@ -205,11 +208,13 @@ def attempt_key(prompt_id: str, stream: int, n: int, idea: str) -> str:
     return f"{idea}|{prompt_id}|stream{stream}|N{n}"
 
 
-def read_ledger(ledger_path: Path) -> tuple[set[str], int]:
+def read_ledger(ledger_path: Path) -> tuple[set[str], int, int]:
+    """Return completed keys, train-quota successes (toward 5k), and total successes."""
     completed: set[str] = set()
-    n_success = 0
+    n_quota = 0
+    n_total = 0
     if not ledger_path.is_file():
-        return completed, n_success
+        return completed, n_quota, n_total
     for line in ledger_path.read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if not line:
@@ -222,8 +227,11 @@ def read_ledger(ledger_path: Path) -> tuple[set[str], int]:
             continue
         completed.add(str(key))
         if row.get("success"):
-            n_success += 1
-    return completed, n_success
+            n_total += 1
+            # Split policy: only train (and gate holdouts labeled train) count toward 5k.
+            if str(row.get("split") or "") == "train":
+                n_quota += 1
+    return completed, n_quota, n_total
 
 
 def summarize_ledger(ledger_path: Path) -> dict:
@@ -618,7 +626,7 @@ def main() -> None:
     ledger_path = out / "ledger.jsonl"
     status_path = out / "status.json"
 
-    completed, n_success = read_ledger(ledger_path)
+    completed, n_success, n_success_total = read_ledger(ledger_path)
     bank = load_prompt_bank(args.split)
     train_rows = [r for r in bank if r["split"] == "train"]
     val_rows = [r for r in bank if r["split"] == "val"]
@@ -670,10 +678,18 @@ def main() -> None:
         key = attempt_key(row["prompt_id"], 0, args.n, args.idea)
         if key not in completed and (row, 0) not in priority:
             priority.append((row, 0))
-    # Dedupe preserving order: priority first, then remainder
+    # Evaluator audit: texture_val was starved (n≈5). Front-load remaining texture_val.
+    texture_val_priority: list[tuple[dict, int]] = []
+    for row in val_rows:
+        if row.get("category") != "texture":
+            continue
+        key = attempt_key(row["prompt_id"], 0, args.n, args.idea)
+        if key not in completed:
+            texture_val_priority.append((row, 0))
+    # Dedupe preserving order: texture_val + gates + early val, then remainder
     seen = set()
     merged: list[tuple[dict, int]] = []
-    for item in priority + queue:
+    for item in texture_val_priority + priority + queue:
         k = attempt_key(item[0]["prompt_id"], item[1], args.n, args.idea)
         if k in seen:
             continue
@@ -696,8 +712,12 @@ def main() -> None:
             "shortlist": args.shortlist,
             "target_successes": args.target_successes,
             "n_success": n_success,
+            "n_success_quota_train": n_success,
+            "n_success_total": n_success_total,
+            "quota_excludes_val": True,
             "n_completed": len(completed),
             "n_pending_this_run": len(queue),
+            "texture_val_priority": len(texture_val_priority),
             "out": str(out),
             "not_equal_cat_blip": True,
         },
@@ -707,7 +727,7 @@ def main() -> None:
         print("no pending prompts", flush=True)
         return
     if n_success >= args.target_successes:
-        print("target already met", n_success, flush=True)
+        print("target already met (train quota)", n_success, flush=True)
         return
 
     if args.device == "cuda" and not torch.cuda.is_available():
@@ -781,7 +801,9 @@ def main() -> None:
         append_ledger(ledger_path, record)
         completed.add(key)
         if record.get("success"):
-            n_success += 1
+            n_success_total += 1
+            if str(record.get("split") or row.get("split") or "") == "train":
+                n_success += 1
         processed += 1
         counts = summarize_ledger(ledger_path)
         write_status(
@@ -793,6 +815,9 @@ def main() -> None:
                 "idea": args.idea,
                 "target_successes": args.target_successes,
                 "n_success": n_success,
+                "n_success_quota_train": n_success,
+                "n_success_total": n_success_total,
+                "quota_excludes_val": True,
                 "counts": counts,
                 "n_completed": len(completed),
                 "last_attempt_key": key,
@@ -810,6 +835,7 @@ def main() -> None:
                     "major": record.get("major_improvement"),
                     "delta": record.get("delta_blip_vs_identity"),
                     "n_success": n_success,
+                    "n_success_total": n_success_total,
                     "val_success": counts["success_val"],
                     "wall_sec": record.get("wall_sec"),
                     "error": record.get("error"),
@@ -830,7 +856,8 @@ def main() -> None:
             counts["success_val"] / counts["val_attempts"] if counts["val_attempts"] else None
         ),
         "target_successes": args.target_successes,
-        "reached": counts["success_total"] >= args.target_successes,
+        "reached": counts["success_train"] >= args.target_successes,
+        "quota_excludes_val": True,
         "not_equal_cat_blip": True,
     }
     (out / "eval").mkdir(parents=True, exist_ok=True)
@@ -842,14 +869,16 @@ Updated: {summary['updated']}
 Idea: `{args.idea}`
 
 ## Counts
-- successes: **{counts['success_total']}** / {args.target_successes} (train={counts['success_train']}, val={counts['success_val']})
+- **Train quota (toward 5k):** **{counts['success_train']}** / {args.target_successes}
+- All labeled successes (incl. val diagnostic): {counts['success_total']} (val={counts['success_val']})
 - majors (Δ≥0.20): {counts['major_total']} (train={counts['major_train']}, val={counts['major_val']})
 - attempts: {counts['attempts']} (errors={counts['errors']})
 - train success rate: {summary['train_success_rate']}
 - val success rate: {summary['val_success_rate']}
 
 ## Honesty
-BLIP-rr diagnostic only. Sealed Equal-cat gate remains open until official CompBench Disentangled BLIP-VQA > 0.6135.
+BLIP-rr diagnostic only (`not_equal_cat_blip`). Val successes are **not** counted toward the 5k quota.
+Metric val persistence ≠ Read/Tier B ≠ Equal-cat > 0.6135. See `analysis/EVAL_TRANSFER_AUDIT.md`.
 """
     )
     print("done", summary, flush=True)

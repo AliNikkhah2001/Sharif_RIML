@@ -1,0 +1,74 @@
+{
+  "audit_ts_utc": "2026-12-03T11:35:00Z_approx",
+  "n_ledger_rows_live": 2863,
+  "status_n_success": 1292,
+  "status_counts": {
+    "success_total": 1292,
+    "success_train": 1128,
+    "success_val": 164,
+    "major_total": 823,
+    "major_train": 713,
+    "major_val": 110,
+    "attempts": 2863,
+    "errors": 143,
+    "train_attempts": 2473,
+    "val_attempts": 390
+  },
+  "live_train": {
+    "attempts": 2473,
+    "successes": 1128,
+    "majors": 713,
+    "success_rate": 0.4561261625556005,
+    "major_rate": 0.28831378892033965,
+    "by_cat": {
+      "color": {
+        "attempts": 1056,
+        "successes": 464,
+        "majors": 313
+      },
+      "shape": {
+        "attempts": 700,
+        "successes": 313,
+        "majors": 199
+      },
+      "texture": {
+        "attempts": 717,
+        "successes": 351,
+        "majors": 201
+      }
+    }
+  },
+  "live_val": {
+    "attempts": 390,
+    "successes": 164,
+    "majors": 110,
+    "success_rate": 0.4205128205128205,
+    "major_rate": 0.28205128205128205,
+    "by_cat": {
+      "color": {
+        "attempts": 300,
+        "successes": 118,
+        "majors": 81
+      },
+      "shape": {
+        "attempts": 85,
+        "successes": 45,
+        "majors": 28
+      },
+      "texture": {
+        "attempts": 5,
+        "successes": 1,
+        "majors": 1
+      }
+    }
+  },
+  "persistence_report_n_rows": 2857,
+  "persistence_report_verdict": "supported",
+  "read_audit_verdicts": {
+    "FAIL-CLOSED": 11,
+    "PASS": 10,
+    "SOFT-PASS": 7
+  },
+  "tier_b_pass_count_field": 17,
+  "n_read_audits": 28
+}
