@@ -1958,26 +1958,37 @@
       "read_note": "Surreal sheep\u2013chair mash: brown wool + red armchair both present.",
       "not_equal_cat_blip": true,
       "wave": "tierb_w6_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:132",
+      "text": "a green cup and a blue cell phone",
+      "delta_blip_vs_identity": 0.505,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_132_s0_A_d0.505_k2.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Cup + phone-like device both present; colors both teal (blue phone weak). Hand artifacts. Soft on color separation.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w7_2026-12-04"
     }
   ],
-  "tier_b_pass_count": 107,
+  "tier_b_pass_count": 108,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 168,
-  "updated_at": "2026-12-03T21:53:57.798832+00:00",
+  "n_audits": 169,
+  "updated_at": "2026-12-03T22:09:19.645135+00:00",
   "verdict_counts": {
     "PASS": 61,
-    "SOFT-PASS": 46,
+    "SOFT-PASS": 47,
     "FAIL-CLOSED": 61
   },
   "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding",
   "tier_b_val_summary": {
-    "n": 77,
+    "n": 78,
     "verdicts": {
       "PASS": 26,
-      "SOFT-PASS": 23,
+      "SOFT-PASS": 24,
       "FAIL-CLOSED": 28
     },
-    "pass_soft": 49
+    "pass_soft": 50
   }
 }
