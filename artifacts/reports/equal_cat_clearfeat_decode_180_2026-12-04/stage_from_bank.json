@@ -1,0 +1,84 @@
+{
+  "schema": "equal-cat-clearfeat-stage-from-bank-v1",
+  "ts": "2026-12-03T21:31:55.929320+00:00",
+  "not_equal_cat_blip": true,
+  "clears_random_0_6135": false,
+  "n_grid": 180,
+  "n_staged_rows": 72,
+  "n_missing_prompt_ids": 9,
+  "unique_prompt_ids": [
+    "color_val:12",
+    "color_val:134",
+    "color_val:136",
+    "color_val:193",
+    "color_val:281",
+    "shape_val:181",
+    "shape_val:297",
+    "shape_val:83",
+    "shape_val:91",
+    "shape_val:96",
+    "texture_val:132",
+    "texture_val:15",
+    "texture_val:207",
+    "texture_val:30",
+    "texture_val:72"
+  ],
+  "missing_prompt_ids_sample": [
+    "color_val:134",
+    "color_val:193",
+    "shape_val:181",
+    "shape_val:297",
+    "shape_val:96",
+    "texture_val:132",
+    "texture_val:15",
+    "texture_val:207",
+    "texture_val:30"
+  ],
+  "staged_sample": [
+    {
+      "prompt_id": "color_val:12",
+      "seed_index": 0,
+      "noise_seed": "4113451926741929277",
+      "category": "color",
+      "text": "a red bear and a brown book",
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_12_s0_A_d0.273_k2.png",
+      "note": "reused_bank_success_not_seed_matched"
+    },
+    {
+      "prompt_id": "color_val:12",
+      "seed_index": 1,
+      "noise_seed": "6105169861977115833",
+      "category": "color",
+      "text": "a red bear and a brown book",
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_12_s0_A_d0.273_k2.png",
+      "note": "reused_bank_success_not_seed_matched"
+    },
+    {
+      "prompt_id": "color_val:12",
+      "seed_index": 2,
+      "noise_seed": "7475756495023575385",
+      "category": "color",
+      "text": "a red bear and a brown book",
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_12_s0_A_d0.273_k2.png",
+      "note": "reused_bank_success_not_seed_matched"
+    },
+    {
+      "prompt_id": "color_val:12",
+      "seed_index": 3,
+      "noise_seed": "1436947249312274963",
+      "category": "color",
+      "text": "a red bear and a brown book",
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_12_s0_A_d0.273_k2.png",
+      "note": "reused_bank_success_not_seed_matched"
+    },
+    {
+      "prompt_id": "color_val:12",
+      "seed_index": 4,
+      "noise_seed": "4306596889297774923",
+      "category": "color",
+      "text": "a red bear and a brown book",
+      "image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_12_s0_A_d0.273_k2.png",
+      "note": "reused_bank_success_not_seed_matched"
+    }
+  ]
+}
