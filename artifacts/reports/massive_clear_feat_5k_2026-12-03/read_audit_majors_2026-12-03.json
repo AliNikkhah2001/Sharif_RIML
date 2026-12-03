@@ -510,10 +510,37 @@
       "verdict": "SOFT-PASS",
       "note": "Brown cake + blue giraffe-pattern creatures present; anatomy destroyed but color bindings held.",
       "ts": "2026-12-03T12:09:39.567046+00:00"
+    },
+    {
+      "prompt_id": "shape_train:151",
+      "text": "a big elephant and a small snail",
+      "delta": 0.85,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_151_s0_A_d0.850_k6.png",
+      "verdict": "PASS",
+      "note": "Large elephant(s) + small snail/shell objects; size binding held.",
+      "ts": "2026-12-03T12:11:55.138249+00:00"
+    },
+    {
+      "prompt_id": "shape_train:223",
+      "text": "a big elephant and a small snail",
+      "delta": 0.85,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_223_s0_A_d0.850_k6.png",
+      "verdict": "PASS",
+      "note": "Same binding pattern as :151; big elephant + small snail/shell foreground.",
+      "ts": "2026-12-03T12:11:55.138276+00:00"
+    },
+    {
+      "prompt_id": "color_train:148",
+      "text": "a red bird and a brown cow",
+      "delta": 0.844,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_148_s0_A_d0.844_k4.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Red birds present; brown figure is headless furry mash \u2014 not a cow.",
+      "ts": "2026-12-03T12:11:55.138280+00:00"
     }
   ],
-  "tier_b_pass_count": 34,
+  "tier_b_pass_count": 36,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 51,
-  "updated_at": "2026-12-03T12:09:39.567056+00:00"
+  "n_audits": 54,
+  "updated_at": "2026-12-03T12:11:55.138289+00:00"
 }
