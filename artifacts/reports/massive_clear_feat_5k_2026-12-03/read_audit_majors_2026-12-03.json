@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-03T11:44Z",
+  "ts": "2026-12-03T11:45Z",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -318,8 +318,28 @@
       "verdict": "PASS",
       "read_note": "Chunky fabric throw/towel draped on brown leather armchair. Both bindings clear.",
       "batch": "texture_val_wave_2026-12-03"
+    },
+    {
+      "prompt_id": "texture_val:31",
+      "text": "a rubber eraser and a metallic door knob",
+      "delta_blip_vs_identity": 0.877,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_31_s0_A_d0.877_k3.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Metallic door knob clear; pink knitted scrap is not a rubber eraser. Metric-only.",
+      "batch": "texture_val_wave_2026-12-03b"
+    },
+    {
+      "prompt_id": "texture_val:27",
+      "text": "a metallic keychain and wooden chopsticks",
+      "delta_blip_vs_identity": 0.786,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_27_s0_A_d0.786_k3.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Wooden chopsticks clear; small metallic clasp/keychain-like object present. Soft on keychain literalness.",
+      "batch": "texture_val_wave_2026-12-03b"
     }
   ],
-  "tier_b_pass_count": 21,
+  "tier_b_pass_count": 22,
   "tier_a_metric_successes_at_audit": 1130
 }

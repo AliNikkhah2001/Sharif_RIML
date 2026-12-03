@@ -688,15 +688,24 @@ def main() -> None:
         key = attempt_key(row["prompt_id"], 0, args.n, args.idea)
         if key not in completed and (row, 0) not in priority:
             priority.append((row, 0))
-    # Evaluator audit: texture_val was starved (n≈5). Front-load remaining texture_val.
+    # Front-load texture_val only until ~50 stream0 attempts (H5 ≥30 met); then resume train-heavy.
+    texture_val_done = sum(
+        1
+        for k in completed
+        if "|texture_val:" in str(k) and "|stream0|" in str(k)
+    )
     texture_val_priority: list[tuple[dict, int]] = []
-    for row in val_rows:
-        if row.get("category") != "texture":
-            continue
-        key = attempt_key(row["prompt_id"], 0, args.n, args.idea)
-        if key not in completed:
-            texture_val_priority.append((row, 0))
-    # Dedupe preserving order: texture_val + gates + early val, then remainder
+    texture_val_target = 50
+    if texture_val_done < texture_val_target:
+        for row in val_rows:
+            if row.get("category") != "texture":
+                continue
+            key = attempt_key(row["prompt_id"], 0, args.n, args.idea)
+            if key not in completed:
+                texture_val_priority.append((row, 0))
+            if texture_val_done + len(texture_val_priority) >= texture_val_target:
+                break
+    # Dedupe preserving order: texture_val (capped) + gates + early val, then remainder
     seen = set()
     merged: list[tuple[dict, int]] = []
     for item in texture_val_priority + priority + queue:
