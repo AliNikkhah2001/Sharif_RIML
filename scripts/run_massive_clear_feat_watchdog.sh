@@ -20,8 +20,9 @@ while true; do
   "$PY" scripts/prune_massive_clear_feat_generated.py | tee -a "$LOGDIR/watchdog.log" || true
   LOG="$LOGDIR/campaign_ideaA_$(date -u +%Y%m%dT%H%M%SZ).log"
   echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) launching campaign target=5000 -> $LOG" | tee -a "$LOGDIR/watchdog.log"
+  # shortlist=8: H2 falsified sl=4 (TierA mean Δ −0.088); keep N=8 for throughput toward 5k
   flock -n "$LOCK" "$PY" -u src/massive_clear_feat_campaign.py \
-    --split all --streams 6 --n 8 --shortlist 4 --idea A \
+    --split all --streams 6 --n 8 --shortlist 8 --idea A \
     --blip-device cpu --device cuda --target-successes 5000 \
     --out "$OUT" >>"$LOG" 2>&1 || true
   echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) campaign exited; sleep 15 then restart if needed" | tee -a "$LOGDIR/watchdog.log"
