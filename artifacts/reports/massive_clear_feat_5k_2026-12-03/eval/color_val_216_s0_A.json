@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T05:05:41.251168+00:00",
+  "attempt_key": "A|color_val:216|stream0|N8",
+  "prompt_id": "color_val:216",
+  "category": "color",
+  "split": "val",
+  "text": "a black squirrel and a brown nut",
+  "gen_text": "a black squirrel and a brown nut",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "black squirrel",
+    "brown nut"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_216_s0_A/k00.png",
+    "noun_sims": [
+      0.261738121509552,
+      0.28495362401008606
+    ],
+    "noun_min": 0.261738121509552,
+    "noun_product": 0.0745832262657391,
+    "blip_slots": [
+      0.7944,
+      0.9831
+    ],
+    "blip_product": 0.7809746399999999
+  },
+  "best": {
+    "k": 4,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_216_s0_A/k04.png",
+    "noun_sims": [
+      0.2934158742427826,
+      0.2908533811569214
+    ],
+    "noun_min": 0.2908533811569214,
+    "noun_product": 0.08534099910862736,
+    "blip_slots": [
+      0.9523,
+      0.9769
+    ],
+    "blip_product": 0.93030187
+  },
+  "delta_blip_vs_identity": 0.14932723000000003,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_216_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_216_s0_A/k04.png",
+  "wall_sec": 18.682319164276123,
+  "generated_dir": "generated/color_val_216_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_216_s0_A_d0.149_k4.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_216_s0_A_identity.png"
+}
