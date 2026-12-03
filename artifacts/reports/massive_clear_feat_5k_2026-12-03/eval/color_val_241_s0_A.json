@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T05:52:06.083984+00:00",
+  "attempt_key": "A|color_val:241|stream0|N8",
+  "prompt_id": "color_val:241",
+  "category": "color",
+  "split": "val",
+  "text": "A bathroom with beige tile and a white toilet.",
+  "gen_text": "A bathroom with beige tile and a white toilet.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "bathroom with beige tile",
+    "white toilet"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_241_s0_A/k00.png",
+    "noun_sims": [
+      0.2990778684616089,
+      0.2741813063621521
+    ],
+    "noun_min": 0.2741813063621521,
+    "noun_product": 0.08200156067881181,
+    "blip_slots": [
+      0.9018,
+      0.9779
+    ],
+    "blip_product": 0.88187022
+  },
+  "best": {
+    "k": 4,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_241_s0_A/k04.png",
+    "noun_sims": [
+      0.2955717444419861,
+      0.2890613377094269
+    ],
+    "noun_min": 0.2890613377094269,
+    "noun_product": 0.08543836383750936,
+    "blip_slots": [
+      0.9609,
+      0.9854
+    ],
+    "blip_product": 0.94687086
+  },
+  "delta_blip_vs_identity": 0.06500063999999994,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_241_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_241_s0_A/k04.png",
+  "wall_sec": 18.7689950466156,
+  "generated_dir": "generated/color_val_241_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_241_s0_A_d0.065_k4.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_241_s0_A_identity.png"
+}

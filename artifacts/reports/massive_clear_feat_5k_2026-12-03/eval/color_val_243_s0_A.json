@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T05:55:48.952871+00:00",
+  "attempt_key": "A|color_val:243|stream0|N8",
+  "prompt_id": "color_val:243",
+  "category": "color",
+  "split": "val",
+  "text": "A pink bathroom with a mirror and a green sink.",
+  "gen_text": "A pink bathroom with a mirror and a green sink.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "pink bathroom with a mirror",
+    "green sink"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_243_s0_A/k00.png",
+    "noun_sims": [
+      0.35565170645713806,
+      0.29492682218551636
+    ],
+    "noun_min": 0.29492682218551636,
+    "noun_product": 0.10489122759025982,
+    "blip_slots": [
+      0.983,
+      0.1645
+    ],
+    "blip_product": 0.1617035
+  },
+  "best": {
+    "k": 7,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_243_s0_A/k07.png",
+    "noun_sims": [
+      0.35273659229278564,
+      0.31242308020591736
+    ],
+    "noun_min": 0.31242308020591736,
+    "noun_product": 0.11020305266545094,
+    "blip_slots": [
+      0.9839,
+      0.9933
+    ],
+    "blip_product": 0.97730787
+  },
+  "delta_blip_vs_identity": 0.81560437,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_243_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_243_s0_A/k07.png",
+  "wall_sec": 18.943637132644653,
+  "generated_dir": "generated/color_val_243_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_243_s0_A_d0.816_k7.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_243_s0_A_identity.png"
+}

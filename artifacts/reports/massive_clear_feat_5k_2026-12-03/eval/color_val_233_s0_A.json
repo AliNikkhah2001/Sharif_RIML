@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T05:37:14.459184+00:00",
+  "attempt_key": "A|color_val:233|stream0|N8",
+  "prompt_id": "color_val:233",
+  "category": "color",
+  "split": "val",
+  "text": "a green school bus and a red bag",
+  "gen_text": "a green school bus and a red bag",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "green school bus",
+    "red bag"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_233_s0_A/k00.png",
+    "noun_sims": [
+      0.28314241766929626,
+      0.221297487616539
+    ],
+    "noun_min": 0.221297487616539,
+    "noun_product": 0.062658705667888,
+    "blip_slots": [
+      0.366,
+      0.8471
+    ],
+    "blip_product": 0.3100386
+  },
+  "best": {
+    "k": 4,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_233_s0_A/k04.png",
+    "noun_sims": [
+      0.280626118183136,
+      0.21707741916179657
+    ],
+    "noun_min": 0.21707741916179657,
+    "noun_product": 0.06091759348458847,
+    "blip_slots": [
+      0.7196,
+      0.6235
+    ],
+    "blip_product": 0.44867060000000003
+  },
+  "delta_blip_vs_identity": 0.13863200000000003,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_233_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_233_s0_A/k04.png",
+  "wall_sec": 18.358769416809082,
+  "generated_dir": "generated/color_val_233_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_233_s0_A_d0.139_k4.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_233_s0_A_identity.png"
+}
