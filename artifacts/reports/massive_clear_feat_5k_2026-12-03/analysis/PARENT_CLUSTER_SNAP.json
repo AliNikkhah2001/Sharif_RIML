@@ -1,0 +1,63 @@
+{
+  "schema": "parent-cluster-snap-v1",
+  "n_attempts_unique": 2768,
+  "n_success": 1289,
+  "by_cat_split": {
+    "color_train": {
+      "success": 461,
+      "maj": 310,
+      ">=0.50": 180,
+      "minor": 151,
+      "0.05-0.20": 151,
+      "fail": 486,
+      "error": 31,
+      "0.20-0.50": 130
+    },
+    "color_val": {
+      "success": 118,
+      "maj": 81,
+      "0.20-0.50": 41,
+      "fail": 161,
+      ">=0.50": 40,
+      "minor": 37,
+      "0.05-0.20": 37,
+      "error": 21
+    },
+    "shape_val": {
+      "fail": 40,
+      "success": 45,
+      "maj": 28,
+      ">=0.50": 18,
+      "minor": 17,
+      "0.05-0.20": 17,
+      "0.20-0.50": 10
+    },
+    "texture_val": {
+      "error": 1,
+      "fail": 3,
+      "success": 1,
+      "maj": 1,
+      ">=0.50": 1
+    },
+    "shape_train": {
+      "success": 313,
+      "maj": 199,
+      "0.20-0.50": 147,
+      "fail": 387,
+      "minor": 114,
+      "0.05-0.20": 114,
+      ">=0.50": 52
+    },
+    "texture_train": {
+      "success": 351,
+      "maj": 201,
+      ">=0.50": 83,
+      "fail": 348,
+      "0.20-0.50": 118,
+      "minor": 150,
+      "0.05-0.20": 150,
+      "error": 1
+    }
+  },
+  "note": "Existing CompBench prompts only; streams expand attempts not dataset."
+}

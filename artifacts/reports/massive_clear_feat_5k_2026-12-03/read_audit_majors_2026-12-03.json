@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-03T10:35Z",
+  "ts": "2026-12-03T11:35Z",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -257,8 +257,38 @@
       "verdict": "FAIL-CLOSED",
       "read_note": "Teal/blue backpacks + green apples \u2014 attributes swapped vs prompt (blue apple / green backpack). Fail-closed.",
       "batch": "val_majors_2026-12-03T14"
+    },
+    {
+      "prompt_id": "color_train:437",
+      "text": "a green shirt and a blue tie",
+      "delta_blip_vs_identity": 0.961,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_437_s0_A_d0.961_k2.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Teal/green dress shirt + blue patterned necktie clear. Both bindings hold.",
+      "batch": "train_majors_2026-12-03T15"
+    },
+    {
+      "prompt_id": "color_train:98",
+      "text": "a green bench and a red book",
+      "delta_blip_vs_identity": 0.957,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_98_s0_A_d0.957_k7.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Green bench clear; red object is wedge/log, not a readable book. Metric-only.",
+      "batch": "train_majors_2026-12-03T15"
+    },
+    {
+      "prompt_id": "color_train:407",
+      "text": "a red umbrella and a yellow raincoat",
+      "delta_blip_vs_identity": 0.951,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_407_s0_A_d0.951_k5.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Large red umbrella + yellow raincoat on child. Both color-object bindings clear.",
+      "batch": "train_majors_2026-12-03T15"
     }
   ],
-  "tier_b_pass_count": 15,
-  "tier_a_metric_successes_at_audit": 1124
+  "tier_b_pass_count": 17,
+  "tier_a_metric_successes_at_audit": 1290
 }
