@@ -1,0 +1,15 @@
+{
+  "schema": "h5_b1_ideaB_assessment_v1",
+  "generated_at": "2026-12-03T20:22:48.191634+00:00",
+  "not_equal_cat_blip": true,
+  "tierA_success": 7,
+  "tierA_major": 7,
+  "n_panel": 7,
+  "read_pass_soft": 1,
+  "read_fail_closed": 5,
+  "read_n": 6,
+  "verdict": "PARTIAL",
+  "rationale": "Volcano shape_val:181 SOFT-PASS with \u0394>0 (was \u0394\u22480 on plain A). Triangular-* overlays still FAIL-CLOSED on Read despite TierA majors. Kill wrong-object not triggered; geometry synonym fails persist.",
+  "keep": "Idea B for twin-peak/volcano-class prompts",
+  "kill_or_narrow": "Do not expect Idea B alone to fix triangular lampshade/table/bookshelf Reads"
+}

@@ -1,6 +1,6 @@
 # Category / cluster error quantization
 
-Generated: `2026-12-03T19:59:03.796065+00:00` · `not_equal_cat_blip`
+Generated: `2026-12-03T20:22:48.300278+00:00` · `not_equal_cat_blip`
 
 ## By category (Tier A)
 
@@ -46,7 +46,7 @@ Generated: `2026-12-03T19:59:03.796065+00:00` · `not_equal_cat_blip`
   "shape": {
     "FAIL-CLOSED": 26,
     "PASS": 6,
-    "SOFT-PASS": 9
+    "SOFT-PASS": 10
   },
   "texture": {
     "PASS": 7,
@@ -60,7 +60,7 @@ Generated: `2026-12-03T19:59:03.796065+00:00` · `not_equal_cat_blip`
 
 | cluster | PASS | SOFT-PASS | FAIL-CLOSED | P+S rate |
 |---|---:|---:|---:|---:|
-| `shape_fine_geometry` | 3 | 6 | 20 | 0.31 |
+| `shape_fine_geometry` | 3 | 7 | 20 | 0.33 |
 | `color_rare_noun` | 15 | 5 | 8 | 0.71 |
 | `shape_two_slot_np` | 3 | 3 | 6 | 0.50 |
 | `color_sentence_like` | 7 | 5 | 4 | 0.75 |

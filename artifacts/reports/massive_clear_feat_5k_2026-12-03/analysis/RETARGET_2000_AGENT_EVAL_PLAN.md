@@ -79,3 +79,12 @@ Still gated on Kaggle GPU (~2026-12-05) + noun Read. Not a success metric for Ph
 | color (transfer gap) | val−train ≈ −6pp | pending H4 | — | — | keep measuring |
 | overall | quota in progress | — | 66/116 audited | — | no Equal-cat claim |
 
+## Phase C results (2026-12-03T20:22:48.191817+00:00)
+
+| Cluster / category | before | after | Read P+S | verdict |
+|---|---|---|---|---|
+| shape_fine_geometry | TierA~0.48; Read weak | Idea B TierA 7/7 | 1/6 wave | PARTIAL (volcano) |
+| color / rare-noun panel | N8 Read 1/15 | H1 N32 Read **9/15** | 9/15 | H1 SUPPORTED |
+| shortlist | sl=8 | sl=4 worse TierA | — | H2 FAIL |
+| overall 2k bank | retarget done | 2000/2000 | 80+/137 audited | no Equal-cat claim |
+

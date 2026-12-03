@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-03T19:58:46.005569+00:00",
+  "ts": "2026-12-03T20:22:48.191221+00:00",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -1526,17 +1526,101 @@
       "not_equal_cat_blip": true,
       "verdict": "SOFT-PASS",
       "read_note": "Big elephant clear; small dark airborne speck/insect \u2014 fly weak but present."
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "text": "a pyramidal mountain and a conical volcano",
+      "category": "shape",
+      "delta_blip_vs_identity": 0.228,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Idea B aug: distinct volcanic cones/craters with separate peaks. Pyramid-vs-cone soft; much better than plain-A \u0394=0."
+    },
+    {
+      "prompt_id": "shape_val:8",
+      "text": "a pentagonal speed limit sign and a pyramidal paperweight",
+      "category": "shape",
+      "delta_blip_vs_identity": 0.853,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Still abstract diamond/glyph with orange A mark \u2014 not pentagonal sign + paperweight. Metric\u2260Read."
+    },
+    {
+      "prompt_id": "shape_val:58",
+      "text": "a circular rug and a triangular coffee table",
+      "category": "shape",
+      "delta_blip_vs_identity": 0.808,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Circular rug clear; coffee table top not triangular (starburst legs only). Same failure as Idea A."
+    },
+    {
+      "prompt_id": "shape_train:290",
+      "text": "a circular lamp and a triangular lampshade",
+      "category": "shape",
+      "delta_blip_vs_identity": 0.504,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Circular base OK; shade bell/trapezoid mesh \u2014 not triangular three-sided."
+    },
+    {
+      "prompt_id": "shape_train:39",
+      "text": "a round bagel and a rectangular knife block",
+      "category": "shape",
+      "delta_blip_vs_identity": 0.464,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Bagels distorted/square stack; knives still surreal/floating \u2014 knife block unmet."
+    },
+    {
+      "prompt_id": "shape_train:463",
+      "text": "a circular coffee table and a triangular bookshelf",
+      "category": "shape",
+      "delta_blip_vs_identity": 0.214,
+      "run": "ideaB_volcano_overlay_H5",
+      "n": 32,
+      "idea": "B",
+      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
+      "agent_inspected": true,
+      "not_equal_cat_blip": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Roundish table; bookshelf organic/asymmetrical, not triangular wedge."
     }
   ],
-  "tier_b_pass_count": 79,
+  "tier_b_pass_count": 80,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 137,
+  "n_audits": 143,
   "updated_at": "2026-12-03T12:34:25.584425+00:00",
   "verdict_counts": {
-    "FAIL-CLOSED": 58,
+    "FAIL-CLOSED": 63,
     "PASS": 48,
-    "SOFT-PASS": 31
+    "SOFT-PASS": 32
   },
-  "last_batch": "h1_n32_panel_read_2026-12-03T21",
+  "last_batch": "h5_b1_ideaB_geom_2026-12-03T20",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding"
 }

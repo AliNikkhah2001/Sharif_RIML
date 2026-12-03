@@ -55,8 +55,9 @@ run_b1() {
   local dest="$OUT/ideaB_volcano_overlay"
   mkdir -p "$dest"
   record_git "$dest"
+  # --split all required: panel mixes shape_val + shape_train optimize ids
   flock -n "$LOCK" "$PY" -u src/massive_clear_feat_campaign.py \
-    --split val --streams 1 --n 32 --shortlist 8 --idea B \
+    --split all --streams 1 --n 32 --shortlist 8 --idea B \
     --prompt-ids "shape_val:181,shape_val:8,shape_val:14,shape_train:290,shape_val:58,shape_train:463,shape_train:39" \
     --overlay-json "$OVERLAY" \
     --blip-device cpu --device cuda --target-successes 9999 \
