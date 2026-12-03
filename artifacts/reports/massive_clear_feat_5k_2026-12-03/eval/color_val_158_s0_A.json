@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T03:18:19.458947+00:00",
+  "attempt_key": "A|color_val:158|stream0|N8",
+  "prompt_id": "color_val:158",
+  "category": "color",
+  "split": "val",
+  "text": "a black moon and a white sky",
+  "gen_text": "a black moon and a white sky",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "black moon",
+    "white sky"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_158_s0_A/k00.png",
+    "noun_sims": [
+      0.2897126078605652,
+      0.22836104035377502
+    ],
+    "noun_min": 0.22836104035377502,
+    "noun_product": 0.06615907253464393,
+    "blip_slots": [
+      0.6782,
+      0.3625
+    ],
+    "blip_product": 0.2458475
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_158_s0_A/k05.png",
+    "noun_sims": [
+      0.28717851638793945,
+      0.24530085921287537
+    ],
+    "noun_min": 0.24530085921287537,
+    "noun_product": 0.07044513681744036,
+    "blip_slots": [
+      0.8524,
+      0.7378
+    ],
+    "blip_product": 0.6289007200000001
+  },
+  "delta_blip_vs_identity": 0.3830532200000001,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_158_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_158_s0_A/k05.png",
+  "wall_sec": 18.549221515655518,
+  "generated_dir": "generated/color_val_158_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_158_s0_A_d0.383_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_158_s0_A_identity.png"
+}
