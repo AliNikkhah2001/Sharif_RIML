@@ -28,25 +28,32 @@ while [[ "$(quota_now)" -lt 5000 ]]; do
   sleep 300
 done
 
-echo "$(date -u +%FT%TZ) quota met; pausing Idea A watchdog for decode window"
-pkill -f 'scripts/run_massive_clear_feat_watchdog.sh' 2>/dev/null || true
-pkill -TERM -f '/.venv/bin/python -u src/massive_clear_feat_campaign.py' 2>/dev/null || true
-sleep 5
-pkill -KILL -f '/.venv/bin/python -u src/massive_clear_feat_campaign.py' 2>/dev/null || true
-
 mkdir -p "$DECODE_OUT"
-echo "git=$(git rev-parse --short HEAD) start=$(date -u +%FT%TZ)" | tee "$DECODE_OUT/LAUNCH_META.txt"
+# Skip re-decode if an early/full adapter stage already produced all three categories.
+if ls "$DECODE_OUT"/adapter_color_* >/dev/null 2>&1 \
+  && ls "$DECODE_OUT"/adapter_shape_* >/dev/null 2>&1 \
+  && ls "$DECODE_OUT"/adapter_texture_* >/dev/null 2>&1; then
+  echo "$(date -u +%FT%TZ) adapters already present; skipping BoN decode" | tee -a "$DECODE_OUT/LAUNCH_META.txt"
+else
+  echo "$(date -u +%FT%TZ) quota met; pausing Idea A watchdog for decode window"
+  pkill -f 'scripts/run_massive_clear_feat_watchdog.sh' 2>/dev/null || true
+  pkill -TERM -f '/.venv/bin/python -u src/massive_clear_feat_campaign.py' 2>/dev/null || true
+  sleep 5
+  pkill -KILL -f '/.venv/bin/python -u src/massive_clear_feat_campaign.py' 2>/dev/null || true
 
-# Unique prompt_ids in the 180 grid (15 prompts × 12 seeds → generate per prompt with N=32 once,
-# then the Python helper expands/copies per seed with documented policy).
-flock "$LOCK" "$PY" -u src/equal_cat_clearfeat_decode_180.py \
-  --seed-grid artifacts/equal_cat_blip_vqa_followon/seed_grid.json \
-  --out "$DECODE_OUT" \
-  --n 32 --shortlist 8 \
-  --device cuda --blip-device cpu \
-  --not-equal-cat-until-official-score
+  echo "git=$(git rev-parse --short HEAD) start=$(date -u +%FT%TZ)" | tee -a "$DECODE_OUT/LAUNCH_META.txt"
 
-echo "$(date -u +%FT%TZ) decode finished; see $DECODE_OUT/REPORT.md"
+  # Unique prompt_ids in the 180 grid (15 prompts × 12 seeds → generate per prompt with N=32 once,
+  # then the Python helper expands/copies per seed with documented policy).
+  flock "$LOCK" "$PY" -u src/equal_cat_clearfeat_decode_180.py \
+    --seed-grid artifacts/equal_cat_blip_vqa_followon/seed_grid.json \
+    --out "$DECODE_OUT" \
+    --n 32 --shortlist 8 \
+    --device cuda --blip-device cpu \
+    --not-equal-cat-until-official-score
+
+  echo "$(date -u +%FT%TZ) decode finished; see $DECODE_OUT/REPORT.md"
+fi
 echo "Next: run printed CUDA BLIP_vqa commands from REPORT.md (or equal_cat_blip_vqa_followon --print-score-command)."
 
 # After adapter dirs exist, print and attempt official CUDA BLIP-VQA per category.
