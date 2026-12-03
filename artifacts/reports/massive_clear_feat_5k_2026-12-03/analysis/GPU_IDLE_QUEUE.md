@@ -18,3 +18,10 @@ When flock `/tmp/riml_massive_clear_feat.lock` is free OR second GPU available:
 
 ## Equal-cat
 - Prep only until **2026-12-05**; see `../EQUAL_CAT_STAGING.md`
+
+
+## 3. CPU / policy (ML Engineer) — no extra GPU
+- Expand `derive_slots` for remaining sentence fails (`cannot_derive_slots`)
+- Consider **min-slot** reject when only one slot carries Δ
+- **Identity-ceiling**: if identity already passes slot_min and best≈identity, skip/label ceiling (reduces empty BoN churn)
+- Always Tier-B Read before Equal-cat promotion
