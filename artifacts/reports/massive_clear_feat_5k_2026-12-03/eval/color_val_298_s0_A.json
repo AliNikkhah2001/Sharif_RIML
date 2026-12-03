@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T07:31:40.456446+00:00",
+  "attempt_key": "A|color_val:298|stream0|N8",
+  "prompt_id": "color_val:298",
+  "category": "color",
+  "split": "val",
+  "text": "a white bathroom with a black and white shower curtain",
+  "gen_text": "a white bathroom with a black and white shower curtain",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "white bathroom with a black",
+    "white shower curtain"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_298_s0_A/k00.png",
+    "noun_sims": [
+      0.27016106247901917,
+      0.26668646931648254
+    ],
+    "noun_min": 0.26668646931648254,
+    "noun_product": 0.07204829989931927,
+    "blip_slots": [
+      0.405,
+      0.9492
+    ],
+    "blip_product": 0.38442600000000005
+  },
+  "best": {
+    "k": 1,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_298_s0_A/k01.png",
+    "noun_sims": [
+      0.30570143461227417,
+      0.29085785150527954
+    ],
+    "noun_min": 0.29085785150527954,
+    "noun_product": 0.08891566247340776,
+    "blip_slots": [
+      0.9116,
+      0.9599
+    ],
+    "blip_product": 0.8750448399999999
+  },
+  "delta_blip_vs_identity": 0.4906188399999999,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_298_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_298_s0_A/k01.png",
+  "wall_sec": 18.471975326538086,
+  "generated_dir": "generated/color_val_298_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_298_s0_A_d0.491_k1.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_298_s0_A_identity.png"
+}
