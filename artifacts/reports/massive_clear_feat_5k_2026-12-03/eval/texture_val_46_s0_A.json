@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T11:46:52.577605+00:00",
+  "attempt_key": "A|texture_val:46|stream0|N8",
+  "prompt_id": "texture_val:46",
+  "category": "texture",
+  "split": "val",
+  "text": "a wooden floor and a fabric shirt",
+  "gen_text": "a wooden floor and a fabric shirt",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "wooden floor",
+    "fabric shirt"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_46_s0_A/k00.png",
+    "noun_sims": [
+      0.2862090468406677,
+      0.24619367718696594
+    ],
+    "noun_min": 0.24619367718696594,
+    "noun_product": 0.07046285768588056,
+    "blip_slots": [
+      0.9926,
+      0.8638
+    ],
+    "blip_product": 0.85740788
+  },
+  "best": {
+    "k": 7,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_46_s0_A/k07.png",
+    "noun_sims": [
+      0.28345391154289246,
+      0.25613415241241455
+    ],
+    "noun_min": 0.25613415241241455,
+    "noun_product": 0.07260222738102229,
+    "blip_slots": [
+      0.9917,
+      0.9773
+    ],
+    "blip_product": 0.96918841
+  },
+  "delta_blip_vs_identity": 0.11178052999999999,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_46_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_46_s0_A/k07.png",
+  "wall_sec": 10.571088790893555,
+  "generated_dir": "generated/texture_val_46_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_46_s0_A_d0.112_k7.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_46_s0_A_identity.png"
+}

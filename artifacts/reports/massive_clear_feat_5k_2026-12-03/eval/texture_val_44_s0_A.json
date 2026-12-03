@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T11:46:31.476578+00:00",
+  "attempt_key": "A|texture_val:44|stream0|N8",
+  "prompt_id": "texture_val:44",
+  "category": "texture",
+  "split": "val",
+  "text": "rubber gloves and a wooden table",
+  "gen_text": "rubber gloves and a wooden table",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "rubber gloves",
+    "wooden table"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_44_s0_A/k00.png",
+    "noun_sims": [
+      0.29603204131126404,
+      0.22306892275810242
+    ],
+    "noun_min": 0.22306892275810242,
+    "noun_product": 0.06603554855718574,
+    "blip_slots": [
+      0.8901,
+      0.9415
+    ],
+    "blip_product": 0.83802915
+  },
+  "best": {
+    "k": 7,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_44_s0_A/k07.png",
+    "noun_sims": [
+      0.3104536533355713,
+      0.20967115461826324
+    ],
+    "noun_min": 0.20967115461826324,
+    "noun_product": 0.06509317595032726,
+    "blip_slots": [
+      0.9673,
+      0.9656
+    ],
+    "blip_product": 0.9340248800000001
+  },
+  "delta_blip_vs_identity": 0.09599573000000006,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_44_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_44_s0_A/k07.png",
+  "wall_sec": 10.56512713432312,
+  "generated_dir": "generated/texture_val_44_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_44_s0_A_d0.096_k7.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_44_s0_A_identity.png"
+}

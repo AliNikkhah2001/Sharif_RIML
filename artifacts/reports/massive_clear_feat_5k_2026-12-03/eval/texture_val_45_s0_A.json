@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T11:46:41.969381+00:00",
+  "attempt_key": "A|texture_val:45|stream0|N8",
+  "prompt_id": "texture_val:45",
+  "category": "texture",
+  "split": "val",
+  "text": "a fabric shirt and a fluffy teddy bear",
+  "gen_text": "a fabric shirt and a fluffy teddy bear",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "fabric shirt",
+    "fluffy teddy bear"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_45_s0_A/k00.png",
+    "noun_sims": [
+      0.23503278195858002,
+      0.26194798946380615
+    ],
+    "noun_min": 0.23503278195858002,
+    "noun_product": 0.06156636469213517,
+    "blip_slots": [
+      0.8085,
+      0.9721
+    ],
+    "blip_product": 0.78594285
+  },
+  "best": {
+    "k": 7,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_45_s0_A/k07.png",
+    "noun_sims": [
+      0.22467990219593048,
+      0.27936261892318726
+    ],
+    "noun_min": 0.22467990219593048,
+    "noun_product": 0.06276716589686071,
+    "blip_slots": [
+      0.9523,
+      0.9798
+    ],
+    "blip_product": 0.93306354
+  },
+  "delta_blip_vs_identity": 0.14712069000000005,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_45_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_45_s0_A/k07.png",
+  "wall_sec": 10.458731889724731,
+  "generated_dir": "generated/texture_val_45_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_45_s0_A_d0.147_k7.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_45_s0_A_identity.png"
+}

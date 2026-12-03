@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T11:45:12.779300+00:00",
+  "attempt_key": "A|texture_val:40|stream0|N8",
+  "prompt_id": "texture_val:40",
+  "category": "texture",
+  "split": "val",
+  "text": "a wooden toy and a fabric pants",
+  "gen_text": "a wooden toy and a fabric pants",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "wooden toy",
+    "fabric pants"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_40_s0_A/k00.png",
+    "noun_sims": [
+      0.2523564100265503,
+      0.2361738085746765
+    ],
+    "noun_min": 0.2361738085746765,
+    "noun_product": 0.059599974474203066,
+    "blip_slots": [
+      0.6898,
+      0.8401
+    ],
+    "blip_product": 0.5795009799999999
+  },
+  "best": {
+    "k": 2,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_40_s0_A/k02.png",
+    "noun_sims": [
+      0.2874032258987427,
+      0.2637684941291809
+    ],
+    "noun_min": 0.2637684941291809,
+    "noun_product": 0.07580791610318016,
+    "blip_slots": [
+      0.9808,
+      0.9718
+    ],
+    "blip_product": 0.95314144
+  },
+  "delta_blip_vs_identity": 0.37364046000000006,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_40_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/texture_val_40_s0_A/k02.png",
+  "wall_sec": 10.437331438064575,
+  "generated_dir": "generated/texture_val_40_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_40_s0_A_d0.374_k2.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_40_s0_A_identity.png"
+}
