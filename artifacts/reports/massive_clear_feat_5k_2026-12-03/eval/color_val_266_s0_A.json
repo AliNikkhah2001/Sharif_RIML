@@ -1,0 +1,65 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T16:52:04.241510+00:00",
+  "attempt_key": "A|color_val:266|stream0|N8",
+  "prompt_id": "color_val:266",
+  "category": "color",
+  "split": "val",
+  "text": "A white bath tub sits empty in a tan, clean bathroom.",
+  "gen_text": "A white bath tub sits empty in a tan, clean bathroom.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "white bath tub",
+    "tan bathroom"
+  ],
+  "slots_source": "derived",
+  "overlay_used": false,
+  "gen_text_source": "A",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_266_s0_A/k00.png",
+    "noun_sims": [
+      0.3050447106361389,
+      0.24516364932060242
+    ],
+    "noun_min": 0.24516364932060242,
+    "noun_product": 0.074785874465503,
+    "blip_slots": [
+      0.9819,
+      0.4819
+    ],
+    "blip_product": 0.47317760999999997
+  },
+  "best": {
+    "k": 6,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_266_s0_A/k06.png",
+    "noun_sims": [
+      0.30492961406707764,
+      0.24890731275081635
+    ],
+    "noun_min": 0.24890731275081635,
+    "noun_product": 0.07589921081557982,
+    "blip_slots": [
+      0.9845,
+      0.87
+    ],
+    "blip_product": 0.856515
+  },
+  "delta_blip_vs_identity": 0.38333739000000006,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_266_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_266_s0_A/k06.png",
+  "wall_sec": 10.631887197494507,
+  "generated_dir": "generated/color_val_266_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_266_s0_A_d0.383_k6.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_266_s0_A_identity.png"
+}
