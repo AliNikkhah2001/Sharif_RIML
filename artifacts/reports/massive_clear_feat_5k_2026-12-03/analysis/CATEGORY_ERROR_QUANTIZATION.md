@@ -1,12 +1,12 @@
 # Category / cluster error quantization
 
-Generated: `2026-12-03T17:08:12.882004+00:00` · `not_equal_cat_blip`
+Generated: `2026-12-03T17:23:18.722237+00:00` · `not_equal_cat_blip`
 
 ## By category (Tier A)
 
 | category | attempts | succ_rate | major_rate | err_rate | meanΔ | train_succ | val_succ | val−train |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| color | 1888 | 0.438 | 0.294 | 0.079 | 0.218 | 0.487 | 0.419 | -0.068 |
+| color | 1975 | 0.442 | 0.297 | 0.075 | 0.220 | 0.489 | 0.421 | -0.068 |
 | shape | 1485 | 0.416 | 0.264 | 0.093 | 0.175 | 0.454 | 0.529 | +0.075 |
 | texture | 1469 | 0.477 | 0.273 | 0.014 | 0.181 | 0.484 | 0.490 | +0.006 |
 
@@ -14,25 +14,25 @@ Generated: `2026-12-03T17:08:12.882004+00:00` · `not_equal_cat_blip`
 
 | cluster | attempts | succ_rate | major_rate | meanΔ |
 |---|---:|---:|---:|---:|
-| `color_other` | 85 | 0.200 | 0.094 | 0.104 |
-| `color_sentence_like` | 338 | 0.314 | 0.207 | 0.197 |
+| `color_other` | 87 | 0.207 | 0.092 | 0.102 |
+| `color_sentence_like` | 344 | 0.317 | 0.209 | 0.198 |
 | `shape_two_slot_np` | 387 | 0.401 | 0.253 | 0.183 |
 | `shape_fine_geometry` | 1095 | 0.422 | 0.268 | 0.172 |
-| `color_two_slot_np` | 1171 | 0.469 | 0.318 | 0.218 |
+| `color_two_slot_np` | 1222 | 0.468 | 0.317 | 0.218 |
 | `texture_material` | 1469 | 0.477 | 0.273 | 0.181 |
-| `color_rare_noun` | 294 | 0.527 | 0.361 | 0.255 |
+| `color_rare_noun` | 322 | 0.540 | 0.373 | 0.264 |
 
 ## Best clusters (n≥30)
 
 | cluster | attempts | succ_rate | major_rate |
 |---|---:|---:|---:|
-| `color_rare_noun` | 294 | 0.527 | 0.361 |
+| `color_rare_noun` | 322 | 0.540 | 0.373 |
 | `texture_material` | 1469 | 0.477 | 0.273 |
-| `color_two_slot_np` | 1171 | 0.469 | 0.318 |
+| `color_two_slot_np` | 1222 | 0.468 | 0.317 |
 | `shape_fine_geometry` | 1095 | 0.422 | 0.268 |
 | `shape_two_slot_np` | 387 | 0.401 | 0.253 |
-| `color_sentence_like` | 338 | 0.314 | 0.207 |
-| `color_other` | 85 | 0.200 | 0.094 |
+| `color_sentence_like` | 344 | 0.317 | 0.209 |
+| `color_other` | 87 | 0.207 | 0.092 |
 
 ## Tier B Read by category
 

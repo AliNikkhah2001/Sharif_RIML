@@ -1,0 +1,65 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T17:21:28.212443+00:00",
+  "attempt_key": "A|color_val:297|stream0|N8",
+  "prompt_id": "color_val:297",
+  "category": "color",
+  "split": "val",
+  "text": "A man in a black jacket standing in a kitchen next to a gray dog.",
+  "gen_text": "A man in a black jacket standing in a kitchen next to a gray dog.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "black jacket",
+    "gray dog"
+  ],
+  "slots_source": "derived",
+  "overlay_used": false,
+  "gen_text_source": "A",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_297_s0_A/k00.png",
+    "noun_sims": [
+      0.16852478682994843,
+      0.23024114966392517
+    ],
+    "noun_min": 0.16852478682994843,
+    "noun_product": 0.03880134066659524,
+    "blip_slots": [
+      0.9645,
+      0.5851
+    ],
+    "blip_product": 0.5643289499999999
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_297_s0_A/k05.png",
+    "noun_sims": [
+      0.22374384105205536,
+      0.2690495252609253
+    ],
+    "noun_min": 0.22374384105205536,
+    "noun_product": 0.06019817421511142,
+    "blip_slots": [
+      0.9124,
+      0.8494
+    ],
+    "blip_product": 0.77499256
+  },
+  "delta_blip_vs_identity": 0.2106636100000001,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_297_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_297_s0_A/k05.png",
+  "wall_sec": 10.573997020721436,
+  "generated_dir": "generated/color_val_297_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_297_s0_A_d0.211_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_297_s0_A_identity.png"
+}

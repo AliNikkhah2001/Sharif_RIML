@@ -1,0 +1,65 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T17:13:30.484184+00:00",
+  "attempt_key": "A|color_val:289|stream0|N8",
+  "prompt_id": "color_val:289",
+  "category": "color",
+  "split": "val",
+  "text": "A traffic light with a smile red light above a green sign.",
+  "gen_text": "A traffic light with a smile red light above a green sign.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "red light",
+    "green sign"
+  ],
+  "slots_source": "derived",
+  "overlay_used": false,
+  "gen_text_source": "A",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_289_s0_A/k00.png",
+    "noun_sims": [
+      0.25188231468200684,
+      0.2852632999420166
+    ],
+    "noun_min": 0.25188231468200684,
+    "noun_product": 0.07185278028322273,
+    "blip_slots": [
+      0.0333,
+      0.9261
+    ],
+    "blip_product": 0.030839130000000003
+  },
+  "best": {
+    "k": 6,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_289_s0_A/k06.png",
+    "noun_sims": [
+      0.2741967439651489,
+      0.2966059744358063
+    ],
+    "noun_min": 0.2741967439651489,
+    "noun_product": 0.08132839243090828,
+    "blip_slots": [
+      0.6279,
+      0.9722
+    ],
+    "blip_product": 0.61044438
+  },
+  "delta_blip_vs_identity": 0.57960525,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_289_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_289_s0_A/k06.png",
+  "wall_sec": 10.291513204574585,
+  "generated_dir": "generated/color_val_289_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_289_s0_A_d0.580_k6.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_289_s0_A_identity.png"
+}

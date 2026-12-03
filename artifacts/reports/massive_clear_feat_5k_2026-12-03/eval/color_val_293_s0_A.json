@@ -1,0 +1,65 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T17:17:38.781884+00:00",
+  "attempt_key": "A|color_val:293|stream0|N8",
+  "prompt_id": "color_val:293",
+  "category": "color",
+  "split": "val",
+  "text": "A grey motorcycle is parked on black cobblestones.",
+  "gen_text": "A grey motorcycle is parked on black cobblestones.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "grey motorcycle",
+    "black cobblestones"
+  ],
+  "slots_source": "derived",
+  "overlay_used": false,
+  "gen_text_source": "A",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_293_s0_A/k00.png",
+    "noun_sims": [
+      0.2975340485572815,
+      0.26996201276779175
+    ],
+    "noun_min": 0.26996201276779175,
+    "noun_product": 0.0803228906154736,
+    "blip_slots": [
+      0.8436,
+      0.9802
+    ],
+    "blip_product": 0.82689672
+  },
+  "best": {
+    "k": 3,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_293_s0_A/k03.png",
+    "noun_sims": [
+      0.3148376941680908,
+      0.27433714270591736
+    ],
+    "noun_min": 0.27433714270591736,
+    "noun_product": 0.0863716734341935,
+    "blip_slots": [
+      0.9628,
+      0.949
+    ],
+    "blip_product": 0.9136972
+  },
+  "delta_blip_vs_identity": 0.08680047999999996,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_293_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_293_s0_A/k03.png",
+  "wall_sec": 10.119658946990967,
+  "generated_dir": "generated/color_val_293_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_293_s0_A_d0.087_k3.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_293_s0_A_identity.png"
+}
