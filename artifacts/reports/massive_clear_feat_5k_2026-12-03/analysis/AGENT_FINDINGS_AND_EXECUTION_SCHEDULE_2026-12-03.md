@@ -58,7 +58,8 @@
 3. H4: coverage artifact written; wait natural restart for re-queue measurement.
 4. H1 panel frozen in `analysis/H1_N32_PANEL_2026-12-03.json`.
 
-### Phase 1 — WHEN flock free (Idea A finished 5k **or** paused without watchdog thrash)
+### Phase 1 — WHEN armed (quota≥5000 **or** `touch /tmp/riml_allow_idle_probes` after pausing A/watchdog)
+`scripts/run_agent_idle_probes.sh wait-a1` is already running; it **will not** steal the watchdog’s 15s restart gap.  
 Run **exactly** ML A1 then Researcher falsify criteria:
 
 ```bash
