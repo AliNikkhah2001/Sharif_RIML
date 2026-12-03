@@ -1868,26 +1868,70 @@
       "not_equal_cat_blip": true,
       "tier_a_success": false,
       "wave": "eqcat_fill_read_2026-12-04"
+    },
+    {
+      "prompt_id": "shape_val:21",
+      "text": "a small bagel and a rectangular sandwich",
+      "delta_blip_vs_identity": 0.522,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_21_s0_A_d0.522_k4.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Bagel + rectangular sandwich both clear.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w5_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:105",
+      "text": "a red train and a blue vase",
+      "delta_blip_vs_identity": 0.521,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_105_s0_A_d0.521_k1.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Red train + tall blue vase both clear.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w5_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:176",
+      "text": "a yellow apple and a red pear",
+      "delta_blip_vs_identity": 0.519,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_176_s0_A_d0.519_k6.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Yellow apple clear; companion is red apple / yellow pear \u2014 no clear red pear.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w5_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:9",
+      "text": "a red backpack and a blue book",
+      "delta_blip_vs_identity": 0.519,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_9_s0_A_d0.519_k4.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Red backpack clear; open book present but not blue (blue straps only).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w5_2026-12-04"
     }
   ],
-  "tier_b_pass_count": 101,
+  "tier_b_pass_count": 103,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 160,
-  "updated_at": "2026-12-03T21:48:18.462639+00:00",
+  "n_audits": 164,
+  "updated_at": "2026-12-03T21:49:28.804786+00:00",
   "verdict_counts": {
-    "PASS": 57,
+    "PASS": 59,
     "SOFT-PASS": 44,
-    "FAIL-CLOSED": 59
+    "FAIL-CLOSED": 61
   },
   "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding",
   "tier_b_val_summary": {
-    "n": 69,
+    "n": 73,
     "verdicts": {
-      "PASS": 22,
+      "PASS": 24,
       "SOFT-PASS": 21,
-      "FAIL-CLOSED": 26
+      "FAIL-CLOSED": 28
     },
-    "pass_soft": 43
+    "pass_soft": 45
   }
 }
