@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T08:27:30.700673+00:00",
+  "attempt_key": "A|shape_val:28|stream0|N8",
+  "prompt_id": "shape_val:28",
+  "category": "shape",
+  "split": "val",
+  "text": "a tall skyscraper and a short street lamp",
+  "gen_text": "a tall skyscraper and a short street lamp",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "tall skyscraper",
+    "short street lamp"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_28_s0_A/k00.png",
+    "noun_sims": [
+      0.2633928060531616,
+      0.204450786113739
+    ],
+    "noun_min": 0.204450786113739,
+    "noun_product": 0.05385086625427249,
+    "blip_slots": [
+      0.98,
+      0.693
+    ],
+    "blip_product": 0.67914
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_28_s0_A/k05.png",
+    "noun_sims": [
+      0.2537970542907715,
+      0.2785513401031494
+    ],
+    "noun_min": 0.2537970542907715,
+    "noun_product": 0.07069550958692616,
+    "blip_slots": [
+      0.9846,
+      0.8926
+    ],
+    "blip_product": 0.8788539599999999
+  },
+  "delta_blip_vs_identity": 0.19971395999999997,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_28_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_28_s0_A/k05.png",
+  "wall_sec": 18.50126075744629,
+  "generated_dir": "generated/shape_val_28_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_28_s0_A_d0.200_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_28_s0_A_identity.png"
+}
