@@ -753,10 +753,46 @@
       "verdict": "SOFT-PASS",
       "note": "Snow sphere + conical snow form; hat identity soft.",
       "ts": "2026-12-03T12:20:49.778286+00:00"
+    },
+    {
+      "prompt_id": "shape_train:356",
+      "text": "a conical lampshade and a pentagonal lamp base",
+      "delta": 0.648,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_356_s0_A_d0.648_k5.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Conical shade OK; base is pyramidal/amber stack \u2014 not pentagonal.",
+      "ts": "2026-12-03T12:30:14.433364+00:00"
+    },
+    {
+      "prompt_id": "color_train:321",
+      "text": "a brown cake and a blue cow",
+      "delta": 0.648,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_321_s1_A_d0.648_k6.png",
+      "verdict": "PASS",
+      "note": "Brown cakes + blue cows both clear.",
+      "ts": "2026-12-03T12:30:14.433391+00:00"
+    },
+    {
+      "prompt_id": "shape_train:69",
+      "text": "a big elephant and a small mouse",
+      "delta": 0.638,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_69_s0_A_d0.638_k2.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Big elephant OK; small figure is elephant-hybrid \u2014 not a mouse.",
+      "ts": "2026-12-03T12:30:14.433396+00:00"
+    },
+    {
+      "prompt_id": "color_train:313",
+      "text": "a gold cake and a blue clock",
+      "delta": 0.634,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_313_s1_A_d0.634_k5.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Ornate gold/blue clock; no gold cake.",
+      "ts": "2026-12-03T12:30:14.433398+00:00"
     }
   ],
-  "tier_b_pass_count": 47,
+  "tier_b_pass_count": 48,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 78,
-  "updated_at": "2026-12-03T12:20:49.778297+00:00"
+  "n_audits": 82,
+  "updated_at": "2026-12-03T12:30:14.433408+00:00"
 }
