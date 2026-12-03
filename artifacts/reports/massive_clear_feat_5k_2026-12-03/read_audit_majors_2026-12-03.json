@@ -1716,26 +1716,70 @@
       "read_note": "Cubic textured roll + cylindrical paper roll; paper-towel vs toilet-paper soft.",
       "not_equal_cat_blip": true,
       "wave": "tierb_val_2026-12-04_w2"
+    },
+    {
+      "prompt_id": "shape_val:57",
+      "text": "a spherical basketball and a conical referee hat",
+      "delta_blip_vs_identity": 0.565,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_57_s0_A_d0.565_k3.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Stacked spheres on court; no conical referee hat (tiny dome \u2260 hat).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w3"
+    },
+    {
+      "prompt_id": "color_val:94",
+      "text": "a brown banana and a green bear",
+      "delta_blip_vs_identity": 0.547,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_94_s0_A_d0.547_k1.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Brown bear + yellow/green banana mash; no green bear (prompt asks brown banana + green bear).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w3"
+    },
+    {
+      "prompt_id": "shape_val:37",
+      "text": "a round bag and a square box",
+      "delta_blip_vs_identity": 0.539,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_37_s0_A_d0.539_k1.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Green fabric bag (not clearly round) + no clear square box (frayed cup-like object).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w3"
+    },
+    {
+      "prompt_id": "color_val:23",
+      "text": "a brown apple and a green horse",
+      "delta_blip_vs_identity": 0.538,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_23_s0_A_d0.538_k1.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Green horse present; apples are red/yellow-green \u2014 brown apple weak/soft.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_val_2026-12-04_w3"
     }
   ],
-  "tier_b_pass_count": 94,
+  "tier_b_pass_count": 95,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 146,
-  "updated_at": "2026-12-03T21:31:55.834355+00:00",
+  "n_audits": 150,
+  "updated_at": "2026-12-03T21:34:01.964664+00:00",
   "verdict_counts": {
     "PASS": 55,
-    "SOFT-PASS": 39,
-    "FAIL-CLOSED": 52
+    "SOFT-PASS": 40,
+    "FAIL-CLOSED": 55
   },
   "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding",
   "tier_b_val_summary": {
-    "n": 55,
+    "n": 59,
     "verdicts": {
       "PASS": 20,
-      "SOFT-PASS": 16,
-      "FAIL-CLOSED": 19
+      "SOFT-PASS": 17,
+      "FAIL-CLOSED": 22
     },
-    "pass_soft": 36
+    "pass_soft": 37
   }
 }
