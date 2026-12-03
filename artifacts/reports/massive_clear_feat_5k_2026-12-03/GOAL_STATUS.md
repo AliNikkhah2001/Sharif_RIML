@@ -1,8 +1,8 @@
 # GOAL STATUS
 
-Updated: `2026-12-03T21:32:09.509353+00:00`
+Updated: `2026-12-03T21:40:04.378034+00:00`
 
-- **Equal-cat > 0.6135:** NOT MET. Post-5k clear-feat 180 decode **queued** (`scripts/run_equal_cat_clearfeat_decode_after_5k.sh`); stage-from-bank diagnostic only. Kaggle API 403; no tertiary keys in bundle.
-- **Train-quota Idea A:** **2128 / 5000**. Milestone N32 @2500/3500/4500 armed; R2 after 5k then Equal-cat decode.
-- **Tier B:** n=146 PASS+SOFT=94; val {'n': 55, 'verdicts': {'PASS': 20, 'SOFT-PASS': 16, 'FAIL-CLOSED': 19}, 'pass_soft': 36}.
+- **Equal-cat > 0.6135:** NOT MET. EQCAT_MISSING N32 wave: **3/9** Tier-A; Read 2/3 PASS+SOFT on wins. stage-from-bank now **108/180** (missing prompts 6). Full 180 decode still queued post-5k. Kaggle 403.
+- **Train-quota Idea A:** **2134 / 5000** (resumed after EQCAT wave).
+- **Tier B:** n=153 PASS+SOFT=97; val {'n': 62, 'verdicts': {'PASS': 21, 'SOFT-PASS': 18, 'FAIL-CLOSED': 23}, 'pass_soft': 39}.
 - Val persistence supported. `not_equal_cat_blip`.

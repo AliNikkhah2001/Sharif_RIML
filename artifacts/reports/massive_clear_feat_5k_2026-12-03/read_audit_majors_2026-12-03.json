@@ -1760,26 +1760,59 @@
       "read_note": "Green horse present; apples are red/yellow-green \u2014 brown apple weak/soft.",
       "not_equal_cat_blip": true,
       "wave": "tierb_val_2026-12-04_w3"
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "text": "a rubber tire and a fluffy rug",
+      "delta_blip_vs_identity": 0.113,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/EQCAT_MISSING_N32/successes/val/texture/texture_val_132_s0_A_d0.113_k13.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Black rubber tire + cream fluffy rug both clear.",
+      "not_equal_cat_blip": true,
+      "wave": "eqcat_missing_n32_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:134",
+      "text": "a yellow book and a red vase",
+      "delta_blip_vs_identity": 0.773,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/EQCAT_MISSING_N32/successes/val/color/color_val_134_s0_A_d0.773_k11.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Clear red vase; yellow book/pages + yellow cylinder present (book binding soft).",
+      "not_equal_cat_blip": true,
+      "wave": "eqcat_missing_n32_2026-12-04"
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "text": "a big elephant and a small cricket",
+      "delta_blip_vs_identity": 0.214,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/EQCAT_MISSING_N32/successes/val/shape/shape_val_96_s0_A_d0.214_k20.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Big elephant yes; small cricket missing (baby elephant / orange bird-like stand-in).",
+      "not_equal_cat_blip": true,
+      "wave": "eqcat_missing_n32_2026-12-04"
     }
   ],
-  "tier_b_pass_count": 95,
+  "tier_b_pass_count": 97,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 150,
-  "updated_at": "2026-12-03T21:34:01.964664+00:00",
+  "n_audits": 153,
+  "updated_at": "2026-12-03T21:40:04.266863+00:00",
   "verdict_counts": {
-    "PASS": 55,
-    "SOFT-PASS": 40,
-    "FAIL-CLOSED": 55
+    "PASS": 56,
+    "SOFT-PASS": 41,
+    "FAIL-CLOSED": 56
   },
   "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding",
   "tier_b_val_summary": {
-    "n": 59,
+    "n": 62,
     "verdicts": {
-      "PASS": 20,
-      "SOFT-PASS": 17,
-      "FAIL-CLOSED": 22
+      "PASS": 21,
+      "SOFT-PASS": 18,
+      "FAIL-CLOSED": 23
     },
-    "pass_soft": 37
+    "pass_soft": 39
   }
 }
