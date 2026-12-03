@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T02:35:44.820079+00:00",
+  "attempt_key": "A|color_val:133|stream0|N8",
+  "prompt_id": "color_val:133",
+  "category": "color",
+  "split": "val",
+  "text": "a yellow book and a red vase",
+  "gen_text": "a yellow book and a red vase",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "yellow book",
+    "red vase"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_133_s0_A/k00.png",
+    "noun_sims": [
+      0.2855295240879059,
+      0.3024805784225464
+    ],
+    "noun_min": 0.2855295240879059,
+    "noun_product": 0.08636713560282416,
+    "blip_slots": [
+      0.1717,
+      0.0004
+    ],
+    "blip_product": 6.868e-05
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_133_s0_A/k05.png",
+    "noun_sims": [
+      0.3028605878353119,
+      0.32709404826164246
+    ],
+    "noun_min": 0.3028605878353119,
+    "noun_product": 0.09906389573395291,
+    "blip_slots": [
+      0.7376,
+      0.9616
+    ],
+    "blip_product": 0.70927616
+  },
+  "delta_blip_vs_identity": 0.70920748,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_133_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_133_s0_A/k05.png",
+  "wall_sec": 18.616541147232056,
+  "generated_dir": "generated/color_val_133_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_133_s0_A_d0.709_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_133_s0_A_identity.png"
+}

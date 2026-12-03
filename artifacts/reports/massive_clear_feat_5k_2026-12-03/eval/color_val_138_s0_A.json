@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T02:41:12.952090+00:00",
+  "attempt_key": "A|color_val:138|stream0|N8",
+  "prompt_id": "color_val:138",
+  "category": "color",
+  "split": "val",
+  "text": "a red book and a yellow vase",
+  "gen_text": "a red book and a yellow vase",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "red book",
+    "yellow vase"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_138_s0_A/k00.png",
+    "noun_sims": [
+      0.2608779966831207,
+      0.3283000588417053
+    ],
+    "noun_min": 0.2608779966831207,
+    "noun_product": 0.08564626166157474,
+    "blip_slots": [
+      0.6682,
+      0.1594
+    ],
+    "blip_product": 0.10651108
+  },
+  "best": {
+    "k": 3,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_138_s0_A/k03.png",
+    "noun_sims": [
+      0.28334328532218933,
+      0.32098373770713806
+    ],
+    "noun_min": 0.28334328532218933,
+    "noun_product": 0.0909485867769364,
+    "blip_slots": [
+      0.6702,
+      0.9229
+    ],
+    "blip_product": 0.6185275800000001
+  },
+  "delta_blip_vs_identity": 0.5120165000000001,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_138_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_138_s0_A/k03.png",
+  "wall_sec": 18.906373500823975,
+  "generated_dir": "generated/color_val_138_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_138_s0_A_d0.512_k3.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_138_s0_A_identity.png"
+}
