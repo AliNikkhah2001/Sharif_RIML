@@ -88,15 +88,15 @@ idle_armed() {
     echo "armed via /tmp/riml_allow_idle_probes (quota=$q)"
     return 0
   fi
-  if [[ "$q" -ge 2000 ]]; then
-    echo "armed via train-quota>=2000 (quota=$q)"
+  if [[ "$q" -ge 5000 ]]; then
+    echo "armed via train-quota>=5000 (quota=$q)"
     return 0
   fi
   return 1
 }
 
 wait_flock() {
-  echo "Waiting for Idea A completion (quota>=2000) OR /tmp/riml_allow_idle_probes — then flock…"
+  echo "Waiting for Idea A completion (quota>=5000) OR /tmp/riml_allow_idle_probes — then flock…"
   while true; do
     q="$(quota_now)"
     if idle_armed; then
@@ -106,7 +106,7 @@ wait_flock() {
       fi
       echo "$(date -u +%FT%TZ) armed but flock busy (quota=$q)"
     else
-      echo "$(date -u +%FT%TZ) not armed yet quota=$q/2000 (touch /tmp/riml_allow_idle_probes to pause-A and run probes)"
+      echo "$(date -u +%FT%TZ) not armed yet quota=$q/5000 (touch /tmp/riml_allow_idle_probes to pause-A and run probes)"
     fi
     sleep 120
   done
