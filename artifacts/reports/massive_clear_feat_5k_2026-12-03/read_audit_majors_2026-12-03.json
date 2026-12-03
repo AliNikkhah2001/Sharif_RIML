@@ -1861,13 +1861,15 @@
     {
       "prompt_id": "texture_val:30",
       "text": "a plastic container and a glass jar",
-      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_30_s0_A_eqcat_fill_kbest.png",
+      "delta_blip_vs_identity": 0.31228708,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/EQCAT_TEXTURE30_IDEAB/generated/texture_val_30_s0_B/k10.png",
       "agent_inspected": true,
       "verdict": "FAIL-CLOSED",
-      "read_note": "EQCAT fill (not Tier-A): glass jars present; plastic container missing/weak (explains min-slot fail).",
+      "read_note": "Idea B \u03940.312 vs A~0.116: large glass jar clear; plastic container missing (only small white lids/cups). Min-slot plastic still weak (0.35). Keep-narrow overlay only.",
       "not_equal_cat_blip": true,
-      "tier_a_success": false,
-      "wave": "eqcat_fill_read_2026-12-04"
+      "wave": "eqcat_texture30_ideab_2026-12-04",
+      "idea": "B",
+      "tier_a": false
     },
     {
       "prompt_id": "shape_val:21",
@@ -1961,7 +1963,7 @@
   "tier_b_pass_count": 107,
   "tier_a_metric_successes_at_audit": 1173,
   "n_audits": 168,
-  "updated_at": "2026-12-03T21:52:02.812393+00:00",
+  "updated_at": "2026-12-03T21:53:57.798832+00:00",
   "verdict_counts": {
     "PASS": 61,
     "SOFT-PASS": 46,

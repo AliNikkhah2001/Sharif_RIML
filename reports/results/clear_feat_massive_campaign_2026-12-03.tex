@@ -10,28 +10,29 @@ Audited held-out Equal-cat means (\texttt{vqav9}) remain: random $0.6135$, teach
 \begin{itemize}\setlength{\itemsep}{0.15em}\small
 \item \textbf{Keep --- Idea A (stock CompBench text).} Tier~A bank scaled toward $5000$ train-quota successes (streams$\times$prompts); val persistence diagnostic \texttt{supported}. Shortlist $8$ preferred after H2.
 \item \textbf{Keep --- H1 ($N{=}8\to 32$, shortlist $8$).} On a $15$-id hard panel, agent Read PASS+SOFT rose from $1/15$ (N$=$8) to $9/15$ (N$=$32). Capacity helps some missing-noun fails (bird/cow, backpack/elephant, cake/suitcase).
-\item \textbf{Keep (narrow) --- Idea B gen-text overlay.} Volcano / twin-peak style: plain A $\Delta{\approx}0$ $\to$ Idea~B $\Delta{>}0$ with Read SOFT-PASS on \texttt{shape\_val:181}. Do \textbf{not} generalize to triangular lampshade/table/bookshelf.
+\item \textbf{Keep (narrow) --- Idea B gen-text overlay.} Volcano / twin-peak: plain A $\Delta{\approx}0$ $\to$ Idea~B $\Delta{>}0$ with Read SOFT-PASS on \texttt{shape\_val:181}. Container overlay on \texttt{texture\_val:30}: A $\Delta{\approx}0.12$ $\to$ B $\Delta{\approx}0.31$ but still not Tier~A (plastic container missing). Do \textbf{not} generalize to triangular lampshade/table/bookshelf.
 \item \textbf{Keep --- H4 slot parser expand.} Residual CompBench sentences (\texttt{with its}, beige kitchens, article-less \texttt{and}) were burning CUDA as \texttt{cannot derive slots}; coverage of prior failure texts $255/255$ after expand; retries enabled.
 \item \textbf{Kill --- H2 shortlist $4$.} Tier~A mean $\Delta$ vs shortlist~$8$ ${\approx}{-}0.088$; prefer shortlist~$8$.
 \item \textbf{Kill --- T1 texture $N{=}32$ amplify} on identity-tied panel: $0/6$ Tier~A success ($\Delta{\approx}0$).
 \item \textbf{Kill / narrow --- triangular Idea~B as general geometry fix.} Tier~A majors with Read FAIL-CLOSED (synonym shapes: conical$\neq$triangular).
+\item \textbf{Kill / fence --- mouse Idea~B} (\texttt{shape\_val:297}): high local $\Delta$ with warthog/pig $\neq$ mouse --- Read FAIL-CLOSED despite BLIP rewarding the small animal slot.
 \end{itemize}
 
 \subsection{Where it works vs struggles (by class)}
 Category/cluster quantization on the campaign ledger (Tier~A) plus Tier~B Reads (audited subset only):
 \begin{itemize}\setlength{\itemsep}{0.15em}\small
-\item \textbf{Works best:} separable two-slot color NPs (\texttt{a \ldots and a \ldots}); many majors Read PASS/SOFT when both nouns are common (coat/shirt, bowl/cat, bird/cow).
-\item \textbf{Partial:} sentence-like color --- low Tier~A coverage but high Read rate \emph{among} majors; size pairs (big elephant + small $X$) sometimes PASS with artifacts.
-\item \textbf{Struggles:} fine geometry / glyph-like shape (pentagonal sign, triangular slice) --- high BLIP $\Delta$ with Read FAIL-CLOSED; hard rare nouns (ladybug, some birds); texture identity-tied prompts (T1).
-\item \textbf{Argument:} the metric--Read gap is largest on shape: the scorer can reward background geometry or near-synonyms that a human Read rejects. Color two-slot binding is more often visually checkable, which is why Read tracks Tier~A better there.
+\item \textbf{Works best:} separable two-slot color NPs (\texttt{a \ldots and a \ldots}); mid Tier~A val majors also Read PASS (blue jay/green parrot, red book/yellow vase).
+\item \textbf{Partial:} texture materials with one clear slot (metallic spoon) and weak second (wooden chair); surreal color mash-ups (brown chair / red sheep) that still show both attributes.
+\item \textbf{Struggles:} fine geometry / glyph-like shape; hard rare nouns (ladybug, mouse$\to$warthog); dual-material vessels (\texttt{texture\_val:30} plastic container vs glass jar); identity-tied textures (T1).
+\item \textbf{Argument:} the metric--Read gap is largest on shape and fine material nouns: BLIP can reward near-synonyms or background geometry a human Read rejects. Color two-slot binding is more often visually checkable.
 \end{itemize}
 
 \subsection{Quantitative snapshots (not Equal-cat)}
 \begin{itemize}\setlength{\itemsep}{0.15em}\small
 \item Gate-15 BLIP-rr (prior): mean $\Delta$ product $\mathbf{+0.362}$ vs identity ($14/15$).
 \item H1 panel Read: N$=$8 PASS+SOFT $1/15$ $\to$ N$=$32 PASS+SOFT $9/15$ (SUPPORTED).
-\item Massive campaign (ongoing): train-quota toward $5000$; curated gallery $n{=}18$ (PASS $8$ / SOFT $4$ / FAIL-CLOSED $6$).
-\item Sealed Equal-cat: still unmet; follow-on dry-run plan OK, generation gated.
+\item Massive campaign (ongoing): train-quota ${\sim}2155/5000$ (streams$=$8); Tier~B audits $n{=}168$ (PASS+SOFT $107$; val PASS+SOFT $49/77$); curated gallery $n{=}23$ (PASS $10$ / SOFT $6$ / FAIL-CLOSED $7$).
+\item Val persistence diagnostic: \texttt{supported}. Sealed Equal-cat: still unmet (stage-from-bank $180/180$ fills; official CUDA BLIP-VQA pending GPU).
 \end{itemize}
 
 \subsection{Qualitative gallery with captions}
@@ -80,5 +81,27 @@ Category/cluster quantization on the campaign ledger (Tier~A) plus Tier~B Reads 
 \label{fig:clear-feat-fail}
 \if@twocolumn\end{figure*}\else\end{figure}\fi
 
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_massive_2026-12-03/color_val_213.png}\\
+{\scriptsize \texttt{color\_val:213} PASS --- blue jay + green parrot (Tier~B w6).}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_massive_2026-12-03/color_val_138.png}\\
+{\scriptsize \texttt{color\_val:138} PASS --- red book + yellow vase.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_massive_2026-12-03/texture_val_16.png}\\
+{\scriptsize \texttt{texture\_val:16} SOFT --- metallic spoon; wooden chair partial.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_massive_2026-12-03/texture_val_30_ideab.png}\\
+{\scriptsize \texttt{texture\_val:30} FAIL --- Idea~B jar clear; plastic container missing.}
+\end{minipage}
+\caption{Tier~B w6 color/texture wins vs remaining EQCAT hard fail (container). Not Equal-cat.}
+\label{fig:clear-feat-w6}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
 \small
-Additional curated rows (coat/shirt PASS; boat/cow SOFT fusion; ladybug FAIL; H1 bird \texttt{color\_val:135} still FAIL; Idea~B triangular shade FAIL) are listed with captions in \path{artifacts/reports/clear\_feat\_clean\_gallery\_2026-12-03/manifest.json}.
+Additional curated rows (coat/shirt PASS; sheep/chair SOFT; ladybug FAIL; mouse Idea~B FAIL; H1 bird \texttt{color\_val:135} still FAIL) are listed with captions in \path{artifacts/reports/clear\_feat\_clean\_gallery\_2026-12-03/manifest.json}.

@@ -38,3 +38,8 @@ LaTeX section: `reports/results/clear_feat_massive_campaign_2026-12-03.tex` (inp
 ```bash
 python3 -c "import json; print(json.load(open('artifacts/reports/clear_feat_clean_gallery_2026-12-03/manifest.json'))['n_samples'])"
 ```
+
+
+## 2026-12-04 addendum
+- Tier-B w6: color_val:213/138 PASS; texture_val:16 + color_val:126 SOFT-PASS.
+- texture_val:30 Idea B: Δ↑ but FAIL-CLOSED (plastic container missing). `not_equal_cat_blip`.
