@@ -573,10 +573,46 @@
       "verdict": "SOFT-PASS",
       "note": "Spherical basketball-like ball + red cone; party-hat identity weak (cone+net).",
       "ts": "2026-12-03T12:14:18.805818+00:00"
+    },
+    {
+      "prompt_id": "shape_train:16",
+      "text": "a big elephant and a small fly",
+      "delta": 0.789,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_16_s0_A_d0.789_k4.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Big elephant clear; no clear small fly (tiny dark blur only).",
+      "ts": "2026-12-03T12:15:30.783831+00:00"
+    },
+    {
+      "prompt_id": "color_train:145",
+      "text": "a gold bird and a red clock",
+      "delta": 0.78,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_145_s1_A_d0.780_k1.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Bird is red+gold wings; clock face not red \u2014 binding swapped/wrong.",
+      "ts": "2026-12-03T12:15:30.783851+00:00"
+    },
+    {
+      "prompt_id": "shape_train:524",
+      "text": "a big elephant and a small squirrel",
+      "delta": 0.755,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_524_s0_A_d0.755_k7.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Elephant present amid hybrids; no clear small squirrel.",
+      "ts": "2026-12-03T12:15:30.783854+00:00"
+    },
+    {
+      "prompt_id": "color_val:2",
+      "text": "a green bench and a blue cake",
+      "delta": 0.751,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_2_s0_A_d0.751_k3.png",
+      "verdict": "PASS",
+      "note": "Turquoise/green bench + blue-accented cakes both present.",
+      "ts": "2026-12-03T12:15:30.783855+00:00"
     }
   ],
-  "tier_b_pass_count": 38,
+  "tier_b_pass_count": 39,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 58,
-  "updated_at": "2026-12-03T12:14:18.805825+00:00"
+  "n_audits": 62,
+  "updated_at": "2026-12-03T12:15:30.783863+00:00"
 }
