@@ -537,10 +537,46 @@
       "verdict": "FAIL-CLOSED",
       "note": "Red birds present; brown figure is headless furry mash \u2014 not a cow.",
       "ts": "2026-12-03T12:11:55.138280+00:00"
+    },
+    {
+      "prompt_id": "color_train:103",
+      "text": "a pink bird and a brown sheep",
+      "delta": 0.829,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_103_s0_A_d0.829_k1.png",
+      "verdict": "PASS",
+      "note": "Pink bird(s) + brown/tan sheep both clear.",
+      "ts": "2026-12-03T12:14:18.805797+00:00"
+    },
+    {
+      "prompt_id": "shape_train:38",
+      "text": "a pentagonal notebook and a triangular pencil holder",
+      "delta": 0.818,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_38_s0_A_d0.818_k6.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Irregular blue container + pencils; not pentagonal notebook / triangular holder.",
+      "ts": "2026-12-03T12:14:18.805814+00:00"
+    },
+    {
+      "prompt_id": "shape_train:156",
+      "text": "a triangular slice of cake and a cylindrical cake stand",
+      "delta": 0.808,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_156_s0_A_d0.808_k2.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Dome cake with wedge missing; no clear triangular slice; stand only weakly cylindrical.",
+      "ts": "2026-12-03T12:14:18.805817+00:00"
+    },
+    {
+      "prompt_id": "shape_train:538",
+      "text": "a spherical basketball and a conical party hat",
+      "delta": 0.806,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_538_s0_A_d0.806_k3.png",
+      "verdict": "SOFT-PASS",
+      "note": "Spherical basketball-like ball + red cone; party-hat identity weak (cone+net).",
+      "ts": "2026-12-03T12:14:18.805818+00:00"
     }
   ],
-  "tier_b_pass_count": 36,
+  "tier_b_pass_count": 38,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 54,
-  "updated_at": "2026-12-03T12:11:55.138289+00:00"
+  "n_audits": 58,
+  "updated_at": "2026-12-03T12:14:18.805825+00:00"
 }
