@@ -1,6 +1,6 @@
 # Best / worst cases — massive clear-feat 5k
 
-Generated: `2026-12-03T12:01:04.522814+00:00`
+Generated: `2026-12-03T12:05:58.938033+00:00`
 
 **Disclosure:** Δ = local BLIP slot-product vs identity (`not_equal_cat_blip`). Tier A ledger success ≠ Tier B Read. Cross-check marks from `read_audit_majors_2026-12-03.json`.
 
