@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T00:17:40.029264+00:00",
+  "attempt_key": "A|color_val:49|stream0|N8",
+  "prompt_id": "color_val:49",
+  "category": "color",
+  "split": "val",
+  "text": "a brown chair and a red elephant",
+  "gen_text": "a brown chair and a red elephant",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "brown chair",
+    "red elephant"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_49_s0_A/k00.png",
+    "noun_sims": [
+      0.24575379490852356,
+      0.31693315505981445
+    ],
+    "noun_min": 0.24575379490852356,
+    "noun_product": 0.07788752558828094,
+    "blip_slots": [
+      0.5458,
+      0.7502
+    ],
+    "blip_product": 0.40945915999999993
+  },
+  "best": {
+    "k": 4,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_49_s0_A/k04.png",
+    "noun_sims": [
+      0.24082563817501068,
+      0.32271838188171387
+    ],
+    "noun_min": 0.24082563817501068,
+    "noun_product": 0.07771886026747055,
+    "blip_slots": [
+      0.9619,
+      0.766
+    ],
+    "blip_product": 0.7368154
+  },
+  "delta_blip_vs_identity": 0.3273562400000001,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_49_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_49_s0_A/k04.png",
+  "wall_sec": 18.38365626335144,
+  "generated_dir": "generated/color_val_49_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_49_s0_A_d0.327_k4.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_49_s0_A_identity.png"
+}

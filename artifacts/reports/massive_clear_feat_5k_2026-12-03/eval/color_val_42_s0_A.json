@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T00:04:38.408005+00:00",
+  "attempt_key": "A|color_val:42|stream0|N8",
+  "prompt_id": "color_val:42",
+  "category": "color",
+  "split": "val",
+  "text": "a brown cat and a gold clock",
+  "gen_text": "a brown cat and a gold clock",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "brown cat",
+    "gold clock"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_42_s0_A/k00.png",
+    "noun_sims": [
+      0.25092893838882446,
+      0.28097185492515564
+    ],
+    "noun_min": 0.25092893838882446,
+    "noun_product": 0.0705039692735081,
+    "blip_slots": [
+      0.6366,
+      0.9033
+    ],
+    "blip_product": 0.57504078
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_42_s0_A/k05.png",
+    "noun_sims": [
+      0.2572621703147888,
+      0.2599116861820221
+    ],
+    "noun_min": 0.2572621703147888,
+    "noun_product": 0.06686544447736331,
+    "blip_slots": [
+      0.6986,
+      0.9364
+    ],
+    "blip_product": 0.65416904
+  },
+  "delta_blip_vs_identity": 0.07912825999999995,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_42_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_42_s0_A/k05.png",
+  "wall_sec": 18.37339448928833,
+  "generated_dir": "generated/color_val_42_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_42_s0_A_d0.079_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_42_s0_A_identity.png"
+}
