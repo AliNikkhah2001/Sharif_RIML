@@ -108,34 +108,44 @@ def stage_from_bank(grid: dict, bank: Path, out: Path) -> dict:
 
 
 def run_campaign_decode(prompt_ids: list[str], out: Path, *, n: int, shortlist: int, device: str, blip_device: str) -> None:
+    """Run Idea A BoN for most ids; Idea B+overlay for known hard Equal-cat ids."""
     out.mkdir(parents=True, exist_ok=True)
-    cmd = [
-        str(ROOT / ".venv/bin/python"),
-        "-u",
-        str(ROOT / "src/massive_clear_feat_campaign.py"),
-        "--split",
-        "val",
-        "--streams",
-        "12",
-        "--n",
-        str(n),
-        "--shortlist",
-        str(shortlist),
-        "--idea",
-        "A",
-        "--prompt-ids",
-        ",".join(prompt_ids),
-        "--blip-device",
-        blip_device,
-        "--device",
-        device,
-        "--target-successes",
-        "9999",
-        "--out",
-        str(out / "campaign"),
+    overlay = ROOT / "artifacts/reports/massive_clear_feat_5k_2026-12-03/configs/attribute_slots_overlay.json"
+    hard_b = {"shape_val:181", "shape_val:297", "texture_val:30"}
+    idea_a = [p for p in prompt_ids if p not in hard_b]
+    idea_b = [p for p in prompt_ids if p in hard_b]
+    cmds = []
+    py = str(ROOT / ".venv/bin/python")
+    base = [
+        py, "-u", str(ROOT / "src/massive_clear_feat_campaign.py"),
+        "--split", "val", "--streams", "12", "--n", str(n), "--shortlist", str(shortlist),
+        "--blip-device", blip_device, "--device", device, "--target-successes", "9999",
     ]
-    (out / "decode_command.json").write_text(json.dumps({"cmd": cmd, "ts": datetime.now(timezone.utc).isoformat()}, indent=2))
-    subprocess.check_call(cmd, cwd=str(ROOT))
+    if idea_a:
+        cmds.append(base + ["--idea", "A", "--prompt-ids", ",".join(idea_a), "--out", str(out / "campaign")])
+    if idea_b and overlay.is_file():
+        cmds.append(
+            base
+            + [
+                "--idea", "B", "--overlay-json", str(overlay),
+                "--prompt-ids", ",".join(idea_b),
+                "--out", str(out / "campaign_ideab"),
+            ]
+        )
+    (out / "decode_command.json").write_text(
+        json.dumps({"cmds": cmds, "hard_idea_b": sorted(idea_b), "ts": datetime.now(timezone.utc).isoformat()}, indent=2)
+        + "\n"
+    )
+    for cmd in cmds:
+        subprocess.check_call(cmd, cwd=str(ROOT))
+    # Merge Idea B ledger into campaign/ for adapter staging.
+    camp = out / "campaign"
+    camp.mkdir(parents=True, exist_ok=True)
+    led = camp / "ledger.jsonl"
+    b_led = out / "campaign_ideab" / "ledger.jsonl"
+    if b_led.is_file():
+        with led.open("a", encoding="utf-8") as fo, b_led.open(encoding="utf-8") as fi:
+            fo.write(fi.read())
 
 
 def stage_adapter_from_campaign(grid: dict, campaign_out: Path, out: Path, method: str = "clearfeat_bon") -> dict:
