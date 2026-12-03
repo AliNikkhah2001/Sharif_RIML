@@ -1969,16 +1969,38 @@
       "read_note": "Cup + phone-like device both present; colors both teal (blue phone weak). Hand artifacts. Soft on color separation.",
       "not_equal_cat_blip": true,
       "wave": "tierb_w7_2026-12-04"
+    },
+    {
+      "prompt_id": "texture_train:217",
+      "text": "a wooden door and a leather chair",
+      "delta_blip_vs_identity": 0.954,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/texture/texture_train_217_s1_A_d0.954_k3.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Dark wood door panels + brown leather armchair both clear; materials readable.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_train_w1_2026-12-04"
+    },
+    {
+      "prompt_id": "color_train:309",
+      "text": "a red bowl and a blue car",
+      "delta_blip_vs_identity": 0.926,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_309_s2_A_d0.926_k1.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Blue car present; red bowl missing (red building/planter instead). Metric\u2013Read gap.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_train_w1_2026-12-04"
     }
   ],
-  "tier_b_pass_count": 108,
+  "tier_b_pass_count": 109,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 169,
-  "updated_at": "2026-12-03T22:09:19.645135+00:00",
+  "n_audits": 171,
+  "updated_at": "2026-12-03T22:14:51.352216+00:00",
   "verdict_counts": {
-    "PASS": 61,
+    "PASS": 62,
     "SOFT-PASS": 47,
-    "FAIL-CLOSED": 61
+    "FAIL-CLOSED": 62
   },
   "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding",
