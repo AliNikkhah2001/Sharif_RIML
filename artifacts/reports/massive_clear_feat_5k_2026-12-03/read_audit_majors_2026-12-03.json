@@ -861,10 +861,28 @@
       "verdict": "FAIL-CLOSED",
       "note": "Big hippo OK; small figure is hippo-rodent hybrid \u2014 not a mouse.",
       "ts": "2026-12-03T12:32:20.652144+00:00"
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "text": "a round cookie and a square tin",
+      "delta": 0.55,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_83_s0_A_d0.550_k4.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Stacked square metal trays; no round cookie.",
+      "ts": "2026-12-03T12:33:28.672665+00:00"
+    },
+    {
+      "prompt_id": "shape_train:148",
+      "text": "a pentagonal warning sign and a pyramidal bookend",
+      "delta": 0.593,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_148_s0_A_d0.593_k2.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Diamond stone/yellow glyph + books; not pentagonal warning / pyramidal bookend.",
+      "ts": "2026-12-03T12:33:28.672688+00:00"
     }
   ],
   "tier_b_pass_count": 54,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 90,
-  "updated_at": "2026-12-03T12:32:20.652160+00:00"
+  "n_audits": 92,
+  "updated_at": "2026-12-03T12:33:28.672702+00:00"
 }
