@@ -39,14 +39,16 @@ if script.is_file():
 print("n_success", st.get("n_success"))
 PY
 
-git add "$OUT/REPORT.md" "$OUT/status.json" "$OUT/ledger.jsonl" "$OUT/eval" "$OUT/GOAL_STATUS.md" || true
+python3 scripts/refresh_clear_feat_interim_status.py "$OUT" || true
+
+git add "$OUT/REPORT.md" "$OUT/status.json" "$OUT/ledger.jsonl" "$OUT/eval" "$OUT/GOAL_STATUS.md" "$OUT/INTERIM_STATUS.md" "$OUT/EQUAL_CAT_STAGING.md" || true
 git add "$OUT"/read_audit_majors_*.json 2>/dev/null || true
 # Parallel-agent analysis (md/json only — no PNGs)
 if [[ -d "$OUT/analysis" ]]; then
   git add "$OUT/analysis/"*.md "$OUT/analysis/"*.json 2>/dev/null || true
 fi
 # Keep push helper + campaign source current when parallel agents patch them
-git add scripts/push_massive_clear_feat_progress.sh src/massive_clear_feat_campaign.py src/analyze_massive_clear_feat_clusters.py 2>/dev/null || true
+git add scripts/push_massive_clear_feat_progress.sh scripts/refresh_clear_feat_interim_status.py src/massive_clear_feat_campaign.py src/analyze_massive_clear_feat_clusters.py 2>/dev/null || true
 if git diff --cached --quiet; then
   echo "no progress changes"
   exit 0

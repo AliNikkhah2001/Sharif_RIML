@@ -609,10 +609,46 @@
       "verdict": "PASS",
       "note": "Turquoise/green bench + blue-accented cakes both present.",
       "ts": "2026-12-03T12:15:30.783855+00:00"
+    },
+    {
+      "prompt_id": "color_train:224",
+      "text": "a green banana and a blue cake",
+      "delta": 0.75,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_224_s0_A_d0.750_k7.png",
+      "verdict": "PASS",
+      "note": "Green bananas + teal/blue cakes both clear.",
+      "ts": "2026-12-03T12:16:45.843364+00:00"
+    },
+    {
+      "prompt_id": "color_train:369",
+      "text": "a red bird and a blue cardinal",
+      "delta": 0.749,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_369_s1_A_d0.749_k5.png",
+      "verdict": "SOFT-PASS",
+      "note": "Red bird + blue bird present; \u201cblue cardinal\u201d is stylized/ambiguous.",
+      "ts": "2026-12-03T12:16:45.843387+00:00"
+    },
+    {
+      "prompt_id": "shape_train:253",
+      "text": "a pentagonal badge and a pyramidal chess piece",
+      "delta": 0.744,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_253_s0_A_d0.744_k3.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Hexagonal slab + gold blob; not pentagon badge / pyramid chess piece.",
+      "ts": "2026-12-03T12:16:45.843392+00:00"
+    },
+    {
+      "prompt_id": "color_train:190",
+      "text": "a brown bird and a red car",
+      "delta": 0.43,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_190_s0_A_d0.430_k6.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Bird ok-ish brown/red wash; car is magenta/pink \u2014 not red.",
+      "ts": "2026-12-03T12:16:45.843394+00:00"
     }
   ],
-  "tier_b_pass_count": 39,
+  "tier_b_pass_count": 41,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 62,
-  "updated_at": "2026-12-03T12:15:30.783863+00:00"
+  "n_audits": 66,
+  "updated_at": "2026-12-03T12:16:45.843404+00:00"
 }
