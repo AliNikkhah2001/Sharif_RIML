@@ -1363,16 +1363,14 @@
     {
       "prompt_id": "shape_val:181",
       "text": "a pyramidal mountain and a conical volcano",
-      "category": "shape",
-      "delta_blip_vs_identity": 0.228,
-      "run": "ideaB_volcano_overlay_H5",
-      "n": 32,
-      "idea": "B",
-      "batch": "h5_b1_ideaB_geom_2026-12-03T20",
+      "delta_blip_vs_identity": 0.22819925,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_181_s0_B_d0.228_k26.png",
       "agent_inspected": true,
-      "not_equal_cat_blip": true,
       "verdict": "SOFT-PASS",
-      "read_note": "Idea B aug: distinct volcanic cones/craters with separate peaks. Pyramid-vs-cone soft; much better than plain-A \u0394=0."
+      "read_note": "Idea B: multiple distinct crater cones/peaks; improved vs Idea A identity tie. Soft on mountain vs volcano labels.",
+      "not_equal_cat_blip": true,
+      "wave": "eqcat_volcano_ideab_2026-12-04",
+      "idea": "B"
     },
     {
       "prompt_id": "color_train:147",
@@ -1798,7 +1796,7 @@
   "tier_b_pass_count": 97,
   "tier_a_metric_successes_at_audit": 1173,
   "n_audits": 153,
-  "updated_at": "2026-12-03T21:40:04.266863+00:00",
+  "updated_at": "2026-12-03T21:44:07.383053+00:00",
   "verdict_counts": {
     "PASS": 56,
     "SOFT-PASS": 41,
