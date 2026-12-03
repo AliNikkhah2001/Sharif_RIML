@@ -2545,3 +2545,9 @@ Primary GPU remaining 0.00h of 30.00h (used 32.95h), refresh 2026-12-05T00:00:00
 - Watcher retargeted to download gate outputs on COMPLETE → noun Read path.
 - Equal-cat still open pending download + Read + official BLIP.
 
+
+## 2026-12-04 clear-feat mid-campaign
+- Idea A train-quota ~2111/5000 @ ~110 succ/h; val persistence **supported** (train 0.443 / val 0.428 attempt-success).
+- H5 texture_val wave: 50 attempts, 24 successes (rate 0.48) — undersampling kill not triggered.
+- Sentence succ_rate 0.28 vs template 0.49 → generation hardness after H4 (not claim Equal-cat).
+- Gallery branch `research/clear-feat-sample-gallery-2026-12-03` pushed (18 Read samples). Equal-cat still unmet (Kaggle 403).
