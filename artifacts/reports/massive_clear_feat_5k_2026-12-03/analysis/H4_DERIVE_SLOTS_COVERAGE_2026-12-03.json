@@ -1,0 +1,159 @@
+{
+  "schema": "h4_derive_slots_coverage_v1",
+  "generated_at": "2026-12-03T12:27:52.822381+00:00",
+  "not_equal_cat_blip": true,
+  "n_unique_cannot_derive_ids": 111,
+  "by_category": {
+    "color": 94,
+    "texture": 17
+  },
+  "source_derive_slots_covers_ge2": 109,
+  "still_fail_ge2": 2,
+  "coverage_rate": 0.9819819819819819,
+  "researcher_falsify": "After \u226590% coverage, if color val success \u22640.40 and remaining fails are identity/slot-gate \u2192 parser not the binding constraint",
+  "note": "Live Idea A PID uses old in-memory derive_slots until natural restart \u2014 do not force restart.",
+  "still_fail_samples": [
+    {
+      "text": "a fire truck and red black ladder",
+      "category": "color",
+      "split": "train",
+      "error": "ValueError: cannot derive slots from prompt: 'a fire truck and red black ladder'",
+      "prompt_id": "color_train:471",
+      "derived_slots": null,
+      "n_slots": 0,
+      "exc": "cannot derive slots from prompt: 'a fire truck and red black ladder'"
+    },
+    {
+      "text": "Many stoplights flash yellow on a snow covered street.",
+      "category": "color",
+      "split": "val",
+      "error": "ValueError: cannot derive slots from prompt: 'Many stoplights flash yellow on a snow covered street.'",
+      "prompt_id": "color_val:280",
+      "derived_slots": null,
+      "n_slots": 0,
+      "exc": "cannot derive slots from prompt: 'Many stoplights flash yellow on a snow covered street.'"
+    }
+  ],
+  "fixed_samples": [
+    {
+      "prompt_id": "color_train:562",
+      "text": "A black cat is inside a white toilet.",
+      "slots": [
+        "black cat",
+        "white toilet"
+      ]
+    },
+    {
+      "prompt_id": "color_train:563",
+      "text": "A white cat is inside a black toilet.",
+      "slots": [
+        "white cat",
+        "black toilet"
+      ]
+    },
+    {
+      "prompt_id": "color_train:564",
+      "text": "A brown purse is sitting on a green bench.",
+      "slots": [
+        "brown purse",
+        "green bench"
+      ]
+    },
+    {
+      "prompt_id": "color_train:565",
+      "text": "A green purse is sitting on a brown bench.",
+      "slots": [
+        "green purse",
+        "brown bench"
+      ]
+    },
+    {
+      "prompt_id": "color_train:566",
+      "text": "Some yellow objects are floating in red liquid in a jar.",
+      "slots": [
+        "yellow objects",
+        "red liquid"
+      ]
+    },
+    {
+      "prompt_id": "color_train:567",
+      "text": "Some red objects are floating in yellow liquid in a jar.",
+      "slots": [
+        "red objects",
+        "yellow liquid"
+      ]
+    },
+    {
+      "prompt_id": "color_train:568",
+      "text": "A black cat with white stomach takes a pose.",
+      "slots": [
+        "black cat",
+        "white stomach"
+      ]
+    },
+    {
+      "prompt_id": "color_train:569",
+      "text": "A white cat with black stomach takes a pose.",
+      "slots": [
+        "white cat",
+        "black stomach"
+      ]
+    },
+    {
+      "prompt_id": "color_train:572",
+      "text": "A red truck has a black dog in the drivers chair.",
+      "slots": [
+        "red truck",
+        "black dog"
+      ]
+    },
+    {
+      "prompt_id": "color_train:573",
+      "text": "A black truck has a red dog in the drivers chair.",
+      "slots": [
+        "black truck",
+        "red dog"
+      ]
+    },
+    {
+      "prompt_id": "color_train:574",
+      "text": "A door is open to a white bathroom that has a black garbage back on the floor.",
+      "slots": [
+        "white bathroom",
+        "black garbage"
+      ]
+    },
+    {
+      "prompt_id": "color_train:575",
+      "text": "A door is open to a black bathroom that has a white garbage back on the floor.",
+      "slots": [
+        "black bathroom",
+        "white garbage"
+      ]
+    },
+    {
+      "prompt_id": "color_train:584",
+      "text": "A very small brown colored bathroom with a white toilet.",
+      "slots": [
+        "brown colored bathroom",
+        "white toilet"
+      ]
+    },
+    {
+      "prompt_id": "color_train:585",
+      "text": "A very small white colored bathroom with a brown toilet.",
+      "slots": [
+        "white colored bathroom",
+        "brown toilet"
+      ]
+    },
+    {
+      "prompt_id": "color_train:586",
+      "text": "An orange cat sleeping on top of a red car.",
+      "slots": [
+        "orange cat",
+        "red car"
+      ]
+    }
+  ]
+}

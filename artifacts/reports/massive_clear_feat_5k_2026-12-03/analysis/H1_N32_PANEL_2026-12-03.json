@@ -1,0 +1,41 @@
+{
+  "schema": "h1_n32_panel_v1",
+  "generated_at": "2026-12-03T12:27:52.823840+00:00",
+  "not_equal_cat_blip": true,
+  "researcher_protocol": {
+    "claim": "N=8\u219232 raises TierA and/or TierB Read on hard ids",
+    "panel_min": 15,
+    "arms": "matched seeds N=8 vs N=32; shortlist=4 primary or 8 secondary (ML default 8)",
+    "primary_endpoint": "Read PASS+SOFT rate on panel",
+    "secondary": "Tier-A \u0394; best_equals_identity flips",
+    "falsify": "N=32 Read PASS+SOFT \u2264 N=8 AND major_rate lift <0.10 (or mean \u0394 lift <0.05)"
+  },
+  "ml_launch": {
+    "idea": "A",
+    "n": 32,
+    "shortlist": 8,
+    "streams": 1,
+    "out": "artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/READ_FAILCLOSED_WAVE",
+    "success": "Read PASS+SOFT lift vs N=8 on \u22655 of ML bird/mouse/cake ids; :136 stays PASS; :135 flips",
+    "kill": "N=32 Read PASS+SOFT \u2264 N=8 on panel AND Tier-A major_rate lift <0.10"
+  },
+  "n_panel": 15,
+  "prompt_ids": [
+    "color_val:135",
+    "color_val:136",
+    "color_val:174",
+    "color_val:19",
+    "color_val:12",
+    "color_val:51",
+    "shape_val:83",
+    "shape_val:8",
+    "shape_train:242",
+    "shape_train:196",
+    "color_train:295",
+    "color_train:102",
+    "color_train:148",
+    "shape_train:156",
+    "shape_train:16"
+  ],
+  "prompt_ids_csv": "color_val:135,color_val:136,color_val:174,color_val:19,color_val:12,color_val:51,shape_val:83,shape_val:8,shape_train:242,shape_train:196,color_train:295,color_train:102,color_train:148,shape_train:156,shape_train:16"
+}
