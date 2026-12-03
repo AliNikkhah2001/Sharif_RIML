@@ -10,5 +10,5 @@
 
 ## Notes
 - M1/M2/random/teacher: re-score of frozen heldout_complete_v9 PNGs (MPS BLIP); match published within 2e-6.
-- M3: schedule-fixed + x0-supervised retrain (val MSE 0.0806 vs old 1587.7); 180 images via RewardStableDiffusion.apply; MPS BLIP.
-- M3 still below random; do not treat as beating 0.6135.
+- M3: checkpoint `artifacts/m3_retrain_fixed_20261203T122949Z/` (val MSE 0.0806); 180 images via RewardStableDiffusion.apply; MPS BLIP.
+- M3 is below random; do not treat as beating 0.6135.

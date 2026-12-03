@@ -34,8 +34,9 @@ Beat sealed Equal-cat Disentangled BLIP-VQA random baseline **0.6135** (prefer â
 | Teacher | **0.7427** |
 | M1 | 0.5890 |
 | M2 | 0.5881 |
+| M3 | 0.5403 |
 
-Source: `artifacts/kaggle_vqa_v9_primary/vqa_summary.json`. Compatibility-adapted evaluator; M3 soft-failed / omitted.
+Source: `artifacts/heldout_equal_cat_complete_20261203/EQUAL_CAT.json`. Compatibility-adapted evaluator. Documented report: `reports/variant-2-columns.pdf`.
 
 ## Settled falsifications (do not promote these)
 

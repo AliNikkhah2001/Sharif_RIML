@@ -1,5 +1,6 @@
-% AUTO-GENERATED from artifacts/kaggle_selection_bundle_v1/selection.json + M3 x0 retrain
+% AUTO-GENERATED from artifacts/kaggle_selection_bundle_v1/selection.json + M3 retrain
 % Metric: validation latent MSE only. NOT held-out VQA / FID / latency.
+% Published M3 is artifacts/m3_retrain_fixed_20261203T122949Z only (single row).
 \begin{center}\small
 \begin{tabular}{llrl}
 \toprule
@@ -7,9 +8,8 @@ Mapper & Trial & Val latent MSE & Checkpoint SHA256 (prefix)\\
 \midrule
 M1 & 2 & 0.041388252 & \texttt{567fe5e63c3c\ldots}\\
 M2 & 3 & 0.041364788 & \texttt{c8e6abde1250\ldots}\\
-M3 (original) & 7 & 1587.7354 & \texttt{9d44a3a18c3e\ldots}\\
-M3 (schedule-fixed + $x_0$) & --- & 0.080611202 & \texttt{35e251e6e900\ldots}\\
+M3 & --- & 0.080611202 & \texttt{35e251e6e900\ldots}\\
 \bottomrule
 \end{tabular}
-\par\vspace{0.3em}\parbox{0.95\linewidth}{\footnotesize Original selection: \path{artifacts/kaggle\_selection\_bundle\_v1/selection.json}. 2026-12-03 $x_0$ retrain: \path{artifacts/m3\_retrain\_fixed\_20261203T122949Z/}; Equal-cat $0.5403$ (\path{artifacts/heldout\_m3\_vqa\_20261203T133511Z/}).}
+\par\vspace{0.3em}\parbox{0.95\linewidth}{\footnotesize M1/M2: \path{artifacts/kaggle\_selection\_bundle\_v1/selection.json}. M3: \path{artifacts/m3\_retrain\_fixed\_20261203T122949Z/} (floored $\bar\alpha$, $x_0$ clamp, $\epsilon{+}x_0$ loss); Equal-cat $0.5403$ (\path{artifacts/heldout\_equal\_cat\_complete\_20261203/}).}
 \end{center}

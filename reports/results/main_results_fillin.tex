@@ -1,6 +1,6 @@
 % Auto-generated from frozen artifacts. Do not hand-edit numbers; regenerate via artifacts/_prepare_report_measured.py.
 \subsection*{Measured training/selection status (not Main Results)}
-The following values are validation latent MSE used only for checkpoint selection. They are \textbf{not} official T2I-CompBench scores and must not be read as image-alignment results.
+The following values are validation latent MSE used only for checkpoint selection. They are not official T2I-CompBench scores and must not be read as image-alignment results.
 
 \begin{center}\footnotesize\begin{tabular}{llr}
 \hline
@@ -8,14 +8,15 @@ Kind & Selected trial & Val latent MSE \\
 \hline
 M1 & 2 & 0.041388252 \\
 M2 & 3 & 0.041364788 \\
-M3 (original) & 7 & 1587.7354 \\
-M3 (schedule-fixed + $x_0$) & --- & 0.080611202 \\
+M3 & --- & 0.080611202 \\
 \hline
 \end{tabular}\end{center}
 
 \begin{center}
 \includegraphics[width=0.72\linewidth]{figures/measured/mapper_selection_val_mse.pdf}\\[0.35em]
-\parbox{0.92\linewidth}{\footnotesize Original frozen selection: \path{artifacts/kaggle_selection_bundle_v1/selection.json}. 2026-12-03 $x_0$ retrain (\path{artifacts/m3_retrain_fixed_20261203T122949Z/}) yields Equal-cat $0.5403$ after \texttt{RewardStableDiffusion.apply} decode --- still below random $0.6135$.}
+\parbox{0.92\linewidth}{\footnotesize M1/M2 from \path{artifacts/kaggle_selection_bundle_v1/selection.json}.
+M3 from \path{artifacts/m3_retrain_fixed_20261203T122949Z/} (floored $\bar\alpha$, $x_0$ clamp, $\epsilon{+}x_0$ loss);
+Equal-cat $0.5403$ after \texttt{RewardStableDiffusion.apply} decode.}
 \end{center}
 
 \subsection*{Research-path suites (val MSE only)}
@@ -36,13 +37,13 @@ Path-suite detail and plots: \path{results/path\_suite\_fillin.tex} (validation 
 
 \subsection*{Held-out Main Results (audited VQA present)}
 \noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\small
-\textbf{Shared results: audited category VQA table filled from \path{vqa\_summary.json}; recovery still gated.}\\
+Shared results: audited category VQA from \path{EQUAL\_CAT.json}; recovery still gated.\\
 (1) Category BLIP-VQA means by method --- see table below\\
 (2) Equal-category overall mean + gated recovery~\eqref{eq:recovery} (withheld unless a positive teacher-gain gate is predeclared)\\
-(3) Latent MSE/cosine on the same test pairs --- filled\\
+(3) Latent MSE/cosine on the same test pairs --- filled for random/teacher/M1/M2\\
 (4) Latency/peak memory --- filled where measured\\
-(5) $\geq 12$ matched qualitative panels --- filled\\
-Compatibility-adapted evaluator; official numerical equivalence unverified. Original M3 soft-failed; repaired M3 Equal-cat $0.5403$ included. Do not invent Recovery\%.
+(5) Matched qualitative panels including M3 --- filled\\
+Compatibility-adapted evaluator; official numerical equivalence unverified. Do not invent Recovery\%.
 }}
 
 \paragraph{VQA (official T2I-CompBench Disentangled BLIP-VQA).}

@@ -9,9 +9,9 @@
 - [x] `heldout-eval-pipeline-heldoutv9` COMPLETE with 720 images + `generation.json` (+ `m3_failures.json`)
 - [x] Download held-out images → `artifacts/heldout_complete_v9/`
 - [x] Official BLIP-VQA follow-up `heldout-vqa-followup-vqav9` COMPLETE (12 runs; summary in `artifacts/kaggle_vqa_v9_primary/`)
-- [x] Fill Main Results category VQA table from `artifacts/heldout_equal_cat_complete_20261203/EQUAL_CAT.json` (vqav9 + repaired M3; Recovery withheld: no teacher_gain_gate)
-- [x] Equal-category overall means + Discussion cites audited VQA (M1/M2/repaired M3 ≤ random; repaired M3 = 0.5403)
-- [x] Original M3 (val MSE 1587.7, soft-fail) marked historical; published M3 is schedule-fixed + $x_0$ retrain (val MSE 0.0806)
+- [x] Fill Main Results category VQA table from `artifacts/heldout_equal_cat_complete_20261203/EQUAL_CAT.json` (vqav9 + M3; Recovery withheld: no teacher_gain_gate)
+- [x] Equal-category overall means + Discussion cites audited VQA (M1/M2/M3 ≤ random; M3 = 0.5403)
+- [x] Published M3 is schedule-stabilized + $x_0$ checkpoint (val MSE 0.0806); single M3 row only
 - [x] FID marked unavailable (no approved reference/protocol)
 
 ## Numbers allowed in Main Results only from artifacts

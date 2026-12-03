@@ -11,8 +11,8 @@
 \node[done,right=8mm of tv] (exp) {mapper export\\1{,}080/180};
 \node[done,right=8mm of exp] (sel) {M1--M3 selection\\val latent MSE};
 \node[done,below=8mm of tv] (tt) {teacher test\\180 pairs};
-\node[done,right=8mm of tt] (hoimg) {held-out images\\720 PNG (M3 skip)};
-\node[done,right=8mm of hoimg] (ho) {BLIP-VQA\\vqav9};
+\node[done,right=8mm of tt] (hoimg) {held-out images\\900 PNG (incl.\ M3)};
+\node[done,right=8mm of hoimg] (ho) {BLIP-VQA\\Equal-cat};
 \node[done,right=8mm of ho] (mr) {Main Results\\VQA table};
 \draw[arr] (tv) -- (exp);
 \draw[arr] (exp) -- (sel);
@@ -23,6 +23,6 @@
 \end{tikzpicture}}
 \par\vspace{0.25em}
 \parbox{0.95\linewidth}{\footnotesize Operational pipeline status schematic.
-Green: artifacts present including audited \path{vqa\_summary.json} (vqav9). Recovery\\% remains gated.
+Green: artifacts present including Equal-cat from \path{EQUAL\_CAT.json}. Recovery\\% remains gated.
 Not a scientific result figure.}
 \end{center}

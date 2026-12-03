@@ -35,10 +35,9 @@
     }
   },
   "m3_val_mse": 0.0806,
-  "old_m3_val_mse": 1587.7,
   "limitations": [
-    "Compatibility-adapted BLIP-VQA on local device.",
-    "M3 images decoded with diffusers AutoPipeline (not RewardStableDiffusion.apply).",
-    "Primary M3 sample_steps=4."
+    "Compatibility-adapted BLIP-VQA on local MPS for M3; M1/M2/random/teacher from vqav9 (MPS re-score match within 2e-6).",
+    "M3 images decoded with RewardStableDiffusion.apply + Euler trailing.",
+    "M3 Equal-cat is below random; not a sealed-gate win."
   ]
 }

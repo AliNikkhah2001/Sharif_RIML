@@ -1,33 +1,35 @@
 % Prespecified held-out qualitative grid (first prompt per category in generation.json order).
 \subsection*{Qualitative panels (prespecified held-out images)}
 \begin{center}\footnotesize
-\begin{tabular}{@{}ccccc@{}}
+\begin{tabular}{@{}cccccc@{}}
 \toprule
-Category & Random & Teacher & M1 & M2 \\
+Category & Random & Teacher & M1 & M2 & M3 \\
 \midrule
 Color
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/color_random.png}
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/color_teacher.png}
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/color_m1.png}
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/color_m2.png} \\
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/color_random.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/color_teacher.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/color_m1.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/color_m2.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/color_m3.png} \\
 Shape
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/shape_random.png}
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/shape_teacher.png}
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/shape_m1.png}
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/shape_m2.png} \\
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/shape_random.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/shape_teacher.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/shape_m1.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/shape_m2.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/shape_m3.png} \\
 Texture
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/texture_random.png}
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/texture_teacher.png}
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/texture_m1.png}
-  & \includegraphics[width=0.16\linewidth]{figures/measured/heldout_panels/texture_m2.png} \\
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/texture_random.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/texture_teacher.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/texture_m1.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/texture_m2.png}
+  & \includegraphics[width=0.14\linewidth]{figures/measured/heldout_panels/texture_m3.png} \\
 \bottomrule
 \end{tabular}
 \par\vspace{0.4em}
-\parbox{0.95\linewidth}{\footnotesize Twelve matched panels from heldoutv9
-(\texttt{artifacts/heldout\_complete\_v9/}). Prompt IDs:
-\texttt{color\_val:150}, \texttt{shape\_val:12}, \texttt{texture\_val:174}
+\parbox{0.95\linewidth}{\footnotesize Fifteen matched panels.
+Random/teacher/M1/M2 from heldoutv9 (\texttt{artifacts/heldout\_complete\_v9/});
+M3 from apply-path decode (\texttt{artifacts/heldout\_m3\_regen\_20261203T133158Z/}).
+Prompt IDs: \texttt{color\_val:150}, \texttt{shape\_val:12}, \texttt{texture\_val:174}
 (see \texttt{reports/figures/measured/heldout\_panels/PANELS.md}).
-Prespecified first random record per category; not selected by VQA.
-Original M3 soft-failed at generation (historical); repaired M3 (2026-12-03)
-is scored in Equal-cat tables but is not added to this grid (no invented gallery).}
+Prespecified first random record per category; not selected by VQA.}
 \end{center}

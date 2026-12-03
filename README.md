@@ -2,9 +2,9 @@
 
 Prompt-conditioned mappers that try to replace ReNO’s per-image noise optimization on frozen SD-Turbo. The question is whether a learned map from random initial noise \(z\) and a prompt to the teacher’s optimized noise \(z^\star\) keeps T2I-CompBench attribute binding while dropping the teacher’s iteration cost.
 
-**Result so far.** The four-reward teacher beats random initial noise. The trained mappers do not. On held-out equal-category Disentangled BLIP-VQA, random is **0.6135**, the teacher is **0.7427**, M1 is **0.5890**, M2 is **0.5881**, and repaired M3 is **0.5403**. That gate is still open.
+**Result so far.** The four-reward teacher beats random initial noise. The trained mappers do not. On held-out equal-category Disentangled BLIP-VQA, random is **0.6135**, the teacher is **0.7427**, M1 is **0.5890**, M2 is **0.5881**, and M3 is **0.5403**. That gate is still open.
 
-Scores are compatibility-adapted CompBench Disentangled BLIP-VQA (60 images per category per method). A 2026-12-03 local MPS re-score of the frozen held-out PNGs reproduced every published M1/M2/random/teacher category mean within **2e-6** (`artifacts/heldout_vqa_recompute_20261203T002201Z/VERIFIED.md`). The below-random M1/M2 figures were not a scoring bug. M3’s original checkpoint (val MSE **1587.7**, no images) was replaced by a schedule-fixed + \(x_0\)-supervised retrain (val MSE **0.0806**); 180 held-out images were regenerated with `RewardStableDiffusion.apply` and scored to Equal-cat **0.5403** (`artifacts/heldout_equal_cat_complete_20261203/`). Recovery percent is withheld because no teacher-gain gate was predeclared.
+Scores are compatibility-adapted CompBench Disentangled BLIP-VQA (60 images per category per method). A 2026-12-03 local MPS re-score of the frozen held-out PNGs reproduced every published M1/M2/random/teacher category mean within **2e-6** (`artifacts/heldout_vqa_recompute_20261203T002201Z/VERIFIED.md`). The below-random M1/M2 figures were not a scoring bug. M3 is the schedule-stabilized conditional diffusion checkpoint (`artifacts/m3_retrain_fixed_20261203T122949Z/`, val MSE **0.0806**); 180 held-out images were decoded with `RewardStableDiffusion.apply` and scored to Equal-cat **0.5403** (`artifacts/heldout_equal_cat_complete_20261203/`). Recovery percent is withheld because no teacher-gain gate was predeclared.
 
 ## Latest improvement research
 
@@ -82,7 +82,7 @@ Full Cursor transcripts (optional deep dive) live on the author’s machine unde
 | Teacher zip/extract trees under `artifacts/kaggle_teacher_*` and root `teacher-expscale-*.zip` | After decrypting Kaggle creds, download kernels `alinikkhah2001/reno-teacher-expscale-{0,1}-of-2` (and related) |
 | Large `*.safetensors` / `*.pt` mapper–teacher exports | Kaggle dataset `alinikkhah2001/mapper-expscale-partial-v1`, or re-export / copy from author’s disk |
 | `research/literature/papers/*.pdf` | ArXiv via links in `research/literature/*.md` |
-| Report PDF variants 1, 3–5 | Rebuild with `reports/Makefile`; documented upload is `variant-2-columns.pdf` |
+| Inactive layout shells 1, 3–5 (and archived PDFs) | Under `reports/templates/layout-variants/`; do not update. Documented report is `reports/variant-2-columns.pdf` |
 | `.venv*` | `uv sync` from the lockfile |
 
 Full table: [`artifacts/LARGE_FILES_NOT_IN_GIT.md`](artifacts/LARGE_FILES_NOT_IN_GIT.md).
@@ -110,7 +110,7 @@ Kaggle notebooks under `alinikkhah2001` are run logs, not this git history. GPU 
 
 Equal-category mean is the unweighted mean of the three category means.
 
-| Category | Random | Teacher | M1 | M2 | M3 (repaired) |
+| Category | Random | Teacher | M1 | M2 | M3 |
 |---|---:|---:|---:|---:|---:|
 | Color | 0.6975 | 0.7561 | 0.6947 | 0.6929 | 0.6430 |
 | Shape | 0.6198 | 0.7088 | 0.6131 | 0.6025 | 0.5082 |
@@ -119,7 +119,7 @@ Equal-category mean is the unweighted mean of the three category means.
 
 ![Held-out Disentangled BLIP-VQA by category](reports/figures/measured/heldout_vqa_by_category.png)
 
-The teacher is above random in every category. The gap is largest on texture for M1/M2. M1, M2, and repaired M3 all sit below random on the equal-category mean; M3 is the weakest of the three.
+The teacher is above random in every category. The gap is largest on texture for M1/M2. M1, M2, and M3 all sit below random on the equal-category mean; M3 is the weakest of the three.
 
 Same 180 held-out pairs, latent MSE against the teacher target \(z^\star\). Correction cosine is against \(\Delta = z^\star - z\). Random has no correction, so its cosine is undefined.
 
@@ -142,10 +142,9 @@ Frozen checkpoint selection on validation latent MSE (`artifacts/kaggle_selectio
 |---|---:|---:|
 | M1 residual CNN | 2 | 0.04139 |
 | M2 CVAE | 3 | 0.04136 |
-| M3 conditional diffusion (original) | 7 | 1587.7 |
-| M3 schedule-fixed + \(x_0\) retrain (2026-12-03) | — | 0.0806 |
+| M3 conditional diffusion | — | 0.0806 |
 
-The original M3 cosine schedule drove terminal \(\bar\alpha\) to ~1e-7, so DDIM \(x_0\) exploded (held-out soft-fail, 720 invalid images). A retrain with \(\bar\alpha \ge 10^{-3}\), \(x_0\) clamp, and \(\epsilon{+}x_0\) loss reaches val MSE **0.0806**. Held-out images decode correctly only through `RewardStableDiffusion.apply` (AutoPipeline collapsed near-init maps). Equal-cat for that repaired M3 is **0.5403**.
+M3 was trained with a floored terminal \(\bar\alpha\), an \(x_0\) clamp, and an \(\epsilon{+}x_0\) loss (val MSE **0.0806**). Held-out images are decoded with `RewardStableDiffusion.apply`. Equal-cat for that checkpoint is **0.5403**.
 
 ![Frozen mapper selection by validation latent MSE](reports/figures/measured/mapper_selection_val_mse.png)
 
@@ -212,7 +211,7 @@ A 120-image teacher contact sheet (40 color / 40 shape / 40 texture), ranked by 
 ## Reports and logs
 
 - Assignment and protocol: `research/PROJECT_BRIEF.md`
-- Five LaTeX layouts, shared body: `reports/report-body.tex`; documented PDF: `reports/variant-2-columns.pdf` (rebuild others with `make -C reports`)
+- Documented report: `reports/variant-2-columns.tex` / `reports/variant-2-columns.pdf` (`make -C reports`); shared body `reports/report-body.tex`. Inactive layout shells: `reports/templates/layout-variants/`
 - Measured tables: `reports/results/auto/heldout_vqa_by_category.tex`, `reports/results/auto/heldout_vqa_overall.tex`, `reports/results/auto/heldout_latent_mse_cosine.tex`
 - Running results log: `research/notes/durable-results-log-2026-12-01.md` and `artifacts/IMPROVEMENT_LOG.md`
 

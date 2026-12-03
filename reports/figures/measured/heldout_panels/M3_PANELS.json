@@ -1,0 +1,29 @@
+{
+  "schema": "heldout-panels-m3-v1",
+  "source_regen": "artifacts/heldout_m3_regen_20261203T133158Z",
+  "checkpoint": "artifacts/m3_retrain_fixed_20261203T122949Z/best.pt",
+  "protocol": "Same prompt_ids as PANELS.md (first random record per category); not cherry-picked by VQA.",
+  "panels": {
+    "color_val:150": {
+      "src": "artifacts/heldout_m3_regen_20261203T133158Z/heldout-images/e6658e100231fde911f806cdeda52a2a9a1b2f4ee047abd4a42a719dc9dde71c/m3.png",
+      "dst": "reports/figures/measured/heldout_panels/color_m3.png",
+      "prompt": "a black dove and a white feather",
+      "seed": "10646047022430480585",
+      "sha": "aaf9f00cd8c33106"
+    },
+    "shape_val:12": {
+      "src": "artifacts/heldout_m3_regen_20261203T133158Z/heldout-images/fbe0c6759f7010b42d6078fff80c7f34a996f05d967f5b9fbd490b74977c3cb7/m3.png",
+      "dst": "reports/figures/measured/heldout_panels/shape_m3.png",
+      "prompt": "a pentagonal postbox and a pyramidal obelisk",
+      "seed": "1402444338433313757",
+      "sha": "fd05ab304946e407"
+    },
+    "texture_val:174": {
+      "src": "artifacts/heldout_m3_regen_20261203T133158Z/heldout-images/e1ef4499c358b194d8cd4a0493157df55f831472dded8b8f069eb1b8cb55573b/m3.png",
+      "dst": "reports/figures/measured/heldout_panels/texture_m3.png",
+      "prompt": "a plastic container and a metallic jewelry",
+      "seed": "9686449301212813611",
+      "sha": "caf925e6381fe890"
+    }
+  }
+}

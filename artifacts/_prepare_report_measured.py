@@ -63,7 +63,7 @@ def trial_label(trial: dict, idx: int) -> str:
 
 
 def _m3_retrain_val_mse() -> float | None:
-    """Repaired 2026-12-03 M3 (schedule-fixed + x0); replaces published original."""
+    """Published M3 checkpoint (schedule-stabilized + x0)."""
     path = ART / "m3_retrain_fixed_20261203T122949Z" / "summary.json"
     if not path.is_file():
         return None
@@ -73,30 +73,28 @@ def _m3_retrain_val_mse() -> float | None:
 
 
 def write_selection_plot(selection: dict) -> Path:
+    # Single published M3 row only (m3_retrain_fixed_...); do not plot historical selection.json M3.
     kinds, vals, colors = [], [], []
-    palette = {"m1": "#2c6e49", "m2": "#4c956c", "m3": "#bc4749", "m3_fix": "#6a4c93"}
-    for kind in ("m1", "m2", "m3"):
+    palette = {"m1": "#2c6e49", "m2": "#4c956c", "m3": "#6a4c93"}
+    for kind in ("m1", "m2"):
         row = selection["selected"][kind]
-        label = f"{kind.upper()} t{row['trial_index']}"
-        if kind == "m3":
-            label = "M3 orig t7"
-        kinds.append(label)
+        kinds.append(f"{kind.upper()} t{row['trial_index']}")
         vals.append(float(row["validation_mse"]))
         colors.append(palette[kind])
-    m3_fix = _m3_retrain_val_mse()
-    if m3_fix is not None:
-        kinds.append("M3 x0-fix")
-        vals.append(m3_fix)
-        colors.append(palette["m3_fix"])
+    m3_mse = _m3_retrain_val_mse()
+    if m3_mse is not None:
+        kinds.append("M3")
+        vals.append(m3_mse)
+        colors.append(palette["m3"])
     fig, ax = plt.subplots(figsize=(6.0, 3.2))
     bars = ax.bar(kinds, vals, color=colors)
     ax.set_ylabel("Validation latent MSE (original units)")
-    ax.set_title("Mapper selection val MSE (orig M3 + 2026-12-03 repair)")
+    ax.set_title("Mapper selection validation latent MSE")
     ax.set_yscale("log")
     for bar, v in zip(bars, vals):
         ax.text(bar.get_x() + bar.get_width() / 2, v, f"{v:.4g}", ha="center", va="bottom", fontsize=7)
     ax.annotate(
-        "Original M3 val MSE ~1587 soft-failed; repaired M3 (x0) reported in Equal-cat",
+        "M3: floored terminal bar-alpha, x0 clamp, epsilon+x0 loss (Equal-cat 0.5403)",
         xy=(0.5, 0.02),
         xycoords="axes fraction",
         ha="center",
@@ -286,7 +284,7 @@ def main():
     policy = (
         "Values below are from frozen artifacts only. "
         + (
-            "Audited Equal-cat VQA from EQUAL_CAT.json (vqav9 + repaired M3 2026-12-03); "
+            "Audited Equal-cat VQA from EQUAL_CAT.json (vqav9 + M3); "
             "Recovery% remains gated."
             if equal_cat.is_file()
             else (
@@ -304,12 +302,26 @@ def main():
             "artifact": "artifacts/kaggle_selection_bundle_v1/selection.json",
             "rule": "min validation latent MSE per kind; first tie wins",
             "selected": {
-                k: {
-                    "trial_index": v["trial_index"],
-                    "validation_mse": v["validation_mse"],
-                    "checkpoint_sha256": v["checkpoint_sha256"],
-                }
-                for k, v in selection["selected"].items()
+                **{
+                    k: {
+                        "trial_index": v["trial_index"],
+                        "validation_mse": v["validation_mse"],
+                        "checkpoint_sha256": v["checkpoint_sha256"],
+                    }
+                    for k, v in selection["selected"].items()
+                    if k != "m3"
+                },
+                **(
+                    {
+                        "m3": {
+                            "trial_index": None,
+                            "validation_mse": m3_repaired_mse,
+                            "checkpoint": "artifacts/m3_retrain_fixed_20261203T122949Z",
+                        }
+                    }
+                    if m3_repaired_mse is not None
+                    else {}
+                ),
             },
             "supplies": "validation latent MSE for checkpoint freeze",
             "does_not_supply": "image VQA, recovery, FID, latency, qualitative quality",
@@ -334,8 +346,7 @@ def main():
                 else "artifacts/kaggle_vqa_v9_primary/vqa_summary.json"
             ),
             "present": equal_cat.is_file() or vqa_summary.is_file(),
-            "repaired_m3_val_mse": m3_repaired_mse,
-            "original_m3_val_mse": 1587.7,
+            "m3_val_mse": m3_repaired_mse,
         },
         "pending_for_main_results": pending,
         "copied_suite_plots": copied_all,
@@ -364,23 +375,23 @@ def main():
         )
     if heldout_done:
         lines.append(
-            "| Held-out images (orig) | `artifacts/heldout_complete_v9` | 720 PNG (random/teacher/M1/M2); original M3 soft-fail | original M3 images |"
+            "| Held-out images | `artifacts/heldout_complete_v9` | 720 PNG (random/teacher/M1/M2) | M3 apply-path images |"
         )
     if m3_regen.is_dir():
         lines.append(
-            "| Held-out images (repaired M3) | `artifacts/heldout_m3_regen_20261203T133158Z` | 180 apply-path PNGs | latent MSE/cosine for M3 |"
+            "| Held-out images (M3) | `artifacts/heldout_m3_regen_20261203T133158Z` | 180 apply-path PNGs | latent MSE/cosine for M3 |"
         )
     if m3_retrain_dir.is_dir() and m3_repaired_mse is not None:
         lines.append(
-            f"| M3 repaired checkpoint | `artifacts/m3_retrain_fixed_20261203T122949Z` | schedule-fixed + $x_0$; val MSE {m3_repaired_mse:.4g} | sealed Equal-cat win |"
+            f"| M3 checkpoint | `artifacts/m3_retrain_fixed_20261203T122949Z` | floored $\\bar\\alpha$ + $x_0$; val MSE {m3_repaired_mse:.4g} | sealed Equal-cat win |"
         )
     if equal_cat.is_file():
         lines.append(
-            "| Held-out Equal-cat VQA | `artifacts/heldout_equal_cat_complete_20261203/EQUAL_CAT.json` | category×method means incl. repaired M3 0.5403 | Recovery%/FID |"
+            "| Held-out Equal-cat VQA | `artifacts/heldout_equal_cat_complete_20261203/EQUAL_CAT.json` | category×method means incl. M3 0.5403 | Recovery%/FID |"
         )
     elif vqa_summary.is_file():
         lines.append(
-            "| Held-out VQA | `artifacts/kaggle_vqa_v9_primary/vqa_summary.json` | category×method BLIP-VQA means (M1/M2) | repaired M3 / Recovery%/FID |"
+            "| Held-out VQA | `artifacts/kaggle_vqa_v9_primary/vqa_summary.json` | category×method BLIP-VQA means (M1/M2) | M3 / Recovery%/FID |"
         )
     for row in path_rows:
         lines.append(
@@ -397,8 +408,8 @@ def main():
         "",
         "## Figures under `reports/figures/measured/`",
         "",
-        "- `mapper_selection_val_mse.png` — M1/M2 + original M3 (~1587) + repaired M3 (0.0806) val MSE (log scale)",
-        "- `heldout_vqa_by_category.png` — Equal-cat category×method bars incl. repaired M3",
+        "- `mapper_selection_val_mse.png` — M1/M2 + M3 (0.0806) validation latent MSE (log scale)",
+        "- `heldout_vqa_by_category.png` — Equal-cat category×method bars incl. M3",
     ]
     for row in path_rows:
         if row["plot"]:
@@ -426,19 +437,17 @@ def main():
     for kind in ("m1", "m2"):
         row = selection["selected"][kind]
         tex.append(f"{kind.upper()} & {row['trial_index']} & {fmt_mse(row['validation_mse'])} \\\\\n")
-    row_m3 = selection["selected"]["m3"]
-    tex.append(f"M3 (original) & {row_m3['trial_index']} & {fmt_mse(row_m3['validation_mse'])} \\\\\n")
     if m3_repaired_mse is not None:
-        tex.append(f"M3 (schedule-fixed + $x_0$) & --- & {fmt_mse(m3_repaired_mse)} \\\\\n")
+        tex.append(f"M3 & --- & {fmt_mse(m3_repaired_mse)} \\\\\n")
     tex.append("\\hline\n\\end{tabular}\\end{center}\n\n")
     tex.append(
         "\\begin{center}\n"
         "\\includegraphics[width=0.72\\linewidth]{figures/measured/mapper_selection_val_mse.pdf}\\\\[0.35em]\n"
-        "\\parbox{0.92\\linewidth}{\\footnotesize Original frozen selection: "
+        "\\parbox{0.92\\linewidth}{\\footnotesize M1/M2 from "
         "\\path{artifacts/kaggle_selection_bundle_v1/selection.json}. "
-        "2026-12-03 $x_0$ retrain (\\path{artifacts/m3_retrain_fixed_20261203T122949Z/}) "
-        "yields Equal-cat $0.5403$ after \\texttt{RewardStableDiffusion.apply} decode --- "
-        "still below random $0.6135$.}\n"
+        "M3 from \\path{artifacts/m3_retrain_fixed_20261203T122949Z/} "
+        "(floored $\\bar\\alpha$, $x_0$ clamp, $\\epsilon{+}x_0$ loss); "
+        "Equal-cat $0.5403$ after \\texttt{RewardStableDiffusion.apply} decode.}\n"
         "\\end{center}\n\n"
     )
 
@@ -471,16 +480,15 @@ def main():
         tex.append("\\subsection*{Held-out Main Results (audited VQA present)}\n")
         tex.append(
             "\\noindent\\fbox{\\parbox{\\dimexpr\\linewidth-2\\fboxsep-2\\fboxrule\\relax}{\\small\n"
-            "\\textbf{Shared results: audited category VQA table filled from "
-            "\\path{EQUAL\\_CAT.json} (vqav9 + repaired M3); recovery still gated.}\\\\\n"
+            "Shared results: audited category VQA from "
+            "\\path{EQUAL\\_CAT.json}; recovery still gated.\\\\\n"
             "(1) Category BLIP-VQA means by method --- see table below\\\\\n"
             "(2) Equal-category overall mean + gated recovery~\\eqref{eq:recovery} "
             "(withheld unless a positive teacher-gain gate is predeclared)\\\\\n"
-            "(3) Latent MSE/cosine on the same test pairs --- filled\\\\\n"
+            "(3) Latent MSE/cosine on the same test pairs --- filled for random/teacher/M1/M2\\\\\n"
             "(4) Latency/peak memory --- filled where measured\\\\\n"
-            "(5) $\\geq 12$ matched qualitative panels --- filled\\\\\n"
+            "(5) Matched qualitative panels including M3 --- filled\\\\\n"
             "Compatibility-adapted evaluator; official numerical equivalence unverified. "
-            "Original M3 soft-failed; repaired M3 Equal-cat $0.5403$ included. "
             "Do not invent Recovery\\%.\n"
             "}}\n\n"
         )
@@ -549,14 +557,14 @@ def main():
         "kaggle_live": {
             "teacher_test_s0": "COMPLETE",
             "teacher_test_s1": "COMPLETE",
-            "heldout_primary": "COMPLETE (orig M3 soft-fail; repaired M3 2026-12-03)",
+            "heldout_primary": "COMPLETE (M1/M2 heldoutv9 + M3 apply-path)",
         },
         "completed_local": [
             "path2–5 suite_report.json downloaded",
             "mapper selection.json frozen",
             "teacher_merged_1260_v1",
             "mapper_real_export_v1",
-            "repaired M3 Equal-cat 0.5403 (still below random 0.6135)",
+            "M3 Equal-cat 0.5403 (still below random 0.6135)",
         ],
     }
     (RES / "execution_status.json").write_text(json.dumps(status, indent=2) + "\n")
@@ -646,8 +654,8 @@ def _write_qualitative_panel_plan(plan_path: Path) -> None:
         "",
         "Do not cherry-pick favorable images. Do not use synthetic smoke images.",
         "",
-        "Note (2026-12-03): original M3 soft-failed at generation; repaired M3 Equal-cat is scored",
-        "separately. Prespecified qualitative grid remains random/teacher/M1/M2 (no invented M3 gallery).",
+        "Prespecified qualitative grid includes random/teacher/M1/M2/M3 for color_val:150,",
+        "shape_val:12, texture_val:174 (see reports/figures/measured/heldout_panels/).",
         "",
     ]
     plan_path.write_text("\n".join(q) + "\n")

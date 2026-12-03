@@ -1,21 +1,30 @@
-# Build report layout variants. Default: variant-1-balanced.
+# Build the documented report. Default: variant-2-columns only.
 # Usage: make -C reports
 #        make -C reports tables
 #        make -C reports all
+# Inactive layout shells: templates/layout-variants/ (make templates — not default)
 
 LATEX ?= /Library/TeX/texbin/pdflatex
 LATEXFLAGS ?= -interaction=nonstopmode -halt-on-error -file-line-error
 PYTHON ?= ../.venv/bin/python
 
-VARIANTS := variant-1-balanced variant-2-columns variant-3-spacious variant-4-editorial variant-5-annotated
-DEFAULT := variant-1-balanced
+VARIANTS := variant-2-columns
+DEFAULT := variant-2-columns
+TEMPLATE_VARIANTS := variant-1-balanced variant-3-spacious variant-4-editorial variant-5-annotated
+TEMPLATE_DIR := templates/layout-variants
 
-.PHONY: all tables clean $(VARIANTS) default variant1
+.PHONY: all tables clean $(VARIANTS) default templates
 
 default: $(DEFAULT).pdf
-variant1: $(DEFAULT).pdf
 
 all: tables $(addsuffix .pdf,$(VARIANTS))
+
+# Inactive shells only — not part of default/all. Does not rebuild archived PDFs.
+templates:
+	@echo "Inactive layout shells in $(TEMPLATE_DIR)/ (not built by default):"
+	@for v in $(TEMPLATE_VARIANTS); do echo "  $$v.tex"; done
+	@echo "Documented report: $(DEFAULT).tex / $(DEFAULT).pdf"
+	@echo "Shared body: report-body.tex"
 
 tables:
 	$(PYTHON) results/gen_tables_from_json.py

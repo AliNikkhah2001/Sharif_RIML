@@ -28,20 +28,20 @@ def write_selection() -> None:
         return
     sel = json.loads(path.read_text())
     lines = [
-        "% AUTO-GENERATED from artifacts/kaggle_selection_bundle_v1/selection.json + M3 x0 retrain",
+        "% AUTO-GENERATED from artifacts/kaggle_selection_bundle_v1/selection.json + M3 retrain",
         "% Metric: validation latent MSE only. NOT held-out VQA / FID / latency.",
+        "% Published M3 is artifacts/m3_retrain_fixed_20261203T122949Z only (single row).",
         "\\begin{center}\\small",
         "\\begin{tabular}{llrl}",
         "\\toprule",
         "Mapper & Trial & Val latent MSE & Checkpoint SHA256 (prefix)\\\\",
         "\\midrule",
     ]
-    for m in ("m1", "m2", "m3"):
+    for m in ("m1", "m2"):
         s = sel["selected"][m]
         sha = s["checkpoint_sha256"][:12] + "\\ldots"
-        label = "M3 (original)" if m == "m3" else m.upper()
         lines.append(
-            f"{label} & {s['trial_index']} & {s['validation_mse']:.8g} & \\texttt{{{sha}}}\\\\"
+            f"{m.upper()} & {s['trial_index']} & {s['validation_mse']:.8g} & \\texttt{{{sha}}}\\\\"
         )
     m3_fix = ART / "m3_retrain_fixed_20261203T122949Z"
     m3_sum = m3_fix / "summary.json"
@@ -56,12 +56,13 @@ def write_selection() -> None:
             sha_pref = hashlib.sha256(m3_ckpt.read_bytes()).hexdigest()[:12]
         if isinstance(mse, (int, float)):
             lines.append(
-                f"M3 (schedule-fixed + $x_0$) & --- & {mse:.8g} & \\texttt{{{sha_pref}\\ldots}}\\\\"
+                f"M3 & --- & {mse:.8g} & \\texttt{{{sha_pref}\\ldots}}\\\\"
             )
     note = (
-        "Original selection: \\path{artifacts/kaggle\\_selection\\_bundle\\_v1/selection.json}. "
-        "2026-12-03 $x_0$ retrain: \\path{artifacts/m3\\_retrain\\_fixed\\_20261203T122949Z/}; "
-        "Equal-cat $0.5403$ (\\path{artifacts/heldout\\_m3\\_vqa\\_20261203T133511Z/})."
+        "M1/M2: \\path{artifacts/kaggle\\_selection\\_bundle\\_v1/selection.json}. "
+        "M3: \\path{artifacts/m3\\_retrain\\_fixed\\_20261203T122949Z/} "
+        "(floored $\\bar\\alpha$, $x_0$ clamp, $\\epsilon{+}x_0$ loss); "
+        "Equal-cat $0.5403$ (\\path{artifacts/heldout\\_equal\\_cat\\_complete\\_20261203/})."
     )
     lines += [
         "\\bottomrule",
@@ -149,7 +150,7 @@ def write_path_suite() -> None:
 
 
 def _load_equal_cat_combined() -> tuple[dict, Path] | None:
-    """Prefer the 2026-12-03 combined Equal-cat artifact (includes repaired M3)."""
+    """Prefer the 2026-12-03 combined Equal-cat artifact (includes M3)."""
     path = ART / "heldout_equal_cat_complete_20261203" / "EQUAL_CAT.json"
     if not path.is_file():
         return None
@@ -217,9 +218,9 @@ def write_heldout_vqa() -> bool:
             cells.append(f"{v:.4f}" if isinstance(v, (int, float)) else "---")
         lines.append(esc(cat) + " & " + " & ".join(cells) + " \\\\")
     src_note = (
-        "Sources: vqav9 + repaired M3 2026-12-03."
+        "Sources: vqav9 + M3 apply-path Equal-cat."
         if combined is not None
-        else f"n\\_records={summary.get('n_records', 'TBD')}; original M3 soft-failed historically; prefer EQUAL\\_CAT.json with repaired M3."
+        else f"n\\_records={summary.get('n_records', 'TBD')}; prefer EQUAL\\_CAT.json when M3 is present."
     )
     lines += [
         "\\bottomrule",
@@ -231,7 +232,7 @@ def write_heldout_vqa() -> bool:
         "\\begin{center}",
         "\\includegraphics[width=0.92\\linewidth]{figures/measured/heldout_vqa_by_category.pdf}\\\\[0.25em]",
         "\\parbox{0.95\\linewidth}{\\footnotesize Same audited category$\\times$method means "
-        "(compatibility-adapted Disentangled BLIP-VQA; includes repaired M3 when present).}",
+        "(compatibility-adapted Disentangled BLIP-VQA).}",
         "\\end{center}",
         "",
     ]
@@ -275,7 +276,7 @@ def write_heldout_vqa_overall(summary: dict, path: Path) -> None:
         "\\end{tabular}\n"
         f"\\par\\vspace{{0.3em}}\\parbox{{0.95\\linewidth}}{{\\footnotesize "
         f"Equal-cat from \\path{{{esc(path.relative_to(ROOT))}}}. Not Recovery\\%. "
-        f"Compatibility-adapted evaluator; repaired M3 included when present.}}\n"
+        f"Compatibility-adapted evaluator.}}\n"
         "\\end{center}\n"
     )
     print(f"wrote overall VQA means from {path}")

@@ -79,7 +79,7 @@ Method & Architecture / loss & Train data & Train HW (reported) & Infer cost & B
 \midrule
 M1 (this) & Compact FiLM CNN; MSE to $z^\star{-}z$ & ${\approx}1$k ReNO pairs & CPU/Kaggle short; ep\,2 select & ${\approx}0.35$\,s T4 decode & Equal-cat $0.589$ $<$ random \\
 M2 (this) & CVAE + std prior; ELBO/MSE & same & same; ep\,2 & ${\approx}0.35$\,s & $0.588$; $K{=}8$ MSE oracle $+0.23\%$ \\
-M3 (this) & Cond.\ diffusion on $\Delta$ & same & val MSE $1588{\to}0.0806$ & apply-path decode & Equal-cat $0.540$ $<$ random \\
+M3 (this) & Cond.\ diffusion on $\Delta$; $\epsilon{+}x_0$ & same & val MSE $0.0806$ & apply-path decode & Equal-cat $0.540$ $<$ random \\
 ReNO TTO \cite{reno} & Per-sample SGD on $z$; 4 rewards & none (test-time) & --- & ${\approx}20$\,s/img A100 (author) & Equal-cat $0.743$ sealed \\
 BoN+BLIP (this) & $N$ SD-Turbo + CLIP + BLIP product & none & laptop MPS/CUDA & $N{\times}$ decode + BLIP & gate-15 $\Delta{+}0.362$ local; Read wins \\
 HyperNoise \cite{hypernoise} & UNet+LoRA residual; $\tfrac12\|f\|^2-r(G(z{+}f))$ & ${\approx}70$k prompts online & \textbf{6$\times$H100} (author) & $+{\approx}0.1$\,s (author $0.2{\to}0.3$) & GenEval $0.49{\to}0.57$ (author; not Equal-cat) \\

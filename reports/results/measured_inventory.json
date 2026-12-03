@@ -1,7 +1,7 @@
 {
   "schema": "report-measured-inventory-v1",
-  "generated_utc": "2026-11-29T05:56:50.489170+00:00",
-  "policy": "Values below are from frozen artifacts only. Audited category VQA means are filled from vqav9; Recovery% remains gated.",
+  "generated_utc": "2026-12-03T19:48:45.551551+00:00",
+  "policy": "Values below are from frozen artifacts only. Audited Equal-cat VQA from EQUAL_CAT.json (vqav9 + M3); Recovery% remains gated.",
   "mapper_selection": {
     "artifact": "artifacts/kaggle_selection_bundle_v1/selection.json",
     "rule": "min validation latent MSE per kind; first tie wins",
@@ -17,9 +17,9 @@
         "checkpoint_sha256": "c8e6abde1250db3bca071d2bdb8822df661fe169c07878f47ff08a125432e3c8"
       },
       "m3": {
-        "trial_index": 7,
-        "validation_mse": 1587.7353583560848,
-        "checkpoint_sha256": "9d44a3a18c3e3945286f9523c6fd95413bb0ca6c8ce4dc878c5fa2cf78ffa11f"
+        "trial_index": null,
+        "validation_mse": 0.08061120225220934,
+        "checkpoint": "artifacts/m3_retrain_fixed_20261203T122949Z"
       }
     },
     "supplies": "validation latent MSE for checkpoint freeze",
@@ -136,8 +136,9 @@
     }
   ],
   "heldout_vqa": {
-    "artifact": "artifacts/kaggle_vqa_v9_primary/vqa_summary.json",
-    "present": true
+    "artifact": "artifacts/heldout_equal_cat_complete_20261203/EQUAL_CAT.json",
+    "present": true,
+    "m3_val_mse": 0.08061120225220934
   },
   "pending_for_main_results": [
     "Recovery% (withheld: no positive teacher_gain_gate in vqa_summary.json)",

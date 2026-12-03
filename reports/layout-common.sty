@@ -12,21 +12,21 @@
 \RequirePackage{fancyhdr}
 \RequirePackage{hyperref}
 \usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc}
-\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!45!black,pdftitle={Noise optimization report --- update 2026-12-02},pdfauthor={}}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!45!black,pdftitle={Learning fast initial noise for SD-Turbo},pdfauthor={}}
 \setlength{\emergencystretch}{2em}
 \setlength{\parskip}{0.18em}
 \setlength{\parindent}{0pt}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\small\textsc{Layout \variantnumber{} --- update 2026-12-02}}
+\fancyhead[L]{\small\textsc{Layout \variantnumber{}}}
 \fancyhead[R]{\small\textsc{Equal-cat gate open}}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.3pt}
-\newcommand{\statusbox}{\par\noindent\fcolorbox{black}{black!4}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\small\textbf{REPORT UPDATE 2026-12-02.} Shared body adds bottleneck-MLP train/val diagnostic (memorization; not sealed BLIP). Equal-cat bar $0.6135$ still open; Phase A--D post-run slots empty. Do not treat train MSE as a win.}}\par\medskip}
+\newcommand{\statusbox}{\par\noindent\fcolorbox{black}{black!4}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\small Working draft. Equal-category Disentangled BLIP-VQA: random $0.6135$, teacher $0.7427$, M1 $0.5890$, M2 $0.5881$, M3 $0.5403$. Recovery\% withheld. Validation latent MSE is not an alignment claim.}}\par\medskip}
 \newcommand{\reporttitle}{%
   {\color{accent}\large\bfseries \variantlabel\par}\vspace{0.35em}
   {\LARGE\bfseries Learning Fast Initial Noise Optimization for Text-to-Image Diffusion Models\par}
-  \vspace{0.55em}{\small Layout \variantnumber{} \quad | \quad Report update 2026-12-02 \quad | \quad Working draft, not final submission\par}\vspace{0.6em}\statusbox}
+  \vspace{0.55em}{\small Layout \variantnumber{} \quad | \quad Working draft, not final submission\par}\vspace{0.6em}\statusbox}
 \makeatletter
 \newcommand{\reportdiagram}{%
 \if@twocolumn\begin{figure*}[t]\fi
