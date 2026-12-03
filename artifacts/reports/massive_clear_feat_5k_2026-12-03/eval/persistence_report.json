@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-03T22:35:22.806199+00:00",
+  "generated_at": "2026-12-03T23:05:26.863830+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
@@ -24,11 +24,11 @@
         "n": 4906,
         "point_estimate": 0.4482266612311455,
         "ci_95": [
-          0.43456481858948226,
+          0.4347686506318793,
           0.462291072156543
         ],
         "draws": 2000,
-        "seed": 20262277,
+        "seed": 20271099,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -36,11 +36,11 @@
         "n": 4906,
         "point_estimate": 0.28128821850794944,
         "ci_95": [
-          0.2682429677945373,
-          0.2937219730941704
+          0.2692621280065226,
+          0.2935232368528332
         ],
         "draws": 2000,
-        "seed": 20279277,
+        "seed": 20288099,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -79,11 +79,11 @@
         "n": 456,
         "point_estimate": 0.4276315789473684,
         "ci_95": [
-          0.3793859649122807,
-          0.47154605263157867
+          0.38377192982456143,
+          0.47368421052631576
         ],
         "draws": 2000,
-        "seed": 20269417,
+        "seed": 20262576,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -95,7 +95,7 @@
           0.3267543859649123
         ],
         "draws": 2000,
-        "seed": 20286417,
+        "seed": 20279576,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
