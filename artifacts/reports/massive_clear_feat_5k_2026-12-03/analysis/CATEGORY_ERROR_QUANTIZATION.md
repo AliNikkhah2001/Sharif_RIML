@@ -1,6 +1,6 @@
 # Category / cluster error quantization
 
-Generated: `2026-12-03T19:54:43.670760+00:00` · `not_equal_cat_blip`
+Generated: `2026-12-03T19:59:03.796065+00:00` · `not_equal_cat_blip`
 
 ## By category (Tier A)
 
@@ -39,14 +39,14 @@ Generated: `2026-12-03T19:54:43.670760+00:00` · `not_equal_cat_blip`
 ```json
 {
   "color": {
-    "PASS": 31,
-    "FAIL-CLOSED": 20,
-    "SOFT-PASS": 19
+    "PASS": 34,
+    "SOFT-PASS": 20,
+    "FAIL-CLOSED": 16
   },
   "shape": {
-    "FAIL-CLOSED": 30,
-    "PASS": 5,
-    "SOFT-PASS": 6
+    "FAIL-CLOSED": 26,
+    "PASS": 6,
+    "SOFT-PASS": 9
   },
   "texture": {
     "PASS": 7,
@@ -61,10 +61,10 @@ Generated: `2026-12-03T19:54:43.670760+00:00` · `not_equal_cat_blip`
 | cluster | PASS | SOFT-PASS | FAIL-CLOSED | P+S rate |
 |---|---:|---:|---:|---:|
 | `shape_fine_geometry` | 3 | 6 | 20 | 0.31 |
-| `color_rare_noun` | 12 | 5 | 11 | 0.61 |
-| `shape_two_slot_np` | 2 | 0 | 10 | 0.17 |
-| `color_two_slot_np` | 11 | 9 | 5 | 0.80 |
+| `color_rare_noun` | 15 | 5 | 8 | 0.71 |
+| `shape_two_slot_np` | 3 | 3 | 6 | 0.50 |
 | `color_sentence_like` | 7 | 5 | 4 | 0.75 |
+| `color_two_slot_np` | 11 | 10 | 4 | 0.84 |
 | `texture_material` | 7 | 2 | 1 | 0.90 |
 | `color_other` | 1 | 0 | 0 | 1.00 |
 

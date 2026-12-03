@@ -1,6 +1,6 @@
 {
   "schema": "clear_feat_category_error_quant_v1",
-  "generated_at": "2026-12-03T19:54:43.670760+00:00",
+  "generated_at": "2026-12-03T19:59:03.796065+00:00",
   "not_equal_cat_blip": true,
   "n_ledger_rows": 4934,
   "n_read_audits": 121,
@@ -364,14 +364,14 @@
   ],
   "read_by_category": {
     "color": {
-      "PASS": 31,
-      "FAIL-CLOSED": 20,
-      "SOFT-PASS": 19
+      "PASS": 34,
+      "SOFT-PASS": 20,
+      "FAIL-CLOSED": 16
     },
     "shape": {
-      "FAIL-CLOSED": 30,
-      "PASS": 5,
-      "SOFT-PASS": 6
+      "FAIL-CLOSED": 26,
+      "PASS": 6,
+      "SOFT-PASS": 9
     },
     "texture": {
       "PASS": 7,
@@ -384,8 +384,8 @@
       "PASS": 1
     },
     "color_rare_noun": {
-      "PASS": 12,
-      "FAIL-CLOSED": 11,
+      "PASS": 15,
+      "FAIL-CLOSED": 8,
       "SOFT-PASS": 5
     },
     "color_sentence_like": {
@@ -394,9 +394,9 @@
       "SOFT-PASS": 5
     },
     "color_two_slot_np": {
-      "FAIL-CLOSED": 5,
-      "SOFT-PASS": 9,
-      "PASS": 11
+      "SOFT-PASS": 10,
+      "PASS": 11,
+      "FAIL-CLOSED": 4
     },
     "shape_fine_geometry": {
       "FAIL-CLOSED": 20,
@@ -404,8 +404,9 @@
       "PASS": 3
     },
     "shape_two_slot_np": {
-      "FAIL-CLOSED": 10,
-      "PASS": 2
+      "PASS": 3,
+      "SOFT-PASS": 3,
+      "FAIL-CLOSED": 6
     },
     "texture_material": {
       "PASS": 7,
