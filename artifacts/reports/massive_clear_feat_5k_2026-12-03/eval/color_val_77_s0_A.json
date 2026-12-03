@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T01:09:42.755167+00:00",
+  "attempt_key": "A|color_val:77|stream0|N8",
+  "prompt_id": "color_val:77",
+  "category": "color",
+  "split": "val",
+  "text": "a green apple and a red train",
+  "gen_text": "a green apple and a red train",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "green apple",
+    "red train"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_77_s0_A/k00.png",
+    "noun_sims": [
+      0.31454432010650635,
+      0.25969192385673523
+    ],
+    "noun_min": 0.25969192385673523,
+    "noun_product": 0.0816846196266674,
+    "blip_slots": [
+      0.9789,
+      0.5584
+    ],
+    "blip_product": 0.54661776
+  },
+  "best": {
+    "k": 7,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_77_s0_A/k07.png",
+    "noun_sims": [
+      0.3069460391998291,
+      0.28259170055389404
+    ],
+    "noun_min": 0.28259170055389404,
+    "noun_product": 0.08674040319576193,
+    "blip_slots": [
+      0.9967,
+      0.9378
+    ],
+    "blip_product": 0.93470526
+  },
+  "delta_blip_vs_identity": 0.38808750000000003,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_77_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_77_s0_A/k07.png",
+  "wall_sec": 18.3828125,
+  "generated_dir": "generated/color_val_77_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_77_s0_A_d0.388_k7.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_77_s0_A_identity.png"
+}

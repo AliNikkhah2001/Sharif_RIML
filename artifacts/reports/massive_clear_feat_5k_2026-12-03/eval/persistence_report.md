@@ -1,6 +1,6 @@
 # Massive clear-feat — val persistence eval
 
-Updated: 2026-12-03T01:01:03.934635+00:00
+Updated: 2026-12-03T01:31:08.295109+00:00
 Schema: `massive-clear-feat-persistence-eval-v1`
 
 ## Metric honesty
@@ -12,8 +12,8 @@ Schema: `massive-clear-feat-persistence-eval-v1`
 
 | split | attempts | successes | majors (Δ≥0.2) | success rate | major rate |
 |-------|----------|-----------|-----------------------------------|--------------|------------|
-| train | 394 | 203 | 142 | 0.5152 | 0.3604 |
-| val | 87 | 37 | 23 | 0.4253 | 0.2644 |
+| train | 475 | 235 | 168 | 0.4947 | 0.3537 |
+| val | 103 | 46 | 31 | 0.4466 | 0.3010 |
 
 ## Persistence verdict
 
