@@ -1,9 +1,9 @@
 {
   "schema": "clear_feat_category_error_quant_v1",
-  "generated_at": "2026-12-03T21:26:24.063924+00:00",
+  "generated_at": "2026-12-03T21:41:29.125433+00:00",
   "not_equal_cat_blip": true,
-  "n_ledger_rows": 5228,
-  "n_read_audits": 130,
+  "n_ledger_rows": 5259,
+  "n_read_audits": 153,
   "by_category": [
     {
       "key": "shape",
@@ -21,17 +21,17 @@
     },
     {
       "key": "color",
-      "attempts": 2095,
+      "attempts": 2126,
       "errors": 154,
-      "success": 930,
-      "major": 619,
-      "success_rate": 0.4439140811455847,
-      "major_rate": 0.2954653937947494,
-      "error_rate": 0.07350835322195703,
-      "mean_delta": 0.21991497156620265,
-      "train_success_rate": 0.48964677222898906,
+      "success": 950,
+      "major": 631,
+      "success_rate": 0.4468485418626529,
+      "major_rate": 0.29680150517403575,
+      "error_rate": 0.07243650047036689,
+      "mean_delta": 0.22029951107505033,
+      "train_success_rate": 0.49252839210998206,
       "val_success_rate": 0.4214046822742475,
-      "transfer_gap_val_minus_train": -0.06824208995474157
+      "transfer_gap_val_minus_train": -0.07112370983573457
     },
     {
       "key": "texture",
@@ -121,17 +121,17 @@
     },
     {
       "key": "color_two_slot_np",
-      "attempts": 1300,
+      "attempts": 1323,
       "errors": 16,
-      "success": 612,
-      "major": 410,
-      "success_rate": 0.4707692307692308,
-      "major_rate": 0.3153846153846154,
-      "error_rate": 0.012307692307692308,
-      "mean_delta": 0.2187449043847351,
-      "train_success_rate": 0.4871559633027523,
+      "success": 626,
+      "major": 419,
+      "success_rate": 0.47316704459561604,
+      "major_rate": 0.3167044595616024,
+      "error_rate": 0.012093726379440665,
+      "mean_delta": 0.21884721360367237,
+      "train_success_rate": 0.48966756513926324,
       "val_success_rate": 0.4175257731958763,
-      "transfer_gap_val_minus_train": -0.06963019010687599
+      "transfer_gap_val_minus_train": -0.07214179194338693
     },
     {
       "key": "texture_material",
@@ -149,17 +149,17 @@
     },
     {
       "key": "color_rare_noun",
-      "attempts": 360,
+      "attempts": 368,
       "errors": 0,
-      "success": 191,
-      "major": 129,
-      "success_rate": 0.5305555555555556,
-      "major_rate": 0.35833333333333334,
+      "success": 197,
+      "major": 132,
+      "success_rate": 0.5353260869565217,
+      "major_rate": 0.358695652173913,
       "error_rate": 0.0,
-      "mean_delta": 0.2570107781666666,
-      "train_success_rate": 0.5422077922077922,
+      "mean_delta": 0.2579747424456521,
+      "train_success_rate": 0.5474683544303798,
       "val_success_rate": 0.46153846153846156,
-      "transfer_gap_val_minus_train": -0.08066933066933069
+      "transfer_gap_val_minus_train": -0.08592989289191821
     }
   ],
   "worst_clusters_n30": [
@@ -221,17 +221,17 @@
     },
     {
       "key": "color_two_slot_np",
-      "attempts": 1300,
+      "attempts": 1323,
       "errors": 16,
-      "success": 612,
-      "major": 410,
-      "success_rate": 0.4707692307692308,
-      "major_rate": 0.3153846153846154,
-      "error_rate": 0.012307692307692308,
-      "mean_delta": 0.2187449043847351,
-      "train_success_rate": 0.4871559633027523,
+      "success": 626,
+      "major": 419,
+      "success_rate": 0.47316704459561604,
+      "major_rate": 0.3167044595616024,
+      "error_rate": 0.012093726379440665,
+      "mean_delta": 0.21884721360367237,
+      "train_success_rate": 0.48966756513926324,
       "val_success_rate": 0.4175257731958763,
-      "transfer_gap_val_minus_train": -0.06963019010687599
+      "transfer_gap_val_minus_train": -0.07214179194338693
     },
     {
       "key": "texture_material",
@@ -249,33 +249,33 @@
     },
     {
       "key": "color_rare_noun",
-      "attempts": 360,
+      "attempts": 368,
       "errors": 0,
-      "success": 191,
-      "major": 129,
-      "success_rate": 0.5305555555555556,
-      "major_rate": 0.35833333333333334,
+      "success": 197,
+      "major": 132,
+      "success_rate": 0.5353260869565217,
+      "major_rate": 0.358695652173913,
       "error_rate": 0.0,
-      "mean_delta": 0.2570107781666666,
-      "train_success_rate": 0.5422077922077922,
+      "mean_delta": 0.2579747424456521,
+      "train_success_rate": 0.5474683544303798,
       "val_success_rate": 0.46153846153846156,
-      "transfer_gap_val_minus_train": -0.08066933066933069
+      "transfer_gap_val_minus_train": -0.08592989289191821
     }
   ],
   "best_clusters_n30": [
     {
       "key": "color_rare_noun",
-      "attempts": 360,
+      "attempts": 368,
       "errors": 0,
-      "success": 191,
-      "major": 129,
-      "success_rate": 0.5305555555555556,
-      "major_rate": 0.35833333333333334,
+      "success": 197,
+      "major": 132,
+      "success_rate": 0.5353260869565217,
+      "major_rate": 0.358695652173913,
       "error_rate": 0.0,
-      "mean_delta": 0.2570107781666666,
-      "train_success_rate": 0.5422077922077922,
+      "mean_delta": 0.2579747424456521,
+      "train_success_rate": 0.5474683544303798,
       "val_success_rate": 0.46153846153846156,
-      "transfer_gap_val_minus_train": -0.08066933066933069
+      "transfer_gap_val_minus_train": -0.08592989289191821
     },
     {
       "key": "texture_material",
@@ -293,17 +293,17 @@
     },
     {
       "key": "color_two_slot_np",
-      "attempts": 1300,
+      "attempts": 1323,
       "errors": 16,
-      "success": 612,
-      "major": 410,
-      "success_rate": 0.4707692307692308,
-      "major_rate": 0.3153846153846154,
-      "error_rate": 0.012307692307692308,
-      "mean_delta": 0.2187449043847351,
-      "train_success_rate": 0.4871559633027523,
+      "success": 626,
+      "major": 419,
+      "success_rate": 0.47316704459561604,
+      "major_rate": 0.3167044595616024,
+      "error_rate": 0.012093726379440665,
+      "mean_delta": 0.21884721360367237,
+      "train_success_rate": 0.48966756513926324,
       "val_success_rate": 0.4175257731958763,
-      "transfer_gap_val_minus_train": -0.06963019010687599
+      "transfer_gap_val_minus_train": -0.07214179194338693
     },
     {
       "key": "shape_fine_geometry",
@@ -364,18 +364,18 @@
   ],
   "read_by_category": {
     "color": {
-      "PASS": 37,
-      "SOFT-PASS": 22,
-      "FAIL-CLOSED": 17
+      "PASS": 40,
+      "SOFT-PASS": 26,
+      "FAIL-CLOSED": 24
     },
     "shape": {
-      "FAIL-CLOSED": 27,
+      "FAIL-CLOSED": 31,
       "PASS": 6,
-      "SOFT-PASS": 10
+      "SOFT-PASS": 11
     },
     "texture": {
-      "PASS": 7,
-      "SOFT-PASS": 3,
+      "PASS": 10,
+      "SOFT-PASS": 4,
       "FAIL-CLOSED": 1
     }
   },
@@ -385,32 +385,32 @@
     },
     "color_rare_noun": {
       "PASS": 16,
-      "FAIL-CLOSED": 8,
+      "FAIL-CLOSED": 10,
       "SOFT-PASS": 6
     },
     "color_sentence_like": {
-      "PASS": 7,
-      "FAIL-CLOSED": 4,
+      "PASS": 8,
+      "FAIL-CLOSED": 5,
       "SOFT-PASS": 5
     },
     "color_two_slot_np": {
-      "SOFT-PASS": 11,
-      "PASS": 13,
-      "FAIL-CLOSED": 5
+      "SOFT-PASS": 15,
+      "PASS": 15,
+      "FAIL-CLOSED": 9
     },
     "shape_fine_geometry": {
-      "FAIL-CLOSED": 20,
-      "SOFT-PASS": 7,
+      "FAIL-CLOSED": 22,
+      "SOFT-PASS": 8,
       "PASS": 3
     },
     "shape_two_slot_np": {
       "PASS": 3,
       "SOFT-PASS": 3,
-      "FAIL-CLOSED": 7
+      "FAIL-CLOSED": 9
     },
     "texture_material": {
-      "PASS": 7,
-      "SOFT-PASS": 3,
+      "PASS": 10,
+      "SOFT-PASS": 4,
       "FAIL-CLOSED": 1
     }
   },
