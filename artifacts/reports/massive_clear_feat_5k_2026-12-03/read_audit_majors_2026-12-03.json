@@ -1912,26 +1912,70 @@
       "read_note": "Red backpack clear; open book present but not blue (blue straps only).",
       "not_equal_cat_blip": true,
       "wave": "tierb_w5_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:213",
+      "text": "a blue jay and a green parrot",
+      "delta_blip_vs_identity": 0.514,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_213_s0_A_d0.514_k5.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Blue jay + vivid green bird (parrot-like) both clear.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w6_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:138",
+      "text": "a red book and a yellow vase",
+      "delta_blip_vs_identity": 0.512,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_138_s0_A_d0.512_k3.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Red book cover + yellow vessel/flowers clear.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w6_2026-12-04"
+    },
+    {
+      "prompt_id": "texture_val:16",
+      "text": "a metallic spoon and a wooden chair",
+      "delta_blip_vs_identity": 0.512,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_16_s0_A_d0.512_k1.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Metallic spoon clear; wooden chair only partial (wood surface / edge).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w6_2026-12-04"
+    },
+    {
+      "prompt_id": "color_val:126",
+      "text": "a brown chair and a red sheep",
+      "delta_blip_vs_identity": 0.509,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_126_s0_A_d0.509_k6.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Surreal sheep\u2013chair mash: brown wool + red armchair both present.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w6_2026-12-04"
     }
   ],
-  "tier_b_pass_count": 103,
+  "tier_b_pass_count": 107,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 164,
-  "updated_at": "2026-12-03T21:49:28.804786+00:00",
+  "n_audits": 168,
+  "updated_at": "2026-12-03T21:52:02.812393+00:00",
   "verdict_counts": {
-    "PASS": 59,
-    "SOFT-PASS": 44,
+    "PASS": 61,
+    "SOFT-PASS": 46,
     "FAIL-CLOSED": 61
   },
   "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding",
   "tier_b_val_summary": {
-    "n": 73,
+    "n": 77,
     "verdicts": {
-      "PASS": 24,
-      "SOFT-PASS": 21,
+      "PASS": 26,
+      "SOFT-PASS": 23,
       "FAIL-CLOSED": 28
     },
-    "pass_soft": 45
+    "pass_soft": 49
   }
 }
