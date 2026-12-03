@@ -1791,26 +1791,81 @@
       "read_note": "Big elephant yes; small cricket missing (baby elephant / orange bird-like stand-in).",
       "not_equal_cat_blip": true,
       "wave": "eqcat_missing_n32_2026-12-04"
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "text": "The big elephant and the small mouse made an unlikely pair.",
+      "delta_blip_vs_identity": 0.839,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_297_s0_B_d0.839_k1.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Idea B: elephant clear; small animal warthog/pig \u2260 mouse despite BLIP 0.94.",
+      "not_equal_cat_blip": true,
+      "wave": "eqcat_mouse_ideab"
+    },
+    {
+      "prompt_id": "color_val:173",
+      "text": "a black cat and a gray mouse",
+      "delta_blip_vs_identity": 0.534,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_173_s0_A_d0.534_k2.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Black cat clear; small gray mouse-like figure present but faint.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w4"
+    },
+    {
+      "prompt_id": "color_val:67",
+      "text": "a blue cup and a red orange",
+      "delta_blip_vs_identity": 0.533,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_67_s0_A_d0.533_k1.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Blue cup clear; no red orange fruit (orange table only).",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w4"
+    },
+    {
+      "prompt_id": "shape_val:44",
+      "text": "a diamond pendant and a round bracelet",
+      "delta_blip_vs_identity": 0.522,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_44_s0_A_d0.522_k5.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Diamond/circular pendant clear; ornate band reads as bracelet soft.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w4"
+    },
+    {
+      "prompt_id": "shape_val:4",
+      "text": "a cubic block and a cylindrical bottle",
+      "delta_blip_vs_identity": 0.522,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_4_s0_A_d0.522_k3.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Cubic ice-block clear; bottle more rectangular than cylindrical.",
+      "not_equal_cat_blip": true,
+      "wave": "tierb_w4"
     }
   ],
-  "tier_b_pass_count": 97,
+  "tier_b_pass_count": 100,
   "tier_a_metric_successes_at_audit": 1173,
-  "n_audits": 153,
-  "updated_at": "2026-12-03T21:44:07.383053+00:00",
+  "n_audits": 158,
+  "updated_at": "2026-12-03T21:47:27.478364+00:00",
   "verdict_counts": {
     "PASS": 56,
-    "SOFT-PASS": 41,
-    "FAIL-CLOSED": 56
+    "SOFT-PASS": 44,
+    "FAIL-CLOSED": 58
   },
   "last_batch": "rare_noun_majors_tierb_2026-12-03T21",
   "last_batch_note": "Geometry fine-shape majors: 1 SOFT / 11 FAIL-CLOSED \u2014 metric \u0394\u2260shape binding",
   "tier_b_val_summary": {
-    "n": 62,
+    "n": 67,
     "verdicts": {
       "PASS": 21,
-      "SOFT-PASS": 18,
-      "FAIL-CLOSED": 23
+      "SOFT-PASS": 21,
+      "FAIL-CLOSED": 25
     },
-    "pass_soft": 39
+    "pass_soft": 42
   }
 }
