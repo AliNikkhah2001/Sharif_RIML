@@ -1,6 +1,6 @@
 {
   "schema": "attribute-slots-overlay-v1",
-  "note": "Idea B narrow overlays; score original CompBench slots. shape_val:180 is CompBench 0-based line; shape_val:181 is historical GATE alias (same text).",
+  "note": "Idea B narrow overlays; score original CompBench slots. shape_val:180 is CompBench 0-based line; shape_val:181 is historical GATE alias (same text).; | 2026-12-03 expanded with shape_fine_geometry FAIL-CLOSED optimize set for post-2000 H5/B1",
   "overlays": {
     "shape_val:181": {
       "compbench_0based": "shape_val:180",
@@ -25,6 +25,51 @@
       "shortlist": 8,
       "streams": 1,
       "kill": "wrong_object_read"
+    },
+    "shape_train:290": {
+      "original_text": "a circular lamp and a triangular lampshade",
+      "gen_text": "a clearly circular lamp base with a separate triangular (three-sided) lampshade, not conical",
+      "score_slots_from": "original",
+      "idea": "B",
+      "n": 32,
+      "shortlist": 8,
+      "streams": 1,
+      "kill": "wrong_object_read",
+      "optimize_cluster": "shape_fine_geometry"
+    },
+    "shape_val:58": {
+      "original_text": "a circular rug and a triangular coffee table",
+      "gen_text": "a circular area rug under a distinctly triangular three-sided coffee table, separate objects",
+      "score_slots_from": "original",
+      "idea": "B",
+      "n": 32,
+      "shortlist": 8,
+      "streams": 1,
+      "kill": "wrong_object_read",
+      "optimize_cluster": "shape_fine_geometry"
+    },
+    "shape_train:463": {
+      "original_text": "a circular coffee table and a triangular bookshelf",
+      "gen_text": "a circular coffee table and a separate triangular (wedge) bookshelf with three clear sides",
+      "score_slots_from": "original",
+      "idea": "B",
+      "n": 32,
+      "shortlist": 8,
+      "streams": 1,
+      "kill": "wrong_object_read",
+      "optimize_cluster": "shape_fine_geometry"
+    },
+    "shape_train:39": {
+      "original_text": "a round bagel and a rectangular knife block",
+      "gen_text": "a round bagel beside a solid rectangular wooden knife block holding knives, no floating blades",
+      "score_slots_from": "original",
+      "idea": "B",
+      "n": 32,
+      "shortlist": 8,
+      "streams": 1,
+      "kill": "wrong_object_read",
+      "optimize_cluster": "shape_fine_geometry"
     }
-  }
+  },
+  "updated_at": "2026-12-03T13:19:29.686470+00:00"
 }

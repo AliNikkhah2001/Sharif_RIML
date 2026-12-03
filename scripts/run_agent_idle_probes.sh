@@ -57,7 +57,7 @@ run_b1() {
   record_git "$dest"
   flock -n "$LOCK" "$PY" -u src/massive_clear_feat_campaign.py \
     --split val --streams 1 --n 32 --shortlist 8 --idea B \
-    --prompt-ids "shape_val:181,shape_val:8,shape_val:14" \
+    --prompt-ids "shape_val:181,shape_val:8,shape_val:14,shape_train:290,shape_val:58,shape_train:463,shape_train:39" \
     --overlay-json "$OVERLAY" \
     --blip-device cpu --device cuda --target-successes 9999 \
     --out "$dest"

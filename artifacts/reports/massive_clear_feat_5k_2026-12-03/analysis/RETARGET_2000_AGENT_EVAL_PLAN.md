@@ -63,3 +63,19 @@ Still gated on Kaggle GPU (~2026-12-05) + noun Read. Not a success metric for Ph
 | color_rare_noun | | | | | |
 | color (transfer gap) | | | | | |
 | overall | | | | | |
+
+## Live progress snapshot (2026-12-03T13:19:54.401288+00:00)
+
+- Quota filling under watchdog `--target-successes 2000`; `wait-a1` armed.
+- Category quant refreshed continuously (`CATEGORY_ERROR_QUANTIZATION.*`).
+- **Geometry Tier-B wave:** PASS+SOFT **1/12** on `shape_fine_geometry` majors → H5/B1 overlay expanded (`H5_B1_GEOM_OPTIMIZE_PANEL.json`).
+- **Sentence-like Tier-B wave:** PASS+SOFT **7/8** when metric major exists; Tier A succ still worst-ish (~0.32) → H4 slots matter for coverage.
+- Assessment rows (pre–Phase C interventions):
+
+| Cluster / category | before succ | after succ | Read P+S before | after | verdict |
+|--------------------|------------:|-----------:|----------------:|------:|---------|
+| shape_fine_geometry | ~0.475 TierA | (pending H1/H5) | 1/12 wave | pending | metric≠Read; optimize via B1 |
+| color_sentence_like | ~0.315 TierA | (pending H4) | 7/8 of majors audited | pending | raise TierA coverage |
+| color (transfer gap) | val−train ≈ −6pp | pending H4 | — | — | keep measuring |
+| overall | quota in progress | — | 66/116 audited | — | no Equal-cat claim |
+
