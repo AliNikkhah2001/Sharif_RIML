@@ -104,10 +104,40 @@ def load_prompt_bank(split: str) -> list[dict]:
     return rows
 
 
+_MATERIAL_NOUN = re.compile(
+    r"\b(metallic|wooden|plastic|fluffy|leather|glass|rubber|fabric|ceramic|paper|marble|metal|wood)\s+"
+    r"([a-zA-Z][a-zA-Z\-]*)",
+    re.IGNORECASE,
+)
+_COLOR_SPATIAL = re.compile(
+    r"\b(?:a|an|some|the)\s+"
+    r"((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold)\s+[a-zA-Z\-]+)"
+    r".{0,40}?"
+    r"(?:a|an|the)\s+"
+    r"((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold)\s+[a-zA-Z\-]+)",
+    re.IGNORECASE,
+)
+_STOP_NOUNS = {
+    "the",
+    "a",
+    "an",
+    "and",
+    "while",
+    "as",
+    "on",
+    "in",
+    "with",
+    "under",
+    "into",
+    "against",
+    "next",
+}
+
+
 def derive_slots(text: str) -> list[str]:
     t = text.strip().rstrip(".")
     lower = t.lower()
-    for needle in (" and a ", " and an ", " and the ", " and "):
+    for needle in (" and a ", " and an ", " and the "):
         idx = lower.find(needle)
         if idx < 0:
             continue
@@ -116,8 +146,43 @@ def derive_slots(text: str) -> list[str]:
         left = re.sub(r"^(?:many\s+)?(?:the\s+)?(?:a|an)\s+", "", left, flags=re.IGNORECASE)
         right = re.sub(r"^(?:the\s+)?(?:a|an)\s+", "", right, flags=re.IGNORECASE)
         right = re.split(r"\s+made\s+", right, maxsplit=1, flags=re.IGNORECASE)[0].strip()
-        if left and right:
+        left = re.sub(r"^(?:the\s+)", "", left, flags=re.IGNORECASE)
+        if left and right and len(left.split()) <= 8 and len(right.split()) <= 10:
             return [left, right]
+    # CompBench texture sentences: "The metallic X ... the wooden Y ..."
+    mats: list[str] = []
+    for m in _MATERIAL_NOUN.finditer(t):
+        noun = m.group(2).strip().lower()
+        if noun in _STOP_NOUNS:
+            continue
+        slot = f"{m.group(1).lower()} {noun}".strip()
+        if slot and slot not in mats:
+            mats.append(slot)
+        if len(mats) >= 2:
+            return mats[:2]
+    # Color spatial sentences: "A black cat is inside a white toilet."
+    m = _COLOR_SPATIAL.search(t)
+    if m:
+        return [m.group(1).strip().lower(), m.group(2).strip().lower()]
+    m = re.search(
+        r"\b((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold)\s+[a-zA-Z\-]+)"
+        r"\s+with\s+"
+        r"((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold)\s+[a-zA-Z\-]+)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        return [m.group(1).strip().lower(), m.group(2).strip().lower()]
+    m = re.search(
+        r"\b((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold)\s+colored\s+[a-zA-Z\-]+)"
+        r".{0,30}?"
+        r"(?:a|an)\s+"
+        r"((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold)\s+[a-zA-Z\-]+)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        return [m.group(1).strip().lower(), m.group(2).strip().lower()]
     raise ValueError(f"cannot derive slots from prompt: {text!r}")
 
 
@@ -151,6 +216,10 @@ def read_ledger(ledger_path: Path) -> tuple[set[str], int]:
             continue
         row = json.loads(line)
         key = row.get("attempt_key") or str(row.get("prompt_id"))
+        # Allow retry after derive_slots improvements (sentence-style texture prompts).
+        err = str(row.get("error") or "")
+        if (not row.get("success")) and "cannot derive slots" in err:
+            continue
         completed.add(str(key))
         if row.get("success"):
             n_success += 1

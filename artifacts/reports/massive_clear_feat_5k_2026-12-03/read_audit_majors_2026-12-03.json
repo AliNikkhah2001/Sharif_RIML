@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-03T10:07Z",
+  "ts": "2026-12-03T10:35Z",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -197,8 +197,68 @@
       "verdict": "PASS",
       "read_note": "Multiple yellow tomatoes + small red chili peppers. Both color-object bindings clear.",
       "batch": "val_majors_2026-12-03T13b"
+    },
+    {
+      "prompt_id": "color_val:145",
+      "text": "a green bus and a yellow tree",
+      "delta_blip_vs_identity": 0.799,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_145_s0_A_d0.799_k2.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Lime-green bus + tree with bright yellow blossoms overhanging. Both bindings clear.",
+      "batch": "val_majors_2026-12-03T13c"
+    },
+    {
+      "prompt_id": "color_val:188",
+      "text": "a white rose and a red carnation",
+      "delta_blip_vs_identity": 0.797,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_188_s0_A_d0.797_k4.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "White roses clear; red bloom present but reads as small red rose more than a distinct carnation. Soft.",
+      "batch": "val_majors_2026-12-03T13c"
+    },
+    {
+      "prompt_id": "color_val:215",
+      "text": "a brown squirrel and a black nut",
+      "delta_blip_vs_identity": 0.795,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_215_s0_A_d0.795_k5.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Brown squirrel clear; dark round nut under paw (plus lighter almond-like nut). Black-nut slot soft but present.",
+      "batch": "val_majors_2026-12-03T13c"
+    },
+    {
+      "prompt_id": "color_val:243",
+      "text": "A pink bathroom with a mirror and a green sink.",
+      "delta_blip_vs_identity": 0.816,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_243_s0_A_d0.816_k7.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Pink bathroom walls/tiles + green vanity/sink clearly present; mirror on wall. Color/scene bindings hold.",
+      "batch": "val_majors_2026-12-03T14"
+    },
+    {
+      "prompt_id": "color_val:198",
+      "text": "a black piano and a white bench",
+      "delta_blip_vs_identity": 0.794,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_198_s0_A_d0.794_k1.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Bench is white, but piano body is distressed white/grey (not black). Metric-only.",
+      "batch": "val_majors_2026-12-03T14"
+    },
+    {
+      "prompt_id": "color_val:51",
+      "text": "a blue apple and a green backpack",
+      "delta_blip_vs_identity": 0.794,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_51_s0_A_d0.794_k2.png",
+      "agent_inspected": true,
+      "verdict": "FAIL-CLOSED",
+      "read_note": "Teal/blue backpacks + green apples \u2014 attributes swapped vs prompt (blue apple / green backpack). Fail-closed.",
+      "batch": "val_majors_2026-12-03T14"
     }
   ],
-  "tier_b_pass_count": 11,
-  "tier_a_metric_successes_at_audit": 1049
+  "tier_b_pass_count": 15,
+  "tier_a_metric_successes_at_audit": 1124
 }
