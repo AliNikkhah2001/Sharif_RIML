@@ -263,6 +263,24 @@ def derive_slots(text: str) -> list[str]:
     )
     if m:
         return [m.group(1).strip().lower(), m.group(2).strip().lower()]
+    # "A room with its beige walls and wooden floor." (color NP + material NP)
+    m = re.search(
+        rf"\bwith(?:\s+its)?\s+((?:{_COLOR})\s+[a-zA-Z\-]+)\s+and\s+"
+        rf"((?:metallic|wooden|plastic|fluffy|leather|glass|rubber|fabric|ceramic|paper|marble|metal|wood)\s+[a-zA-Z\-]+)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        return [m.group(1).strip().lower(), m.group(2).strip().lower()]
+    m = re.search(
+        rf"\bwith(?:\s+its)?\s+"
+        rf"((?:metallic|wooden|plastic|fluffy|leather|glass|rubber|fabric|ceramic|paper|marble|metal|wood)\s+[a-zA-Z\-]+)\s+and\s+"
+        rf"((?:{_COLOR})\s+[a-zA-Z\-]+)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        return [m.group(1).strip().lower(), m.group(2).strip().lower()]
     # "A kitchen has red cabinets, and white appliances."
     m = re.search(
         rf"\bhas\s+((?:{_COLOR})\s+[a-zA-Z\-]+)\s*,?\s+and\s+((?:{_COLOR})\s+[a-zA-Z\-]+)",
