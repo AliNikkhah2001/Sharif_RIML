@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T06:17:31.401298+00:00",
+  "attempt_key": "A|color_val:255|stream0|N8",
+  "prompt_id": "color_val:255",
+  "category": "color",
+  "split": "val",
+  "text": "Two hot dogs sit on a green paper plate near a soda cup which are sitting on a white picnic table while a bike and a silver car are parked nearby.",
+  "gen_text": "Two hot dogs sit on a green paper plate near a soda cup which are sitting on a white picnic table while a bike and a silver car are parked nearby.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "Two hot dogs sit on a green paper plate near a soda cup which are sitting on a white picnic table while a bike",
+    "silver car are parked nearby"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_255_s0_A/k00.png",
+    "noun_sims": [
+      0.36679238080978394,
+      0.17272436618804932
+    ],
+    "noun_min": 0.17272436618804932,
+    "noun_product": 0.06335398149797555,
+    "blip_slots": [
+      0.9469,
+      0.7418
+    ],
+    "blip_product": 0.70241042
+  },
+  "best": {
+    "k": 6,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_255_s0_A/k06.png",
+    "noun_sims": [
+      0.3811250627040863,
+      0.20189699530601501
+    ],
+    "noun_min": 0.20189699530601501,
+    "noun_product": 0.07694800499577159,
+    "blip_slots": [
+      0.9687,
+      0.9435
+    ],
+    "blip_product": 0.91396845
+  },
+  "delta_blip_vs_identity": 0.21155803000000006,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_255_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_255_s0_A/k06.png",
+  "wall_sec": 18.45243239402771,
+  "generated_dir": "generated/color_val_255_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_255_s0_A_d0.212_k6.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_255_s0_A_identity.png"
+}

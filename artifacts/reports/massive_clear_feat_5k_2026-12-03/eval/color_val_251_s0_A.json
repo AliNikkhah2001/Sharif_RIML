@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T06:10:05.236327+00:00",
+  "attempt_key": "A|color_val:251|stream0|N8",
+  "prompt_id": "color_val:251",
+  "category": "color",
+  "split": "val",
+  "text": "Two toilet stall, one orange and the other blue.",
+  "gen_text": "Two toilet stall, one orange and the other blue.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "Two toilet stall, one orange",
+    "other blue"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_251_s0_A/k00.png",
+    "noun_sims": [
+      0.30552753806114197,
+      0.2266324758529663
+    ],
+    "noun_min": 0.2266324758529663,
+    "noun_product": 0.069242462392058,
+    "blip_slots": [
+      0.6496,
+      0.8034
+    ],
+    "blip_product": 0.52188864
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_251_s0_A/k05.png",
+    "noun_sims": [
+      0.30064156651496887,
+      0.2284391224384308
+    ],
+    "noun_min": 0.2284391224384308,
+    "noun_product": 0.06867829562319461,
+    "blip_slots": [
+      0.9517,
+      0.7806
+    ],
+    "blip_product": 0.7428970199999999
+  },
+  "delta_blip_vs_identity": 0.2210083799999999,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_251_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_251_s0_A/k05.png",
+  "wall_sec": 18.437792539596558,
+  "generated_dir": "generated/color_val_251_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_251_s0_A_d0.221_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_251_s0_A_identity.png"
+}

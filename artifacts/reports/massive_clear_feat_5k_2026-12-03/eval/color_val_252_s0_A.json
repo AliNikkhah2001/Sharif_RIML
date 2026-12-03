@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T06:11:57.109698+00:00",
+  "attempt_key": "A|color_val:252|stream0|N8",
+  "prompt_id": "color_val:252",
+  "category": "color",
+  "split": "val",
+  "text": "A long, narrow yellow kitchen with black and white floor tiles.",
+  "gen_text": "A long, narrow yellow kitchen with black and white floor tiles.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "long, narrow yellow kitchen with black",
+    "white floor tiles"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_252_s0_A/k00.png",
+    "noun_sims": [
+      0.28414249420166016,
+      0.2973369359970093
+    ],
+    "noun_min": 0.28414249420166016,
+    "noun_product": 0.0844860586124696,
+    "blip_slots": [
+      0.8711,
+      0.9305
+    ],
+    "blip_product": 0.81055855
+  },
+  "best": {
+    "k": 1,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_252_s0_A/k01.png",
+    "noun_sims": [
+      0.316993772983551,
+      0.28579121828079224
+    ],
+    "noun_min": 0.28579121828079224,
+    "noun_product": 0.09059403656839393,
+    "blip_slots": [
+      0.9783,
+      0.9497
+    ],
+    "blip_product": 0.9290915099999999
+  },
+  "delta_blip_vs_identity": 0.11853295999999991,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_252_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_252_s0_A/k01.png",
+  "wall_sec": 18.443506717681885,
+  "generated_dir": "generated/color_val_252_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_252_s0_A_d0.119_k1.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_252_s0_A_identity.png"
+}

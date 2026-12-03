@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T06:19:23.812479+00:00",
+  "attempt_key": "A|color_val:256|stream0|N8",
+  "prompt_id": "color_val:256",
+  "category": "color",
+  "split": "val",
+  "text": "A restroom features black and white checkered flooring and two toilets of which has a black seat and lid and the other a white seat and lid.",
+  "gen_text": "A restroom features black and white checkered flooring and two toilets of which has a black seat and lid and the other a white seat and lid.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "restroom features black and white checkered flooring and two toilets of which has a black seat and lid",
+    "other a white seat and lid"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_256_s0_A/k00.png",
+    "noun_sims": [
+      0.34857797622680664,
+      0.23891478776931763
+    ],
+    "noun_min": 0.23891478776931763,
+    "noun_product": 0.08328043321128575,
+    "blip_slots": [
+      0.4448,
+      0.7729
+    ],
+    "blip_product": 0.34378591999999997
+  },
+  "best": {
+    "k": 1,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_256_s0_A/k01.png",
+    "noun_sims": [
+      0.3621695339679718,
+      0.24743205308914185
+    ],
+    "noun_min": 0.24743205308914185,
+    "noun_product": 0.08961235135603296,
+    "blip_slots": [
+      0.6163,
+      0.8746
+    ],
+    "blip_product": 0.53901598
+  },
+  "delta_blip_vs_identity": 0.19523005999999998,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_256_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_256_s0_A/k01.png",
+  "wall_sec": 18.907988786697388,
+  "generated_dir": "generated/color_val_256_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_256_s0_A_d0.195_k1.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_256_s0_A_identity.png"
+}
