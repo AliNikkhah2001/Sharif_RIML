@@ -110,7 +110,12 @@ _MATERIAL_NOUN = re.compile(
     re.IGNORECASE,
 )
 _COLOR = (
-    r"black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver|tan"
+    r"black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver|tan|beige"
+)
+_SHAPE = (
+    r"pyramidal|spherical|triangular|cubic|cylindrical|rectangular|oblong|oval|"
+    r"circular|round|square|diamond|pentagonal|hexagonal|conical|crescent|teardrop|"
+    r"cube|cylinder|sphere|triangle|rectangle"
 )
 _COLOR_SPATIAL = re.compile(
     rf"\b(?:a|an|some|the|a large|a very small)\s+"
@@ -229,14 +234,62 @@ def derive_slots(text: str) -> list[str]:
         return [m.group(1).strip().lower(), m.group(2).strip().lower()]
     # "Some yellow objects are floating in red liquid in a jar."
     m = re.search(
-        r"\b((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver)\s+[a-zA-Z\-]+)"
+        r"\b((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver|tan|beige)\s+[a-zA-Z\-]+)"
         r"\s+.{0,50}?"
-        r"\b((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver)\s+[a-zA-Z\-]+)",
+        r"\b((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver|tan|beige)\s+[a-zA-Z\-]+)",
         t,
         flags=re.IGNORECASE,
     )
     if m and m.group(1).lower() != m.group(2).lower():
         return [m.group(1).strip().lower(), m.group(2).strip().lower()]
+    # Shape CompBench: "The pyramidal terrarium with its spherical cactus ... and triangular succulents"
+    shape_slots: list[str] = []
+    for m in re.finditer(
+        rf"\b((?:{_SHAPE})\s+[a-zA-Z][a-zA-Z\-]*)",
+        t,
+        flags=re.IGNORECASE,
+    ):
+        slot = re.sub(r"\s+", " ", m.group(1).strip().lower())
+        # drop trailing plural junk already single token noun
+        if slot not in shape_slots:
+            shape_slots.append(slot)
+        if len(shape_slots) >= 2:
+            return shape_slots[:2]
+    # "A plain kitchen with beige cabinets and brown floors."
+    m = re.search(
+        rf"\bwith\s+((?:{_COLOR})\s+[a-zA-Z\-]+)\s+and\s+((?:{_COLOR})\s+[a-zA-Z\-]+)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        return [m.group(1).strip().lower(), m.group(2).strip().lower()]
+    # "A kitchen has red cabinets, and white appliances."
+    m = re.search(
+        rf"\bhas\s+((?:{_COLOR})\s+[a-zA-Z\-]+)\s*,?\s+and\s+((?:{_COLOR})\s+[a-zA-Z\-]+)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        return [m.group(1).strip().lower(), m.group(2).strip().lower()]
+    # "a fire truck and red black ladder" / missing article after and
+    m = re.search(
+        r"^(?:a|an|the)\s+(.+?)\s+and\s+((?:(?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver|tan|beige)\s+)+[a-zA-Z\-]+(?:\s+[a-zA-Z\-]+)?)\s*$",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        left = re.sub(r"\s+", " ", m.group(1).strip().lower())
+        right = re.sub(r"\s+", " ", m.group(2).strip().lower())
+        if left and right:
+            return [left, right]
+    # "Many stoplights flash yellow on a snow covered street."
+    m = re.search(
+        rf"\b(many\s+[a-zA-Z\-]+)\s+flash\s+((?:{_COLOR}))\b.{{0,40}}?\b((?:snow(?:y)?|white|black|brown|gray|grey)\s+[a-zA-Z\-]+)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m:
+        return [f"{m.group(2).strip().lower()} {m.group(1).split()[-1].lower()}", m.group(3).strip().lower()]
     raise ValueError(f"cannot derive slots from prompt: {text!r}")
 
 
