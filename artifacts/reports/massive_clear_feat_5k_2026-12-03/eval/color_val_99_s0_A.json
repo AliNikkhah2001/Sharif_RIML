@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T01:50:31.580747+00:00",
+  "attempt_key": "A|color_val:99|stream0|N8",
+  "prompt_id": "color_val:99",
+  "category": "color",
+  "split": "val",
+  "text": "a red car and a blue cup",
+  "gen_text": "a red car and a blue cup",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "red car",
+    "blue cup"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_99_s0_A/k00.png",
+    "noun_sims": [
+      0.257449746131897,
+      0.25494828820228577
+    ],
+    "noun_min": 0.25494828820228577,
+    "noun_product": 0.06563637207444017,
+    "blip_slots": [
+      0.9333,
+      0.9406
+    ],
+    "blip_product": 0.87786198
+  },
+  "best": {
+    "k": 2,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_99_s0_A/k02.png",
+    "noun_sims": [
+      0.27322760224342346,
+      0.23566682636737823
+    ],
+    "noun_min": 0.23566682636737823,
+    "noun_product": 0.06439068189667596,
+    "blip_slots": [
+      0.9581,
+      0.9726
+    ],
+    "blip_product": 0.93184806
+  },
+  "delta_blip_vs_identity": 0.053986079999999936,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_99_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_99_s0_A/k02.png",
+  "wall_sec": 18.594703674316406,
+  "generated_dir": "generated/color_val_99_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_99_s0_A_d0.054_k2.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_99_s0_A_identity.png"
+}

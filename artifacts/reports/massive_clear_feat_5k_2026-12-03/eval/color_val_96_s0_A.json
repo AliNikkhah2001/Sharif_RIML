@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T01:44:58.896260+00:00",
+  "attempt_key": "A|color_val:96|stream0|N8",
+  "prompt_id": "color_val:96",
+  "category": "color",
+  "split": "val",
+  "text": "a brown boat and a blue cat",
+  "gen_text": "a brown boat and a blue cat",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "brown boat",
+    "blue cat"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_96_s0_A/k00.png",
+    "noun_sims": [
+      0.26086679100990295,
+      0.2662300765514374
+    ],
+    "noun_min": 0.26086679100990295,
+    "noun_product": 0.06945058574029428,
+    "blip_slots": [
+      0.9784,
+      0.6491
+    ],
+    "blip_product": 0.63507944
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_96_s0_A/k05.png",
+    "noun_sims": [
+      0.266815185546875,
+      0.28207963705062866
+    ],
+    "noun_min": 0.266815185546875,
+    "noun_product": 0.07526313069865864,
+    "blip_slots": [
+      0.9861,
+      0.9002
+    ],
+    "blip_product": 0.88768722
+  },
+  "delta_blip_vs_identity": 0.25260777999999995,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_96_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_96_s0_A/k05.png",
+  "wall_sec": 18.442001581192017,
+  "generated_dir": "generated/color_val_96_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_96_s0_A_d0.253_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_96_s0_A_identity.png"
+}

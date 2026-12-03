@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T01:41:16.290182+00:00",
+  "attempt_key": "A|color_val:94|stream0|N8",
+  "prompt_id": "color_val:94",
+  "category": "color",
+  "split": "val",
+  "text": "a brown banana and a green bear",
+  "gen_text": "a brown banana and a green bear",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "brown banana",
+    "green bear"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_94_s0_A/k00.png",
+    "noun_sims": [
+      0.2736898362636566,
+      0.2852291762828827
+    ],
+    "noun_min": 0.2736898362636566,
+    "noun_product": 0.07806432655447981,
+    "blip_slots": [
+      0.5787,
+      0.0066
+    ],
+    "blip_product": 0.00381942
+  },
+  "best": {
+    "k": 1,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_94_s0_A/k01.png",
+    "noun_sims": [
+      0.2537759840488434,
+      0.32960081100463867
+    ],
+    "noun_min": 0.2537759840488434,
+    "noun_product": 0.08364477015599903,
+    "blip_slots": [
+      0.7361,
+      0.7486
+    ],
+    "blip_product": 0.5510444600000001
+  },
+  "delta_blip_vs_identity": 0.54722504,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_94_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_94_s0_A/k01.png",
+  "wall_sec": 18.261580228805542,
+  "generated_dir": "generated/color_val_94_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_94_s0_A_d0.547_k1.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_94_s0_A_identity.png"
+}
