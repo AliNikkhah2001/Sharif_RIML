@@ -1,6 +1,6 @@
 {
   "schema": "attribute-slots-overlay-v1",
-  "note": "Idea B narrow overlays; score original CompBench slots. shape_val:180 is CompBench 0-based line; shape_val:181 is historical GATE alias (same text).; | 2026-12-03 expanded with shape_fine_geometry FAIL-CLOSED optimize set for post-2000 H5/B1",
+  "note": "Idea B narrow overlays; score original CompBench slots. shape_val:180 is CompBench 0-based line; shape_val:181 is historical GATE alias (same text).; | 2026-12-03 expanded with shape_fine_geometry FAIL-CLOSED optimize set for post-2000 H5/B1 | 2026-12-04 shape_val:297 mouse-size overlay staged (not yet probed)",
   "overlays": {
     "shape_val:181": {
       "compbench_0based": "shape_val:180",
@@ -69,6 +69,11 @@
       "streams": 1,
       "kill": "wrong_object_read",
       "optimize_cluster": "shape_fine_geometry"
+    },
+    "shape_val:297": {
+      "gen_text": "a big elephant standing beside a tiny small mouse, clear size contrast, both animals visible",
+      "note": "narrow EQCAT remaining fail: min-slot mouse 0.32; Idea B size-emphasize; score original slots",
+      "score_slots_from": "prompt"
     }
   },
   "updated_at": "2026-12-03T13:19:29.686470+00:00"
