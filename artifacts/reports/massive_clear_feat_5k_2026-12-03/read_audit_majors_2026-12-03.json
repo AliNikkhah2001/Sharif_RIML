@@ -438,8 +438,82 @@
       "verdict": "PASS",
       "read_note": "Black leather jacket on hanger + wooden wall/floor planks. Material bindings clear.",
       "batch": "train_majors_2026-12-03T15e"
+    },
+    {
+      "prompt_id": "color_train:157",
+      "text": "a brown boat and a blue clock",
+      "delta": 0.916,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_157_s1_A_d0.916_k4.png",
+      "verdict": "SOFT-PASS",
+      "note": "Brown boat + blue clock present; extra blue boat and dual clocks dilute purity.",
+      "ts": "2026-12-03T12:01:56.816878+00:00"
+    },
+    {
+      "prompt_id": "color_train:158",
+      "text": "a brown horse and a pink sheep",
+      "delta": 0.913,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_158_s1_A_d0.913_k2.png",
+      "verdict": "PASS",
+      "note": "Chestnut/brown horse and clearly pink woolly sheep; both bindings held.",
+      "ts": "2026-12-03T12:01:56.816901+00:00"
+    },
+    {
+      "prompt_id": "color_train:9",
+      "text": "a brown car and a red elephant",
+      "delta": 0.91,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_9_s0_A_d0.910_k6.png",
+      "verdict": "SOFT-PASS",
+      "note": "Brown car + red elephants present; anatomy fusion / wheel bleed artifacts.",
+      "ts": "2026-12-03T12:01:56.816905+00:00"
+    },
+    {
+      "prompt_id": "color_train:273",
+      "text": "a blue car and a red suitcase",
+      "delta": 0.909,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_273_s1_A_d0.909_k4.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Suitcase red OK but car is red/blue split, not a blue car; binding fail.",
+      "ts": "2026-12-03T12:01:56.816907+00:00"
+    },
+    {
+      "prompt_id": "shape_train:196",
+      "text": "a big elephant and a small rabbit",
+      "delta": 0.898,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/shape/shape_train_196_s0_A_d0.898_k4.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Big elephant OK; small figure is rabbit\u2013elephant hybrid with trunk \u2014 rabbit binding broken.",
+      "ts": "2026-12-03T12:09:39.567015+00:00"
+    },
+    {
+      "prompt_id": "color_train:295",
+      "text": "a brown backpack and a blue elephant",
+      "delta": 0.799,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_295_s0_A_d0.799_k3.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Brown backpack OK; elephant is brown not blue; blue blob is not an elephant.",
+      "ts": "2026-12-03T12:09:39.567040+00:00"
+    },
+    {
+      "prompt_id": "color_train:102",
+      "text": "a brown bird and a pink sheep",
+      "delta": 0.874,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_102_s0_A_d0.874_k7.png",
+      "verdict": "FAIL-CLOSED",
+      "note": "Pink sheep clear; no clear brown bird co-subject (tiny dark sky birds only).",
+      "ts": "2026-12-03T12:09:39.567044+00:00"
+    },
+    {
+      "prompt_id": "color_train:311",
+      "text": "a brown cake and a blue giraffe",
+      "delta": 0.8,
+      "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/train/color/color_train_311_s0_A_d0.800_k4.png",
+      "verdict": "SOFT-PASS",
+      "note": "Brown cake + blue giraffe-pattern creatures present; anatomy destroyed but color bindings held.",
+      "ts": "2026-12-03T12:09:39.567046+00:00"
     }
   ],
-  "tier_b_pass_count": 30,
-  "tier_a_metric_successes_at_audit": 1173
+  "tier_b_pass_count": 34,
+  "tier_a_metric_successes_at_audit": 1173,
+  "n_audits": 51,
+  "updated_at": "2026-12-03T12:09:39.567056+00:00"
 }
