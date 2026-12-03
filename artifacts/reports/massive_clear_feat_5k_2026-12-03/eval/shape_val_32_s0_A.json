@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T08:34:56.721338+00:00",
+  "attempt_key": "A|shape_val:32|stream0|N8",
+  "prompt_id": "shape_val:32",
+  "category": "shape",
+  "split": "val",
+  "text": "a diamond engagement ring and a round pendant",
+  "gen_text": "a diamond engagement ring and a round pendant",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "diamond engagement ring",
+    "round pendant"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_32_s0_A/k00.png",
+    "noun_sims": [
+      0.2982322871685028,
+      0.2791536748409271
+    ],
+    "noun_min": 0.2791536748409271,
+    "noun_product": 0.08325263891930224,
+    "blip_slots": [
+      0.9781,
+      0.9099
+    ],
+    "blip_product": 0.88997319
+  },
+  "best": {
+    "k": 7,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_32_s0_A/k07.png",
+    "noun_sims": [
+      0.2826329469680786,
+      0.27510690689086914
+    ],
+    "noun_min": 0.27510690689086914,
+    "noun_product": 0.07775427582583916,
+    "blip_slots": [
+      0.9657,
+      0.976
+    ],
+    "blip_product": 0.9425232
+  },
+  "delta_blip_vs_identity": 0.052550010000000036,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_32_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/shape_val_32_s0_A/k07.png",
+  "wall_sec": 18.485886096954346,
+  "generated_dir": "generated/shape_val_32_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_32_s0_A_d0.053_k7.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/shape/shape_val_32_s0_A_identity.png"
+}
