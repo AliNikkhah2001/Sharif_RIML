@@ -39,7 +39,7 @@ if script.is_file():
 print("n_success", st.get("n_success"))
 PY
 
-git add "$OUT/REPORT.md" "$OUT/status.json" "$OUT/ledger.jsonl" "$OUT/eval" || true
+git add "$OUT/REPORT.md" "$OUT/status.json" "$OUT/ledger.jsonl" "$OUT/eval" "$OUT/GOAL_STATUS.md" || true
 git add "$OUT"/read_audit_majors_*.json 2>/dev/null || true
 # Parallel-agent analysis (md/json only — no PNGs)
 if [[ -d "$OUT/analysis" ]]; then
