@@ -17,6 +17,7 @@ while true; do
       exit 0
     fi
   fi
+  "$PY" scripts/prune_massive_clear_feat_generated.py | tee -a "$LOGDIR/watchdog.log" || true
   LOG="$LOGDIR/campaign_ideaA_$(date -u +%Y%m%dT%H%M%SZ).log"
   echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) launching campaign -> $LOG" | tee -a "$LOGDIR/watchdog.log"
   flock -n "$LOCK" "$PY" -u src/massive_clear_feat_campaign.py \

@@ -22,3 +22,9 @@ Updated: 2026-12-03T09:07:54Z
 ## Honesty
 
 `not_equal_cat_blip: true` on all campaign rows. Persistence support is for BLIP-rr success labels, not Equal-cat.
+
+## Ops (updated 2026-12-03T09:09:38Z)
+
+- Generated PNG prune reclaimed ~1.5GB; successes retained.
+- Equal-cat: encrypted secrets only contain primary/secondary Kaggle — meysam/cyrus keys not in bundle. Primary GPU quota historically 0 until **2026-12-05**; API quota endpoint 403. Plan: on 2026-12-05 run Lane-B / equal-cat follow-on per `research/notes/equal_cat_scarce_gpu_plan_2026-12-02.md` once quota returns; do not fake Equal-cat from BLIP-rr.
+- Live Tier A: 959/5000 · Tier B PASS/SOFT: 6
