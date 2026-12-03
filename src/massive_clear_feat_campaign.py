@@ -186,6 +186,16 @@ def derive_slots(text: str) -> list[str]:
     )
     if m:
         return [m.group(1).strip().lower(), m.group(2).strip().lower()]
+    # "Some yellow objects are floating in red liquid in a jar."
+    m = re.search(
+        r"\b((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver)\s+[a-zA-Z\-]+)"
+        r"\s+.{0,50}?"
+        r"\b((?:black|white|brown|green|yellow|red|blue|pink|purple|orange|gray|grey|gold|silver)\s+[a-zA-Z\-]+)",
+        t,
+        flags=re.IGNORECASE,
+    )
+    if m and m.group(1).lower() != m.group(2).lower():
+        return [m.group(1).strip().lower(), m.group(2).strip().lower()]
     raise ValueError(f"cannot derive slots from prompt: {text!r}")
 
 

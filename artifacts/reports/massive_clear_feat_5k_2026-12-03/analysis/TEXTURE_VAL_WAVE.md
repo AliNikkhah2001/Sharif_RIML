@@ -1,11 +1,17 @@
-# Texture_val wave (Researcher rank-1 / ML rebalance)
+# Texture_val wave
 
-Updated: 2026-12-03T11:40Z
+Updated: 2026-12-03T11:44Z
 
-## Status
-- Front-load **active** on live Idea A.
-- Unique attempts: **15** · successes **6** · majors **5** · major_rate **0.33**
-- Kill (≥30 attempts): major_rate < 0.10 → revisit texture-persist language.
+| Metric | Value |
+|--------|------:|
+| Unique attempts | **38** |
+| Successes | 19 |
+| Majors (Δ≥0.20) | 15 |
+| Major rate | **0.395** |
+| Kill check (≥30, major_rate≥0.10) | **PASS kill** |
 
-## Note
-Metric-only; not Equal-cat. Continue until ≥30 attempts then refresh `eval/persistence_report.json`.
+Hypothesis H5 (undersampling): **not killed** at n=38.
+
+Tier B: texture_val:10 PASS, :7 PASS, :6 SOFT-PASS, :72 PASS (earlier).
+
+Not Equal-cat.

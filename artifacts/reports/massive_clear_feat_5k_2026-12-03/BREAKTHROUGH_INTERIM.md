@@ -1,26 +1,24 @@
 # Breakthrough interim — massive clear-feat (not Equal-cat)
 
-Updated: 2026-12-03T11:37Z
+Updated: 2026-12-03T11:44Z
 
-**Evaluator overclaim audit:** `analysis/EVAL_TRANSFER_AUDIT.md` → reporting was **FAIL (overclaims)**. Language below is remediated.
+## Tier A (BLIP-rr)
 
-## Tier A (BLIP-rr labeled)
+- **Train quota toward 5k:** **1130 / 5000** (val excluded)
+- Total labeled incl. val: 1312 (val=182)
+- majors: 838 (val majors 124)
+- **Metric persistence:** `None` — train major_rate 0.288 vs val 0.293
+- **texture_val wave:** attempts 38 · majors 15 · major_rate 0.39 (H5 kill **not** triggered)
 
-- **Train quota toward 5k:** **1130 / 5000** (val excluded from quota)
-- Total labeled incl. val diagnostic: 1294 (val=164)
-- majors: 824 (val majors 110)
-- **Metric val persistence (Tier A only):** `supported` — train major_rate≈val (~0.28); **not** Read/Tier B persistence
-- **texture_val** was starved (~5 attempts) — campaign now front-loads remaining texture_val
+## Tier B (Read)
 
-## Tier B (Read-validated binding)
+- PASS/SOFT: **21** / 31
+- Includes texture_val wave Reads (door/jar, towel/chair, …)
 
-- PASS/SOFT-PASS: **17** / 28 audits
-- Val Read coverage still sparse (~13% of val successes) → R5 incomplete
+## Equal-cat (>0.6135)
 
-## Sealed Equal-cat (>0.6135)
-
-**Not measured.** Staging dry_run_ok only.
+Not measured. Staging dry_run_ok. GPU quota target 2026-12-05.
 
 ## Honesty
 
-`not_equal_cat_blip: true`. Do not equate metric persistence, Tier B Reads, or 5k quota with Equal-cat.
+`not_equal_cat_blip`. Metric persistence ≠ Read ≠ Equal-cat. See `analysis/EVAL_TRANSFER_AUDIT.md`.

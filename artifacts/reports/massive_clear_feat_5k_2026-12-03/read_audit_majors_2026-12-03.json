@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-read-audit-v1",
-  "ts": "2026-12-03T11:39Z",
+  "ts": "2026-12-03T11:44Z",
   "not_equal_cat_blip": true,
   "note": "Agent visual Read of identity vs BLIP-rr pick. Tier A ledger success \u2260 Tier B Read PASS.",
   "audits": [
@@ -288,8 +288,38 @@
       "verdict": "PASS",
       "read_note": "Large red umbrella + yellow raincoat on child. Both color-object bindings clear.",
       "batch": "train_majors_2026-12-03T15"
+    },
+    {
+      "prompt_id": "texture_val:10",
+      "text": "a wooden door and a glass jar",
+      "delta_blip_vs_identity": 0.875,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_10_s0_A_d0.875_k7.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Weathered wooden structure/door framing + clear glass jar. Both material bindings hold.",
+      "batch": "texture_val_wave_2026-12-03"
+    },
+    {
+      "prompt_id": "texture_val:6",
+      "text": "a rubber ball and a leather wallet",
+      "delta_blip_vs_identity": 0.633,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_6_s0_A_d0.633_k6.png",
+      "agent_inspected": true,
+      "verdict": "SOFT-PASS",
+      "read_note": "Grey spherical object (ball-like) + brown leather pouch/sleeve (wallet-adjacent, not classic bifold). Soft.",
+      "batch": "texture_val_wave_2026-12-03"
+    },
+    {
+      "prompt_id": "texture_val:7",
+      "text": "a fabric towel and a leather chair",
+      "delta_blip_vs_identity": 0.585,
+      "best_image": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/texture/texture_val_7_s0_A_d0.585_k2.png",
+      "agent_inspected": true,
+      "verdict": "PASS",
+      "read_note": "Chunky fabric throw/towel draped on brown leather armchair. Both bindings clear.",
+      "batch": "texture_val_wave_2026-12-03"
     }
   ],
-  "tier_b_pass_count": 18,
+  "tier_b_pass_count": 21,
   "tier_a_metric_successes_at_audit": 1130
 }
