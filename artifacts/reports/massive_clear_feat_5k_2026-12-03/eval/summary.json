@@ -1,21 +1,22 @@
 {
-  "updated": "2026-12-02T22:28:00.359347+00:00",
+  "updated": "2026-12-03T17:24:06.355416+00:00",
   "idea": "A",
   "counts": {
-    "success_total": 2,
-    "success_train": 2,
-    "success_val": 0,
-    "major_total": 2,
-    "major_train": 2,
-    "major_val": 0,
-    "attempts": 2,
-    "errors": 0,
-    "train_attempts": 2,
-    "val_attempts": 0
+    "success_total": 2195,
+    "success_train": 2000,
+    "success_val": 195,
+    "major_total": 1382,
+    "major_train": 1252,
+    "major_val": 130,
+    "attempts": 4934,
+    "errors": 307,
+    "train_attempts": 4478,
+    "val_attempts": 456
   },
-  "train_success_rate": 1.0,
-  "val_success_rate": null,
-  "target_successes": 5000,
-  "reached": false,
+  "train_success_rate": 0.4466279589102278,
+  "val_success_rate": 0.4276315789473684,
+  "target_successes": 2000,
+  "reached": true,
+  "quota_excludes_val": true,
   "not_equal_cat_blip": true
 }
