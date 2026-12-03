@@ -1,0 +1,63 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T05:00:06.734469+00:00",
+  "attempt_key": "A|color_val:213|stream0|N8",
+  "prompt_id": "color_val:213",
+  "category": "color",
+  "split": "val",
+  "text": "a blue jay and a green parrot",
+  "gen_text": "a blue jay and a green parrot",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "blue jay",
+    "green parrot"
+  ],
+  "slots_source": "derived",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_213_s0_A/k00.png",
+    "noun_sims": [
+      0.2785029411315918,
+      0.2555232644081116
+    ],
+    "noun_min": 0.2555232644081116,
+    "noun_product": 0.07116398066520446,
+    "blip_slots": [
+      0.7108,
+      0.1407
+    ],
+    "blip_product": 0.10000956
+  },
+  "best": {
+    "k": 5,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_213_s0_A/k05.png",
+    "noun_sims": [
+      0.2922517657279968,
+      0.23722213506698608
+    ],
+    "noun_min": 0.23722213506698608,
+    "noun_product": 0.06932858784309204,
+    "blip_slots": [
+      0.7569,
+      0.8106
+    ],
+    "blip_product": 0.61354314
+  },
+  "delta_blip_vs_identity": 0.51353358,
+  "major_improvement": true,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_213_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_213_s0_A/k05.png",
+  "wall_sec": 18.47610092163086,
+  "generated_dir": "generated/color_val_213_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_213_s0_A_d0.514_k5.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_213_s0_A_identity.png"
+}
