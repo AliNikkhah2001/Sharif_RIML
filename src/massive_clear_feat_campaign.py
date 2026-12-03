@@ -679,6 +679,44 @@ def process_prompt(
                 json.dumps(record, indent=2) + "\n", encoding="utf-8"
             )
 
+    # Persist shortlist BLIP scores for offline H3 min-slot re-rank (tiny JSON; PNGs still deleted).
+    score_rows = []
+    for c in short_scored or []:
+        slots_c = list(c.get("blip_slots") or [])
+        score_rows.append(
+            {
+                "k": c["k"],
+                "path": c.get("path"),
+                "blip_slots": slots_c,
+                "blip_product": c.get("blip_product"),
+                "blip_min": (min(float(x) for x in slots_c) if slots_c else None),
+            }
+        )
+    best_min_k = None
+    if score_rows and all(r.get("blip_min") is not None for r in score_rows):
+        best_min_k = max(score_rows, key=lambda r: float(r["blip_min"])).get("k")
+    scores_path = gen_dir / "shortlist_scores.json"
+    scores_path.write_text(
+        json.dumps(
+            {
+                "prompt_id": prompt_id,
+                "attempt_key": key,
+                "slots": slots,
+                "identity_k": identity["k"],
+                "best_product_k": best["k"],
+                "best_min_k": best_min_k,
+                "product_min_disagree": bool(best_min_k is not None and best_min_k != best["k"]),
+                "rows": score_rows,
+                "not_equal_cat_blip": True,
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    record["shortlist_scores_path"] = _rel_to(scores_path, out)
+    record["product_min_disagree"] = bool(best_min_k is not None and best_min_k != best["k"])
+
     # Disk discipline: drop non-kept candidate PNGs after scoring (6GB laptop + multi-k run).
     keep = {Path(identity["abs_path"]).resolve(), Path(best["abs_path"]).resolve()}
     for c in cands:
