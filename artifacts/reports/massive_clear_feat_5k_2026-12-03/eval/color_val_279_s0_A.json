@@ -1,0 +1,65 @@
+{
+  "schema": "massive-clear-feat-ledger-v1",
+  "ts": "2026-12-03T17:04:08.630837+00:00",
+  "attempt_key": "A|color_val:279|stream0|N8",
+  "prompt_id": "color_val:279",
+  "category": "color",
+  "split": "val",
+  "text": "A white carpet in a bathroom with red fixtures.",
+  "gen_text": "A white carpet in a bathroom with red fixtures.",
+  "idea": "A",
+  "stream": 0,
+  "slots": [
+    "white carpet",
+    "red fixtures"
+  ],
+  "slots_source": "derived",
+  "overlay_used": false,
+  "gen_text_source": "A",
+  "n": 8,
+  "shortlist": 4,
+  "delta_min": 0.05,
+  "slot_min": 0.55,
+  "seed": 20261203,
+  "identity": {
+    "k": 0,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_279_s0_A/k00.png",
+    "noun_sims": [
+      0.20657861232757568,
+      0.278479665517807
+    ],
+    "noun_min": 0.20657861232757568,
+    "noun_product": 0.057527942864116,
+    "blip_slots": [
+      0.9358,
+      0.9607
+    ],
+    "blip_product": 0.89902306
+  },
+  "best": {
+    "k": 6,
+    "path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_279_s0_A/k06.png",
+    "noun_sims": [
+      0.21692585945129395,
+      0.27617835998535156
+    ],
+    "noun_min": 0.21692585945129395,
+    "noun_product": 0.05991022810167124,
+    "blip_slots": [
+      0.9658,
+      0.9854
+    ],
+    "blip_product": 0.95169932
+  },
+  "delta_blip_vs_identity": 0.05267626000000003,
+  "major_improvement": false,
+  "success": true,
+  "not_equal_cat_blip": true,
+  "identity_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_279_s0_A/k00.png",
+  "best_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/generated/color_val_279_s0_A/k06.png",
+  "wall_sec": 10.538116931915283,
+  "generated_dir": "generated/color_val_279_s0_A",
+  "sd_unloaded_for_blip": false,
+  "success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_279_s0_A_d0.053_k6.png",
+  "identity_success_image_path": "artifacts/reports/massive_clear_feat_5k_2026-12-03/successes/val/color/color_val_279_s0_A_identity.png"
+}
