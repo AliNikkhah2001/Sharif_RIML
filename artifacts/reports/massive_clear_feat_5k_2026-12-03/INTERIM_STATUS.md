@@ -1,10 +1,10 @@
 # Interim status — massive clear-feat (not a breakthrough claim)
 
-Updated: 2026-12-04T12:07:56.398886+00:00
+Updated: 2026-12-04T12:38:02.115562+00:00
 
 ## Tier A (BLIP-rr only — `not_equal_cat_blip`)
-- **Train quota:** **3681** / 2000 (val excluded; retarget)
-- Majors Δ≥0.20: 2477
+- **Train quota:** **3755** / 2000 (val excluded; retarget)
+- Majors Δ≥0.20: 2520
 - Metric val persistence: **supported**
 
 ## Tier B (Read)
