@@ -1,0 +1,87 @@
+{
+  "schema": "equal-cat-clearfeat-read-audit-v1",
+  "ts": "2026-12-04T00:08:28.508031+00:00",
+  "equal_cat_mean_official_blip": 0.8184511111111114,
+  "random_baseline": 0.6135,
+  "teacher_reference": 0.7427,
+  "clears_random_0_6135_numerically": true,
+  "clears_teacher_reference_numerically": true,
+  "protocol": "clearfeat_bon_streams12_N32_official_BLIP_vqa",
+  "promotion_ready": false,
+  "promotion_blockers": [
+    "Not joint four-reward ReNO 50-pt teacher protocol",
+    "Noun-gate tin FAIL-CLOSED; mouse FAIL-CLOSED; container FAIL-CLOSED",
+    "Train-quota 5000 not yet met",
+    "Need broader Read sample beyond 6 inspected ids"
+  ],
+  "audits": [
+    {
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "verdict": "PASS",
+      "image": "artifacts/reports/equal_cat_clearfeat_decode_180_2026-12-04/campaign/generated/color_val_136_s0_A/k30.png",
+      "read_note": "Brown bird in flight + blue bear (+ brown bear). Noun gate bird present.",
+      "gate": "noun_bird",
+      "agent_inspected": true,
+      "not_joint_reno_teacher": true,
+      "equal_cat_official_blip_mean_context": 0.8184511111111114
+    },
+    {
+      "prompt_id": "color_val:12",
+      "text": "a red bear and a brown book",
+      "verdict": "PASS",
+      "image": "artifacts/reports/equal_cat_clearfeat_decode_180_2026-12-04/campaign/generated/color_val_12_s0_A/k27.png",
+      "read_note": "Red teddy bear with open brown/cream book \u2014 both slots readable.",
+      "agent_inspected": true,
+      "not_joint_reno_teacher": true,
+      "equal_cat_official_blip_mean_context": 0.8184511111111114
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "text": "a round cookie and a square tin",
+      "verdict": "FAIL-CLOSED",
+      "image": "artifacts/reports/equal_cat_clearfeat_decode_180_2026-12-04/campaign/generated/shape_val_83_s0_A/k10.png",
+      "read_note": "Round cookies present; metal trays rectangular \u2260 square tin. Noun gate tin fail.",
+      "gate": "noun_tin",
+      "agent_inspected": true,
+      "not_joint_reno_teacher": true,
+      "equal_cat_official_blip_mean_context": 0.8184511111111114
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "text": "a pyramidal mountain and a conical volcano",
+      "verdict": "SOFT-PASS",
+      "image": "artifacts/reports/equal_cat_clearfeat_decode_180_2026-12-04/campaign_ideab/generated/shape_val_181_s0_B/k26.png",
+      "read_note": "Multiple crater cones/volcanoes clear; pyramidal mountain soft. Idea B.",
+      "gate": "noun_volcano",
+      "agent_inspected": true,
+      "not_joint_reno_teacher": true,
+      "equal_cat_official_blip_mean_context": 0.8184511111111114
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "text": "The big elephant and the small mouse made an unlikely pair.",
+      "verdict": "FAIL-CLOSED",
+      "image": "artifacts/reports/equal_cat_clearfeat_decode_180_2026-12-04/campaign_ideab/generated/shape_val_297_s0_B/k01.png",
+      "read_note": "Elephant clear; small animal warthog/pig \u2260 mouse despite high local \u0394.",
+      "agent_inspected": true,
+      "not_joint_reno_teacher": true,
+      "equal_cat_official_blip_mean_context": 0.8184511111111114
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "text": "a plastic container and a glass jar",
+      "verdict": "FAIL-CLOSED",
+      "image": "artifacts/reports/equal_cat_clearfeat_decode_180_2026-12-04/campaign_ideab/generated/texture_val_30_s0_B/k10.png",
+      "read_note": "Glass jar clear; plastic container missing (thimbles/garlic).",
+      "agent_inspected": true,
+      "not_joint_reno_teacher": true,
+      "equal_cat_official_blip_mean_context": 0.8184511111111114
+    }
+  ],
+  "verdict_counts": {
+    "PASS": 2,
+    "FAIL-CLOSED": 3,
+    "SOFT-PASS": 1
+  }
+}
