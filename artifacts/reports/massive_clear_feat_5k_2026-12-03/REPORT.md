@@ -1,13 +1,13 @@
 # Massive clear-feat campaign report
 
-Updated: 2026-12-04T05:36:25.400078+00:00
+Updated: 2026-12-04T06:06:29.408551+00:00
 Idea: `A`
 
 ## Live counts
-- successes: **2885** / 2000 (train=2885, val=195) [retarget]
-- majors (Δ≥0.20): 1955 (train=1825, val=130)
-- attempts: 6552 (errors=354)
-- last: `A|texture_train:168|stream2|N8` success=False Δ=0.02973706999999981 wall=17.237443208694458s
+- successes: **2953** / 2000 (train=2953, val=195) [retarget]
+- majors (Δ≥0.20): 1989 (train=1859, val=130)
+- attempts: 6657 (errors=354)
+- last: `A|texture_train:273|stream2|N8` success=True Δ=0.3952116300000001 wall=16.96280598640442s
 
 ## Honesty
 BLIP-rr diagnostic only. Sealed Equal-cat gate remains open until official CompBench Disentangled BLIP-VQA > 0.6135.
