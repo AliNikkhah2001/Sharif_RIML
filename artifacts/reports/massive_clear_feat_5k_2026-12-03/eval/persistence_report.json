@@ -1,46 +1,46 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-04T01:35:54.252183+00:00",
+  "generated_at": "2026-12-04T02:06:00.177955+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
   "ledger_path": "/home/ali/Documents/sharif_riml/artifacts/reports/massive_clear_feat_5k_2026-12-03/ledger.jsonl",
-  "n_ledger_rows": 5724,
+  "n_ledger_rows": 5829,
   "splits": {
     "train": {
       "split": "train",
-      "attempts": 5268,
-      "successes": 2389,
-      "majors": 1507,
-      "success_rate": 0.4534927866362946,
-      "major_rate": 0.2860668185269552,
-      "major_among_successes_rate": 0.6308078694014232,
+      "attempts": 5373,
+      "successes": 2458,
+      "majors": 1555,
+      "success_rate": 0.45747254792480924,
+      "major_rate": 0.2894100130281035,
+      "major_among_successes_rate": 0.6326281529698943,
       "delta_blip_vs_identity": {
-        "mean": 0.19872650657484303,
-        "median": 0.09384667999999985,
-        "n": 4937
+        "mean": 0.1999426131773106,
+        "median": 0.09677721499999997,
+        "n": 5042
       },
       "bootstrap_success_rate": {
-        "n": 5268,
-        "point_estimate": 0.4534927866362946,
+        "n": 5373,
+        "point_estimate": 0.45747254792480924,
         "ci_95": [
-          0.440584662110858,
-          0.4667805618830676
+          0.44425832868043924,
+          0.470500651405174
         ],
         "draws": 2000,
-        "seed": 20266739,
+        "seed": 20262040,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
       "bootstrap_major_rate": {
-        "n": 5268,
-        "point_estimate": 0.2860668185269552,
+        "n": 5373,
+        "point_estimate": 0.2894100130281035,
         "ci_95": [
-          0.2737234244495065,
-          0.2984102126044039
+          0.27749860413176997,
+          0.30187976921645265
         ],
         "draws": 2000,
-        "seed": 20283739,
+        "seed": 20279040,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -51,9 +51,9 @@
           "majors": 699
         },
         "shape": {
-          "attempts": 1620,
-          "successes": 655,
-          "majors": 424
+          "attempts": 1725,
+          "successes": 724,
+          "majors": 472
         },
         "texture": {
           "attempts": 1419,
@@ -80,10 +80,10 @@
         "point_estimate": 0.4276315789473684,
         "ci_95": [
           0.3815789473684211,
-          0.47149122807017546
+          0.4758771929824561
         ],
         "draws": 2000,
-        "seed": 20267452,
+        "seed": 20264171,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -91,11 +91,11 @@
         "n": 456,
         "point_estimate": 0.2850877192982456,
         "ci_95": [
-          0.24342105263157895,
-          0.32456140350877194
+          0.24561403508771928,
+          0.3268092105263155
         ],
         "draws": 2000,
-        "seed": 20284452,
+        "seed": 20281171,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -149,7 +149,7 @@
       },
       {
         "id": "G5_val_major_rate_vs_train",
-        "train_major_rate": 0.2860668185269552,
+        "train_major_rate": 0.2894100130281035,
         "val_major_rate": 0.2850877192982456,
         "ratio_floor": 0.25,
         "pass": true,
@@ -159,8 +159,8 @@
         "id": "G6_val_major_bootstrap_ci_lb_gt_0",
         "pass": true,
         "ci_95": [
-          0.24342105263157895,
-          0.32456140350877194
+          0.24561403508771928,
+          0.3268092105263155
         ],
         "skipped_bootstrap": false
       }
@@ -169,9 +169,9 @@
     "claim_requested": false
   },
   "artifacts": {
-    "ledger_success_rows": 2584,
+    "ledger_success_rows": 2653,
     "missing_success_files": [],
-    "png_under_successes_excl_identity": 2593,
+    "png_under_successes_excl_identity": 2662,
     "artifact_ok": true
   },
   "constants": {
