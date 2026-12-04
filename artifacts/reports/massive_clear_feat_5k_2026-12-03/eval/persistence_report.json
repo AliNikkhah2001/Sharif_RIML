@@ -1,59 +1,59 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-04T11:07:44.327861+00:00",
+  "generated_at": "2026-12-04T11:37:50.328736+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
   "ledger_path": "/home/ali/Documents/sharif_riml/artifacts/reports/massive_clear_feat_5k_2026-12-03/ledger.jsonl",
-  "n_ledger_rows": 7698,
+  "n_ledger_rows": 7803,
   "splits": {
     "train": {
       "split": "train",
-      "attempts": 7241,
-      "successes": 3550,
-      "majors": 2259,
-      "success_rate": 0.4902637757215854,
-      "major_rate": 0.3119734843253694,
-      "major_among_successes_rate": 0.6363380281690141,
+      "attempts": 7346,
+      "successes": 3605,
+      "majors": 2296,
+      "success_rate": 0.4907432616389872,
+      "major_rate": 0.31255104818949087,
+      "major_among_successes_rate": 0.6368932038834951,
       "delta_blip_vs_identity": {
-        "mean": 0.209439393788712,
-        "median": 0.1092695600000001,
-        "n": 6910
+        "mean": 0.20977432064433355,
+        "median": 0.10927296000000009,
+        "n": 7015
       },
       "bootstrap_success_rate": {
-        "n": 7241,
-        "point_estimate": 0.4902637757215854,
+        "n": 7346,
+        "point_estimate": 0.4907432616389872,
         "ci_95": [
-          0.4792121253970446,
-          0.5014500759563596
+          0.47876054995916145,
+          0.5019057990743262
         ],
         "draws": 2000,
-        "seed": 20269964,
+        "seed": 20264260,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
       "bootstrap_major_rate": {
-        "n": 7241,
-        "point_estimate": 0.3119734843253694,
+        "n": 7346,
+        "point_estimate": 0.31255104818949087,
         "ci_95": [
-          0.3013395939787322,
-          0.3223311697279381
+          0.30179689627007894,
+          0.3231690716035938
         ],
         "draws": 2000,
-        "seed": 20286964,
+        "seed": 20281260,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
       "by_category": {
         "color": {
-          "attempts": 2843,
-          "successes": 1413,
-          "majors": 947
+          "attempts": 2929,
+          "successes": 1457,
+          "majors": 977
         },
         "shape": {
-          "attempts": 2279,
-          "successes": 1043,
-          "majors": 677
+          "attempts": 2298,
+          "successes": 1054,
+          "majors": 684
         },
         "texture": {
           "attempts": 2119,
@@ -79,11 +79,11 @@
         "n": 457,
         "point_estimate": 0.4288840262582057,
         "ci_95": [
-          0.38293216630196936,
-          0.474835886214442
+          0.3851203501094092,
+          0.4726477024070022
         ],
         "draws": 2000,
-        "seed": 20261350,
+        "seed": 20264456,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -91,11 +91,11 @@
         "n": 457,
         "point_estimate": 0.2844638949671772,
         "ci_95": [
-          0.24288840262582057,
-          0.32603938730853393
+          0.24502188183807438,
+          0.3239059080962798
         ],
         "draws": 2000,
-        "seed": 20278350,
+        "seed": 20281456,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -149,7 +149,7 @@
       },
       {
         "id": "G5_val_major_rate_vs_train",
-        "train_major_rate": 0.3119734843253694,
+        "train_major_rate": 0.31255104818949087,
         "val_major_rate": 0.2844638949671772,
         "ratio_floor": 0.25,
         "pass": true,
@@ -159,8 +159,8 @@
         "id": "G6_val_major_bootstrap_ci_lb_gt_0",
         "pass": true,
         "ci_95": [
-          0.24288840262582057,
-          0.32603938730853393
+          0.24502188183807438,
+          0.3239059080962798
         ],
         "skipped_bootstrap": false
       }
@@ -169,9 +169,9 @@
     "claim_requested": false
   },
   "artifacts": {
-    "ledger_success_rows": 3746,
+    "ledger_success_rows": 3801,
     "missing_success_files": [],
-    "png_under_successes_excl_identity": 3755,
+    "png_under_successes_excl_identity": 3810,
     "artifact_ok": true
   },
   "constants": {
