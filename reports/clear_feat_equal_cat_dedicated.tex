@@ -1,0 +1,31 @@
+\documentclass[11pt,letterpaper,twocolumn]{article}
+\newcommand{\variantnumber}{CF}
+\newcommand{\variantlabel}{Clear-feat Equal-cat study}
+\usepackage{layout-common}
+\usepackage{caption}
+\usepackage{graphicx}
+\geometry{left=0.28in,right=0.28in,top=0.28in,bottom=0.32in,headheight=14pt,headsep=5pt,includeheadfoot}
+\definecolor{accent}{RGB}{20,70,55}
+\setlength{\columnsep}{0.22in}
+\raggedbottom
+\usepackage{titlesec}
+\titleformat{\section}{\normalsize\bfseries\color{accent}}{\thesection}{0.45em}{}
+\titleformat{\subsection}{\small\bfseries}{\thesubsection}{0.4em}{}
+\renewcommand{\reporttitle}{%
+  {\color{accent}\large\bfseries Clear-feat Best-of-$N$ Equal-cat study\par}\vspace{0.35em}
+  {\LARGE\bfseries Inference-time seed search for compositional binding\par}
+  \vspace{0.45em}{\small Dedicated report \quad | \quad 2026-12-04 \quad | \quad Measured artifacts only\par}
+  \vspace{0.4em}
+  \par\noindent\fcolorbox{accent}{accent!6}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\small
+  \textbf{Headline (official CompBench BLIP-VQA).}
+  Clear-feat BoN Equal-cat mean $\mathbf{0.818}$ (color $0.876$, shape $0.801$, texture $0.778$)
+  versus sealed random $\mathbf{0.6135}$, teacher $0.7427$, M1 $0.5890$, M2 $0.5881$ (\texttt{vqav9}).
+  Protocol fence: this is \emph{not} joint four-reward ReNO amortization; Read audit still required for promotion.
+  }}\par\vspace{0.5em}
+}
+\fancyhead[L]{\small\textsc{Clear-feat Equal-cat}}
+\fancyhead[R]{\small\textsc{2026-12-04}}
+\begin{document}
+\twocolumn[\reporttitle]
+\input{results/clear_feat_equal_cat_dedicated_body_2026-12-04}
+\end{document}

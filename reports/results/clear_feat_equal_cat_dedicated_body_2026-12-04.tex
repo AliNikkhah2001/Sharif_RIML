@@ -1,0 +1,236 @@
+\section{Scope, honesty fence, and claims}
+\label{sec:cf-scope}
+This dedicated report documents the \textbf{clear-feat} inference-time campaign on frozen SD-Turbo:
+sample $N$ initial noises, CLIP shortlist, Disentangled-style BLIP slot-product selection versus the identity seed, then---on a fixed 15-prompt$\times$12-seed Equal-cat grid---official CompBench BLIP-VQA~\cite{huang2023t2icompbench}.
+Primary measured claim (sealed scorer stdout):
+\[
+\begin{aligned}
+S_{\mathrm{color}}&=0.8764,\quad
+S_{\mathrm{shape}}=0.8014,\quad
+S_{\mathrm{texture}}=0.7775,\\
+S_{\mathrm{Equal\text{-}cat}}&=\tfrac13\sum_c S_c=\mathbf{0.8185}.
+\end{aligned}
+\]
+Baselines from the audited \texttt{vqav9} export (\path{artifacts/kaggle_vqa_v9_primary/vqa_summary.json}): random $0.6135$, teacher $0.7427$, M1 $0.5890$, M2 $0.5881$ (M3 soft-failed / omitted).
+Thus clear-feat BoN \textbf{beats random and both amortized mappers on Equal-cat}, and also exceeds the teacher \emph{reference mean} under this decode policy.
+
+\paragraph{What we do \emph{not} claim.}
+(i)~Clear-feat is \textbf{not} joint four-reward ReNO teacher amortization~\cite{eyring2024reno};
+(ii)~local bank BLIP slot-product is tagged \texttt{not\_equal\_cat\_blip} until the official CUDA scorer runs;
+(iii)~agent Read on noun-gate ids is mixed (bird PASS, volcano SOFT, tin/mouse/container FAIL-CLOSED)---numeric Equal-cat$>0.6135$ does not by itself license unrestricted promotion;
+(iv)~train-quota toward $5000$ bank successes was still open at writing ($\sim$2700+; live ledger).
+
+\section{Related work and problem framing}
+\label{sec:cf-related}
+\paragraph{Compositional T2I evaluation.}
+T2I-CompBench~\cite{huang2023t2icompbench} isolates attribute binding (color/shape/texture), relationships, and complex prompts, and advocates Disentangled BLIP-VQA: decompose a prompt into object--attribute questions and aggregate BLIP ``yes'' probabilities rather than a single CLIP score.
+\paragraph{Inference-time noise optimization.}
+ReNO~\cite{eyring2024reno} optimizes the initial Gaussian noise of one-step generators with differentiable rewards (often $\sim$50 steps), improving CompBench/GenEval without fine-tuning $G_\theta$.
+Our teacher path follows that spirit; clear-feat instead performs \emph{discrete} Best-of-$N$ search with a BLIP product proxy---no backprop through $G$.
+\paragraph{Amortized mappers M1--M3.}
+Project mappers try to regress or generate ReNO-optimized latents from $(p,z)$.
+Audited Equal-cat results show M1/M2 \textbf{below random}, consistent with collapse toward identity under latent-MSE supervision (settled falsification in project notes).
+
+\section{Method: clear-feat Best-of-$N$}
+\label{sec:cf-method}
+\subsection{Generator and candidate set}
+Let $G$ be frozen SD-Turbo (FP16) and $p$ a CompBench prompt with attribute slots $\{s_1,\ldots,s_m\}$ (typically $m{=}2$).
+Draw seeds $k=0,\ldots,N{-}1$ with $k{=}0$ the \textbf{identity} seed:
+\[
+x_k = G(z_k, p),\qquad z_k\sim\mathcal N(0,I)\ \text{via seed }k.
+\]
+Default bank settings: $N{=}8$, shortlist $K{=}8$; Equal-cat decode: $N{=}32$, streams$=$12 (seed index).
+
+\subsection{CLIP shortlist}
+For each candidate compute noun CLIP similarities $c_{k,i}=\mathrm{CLIP}(x_k,s_i)$ and product $P^{\mathrm{CLIP}}_k=\prod_i c_{k,i}$.
+Retain identity plus the top shortlist by $P^{\mathrm{CLIP}}$ (H2 falsified shortlist$4$ vs $8$: Tier-A mean $\Delta$ drop $\approx 0.088$).
+
+\subsection{Disentangled-style BLIP slot product (local proxy)}
+On the shortlist, query BLIP-VQA-style slot scores $b_{k,i}\in[0,1]$ for each slot phrase $s_i$ and define
+\begin{equation}
+\label{eq:blip-product}
+P^{\mathrm{BLIP}}_k=\prod_{i=1}^{m} b_{k,i},\qquad
+\Delta_k = P^{\mathrm{BLIP}}_k - P^{\mathrm{BLIP}}_0.
+\end{equation}
+Tier-A success (bank labeling) requires $k^\star\neq 0$, $\Delta_{k^\star}\ge \delta_{\min}$ (default $0.05$), and $\min_i b_{k^\star,i}\ge \tau$ (default $0.55$).
+Majors use a higher $\Delta$ threshold ($\approx 0.5$) for curation.
+
+\subsection{Selection rule}
+\[
+k^\star=\arg\max_{k\in\mathrm{shortlist}} P^{\mathrm{BLIP}}_k.
+\]
+Idea~A uses stock CompBench text for generation and scoring.
+Idea~B (narrow) replaces \emph{generation} text with an overlay \texttt{gen\_text} while scoring original slots (volcano / mouse / container hard ids).
+
+\subsection{Official Equal-cat aggregation}
+For category $c\in\{\mathrm{color},\mathrm{shape},\mathrm{texture}\}$, CompBench BLIP-VQA returns a mean over the $5$ prompts$\times 12$ seeds ($60$ images).
+Equal-cat is the unweighted mean of the three category means~\cite{huang2023t2icompbench}:
+\begin{equation}
+\label{eq:equal-cat}
+S_{\mathrm{Equal\text{-}cat}}=\frac{S_{\mathrm{color}}+S_{\mathrm{shape}}+S_{\mathrm{texture}}}{3}.
+\end{equation}
+We ran the audited checkout script \texttt{BLIP\_vqa.py} (\texttt{--np\_num 8}) on adapter dirs staged from the streams$=$12 campaign.
+
+\section{Dataset and artifacts}
+\label{sec:cf-data}
+\paragraph{Prompt bank.}
+CompBench Color/Shape/Texture lines with project 90/15/15 prompt-disjoint splits; Equal-cat grid fixes $15$ val prompts$\times 12$ seeds ($180$ PNGs) from \path{artifacts/equal_cat_blip_vqa_followon/seed_grid.json}.
+\paragraph{Local clear-feat bank.}
+Live out dir \path{artifacts/reports/massive_clear_feat_5k_2026-12-03/}: ledger JSONL, successes PNGs, Tier-B Read audits, persistence eval.
+At last push during this report: train-quota successes $\sim$2700+/5000 target; val successes $195$ with persistence diagnostic \texttt{supported}.
+\paragraph{Equal-cat decode pack.}
+\path{artifacts/reports/equal_cat_clearfeat_decode_180_2026-12-04/}: campaign ledgers (Idea A $144$ + Idea B $36$ attempts), adapter manifests, official BLIP stdout, Read audit JSON, \texttt{SCORE\_ATTEMPT.json}.
+
+\section{Ideas explored: keep, kill, narrow}
+\label{sec:cf-ideas}
+\begin{itemize}\setlength{\itemsep}{0.12em}\small
+\item \textbf{Keep --- Idea A.} Stock text BoN; scales bank; val persistence supported.
+\item \textbf{Keep --- H1 $N{=}8\to 32$.} Hard panel Read PASS+SOFT $1/15\to 9/15$.
+\item \textbf{Keep (narrow) --- Idea B overlays.} Volcano: A $\Delta{\approx}0\to$B $\Delta{>}0$ (Read SOFT). Container: A$\sim$0.12$\to$B$\sim$0.31 but still not Tier-A (Read FAIL). Mouse: high $\Delta$, Read FAIL (warthog$\neq$mouse).
+\item \textbf{Keep --- H4 slot parser expand.} Unlocked residual CompBench texts previously stuck at ``cannot derive slots''.
+\item \textbf{Kill --- H2 shortlist $4$.} Worse Tier-A mean $\Delta$ than shortlist $8$.
+\item \textbf{Kill --- T1 texture $N{=}32$ identity-tied panel.} $0/6$ Tier-A.
+\item \textbf{Kill / fence --- triangular Idea B as general geometry fix.} Synonym shapes; Read FAIL-CLOSED.
+\item \textbf{Kill --- supervised latent-MSE / HyperNoise / M2 prior-mean.} $\approx$identity; Equal-cat below random (settled).
+\item \textbf{Kill --- ImageReward-only TTO as CompBench path.} Raises IR; often fails binding nouns.
+\end{itemize}
+
+\section{Sealed evaluation vs M1 / M2 / teacher / random}
+\label{sec:cf-sealed}
+{\centering\scriptsize
+\resizebox{\linewidth}{!}{\input{results/auto/clear_feat_vs_mappers_equal_cat.tex}}
+\par}
+\captionof{table}{Official Equal-cat comparison. Random/teacher/M1/M2 from \texttt{vqav9}; clear-feat from 2026-12-04 BLIP\_vqa stdout on staged adapters. M3 omitted (soft-fail).}
+\label{tab:cf-vs-m}
+
+\paragraph{Interpretation.}
+M1/M2 fail to beat random on Equal-cat despite train-side latent fits---evidence that amortizing $z^\star$ under MSE does not transfer binding.
+Clear-feat does not learn a mapper; it spends compute at inference to pick a better seed under a binding-aligned score~\eqref{eq:blip-product}--\eqref{eq:equal-cat}.
+Relative lifts vs random: $+0.205$ Equal-cat absolute; vs M1: $+0.229$.
+Vs teacher reference: $+0.076$ under this BoN policy (teacher is joint ReNO, not the same decode).
+
+\section{Where it works and struggles (by class)}
+\label{sec:cf-classes}
+\paragraph{Color.}
+Best behaved: separable ``a \{\textit{adj}\} \{\textit{noun}\} and a \{\textit{adj}\} \{\textit{noun}\}'' prompts; official $S_{\mathrm{color}}=0.876$.
+Read PASS examples: brown bird + blue bear; red bear + brown book; blue jay + green parrot (bank).
+\paragraph{Shape.}
+Official $0.801$ is high, but metric--Read gap is largest here: BLIP may reward near-synonym geometry (rectangular tray vs square tin; warthog vs mouse) while humans reject.
+\paragraph{Texture.}
+Official $0.778$; material pairs often identity-tied (T1). Dual vessels (plastic container + glass jar) remain a hard fail under Read despite Idea~B $\Delta$ gains.
+\paragraph{Sentence-like / rare nouns.}
+Lower Tier-A rates; among majors, Read can still pass when both nouns appear (surreal scale OK).
+
+\section{Equal-cat prompt-level BoN diagnostics}
+\label{sec:cf-prompts}
+Local $\Delta$ on the $12$-seed decode (not official per-image VQA; bank proxy):
+{\scriptsize
+\input{results/auto/clear_feat_eqcat_prompt_deltas.tex}
+}
+\captionof{table}{Per-prompt clear-feat BoN on Equal-cat grid (streams$=$12, $N{=}32$). Succ.\ counts Tier-A bank criteria; $\Delta$ is BLIP product vs identity.}
+\label{tab:cf-prompts}
+
+Notable: \texttt{texture\_val:30} has $0/12$ Tier-A successes (max $\Delta\approx 0.31$); \texttt{shape\_val:297} has high mean $\Delta$ yet Read FAIL on mouse; \texttt{color\_val:136} strong mean/max $\Delta$ with Read PASS.
+
+\section{Qualitative gallery with captions}
+\label{sec:cf-gallery}
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_equal_cat_2026-12-04/color_val_136.png}\\
+{\scriptsize \texttt{color\_val:136} PASS --- brown bird + blue bear.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_equal_cat_2026-12-04/color_val_12.png}\\
+{\scriptsize \texttt{color\_val:12} PASS --- red bear + brown book.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_equal_cat_2026-12-04/color_train_69.png}\\
+{\scriptsize \texttt{color\_train:69} PASS --- blue cat in yellow bowl.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_equal_cat_2026-12-04/color_val_213.png}\\
+{\scriptsize \texttt{color\_val:213} PASS --- blue jay + green parrot.}
+\end{minipage}
+\caption{Color wins: both attribute--noun slots visible under agent Read.}
+\label{fig:cf-color}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\if@twocolumn\begin{figure*}[t]\else\begin{figure}[t]\fi
+\centering
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_equal_cat_2026-12-04/shape_val_181.png}\\
+{\scriptsize \texttt{shape\_val:181} SOFT --- Idea~B crater cones.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_equal_cat_2026-12-04/shape_val_83.png}\\
+{\scriptsize \texttt{shape\_val:83} FAIL --- cookies OK; trays$\neq$square tin.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_equal_cat_2026-12-04/shape_val_297.png}\\
+{\scriptsize \texttt{shape\_val:297} FAIL --- elephant OK; pig$\neq$mouse.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/clear_feat_equal_cat_2026-12-04/texture_val_30.png}\\
+{\scriptsize \texttt{texture\_val:30} FAIL --- jar OK; plastic container missing.}
+\end{minipage}
+\caption{Shape/texture discrepancies: official scores can rise while Read rejects synonym or missing nouns.}
+\label{fig:cf-hard}
+\if@twocolumn\end{figure*}\else\end{figure}\fi
+
+\paragraph{What we learn.}
+(1)~Color binding is the most visually checkable---metric and Read track better.
+(2)~BLIP product is a useful \emph{search} objective but imperfect \emph{verifier}: it can credit near-miss nouns.
+(3)~Idea~B helps when the failure mode is under-specified geometry (volcano craters), not when the model substitutes a different animal/object class (mouse/container).
+(4)~Amortized MSE mappers cannot exploit the same test-time search budget; that is the core reason clear-feat wins Equal-cat while M1/M2 lose to random.
+
+\section{Future work}
+\label{sec:cf-future}
+\begin{enumerate}\setlength{\itemsep}{0.12em}\small
+\item \textbf{Joint ReNO teacher decode} (50-pt / 49 updates) on the same 180 grid; compare apples-to-apples with clear-feat.
+\item \textbf{Read-gated selection:} reject candidates that fail noun checks (external VLM or human) before committing $k^\star$.
+\item \textbf{Stronger Idea B only on verified clusters} (volcano-style); never generalize overlays blindly.
+\item \textbf{Finish $\ge 5000$ Tier-A bank} and publish the clean gallery DB with hashes.
+\item \textbf{Distill BoN winners} into a mapper that predicts residuals \emph{in score space} or few-step correction---avoid pure $z^\star$ MSE.
+\item \textbf{Texture dual-material curriculum} (container/jar, tire/bottle) with explicit material classifiers.
+\item \textbf{Reproduce Equal-cat} on independent GPU/account; pin CompBench revision hashes (restore audited \texttt{vqa.yaml}).
+\end{enumerate}
+
+\section{Reproducibility pointers}
+\label{sec:cf-repro}
+\begin{itemize}\setlength{\itemsep}{0.1em}\scriptsize
+\item Score JSON: \path{artifacts/reports/equal_cat_clearfeat_decode_180_2026-12-04/SCORE_ATTEMPT.json}
+\item Read audit: \path{.../READ_AUDIT_NOUN_GATE.json}
+\item Mapper baselines: \path{artifacts/kaggle_vqa_v9_primary/vqa_summary.json}
+\item Decode entry: \path{src/equal_cat_clearfeat_decode_180.py}; bank: \path{src/massive_clear_feat_campaign.py}
+\item This PDF source: \path{reports/clear_feat_equal_cat_dedicated.tex}
+\end{itemize}
+
+\begin{thebibliography}{9}
+\bibitem{huang2023t2icompbench}
+K.~Huang, K.~Sun, E.~Xie, Z.~Li, and X.~Liu.
+\newblock T2I-CompBench: A comprehensive benchmark for open-world compositional text-to-image generation.
+\newblock In \emph{NeurIPS Datasets and Benchmarks}, 2023.
+\newblock \url{https://karine-h.github.io/T2I-CompBench/}.
+
+\bibitem{eyring2024reno}
+L.~Eyring, S.~Karthik, K.~Roth, A.~Dosovitskiy, and Z.~Akata.
+\newblock ReNO: Enhancing one-step text-to-image models through reward-based noise optimization.
+\newblock In \emph{NeurIPS}, 2024.
+\newblock arXiv:2406.04312.
+
+\bibitem{li2022blip}
+J.~Li, D.~Li, C.~Xiong, and S.~Hoi.
+\newblock BLIP: Bootstrapping language-image pre-training for unified vision-language understanding and generation.
+\newblock In \emph{ICML}, 2022.
+
+\bibitem{rombach2022sd}
+R.~Rombach, A.~Blattmann, D.~Lorenz, P.~Esser, and B.~Ommer.
+\newblock High-resolution image synthesis with latent diffusion models.
+\newblock In \emph{CVPR}, 2022.
+
+\bibitem{sauer2023sdturbo}
+A.~Sauer, D.~Lorenz, A.~Blattmann, and R.~Rombach.
+\newblock Adversarial diffusion distillation (SD-Turbo).
+\newblock arXiv:2311.17042, 2023.
+\end{thebibliography}
