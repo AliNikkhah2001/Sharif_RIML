@@ -1,46 +1,46 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-04T11:37:50.328736+00:00",
+  "generated_at": "2026-12-04T12:07:56.336577+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
   "ledger_path": "/home/ali/Documents/sharif_riml/artifacts/reports/massive_clear_feat_5k_2026-12-03/ledger.jsonl",
-  "n_ledger_rows": 7803,
+  "n_ledger_rows": 7909,
   "splits": {
     "train": {
       "split": "train",
-      "attempts": 7346,
-      "successes": 3605,
-      "majors": 2296,
-      "success_rate": 0.4907432616389872,
-      "major_rate": 0.31255104818949087,
-      "major_among_successes_rate": 0.6368932038834951,
+      "attempts": 7452,
+      "successes": 3681,
+      "majors": 2347,
+      "success_rate": 0.4939613526570048,
+      "major_rate": 0.3149490069779925,
+      "major_among_successes_rate": 0.6375984786742733,
       "delta_blip_vs_identity": {
-        "mean": 0.20977432064433355,
-        "median": 0.10927296000000009,
-        "n": 7015
+        "mean": 0.21043124582923747,
+        "median": 0.11104102000000005,
+        "n": 7121
       },
       "bootstrap_success_rate": {
-        "n": 7346,
-        "point_estimate": 0.4907432616389872,
+        "n": 7452,
+        "point_estimate": 0.4939613526570048,
         "ci_95": [
-          0.47876054995916145,
-          0.5019057990743262
+          0.4825550187869028,
+          0.5055052334943639
         ],
         "draws": 2000,
-        "seed": 20264260,
+        "seed": 20267658,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
       "bootstrap_major_rate": {
-        "n": 7346,
-        "point_estimate": 0.31255104818949087,
+        "n": 7452,
+        "point_estimate": 0.3149490069779925,
         "ci_95": [
-          0.30179689627007894,
-          0.3231690716035938
+          0.30434782608695654,
+          0.32608695652173914
         ],
         "draws": 2000,
-        "seed": 20281260,
+        "seed": 20284658,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -51,9 +51,9 @@
           "majors": 977
         },
         "shape": {
-          "attempts": 2298,
-          "successes": 1054,
-          "majors": 684
+          "attempts": 2404,
+          "successes": 1130,
+          "majors": 735
         },
         "texture": {
           "attempts": 2119,
@@ -79,11 +79,11 @@
         "n": 457,
         "point_estimate": 0.4288840262582057,
         "ci_95": [
-          0.3851203501094092,
-          0.4726477024070022
+          0.38293216630196936,
+          0.474835886214442
         ],
         "draws": 2000,
-        "seed": 20264456,
+        "seed": 20266707,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -91,11 +91,11 @@
         "n": 457,
         "point_estimate": 0.2844638949671772,
         "ci_95": [
-          0.24502188183807438,
-          0.3239059080962798
+          0.24070021881838075,
+          0.3282275711159737
         ],
         "draws": 2000,
-        "seed": 20281456,
+        "seed": 20283707,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -149,7 +149,7 @@
       },
       {
         "id": "G5_val_major_rate_vs_train",
-        "train_major_rate": 0.31255104818949087,
+        "train_major_rate": 0.3149490069779925,
         "val_major_rate": 0.2844638949671772,
         "ratio_floor": 0.25,
         "pass": true,
@@ -159,8 +159,8 @@
         "id": "G6_val_major_bootstrap_ci_lb_gt_0",
         "pass": true,
         "ci_95": [
-          0.24502188183807438,
-          0.3239059080962798
+          0.24070021881838075,
+          0.3282275711159737
         ],
         "skipped_bootstrap": false
       }
@@ -169,9 +169,9 @@
     "claim_requested": false
   },
   "artifacts": {
-    "ledger_success_rows": 3801,
+    "ledger_success_rows": 3877,
     "missing_success_files": [],
-    "png_under_successes_excl_identity": 3810,
+    "png_under_successes_excl_identity": 3886,
     "artifact_ok": true
   },
   "constants": {
