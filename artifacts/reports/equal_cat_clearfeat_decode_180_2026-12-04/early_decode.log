@@ -1,0 +1,408 @@
+/home/ali/.local/lib/python3.14/site-packages/torch/jit/_serialization.py:170: FutureWarning: `torch.jit.load` is not supported in Python 3.14+ and may break. Please switch to `torch.export`.
+  warnings.warn(
+sd_clip_ready
+/home/ali/Documents/sharif_riml/.venv/lib/python3.14/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 372/372 [00:00<00:00, 18112.69it/s]
+Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  9.46it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 26.89it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 24.19it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+prompt A|texture_val:15|stream0|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream0|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 0, "val_success": 0, "wall_sec": 36.05131769180298, "error": null}
+prompt A|texture_val:72|stream0|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream0|N32", "success": true, "major": true, "delta": 0.8247051500000001, "n_success": 0, "n_success_total": 1, "val_success": 1, "wall_sec": 28.18306016921997, "error": null}
+prompt A|texture_val:132|stream0|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream0|N32", "success": true, "major": false, "delta": 0.1132633099999999, "n_success": 0, "n_success_total": 2, "val_success": 2, "wall_sec": 28.263981580734253, "error": null}
+prompt A|texture_val:207|stream0|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream0|N32", "success": false, "major": false, "delta": 0.02536833000000016, "n_success": 0, "n_success_total": 2, "val_success": 2, "wall_sec": 35.94366407394409, "error": null}
+prompt A|color_val:12|stream0|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream0|N32", "success": true, "major": false, "delta": 0.1468258400000001, "n_success": 0, "n_success_total": 3, "val_success": 3, "wall_sec": 28.938354969024658, "error": null}
+prompt A|color_val:134|stream0|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream0|N32", "success": true, "major": true, "delta": 0.77324028, "n_success": 0, "n_success_total": 4, "val_success": 4, "wall_sec": 28.60017728805542, "error": null}
+prompt A|color_val:136|stream0|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream0|N32", "success": true, "major": true, "delta": 0.9279956699999999, "n_success": 0, "n_success_total": 5, "val_success": 5, "wall_sec": 27.885919094085693, "error": null}
+prompt A|color_val:193|stream0|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream0|N32", "success": false, "major": false, "delta": 0.014278960000000063, "n_success": 0, "n_success_total": 5, "val_success": 5, "wall_sec": 31.019307613372803, "error": null}
+prompt A|color_val:281|stream0|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream0|N32", "success": true, "major": false, "delta": 0.14585154, "n_success": 0, "n_success_total": 6, "val_success": 6, "wall_sec": 60.60001540184021, "error": null}
+prompt A|shape_val:83|stream0|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream0|N32", "success": true, "major": true, "delta": 0.63161571, "n_success": 0, "n_success_total": 7, "val_success": 7, "wall_sec": 30.560434103012085, "error": null}
+prompt A|shape_val:91|stream0|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream0|N32", "success": true, "major": false, "delta": 0.08362709000000002, "n_success": 0, "n_success_total": 8, "val_success": 8, "wall_sec": 27.528794050216675, "error": null}
+prompt A|shape_val:96|stream0|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream0|N32", "success": true, "major": true, "delta": 0.21416911000000005, "n_success": 0, "n_success_total": 9, "val_success": 9, "wall_sec": 27.684255599975586, "error": null}
+prompt A|color_val:12|stream1|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream1|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 9, "val_success": 9, "wall_sec": 28.061275482177734, "error": null}
+prompt A|color_val:134|stream1|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream1|N32", "success": true, "major": true, "delta": 0.36502576000000003, "n_success": 0, "n_success_total": 10, "val_success": 10, "wall_sec": 28.451075792312622, "error": null}
+prompt A|color_val:136|stream1|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream1|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 10, "val_success": 10, "wall_sec": 27.720537185668945, "error": null}
+prompt A|color_val:193|stream1|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream1|N32", "success": true, "major": true, "delta": 0.29261524000000005, "n_success": 0, "n_success_total": 11, "val_success": 11, "wall_sec": 27.726621627807617, "error": null}
+prompt A|color_val:281|stream1|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream1|N32", "success": false, "major": false, "delta": 0.023456320000000086, "n_success": 0, "n_success_total": 11, "val_success": 11, "wall_sec": 27.43596625328064, "error": null}
+prompt A|shape_val:83|stream1|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream1|N32", "success": true, "major": true, "delta": 0.70561176, "n_success": 0, "n_success_total": 12, "val_success": 12, "wall_sec": 28.021270275115967, "error": null}
+prompt A|shape_val:91|stream1|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream1|N32", "success": true, "major": true, "delta": 0.9052626699999999, "n_success": 0, "n_success_total": 13, "val_success": 13, "wall_sec": 27.08109402656555, "error": null}
+prompt A|shape_val:96|stream1|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream1|N32", "success": true, "major": false, "delta": 0.13616640000000002, "n_success": 0, "n_success_total": 14, "val_success": 14, "wall_sec": 27.676737308502197, "error": null}
+prompt A|texture_val:15|stream1|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream1|N32", "success": true, "major": false, "delta": 0.09983754, "n_success": 0, "n_success_total": 15, "val_success": 15, "wall_sec": 28.0493426322937, "error": null}
+prompt A|texture_val:72|stream1|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream1|N32", "success": true, "major": false, "delta": 0.12225772000000001, "n_success": 0, "n_success_total": 16, "val_success": 16, "wall_sec": 27.29947805404663, "error": null}
+prompt A|texture_val:132|stream1|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream1|N32", "success": false, "major": false, "delta": 0.03860633999999985, "n_success": 0, "n_success_total": 16, "val_success": 16, "wall_sec": 27.39202046394348, "error": null}
+prompt A|texture_val:207|stream1|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream1|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 16, "val_success": 16, "wall_sec": 27.58529043197632, "error": null}
+prompt A|color_val:12|stream2|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream2|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 16, "val_success": 16, "wall_sec": 28.135422229766846, "error": null}
+prompt A|color_val:134|stream2|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream2|N32", "success": true, "major": false, "delta": 0.09921784999999994, "n_success": 0, "n_success_total": 17, "val_success": 17, "wall_sec": 28.565141439437866, "error": null}
+prompt A|color_val:136|stream2|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream2|N32", "success": true, "major": true, "delta": 0.87334063, "n_success": 0, "n_success_total": 18, "val_success": 18, "wall_sec": 27.48939609527588, "error": null}
+prompt A|color_val:193|stream2|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream2|N32", "success": false, "major": false, "delta": 0.0049727999999999994, "n_success": 0, "n_success_total": 18, "val_success": 18, "wall_sec": 27.430551290512085, "error": null}
+prompt A|color_val:281|stream2|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream2|N32", "success": false, "major": false, "delta": 0.003401020000000088, "n_success": 0, "n_success_total": 18, "val_success": 18, "wall_sec": 27.634209394454956, "error": null}
+prompt A|shape_val:83|stream2|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream2|N32", "success": true, "major": true, "delta": 0.20769231000000005, "n_success": 0, "n_success_total": 19, "val_success": 19, "wall_sec": 27.967938899993896, "error": null}
+prompt A|shape_val:91|stream2|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream2|N32", "success": true, "major": false, "delta": 0.0516374799999999, "n_success": 0, "n_success_total": 20, "val_success": 20, "wall_sec": 27.290218353271484, "error": null}
+prompt A|shape_val:96|stream2|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream2|N32", "success": true, "major": true, "delta": 0.84680287, "n_success": 0, "n_success_total": 21, "val_success": 21, "wall_sec": 27.933904886245728, "error": null}
+prompt A|texture_val:15|stream2|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream2|N32", "success": true, "major": false, "delta": 0.07046671999999998, "n_success": 0, "n_success_total": 22, "val_success": 22, "wall_sec": 27.80098056793213, "error": null}
+prompt A|texture_val:72|stream2|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream2|N32", "success": false, "major": false, "delta": 0.03812245000000014, "n_success": 0, "n_success_total": 22, "val_success": 22, "wall_sec": 27.48646569252014, "error": null}
+prompt A|texture_val:132|stream2|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream2|N32", "success": false, "major": false, "delta": 0.03243863999999996, "n_success": 0, "n_success_total": 22, "val_success": 22, "wall_sec": 27.562132120132446, "error": null}
+prompt A|texture_val:207|stream2|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream2|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 22, "val_success": 22, "wall_sec": 27.446892261505127, "error": null}
+prompt A|color_val:12|stream3|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream3|N32", "success": true, "major": true, "delta": 0.2909681599999998, "n_success": 0, "n_success_total": 23, "val_success": 23, "wall_sec": 28.02575135231018, "error": null}
+prompt A|color_val:134|stream3|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream3|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 23, "val_success": 23, "wall_sec": 28.32919478416443, "error": null}
+prompt A|color_val:136|stream3|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream3|N32", "success": true, "major": true, "delta": 0.8620765799999999, "n_success": 0, "n_success_total": 24, "val_success": 24, "wall_sec": 27.852028131484985, "error": null}
+prompt A|color_val:193|stream3|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream3|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 24, "val_success": 24, "wall_sec": 27.528751373291016, "error": null}
+prompt A|color_val:281|stream3|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream3|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 24, "val_success": 24, "wall_sec": 27.386428117752075, "error": null}
+prompt A|shape_val:83|stream3|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream3|N32", "success": true, "major": false, "delta": 0.05699113999999994, "n_success": 0, "n_success_total": 25, "val_success": 25, "wall_sec": 28.014589071273804, "error": null}
+prompt A|shape_val:91|stream3|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream3|N32", "success": false, "major": false, "delta": 0.015315259999999942, "n_success": 0, "n_success_total": 25, "val_success": 25, "wall_sec": 27.368178367614746, "error": null}
+prompt A|shape_val:96|stream3|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream3|N32", "success": true, "major": true, "delta": 0.8590958999999999, "n_success": 0, "n_success_total": 26, "val_success": 26, "wall_sec": 27.57453417778015, "error": null}
+prompt A|texture_val:15|stream3|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream3|N32", "success": true, "major": true, "delta": 0.7146904900000001, "n_success": 0, "n_success_total": 27, "val_success": 27, "wall_sec": 28.194756984710693, "error": null}
+prompt A|texture_val:72|stream3|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream3|N32", "success": false, "major": false, "delta": 0.01646651999999993, "n_success": 0, "n_success_total": 27, "val_success": 27, "wall_sec": 27.751259088516235, "error": null}
+prompt A|texture_val:132|stream3|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream3|N32", "success": true, "major": false, "delta": 0.0835731500000001, "n_success": 0, "n_success_total": 28, "val_success": 28, "wall_sec": 27.462013959884644, "error": null}
+prompt A|texture_val:207|stream3|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream3|N32", "success": false, "major": false, "delta": 0.03401844999999992, "n_success": 0, "n_success_total": 28, "val_success": 28, "wall_sec": 28.061333417892456, "error": null}
+prompt A|color_val:12|stream4|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream4|N32", "success": true, "major": true, "delta": 0.7365786099999999, "n_success": 0, "n_success_total": 29, "val_success": 29, "wall_sec": 28.54771590232849, "error": null}
+prompt A|color_val:134|stream4|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream4|N32", "success": true, "major": true, "delta": 0.8513019000000001, "n_success": 0, "n_success_total": 30, "val_success": 30, "wall_sec": 29.43852734565735, "error": null}
+prompt A|color_val:136|stream4|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream4|N32", "success": true, "major": true, "delta": 0.94846485, "n_success": 0, "n_success_total": 31, "val_success": 31, "wall_sec": 30.379173755645752, "error": null}
+prompt A|color_val:193|stream4|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream4|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 31, "val_success": 31, "wall_sec": 30.91045880317688, "error": null}
+prompt A|color_val:281|stream4|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream4|N32", "success": true, "major": true, "delta": 0.4045851400000001, "n_success": 0, "n_success_total": 32, "val_success": 32, "wall_sec": 28.27907705307007, "error": null}
+prompt A|shape_val:83|stream4|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream4|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 32, "val_success": 32, "wall_sec": 28.160417318344116, "error": null}
+prompt A|shape_val:91|stream4|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream4|N32", "success": true, "major": false, "delta": 0.060666079999999956, "n_success": 0, "n_success_total": 33, "val_success": 33, "wall_sec": 27.999774932861328, "error": null}
+prompt A|shape_val:96|stream4|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream4|N32", "success": true, "major": true, "delta": 0.41649875999999986, "n_success": 0, "n_success_total": 34, "val_success": 34, "wall_sec": 27.93789315223694, "error": null}
+prompt A|texture_val:15|stream4|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream4|N32", "success": false, "major": false, "delta": 0.045258259999999995, "n_success": 0, "n_success_total": 34, "val_success": 34, "wall_sec": 27.674477338790894, "error": null}
+prompt A|texture_val:72|stream4|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream4|N32", "success": false, "major": false, "delta": 0.018337669999999973, "n_success": 0, "n_success_total": 34, "val_success": 34, "wall_sec": 29.891829252243042, "error": null}
+prompt A|texture_val:132|stream4|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream4|N32", "success": false, "major": false, "delta": 0.020084099999999938, "n_success": 0, "n_success_total": 34, "val_success": 34, "wall_sec": 37.48551297187805, "error": null}
+prompt A|texture_val:207|stream4|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream4|N32", "success": false, "major": false, "delta": 0.017741619999999902, "n_success": 0, "n_success_total": 34, "val_success": 34, "wall_sec": 37.32974910736084, "error": null}
+prompt A|color_val:12|stream5|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream5|N32", "success": true, "major": true, "delta": 0.4073708200000001, "n_success": 0, "n_success_total": 35, "val_success": 35, "wall_sec": 28.994069576263428, "error": null}
+prompt A|color_val:134|stream5|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream5|N32", "success": true, "major": true, "delta": 0.7444719200000001, "n_success": 0, "n_success_total": 36, "val_success": 36, "wall_sec": 28.638150930404663, "error": null}
+prompt A|color_val:136|stream5|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream5|N32", "success": true, "major": true, "delta": 0.9202714000000001, "n_success": 0, "n_success_total": 37, "val_success": 37, "wall_sec": 27.942220449447632, "error": null}
+prompt A|color_val:193|stream5|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream5|N32", "success": true, "major": true, "delta": 0.71924406, "n_success": 0, "n_success_total": 38, "val_success": 38, "wall_sec": 27.53068232536316, "error": null}
+prompt A|color_val:281|stream5|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream5|N32", "success": true, "major": false, "delta": 0.12604801999999993, "n_success": 0, "n_success_total": 39, "val_success": 39, "wall_sec": 27.82317042350769, "error": null}
+prompt A|shape_val:83|stream5|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream5|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 39, "val_success": 39, "wall_sec": 28.09180998802185, "error": null}
+prompt A|shape_val:91|stream5|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream5|N32", "success": false, "major": false, "delta": 0.011413039999999985, "n_success": 0, "n_success_total": 39, "val_success": 39, "wall_sec": 28.04990839958191, "error": null}
+prompt A|shape_val:96|stream5|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream5|N32", "success": true, "major": true, "delta": 0.5188278900000001, "n_success": 0, "n_success_total": 40, "val_success": 40, "wall_sec": 28.35805320739746, "error": null}
+prompt A|texture_val:15|stream5|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream5|N32", "success": false, "major": false, "delta": 0.041983799999999905, "n_success": 0, "n_success_total": 40, "val_success": 40, "wall_sec": 28.45853090286255, "error": null}
+prompt A|texture_val:72|stream5|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream5|N32", "success": true, "major": true, "delta": 0.90976105, "n_success": 0, "n_success_total": 41, "val_success": 41, "wall_sec": 28.12895917892456, "error": null}
+prompt A|texture_val:132|stream5|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream5|N32", "success": true, "major": false, "delta": 0.06763986, "n_success": 0, "n_success_total": 42, "val_success": 42, "wall_sec": 27.73673701286316, "error": null}
+prompt A|texture_val:207|stream5|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream5|N32", "success": true, "major": true, "delta": 0.43875856, "n_success": 0, "n_success_total": 43, "val_success": 43, "wall_sec": 28.125738859176636, "error": null}
+prompt A|color_val:12|stream6|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream6|N32", "success": true, "major": true, "delta": 0.33324119999999996, "n_success": 0, "n_success_total": 44, "val_success": 44, "wall_sec": 28.3366916179657, "error": null}
+prompt A|color_val:134|stream6|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream6|N32", "success": true, "major": true, "delta": 0.6784537900000001, "n_success": 0, "n_success_total": 45, "val_success": 45, "wall_sec": 28.3613543510437, "error": null}
+prompt A|color_val:136|stream6|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream6|N32", "success": true, "major": false, "delta": 0.09436363999999997, "n_success": 0, "n_success_total": 46, "val_success": 46, "wall_sec": 28.107863903045654, "error": null}
+prompt A|color_val:193|stream6|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream6|N32", "success": true, "major": false, "delta": 0.11343808999999994, "n_success": 0, "n_success_total": 47, "val_success": 47, "wall_sec": 27.639042377471924, "error": null}
+prompt A|color_val:281|stream6|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream6|N32", "success": true, "major": true, "delta": 0.25927980000000006, "n_success": 0, "n_success_total": 48, "val_success": 48, "wall_sec": 27.99881386756897, "error": null}
+prompt A|shape_val:83|stream6|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream6|N32", "success": true, "major": true, "delta": 0.84625584, "n_success": 0, "n_success_total": 49, "val_success": 49, "wall_sec": 28.012654542922974, "error": null}
+prompt A|shape_val:91|stream6|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream6|N32", "success": false, "major": false, "delta": 0.02030021999999987, "n_success": 0, "n_success_total": 49, "val_success": 49, "wall_sec": 27.798165321350098, "error": null}
+prompt A|shape_val:96|stream6|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream6|N32", "success": true, "major": true, "delta": 0.24921855000000004, "n_success": 0, "n_success_total": 50, "val_success": 50, "wall_sec": 27.64734148979187, "error": null}
+prompt A|texture_val:15|stream6|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream6|N32", "success": true, "major": false, "delta": 0.15564825999999998, "n_success": 0, "n_success_total": 51, "val_success": 51, "wall_sec": 28.307007312774658, "error": null}
+prompt A|texture_val:72|stream6|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream6|N32", "success": true, "major": true, "delta": 0.2808224400000001, "n_success": 0, "n_success_total": 52, "val_success": 52, "wall_sec": 27.87367606163025, "error": null}
+prompt A|texture_val:132|stream6|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream6|N32", "success": false, "major": false, "delta": 0.0023315700000000605, "n_success": 0, "n_success_total": 52, "val_success": 52, "wall_sec": 27.812632083892822, "error": null}
+prompt A|texture_val:207|stream6|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream6|N32", "success": true, "major": false, "delta": 0.07621188000000001, "n_success": 0, "n_success_total": 53, "val_success": 53, "wall_sec": 27.914786100387573, "error": null}
+prompt A|color_val:12|stream7|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream7|N32", "success": true, "major": true, "delta": 0.81919765, "n_success": 0, "n_success_total": 54, "val_success": 54, "wall_sec": 28.340318202972412, "error": null}
+prompt A|color_val:134|stream7|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream7|N32", "success": false, "major": false, "delta": 0.39656004999999994, "n_success": 0, "n_success_total": 54, "val_success": 54, "wall_sec": 28.568005800247192, "error": null}
+prompt A|color_val:136|stream7|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream7|N32", "success": true, "major": true, "delta": 0.95385399, "n_success": 0, "n_success_total": 55, "val_success": 55, "wall_sec": 28.234795808792114, "error": null}
+prompt A|color_val:193|stream7|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream7|N32", "success": true, "major": false, "delta": 0.08436655999999998, "n_success": 0, "n_success_total": 56, "val_success": 56, "wall_sec": 27.91814374923706, "error": null}
+prompt A|color_val:281|stream7|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream7|N32", "success": true, "major": false, "delta": 0.12743687999999986, "n_success": 0, "n_success_total": 57, "val_success": 57, "wall_sec": 28.172102212905884, "error": null}
+prompt A|shape_val:83|stream7|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream7|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 57, "val_success": 57, "wall_sec": 27.723263263702393, "error": null}
+prompt A|shape_val:91|stream7|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream7|N32", "success": false, "major": false, "delta": 0.016910759999999914, "n_success": 0, "n_success_total": 57, "val_success": 57, "wall_sec": 27.39366126060486, "error": null}
+prompt A|shape_val:96|stream7|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream7|N32", "success": false, "major": false, "delta": 0.005214610000000008, "n_success": 0, "n_success_total": 57, "val_success": 57, "wall_sec": 27.651139736175537, "error": null}
+prompt A|texture_val:15|stream7|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream7|N32", "success": false, "major": false, "delta": 0.03460563999999999, "n_success": 0, "n_success_total": 57, "val_success": 57, "wall_sec": 28.287412405014038, "error": null}
+prompt A|texture_val:72|stream7|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream7|N32", "success": false, "major": false, "delta": 0.0058539000000000785, "n_success": 0, "n_success_total": 57, "val_success": 57, "wall_sec": 27.659820556640625, "error": null}
+prompt A|texture_val:132|stream7|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream7|N32", "success": true, "major": false, "delta": 0.13768738000000003, "n_success": 0, "n_success_total": 58, "val_success": 58, "wall_sec": 27.664592027664185, "error": null}
+prompt A|texture_val:207|stream7|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream7|N32", "success": false, "major": false, "delta": 0.0017313500000000204, "n_success": 0, "n_success_total": 58, "val_success": 58, "wall_sec": 27.97025990486145, "error": null}
+prompt A|color_val:12|stream8|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream8|N32", "success": false, "major": false, "delta": 0.0024996000000000462, "n_success": 0, "n_success_total": 58, "val_success": 58, "wall_sec": 28.06611728668213, "error": null}
+prompt A|color_val:134|stream8|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream8|N32", "success": true, "major": false, "delta": 0.07535981999999997, "n_success": 0, "n_success_total": 59, "val_success": 59, "wall_sec": 28.339420318603516, "error": null}
+prompt A|color_val:136|stream8|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream8|N32", "success": true, "major": true, "delta": 0.79968366, "n_success": 0, "n_success_total": 60, "val_success": 60, "wall_sec": 27.92676854133606, "error": null}
+prompt A|color_val:193|stream8|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream8|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 60, "val_success": 60, "wall_sec": 27.70990514755249, "error": null}
+prompt A|color_val:281|stream8|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream8|N32", "success": false, "major": false, "delta": 0.0008136799999999278, "n_success": 0, "n_success_total": 60, "val_success": 60, "wall_sec": 27.861071348190308, "error": null}
+prompt A|shape_val:83|stream8|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream8|N32", "success": true, "major": true, "delta": 0.80337981, "n_success": 0, "n_success_total": 61, "val_success": 61, "wall_sec": 27.73474669456482, "error": null}
+prompt A|shape_val:91|stream8|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream8|N32", "success": false, "major": false, "delta": 0.026194140000000088, "n_success": 0, "n_success_total": 61, "val_success": 61, "wall_sec": 27.793912410736084, "error": null}
+prompt A|shape_val:96|stream8|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream8|N32", "success": true, "major": true, "delta": 0.38962184999999994, "n_success": 0, "n_success_total": 62, "val_success": 62, "wall_sec": 28.3335063457489, "error": null}
+prompt A|texture_val:15|stream8|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream8|N32", "success": true, "major": false, "delta": 0.07826820000000001, "n_success": 0, "n_success_total": 63, "val_success": 63, "wall_sec": 27.78398299217224, "error": null}
+prompt A|texture_val:72|stream8|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream8|N32", "success": true, "major": true, "delta": 0.63784917, "n_success": 0, "n_success_total": 64, "val_success": 64, "wall_sec": 27.76279592514038, "error": null}
+prompt A|texture_val:132|stream8|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream8|N32", "success": false, "major": false, "delta": 0.032670060000000056, "n_success": 0, "n_success_total": 64, "val_success": 64, "wall_sec": 27.683715105056763, "error": null}
+prompt A|texture_val:207|stream8|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream8|N32", "success": false, "major": false, "delta": 0.031065730000000125, "n_success": 0, "n_success_total": 64, "val_success": 64, "wall_sec": 27.86695146560669, "error": null}
+prompt A|color_val:12|stream9|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream9|N32", "success": true, "major": false, "delta": 0.19635260999999993, "n_success": 0, "n_success_total": 65, "val_success": 65, "wall_sec": 28.357407808303833, "error": null}
+prompt A|color_val:134|stream9|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream9|N32", "success": true, "major": true, "delta": 0.67740825, "n_success": 0, "n_success_total": 66, "val_success": 66, "wall_sec": 28.258846282958984, "error": null}
+prompt A|color_val:136|stream9|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream9|N32", "success": false, "major": false, "delta": 0.006639860000000053, "n_success": 0, "n_success_total": 66, "val_success": 66, "wall_sec": 27.94059181213379, "error": null}
+prompt A|color_val:193|stream9|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream9|N32", "success": true, "major": true, "delta": 0.21235828999999995, "n_success": 0, "n_success_total": 67, "val_success": 67, "wall_sec": 27.589720010757446, "error": null}
+prompt A|color_val:281|stream9|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream9|N32", "success": false, "major": false, "delta": 0.005210139999999974, "n_success": 0, "n_success_total": 67, "val_success": 67, "wall_sec": 27.824206352233887, "error": null}
+prompt A|shape_val:83|stream9|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream9|N32", "success": true, "major": false, "delta": 0.1365761000000001, "n_success": 0, "n_success_total": 68, "val_success": 68, "wall_sec": 27.973004579544067, "error": null}
+prompt A|shape_val:91|stream9|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream9|N32", "success": false, "major": false, "delta": 0.01155793000000005, "n_success": 0, "n_success_total": 68, "val_success": 68, "wall_sec": 27.66268754005432, "error": null}
+prompt A|shape_val:96|stream9|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream9|N32", "success": true, "major": true, "delta": 0.3733479499999999, "n_success": 0, "n_success_total": 69, "val_success": 69, "wall_sec": 27.69737958908081, "error": null}
+prompt A|texture_val:15|stream9|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream9|N32", "success": true, "major": false, "delta": 0.06846686000000002, "n_success": 0, "n_success_total": 70, "val_success": 70, "wall_sec": 28.069745302200317, "error": null}
+prompt A|texture_val:72|stream9|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream9|N32", "success": true, "major": true, "delta": 0.5628890999999999, "n_success": 0, "n_success_total": 71, "val_success": 71, "wall_sec": 27.769868850708008, "error": null}
+prompt A|texture_val:132|stream9|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream9|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 71, "val_success": 71, "wall_sec": 27.98559546470642, "error": null}
+prompt A|texture_val:207|stream9|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream9|N32", "success": true, "major": true, "delta": 0.20936162000000003, "n_success": 0, "n_success_total": 72, "val_success": 72, "wall_sec": 28.103266716003418, "error": null}
+prompt A|color_val:12|stream10|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream10|N32", "success": true, "major": true, "delta": 0.27490782, "n_success": 0, "n_success_total": 73, "val_success": 73, "wall_sec": 28.47382426261902, "error": null}
+prompt A|color_val:134|stream10|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream10|N32", "success": true, "major": true, "delta": 0.8108713999999999, "n_success": 0, "n_success_total": 74, "val_success": 74, "wall_sec": 28.30349588394165, "error": null}
+prompt A|color_val:136|stream10|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream10|N32", "success": false, "major": false, "delta": 0.2514714, "n_success": 0, "n_success_total": 74, "val_success": 74, "wall_sec": 27.783144235610962, "error": null}
+prompt A|color_val:193|stream10|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream10|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 74, "val_success": 74, "wall_sec": 27.667170763015747, "error": null}
+prompt A|color_val:281|stream10|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream10|N32", "success": true, "major": true, "delta": 0.20045780000000002, "n_success": 0, "n_success_total": 75, "val_success": 75, "wall_sec": 27.61129593849182, "error": null}
+prompt A|shape_val:83|stream10|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream10|N32", "success": true, "major": false, "delta": 0.16057827999999996, "n_success": 0, "n_success_total": 76, "val_success": 76, "wall_sec": 28.41171407699585, "error": null}
+prompt A|shape_val:91|stream10|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream10|N32", "success": true, "major": true, "delta": 0.72255436, "n_success": 0, "n_success_total": 77, "val_success": 77, "wall_sec": 27.66187882423401, "error": null}
+prompt A|shape_val:96|stream10|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream10|N32", "success": true, "major": true, "delta": 0.73807255, "n_success": 0, "n_success_total": 78, "val_success": 78, "wall_sec": 27.88486337661743, "error": null}
+prompt A|texture_val:15|stream10|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream10|N32", "success": true, "major": true, "delta": 0.35040990000000016, "n_success": 0, "n_success_total": 79, "val_success": 79, "wall_sec": 28.094099283218384, "error": null}
+prompt A|texture_val:72|stream10|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream10|N32", "success": false, "major": false, "delta": 0.017210790000000142, "n_success": 0, "n_success_total": 79, "val_success": 79, "wall_sec": 28.199702262878418, "error": null}
+prompt A|texture_val:132|stream10|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream10|N32", "success": false, "major": false, "delta": 0.03539623000000003, "n_success": 0, "n_success_total": 79, "val_success": 79, "wall_sec": 27.767526865005493, "error": null}
+prompt A|texture_val:207|stream10|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream10|N32", "success": true, "major": false, "delta": 0.08303591999999993, "n_success": 0, "n_success_total": 80, "val_success": 80, "wall_sec": 27.871707916259766, "error": null}
+prompt A|color_val:12|stream11|N32: a red bear and a brown book
+{"attempt_key": "A|color_val:12|stream11|N32", "success": true, "major": true, "delta": 0.37300643, "n_success": 0, "n_success_total": 81, "val_success": 81, "wall_sec": 27.943938970565796, "error": null}
+prompt A|color_val:134|stream11|N32: a yellow book and a red vase
+{"attempt_key": "A|color_val:134|stream11|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 81, "val_success": 81, "wall_sec": 28.062256574630737, "error": null}
+prompt A|color_val:136|stream11|N32: a brown bird and a blue bear
+{"attempt_key": "A|color_val:136|stream11|N32", "success": true, "major": true, "delta": 0.36390712999999997, "n_success": 0, "n_success_total": 82, "val_success": 82, "wall_sec": 28.18068552017212, "error": null}
+prompt A|color_val:193|stream11|N32: a yellow leaf and a green butterfly
+{"attempt_key": "A|color_val:193|stream11|N32", "success": true, "major": true, "delta": 0.2161687200000001, "n_success": 0, "n_success_total": 83, "val_success": 83, "wall_sec": 27.47503089904785, "error": null}
+prompt A|color_val:281|stream11|N32: Many stoplights flash yellow on a snow covered street.
+{"attempt_key": "A|color_val:281|stream11|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 83, "val_success": 83, "wall_sec": 27.70558261871338, "error": null}
+prompt A|shape_val:83|stream11|N32: a round cookie and a square tin
+{"attempt_key": "A|shape_val:83|stream11|N32", "success": true, "major": true, "delta": 0.89077532, "n_success": 0, "n_success_total": 84, "val_success": 84, "wall_sec": 28.136638402938843, "error": null}
+prompt A|shape_val:91|stream11|N32: a big tiger and a small kitten
+{"attempt_key": "A|shape_val:91|stream11|N32", "success": true, "major": true, "delta": 0.65294885, "n_success": 0, "n_success_total": 85, "val_success": 85, "wall_sec": 27.409732580184937, "error": null}
+prompt A|shape_val:96|stream11|N32: a big elephant and a small cricket
+{"attempt_key": "A|shape_val:96|stream11|N32", "success": true, "major": true, "delta": 0.8990757199999999, "n_success": 0, "n_success_total": 86, "val_success": 86, "wall_sec": 27.85760188102722, "error": null}
+prompt A|texture_val:15|stream11|N32: a leather wallet and a glass window
+{"attempt_key": "A|texture_val:15|stream11|N32", "success": true, "major": true, "delta": 0.24164198999999997, "n_success": 0, "n_success_total": 87, "val_success": 87, "wall_sec": 28.05510711669922, "error": null}
+prompt A|texture_val:72|stream11|N32: a rubber tire and a plastic bottle
+{"attempt_key": "A|texture_val:72|stream11|N32", "success": true, "major": true, "delta": 0.45314244000000004, "n_success": 0, "n_success_total": 88, "val_success": 88, "wall_sec": 27.769596576690674, "error": null}
+prompt A|texture_val:132|stream11|N32: a rubber tire and a fluffy rug
+{"attempt_key": "A|texture_val:132|stream11|N32", "success": true, "major": false, "delta": 0.16695561999999997, "n_success": 0, "n_success_total": 89, "val_success": 89, "wall_sec": 27.933263301849365, "error": null}
+prompt A|texture_val:207|stream11|N32: a metallic bracelet and a fabric jacket
+{"attempt_key": "A|texture_val:207|stream11|N32", "success": false, "major": false, "delta": 0.029446699999999937, "n_success": 0, "n_success_total": 89, "val_success": 89, "wall_sec": 27.9164822101593, "error": null}
+done {'updated': '2026-12-03T23:24:49.402192+00:00', 'idea': 'A', 'counts': {'success_total': 89, 'success_train': 0, 'success_val': 89, 'major_total': 59, 'major_train': 0, 'major_val': 59, 'attempts': 144, 'errors': 0, 'train_attempts': 0, 'val_attempts': 144}, 'train_success_rate': None, 'val_success_rate': 0.6180555555555556, 'target_successes': 9999, 'reached': False, 'quota_excludes_val': True, 'not_equal_cat_blip': True}
+/home/ali/.local/lib/python3.14/site-packages/torch/jit/_serialization.py:170: FutureWarning: `torch.jit.load` is not supported in Python 3.14+ and may break. Please switch to `torch.export`.
+  warnings.warn(
+sd_clip_ready
+/home/ali/Documents/sharif_riml/.venv/lib/python3.14/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 372/372 [00:00<00:00, 14417.28it/s]
+Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00, 17.38it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 24.03it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+prompt B|texture_val:30|stream0|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream0|N32", "success": false, "major": false, "delta": 0.31228708, "n_success": 0, "n_success_total": 0, "val_success": 0, "wall_sec": 36.583775997161865, "error": null}
+prompt B|shape_val:181|stream0|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream0|N32", "success": true, "major": true, "delta": 0.22819925000000008, "n_success": 0, "n_success_total": 1, "val_success": 1, "wall_sec": 27.719178199768066, "error": null}
+prompt B|shape_val:297|stream0|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream0|N32", "success": true, "major": true, "delta": 0.83927699, "n_success": 0, "n_success_total": 2, "val_success": 2, "wall_sec": 28.063132524490356, "error": null}
+prompt B|shape_val:181|stream1|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream1|N32", "success": false, "major": false, "delta": 0.007160079999999902, "n_success": 0, "n_success_total": 2, "val_success": 2, "wall_sec": 27.89192295074463, "error": null}
+prompt B|shape_val:297|stream1|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream1|N32", "success": false, "major": false, "delta": 0.17239535000000003, "n_success": 0, "n_success_total": 2, "val_success": 2, "wall_sec": 27.748114109039307, "error": null}
+prompt B|texture_val:30|stream1|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream1|N32", "success": false, "major": false, "delta": 0.09812204999999999, "n_success": 0, "n_success_total": 2, "val_success": 2, "wall_sec": 28.770276069641113, "error": null}
+prompt B|shape_val:181|stream2|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream2|N32", "success": true, "major": false, "delta": 0.14854191, "n_success": 0, "n_success_total": 3, "val_success": 3, "wall_sec": 28.125882148742676, "error": null}
+prompt B|shape_val:297|stream2|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream2|N32", "success": true, "major": true, "delta": 0.53133046, "n_success": 0, "n_success_total": 4, "val_success": 4, "wall_sec": 28.003966808319092, "error": null}
+prompt B|texture_val:30|stream2|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream2|N32", "success": false, "major": false, "delta": 0.055372249999999984, "n_success": 0, "n_success_total": 4, "val_success": 4, "wall_sec": 28.652196645736694, "error": null}
+prompt B|shape_val:181|stream3|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream3|N32", "success": true, "major": false, "delta": 0.17814279999999993, "n_success": 0, "n_success_total": 5, "val_success": 5, "wall_sec": 28.015117168426514, "error": null}
+prompt B|shape_val:297|stream3|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream3|N32", "success": true, "major": true, "delta": 0.7841743999999999, "n_success": 0, "n_success_total": 6, "val_success": 6, "wall_sec": 28.204192638397217, "error": null}
+prompt B|texture_val:30|stream3|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream3|N32", "success": false, "major": false, "delta": 0.06898837, "n_success": 0, "n_success_total": 6, "val_success": 6, "wall_sec": 28.439838647842407, "error": null}
+prompt B|shape_val:181|stream4|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream4|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 6, "val_success": 6, "wall_sec": 28.08016610145569, "error": null}
+prompt B|shape_val:297|stream4|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream4|N32", "success": true, "major": true, "delta": 0.54943232, "n_success": 0, "n_success_total": 7, "val_success": 7, "wall_sec": 27.84164524078369, "error": null}
+prompt B|texture_val:30|stream4|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream4|N32", "success": false, "major": false, "delta": 0.11442198, "n_success": 0, "n_success_total": 7, "val_success": 7, "wall_sec": 28.70158100128174, "error": null}
+prompt B|shape_val:181|stream5|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream5|N32", "success": true, "major": true, "delta": 0.22076519999999988, "n_success": 0, "n_success_total": 8, "val_success": 8, "wall_sec": 27.839690685272217, "error": null}
+prompt B|shape_val:297|stream5|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream5|N32", "success": true, "major": true, "delta": 0.54734774, "n_success": 0, "n_success_total": 9, "val_success": 9, "wall_sec": 27.76379680633545, "error": null}
+prompt B|texture_val:30|stream5|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream5|N32", "success": false, "major": false, "delta": 0.03294697, "n_success": 0, "n_success_total": 9, "val_success": 9, "wall_sec": 28.418110847473145, "error": null}
+prompt B|shape_val:181|stream6|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream6|N32", "success": true, "major": true, "delta": 0.39711148, "n_success": 0, "n_success_total": 10, "val_success": 10, "wall_sec": 27.922326803207397, "error": null}
+prompt B|shape_val:297|stream6|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream6|N32", "success": true, "major": true, "delta": 0.87212328, "n_success": 0, "n_success_total": 11, "val_success": 11, "wall_sec": 27.70015811920166, "error": null}
+prompt B|texture_val:30|stream6|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream6|N32", "success": false, "major": false, "delta": 0.05035290000000001, "n_success": 0, "n_success_total": 11, "val_success": 11, "wall_sec": 28.393998622894287, "error": null}
+prompt B|shape_val:181|stream7|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream7|N32", "success": true, "major": false, "delta": 0.09863920999999998, "n_success": 0, "n_success_total": 12, "val_success": 12, "wall_sec": 28.07321548461914, "error": null}
+prompt B|shape_val:297|stream7|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream7|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 12, "val_success": 12, "wall_sec": 28.136012315750122, "error": null}
+prompt B|texture_val:30|stream7|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream7|N32", "success": false, "major": false, "delta": 0.08857339, "n_success": 0, "n_success_total": 12, "val_success": 12, "wall_sec": 28.624252557754517, "error": null}
+prompt B|shape_val:181|stream8|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream8|N32", "success": false, "major": false, "delta": 0.023918319999999937, "n_success": 0, "n_success_total": 12, "val_success": 12, "wall_sec": 28.019509077072144, "error": null}
+prompt B|shape_val:297|stream8|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream8|N32", "success": true, "major": true, "delta": 0.65240415, "n_success": 0, "n_success_total": 13, "val_success": 13, "wall_sec": 27.948878526687622, "error": null}
+prompt B|texture_val:30|stream8|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream8|N32", "success": false, "major": false, "delta": 0.10041528, "n_success": 0, "n_success_total": 13, "val_success": 13, "wall_sec": 28.7497661113739, "error": null}
+prompt B|shape_val:181|stream9|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream9|N32", "success": true, "major": true, "delta": 0.24885349999999995, "n_success": 0, "n_success_total": 14, "val_success": 14, "wall_sec": 27.68829083442688, "error": null}
+prompt B|shape_val:297|stream9|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream9|N32", "success": true, "major": true, "delta": 0.66307584, "n_success": 0, "n_success_total": 15, "val_success": 15, "wall_sec": 28.03066849708557, "error": null}
+prompt B|texture_val:30|stream9|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream9|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 15, "val_success": 15, "wall_sec": 28.60639524459839, "error": null}
+prompt B|shape_val:181|stream10|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream10|N32", "success": false, "major": false, "delta": 0.016907450000000046, "n_success": 0, "n_success_total": 15, "val_success": 15, "wall_sec": 28.19301462173462, "error": null}
+prompt B|shape_val:297|stream10|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream10|N32", "success": true, "major": true, "delta": 0.7716529400000001, "n_success": 0, "n_success_total": 16, "val_success": 16, "wall_sec": 27.911592483520508, "error": null}
+prompt B|texture_val:30|stream10|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream10|N32", "success": false, "major": false, "delta": 0.0, "n_success": 0, "n_success_total": 16, "val_success": 16, "wall_sec": 28.80582094192505, "error": null}
+prompt B|shape_val:181|stream11|N32: a pyramidal mountain and a conical volcano
+{"attempt_key": "B|shape_val:181|stream11|N32", "success": true, "major": true, "delta": 0.23297365999999997, "n_success": 0, "n_success_total": 17, "val_success": 17, "wall_sec": 27.806700706481934, "error": null}
+prompt B|shape_val:297|stream11|N32: The big elephant and the small mouse made an unlikely pair.
+{"attempt_key": "B|shape_val:297|stream11|N32", "success": true, "major": true, "delta": 0.37131582, "n_success": 0, "n_success_total": 18, "val_success": 18, "wall_sec": 28.09229874610901, "error": null}
+prompt B|texture_val:30|stream11|N32: a plastic container and a glass jar
+{"attempt_key": "B|texture_val:30|stream11|N32", "success": false, "major": false, "delta": 0.030710960000000002, "n_success": 0, "n_success_total": 18, "val_success": 18, "wall_sec": 28.826668977737427, "error": null}
+done {'updated': '2026-12-03T23:42:01.254343+00:00', 'idea': 'B', 'counts': {'success_total': 18, 'success_train': 0, 'success_val': 18, 'major_total': 15, 'major_train': 0, 'major_val': 15, 'attempts': 36, 'errors': 0, 'train_attempts': 0, 'val_attempts': 36}, 'train_success_rate': None, 'val_success_rate': 0.5, 'target_successes': 9999, 'reached': False, 'quota_excludes_val': True, 'not_equal_cat_blip': True}
+Traceback (most recent call last):
+  File "/home/ali/Documents/sharif_riml/src/equal_cat_clearfeat_decode_180.py", line 304, in <module>
+    main()
+    ~~~~^^
+  File "/home/ali/Documents/sharif_riml/src/equal_cat_clearfeat_decode_180.py", line 286, in main
+    adapter = stage_adapter_from_campaign(grid, out / "campaign", out)
+  File "/home/ali/Documents/sharif_riml/src/equal_cat_clearfeat_decode_180.py", line 206, in stage_adapter_from_campaign
+    manifests[cat] = prepare_run(entries, run_dir, source_root)
+                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ali/Documents/sharif_riml/src/t2i_blip_vqa_adapter.py", line 152, in prepare_run
+    provenance = verify_source(source_root)
+  File "/home/ali/Documents/sharif_riml/src/t2i_blip_vqa_adapter.py", line 93, in verify_source
+    raise ValueError(f"source hash mismatch: {relative}")
+ValueError: source hash mismatch: BLIPvqa_eval/configs/vqa.yaml
+Traceback (most recent call last):
+  File "/home/ali/Documents/sharif_riml/src/equal_cat_clearfeat_decode_180.py", line 304, in <module>
+    main()
+    ~~~~^^
+  File "/home/ali/Documents/sharif_riml/src/equal_cat_clearfeat_decode_180.py", line 288, in main
+    adapter = stage_adapter_from_campaign(grid, out / "campaign", out)
+  File "/home/ali/Documents/sharif_riml/src/equal_cat_clearfeat_decode_180.py", line 206, in stage_adapter_from_campaign
+    manifests[cat] = prepare_run(entries, run_dir, source_root)
+                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ali/Documents/sharif_riml/src/t2i_blip_vqa_adapter.py", line 152, in prepare_run
+    provenance = verify_source(source_root)
+  File "/home/ali/Documents/sharif_riml/src/t2i_blip_vqa_adapter.py", line 93, in verify_source
+    raise ValueError(f"source hash mismatch: {relative}")
+ValueError: source hash mismatch: BLIPvqa_eval/configs/vqa.yaml
