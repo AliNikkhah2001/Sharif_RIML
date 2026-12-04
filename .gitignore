@@ -81,3 +81,68 @@ data/external/T2I-CompBench/
 
 # Inactive layout PDF archives (rebuild locally)
 reports/templates/layout-variants/archive-pdfs/
+
+# ---- Large files kept out of git (Step A snapshot, 2026-12-04; Ali: no large uploads) ----
+# Each file is listed with size/sha256/location in LARGE_FILES.md and artifacts/LARGE_FILES_MANIFEST.json.
+# Patterns do not affect files that are already tracked.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.bin
+*.onnx
+*.zip
+*.tgz
+*.tar
+*.incomplete
+**/hf-cache/
+*.pid
+data/raw/
+teacher-*-shard-*/
+*.bundle
+# bulk sample PNGs of campaign reports (two examples per campaign are tracked)
+artifacts/reports/blip_decomp_rerank_bracelet_n32_2026-12-02/**/*.png
+artifacts/reports/blip_decomp_rerank_cricket_n32_2026-12-02/**/*.png
+artifacts/reports/blip_decomp_rerank_jar_n32_2026-12-02/**/*.png
+artifacts/reports/blip_decomp_rerank_volcano_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_bear_book_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_bear_book_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_bird_bear_n32_fresh_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_book_vase_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_book_vase_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_bracelet_jacket_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_bracelet_jacket_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_container_jar_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_container_jar_augprompt_n24_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_container_jar_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_cricket_augprompt_n24_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_elephant_cricket_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_elephant_cricket_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_elephant_mouse_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_elephant_mouse_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_leaf_butterfly_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_leaf_butterfly_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_mouse_augprompt_n24_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_stoplights_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_stoplights_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_tiger_kitten_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_tiger_kitten_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_tin_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_tire_bottle_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_tire_bottle_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_tire_rug_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_tire_rug_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_volcano_augprompt_n24_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_volcano_n2_mps_diag_2026-12-03/**/*.png
+artifacts/reports/blip_rerank_volcano_n32_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_wallet_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_wallet_augprompt_n24_2026-12-02/**/*.png
+artifacts/reports/blip_rerank_wallet_n32_2026-12-02/**/*.png
+artifacts/reports/clear_feat_wins_pack_2026-12-02/**/*.png
+artifacts/reports/method_comparison_2026-12-02/**/*.png
+artifacts/reports/phase_a_gate_complete_2026-12-03/**/*.png
+artifacts/reports/required_noun_n32_comparison_2026-12-02/**/*.png
+artifacts/heldout_vqa_recompute_20261203T002201Z/vqa/**/*.png
+artifacts/teacher_test_180_v1/pairs/**/*.png
