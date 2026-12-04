@@ -41,3 +41,12 @@ artifacts/kaggle_accounts/kaggle_as.sh primary kernels output -y -o /tmp/out <ke
 ## What *is* on GitHub
 
 Code (`src/`, `tests/`, `notebooks/`, `configs/`), LaTeX + measured figures, `reports/variant-1-balanced.pdf`, JSON/MD experiment logs, agent handoff + `riml-continue` skill, and this inventory.
+
+## Equal-cat clear-feat decode bulk (2026-12-04)
+
+Omitted from git (local only; recreate via decode scripts):
+- `artifacts/reports/equal_cat_clearfeat_decode_180_2026-12-04/campaign/generated/` (~raw N=32 candidates)
+- `artifacts/reports/equal_cat_clearfeat_decode_180_2026-12-04/campaign_ideab/generated/`
+- `artifacts/reports/massive_clear_feat_5k_2026-12-03/amplify_n32/*/generated/`
+
+**In git:** adapter `samples/` (180 scored PNGs), ledgers, BLIP stdout/stderr, manifests, dedicated report PDF.
