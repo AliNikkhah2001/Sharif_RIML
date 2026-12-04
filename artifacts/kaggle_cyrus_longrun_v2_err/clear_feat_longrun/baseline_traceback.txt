@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/1834419111.py", line 14, in <cell line: 0>
+    cfe.main()
+    ~~~~~~~~^^
+  File "/kaggle/working/clear_feat_wins_entry.py", line 179, in main
+    gate.main()
+    ~~~~~~~~~^^
+  File "/kaggle/working/short_reno_gate_entry.py", line 2086, in main
+    run_cuda(path.parent)
+    ~~~~~~~~^^^^^^^^^^^^^
+  File "/kaggle/working/short_reno_gate_entry.py", line 1799, in run_cuda
+    seed = seed_for(index)
+  File "/kaggle/working/clear_feat_wins_entry.py", line 160, in seed_for_clear
+    return gate._orig_seed_for(ORIGINAL_INDEX[row["prompt_id"]])
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/short_reno_gate_entry.py", line 120, in seed_for
+    raise ValueError("prompt index out of range")
+ValueError: prompt index out of range

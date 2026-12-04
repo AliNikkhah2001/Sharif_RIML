@@ -1,0 +1,54 @@
+{
+  "schema": "blip-decomp-rerank-existing-v1",
+  "ts": "2026-12-02T16:45:36.989407+00:00",
+  "prompt_id": "shape_val:96",
+  "text": "a big elephant and a small cricket",
+  "questions": [
+    "a cricket?",
+    "an insect?",
+    "a small insect?",
+    "is there a cricket?"
+  ],
+  "samples_dir": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_elephant_cricket_n32_2026-12-02/samples",
+  "n_scored": 32,
+  "identity": {
+    "name": "k00.png",
+    "probs": {
+      "a cricket?": 0.0228,
+      "an insect?": 0.0109,
+      "a small insect?": 0.0119,
+      "is there a cricket?": 0.0377
+    },
+    "decomp_product": 1.1149352760000001e-07,
+    "decomp_min": 0.0109,
+    "path": "artifacts/reports/blip_rerank_elephant_cricket_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_decomp": {
+    "name": "k06.png",
+    "probs": {
+      "a cricket?": 0.6956,
+      "an insect?": 0.2844,
+      "a small insect?": 0.8372,
+      "is there a cricket?": 0.9035
+    },
+    "decomp_product": 0.149639601148128,
+    "decomp_min": 0.2844,
+    "path": "artifacts/reports/blip_rerank_elephant_cricket_n32_2026-12-02/samples/k06.png"
+  },
+  "delta_decomp_product": 0.1496394896546004,
+  "named": {
+    "blip_rerank_best.png": {
+      "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_elephant_cricket_n32_2026-12-02/samples/blip_rerank_best.png",
+      "probs": {
+        "a cricket?": 0.6048,
+        "an insect?": 0.1234,
+        "a small insect?": 0.4102,
+        "is there a cricket?": 0.9096
+      },
+      "decomp_product": 0.0278466560031744,
+      "decomp_min": 0.1234
+    }
+  },
+  "not_equal_cat_blip": true,
+  "grid": "artifacts/reports/blip_decomp_rerank_cricket_n32_2026-12-02/samples/compare_grid.png"
+}

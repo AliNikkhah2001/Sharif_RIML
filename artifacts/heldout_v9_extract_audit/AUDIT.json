@@ -1,0 +1,85 @@
+{
+  "schema": "heldout-equal-cat-audit-v1",
+  "ts": "2026-12-02T23:01:23.858664+00:00",
+  "sources": {
+    "vqa_summary": "artifacts/kaggle_vqa_v9_primary/vqa_summary.json",
+    "generation": "artifacts/heldout_complete_v9/generation.json",
+    "heldout_zip": "artifacts/heldout_complete_v9/heldout-images.zip"
+  },
+  "equal_cat_recomputed": {
+    "random": 0.6135094444444444,
+    "teacher": 0.7427133333333332,
+    "m1": 0.5890011111111111,
+    "m2": 0.5881466666666667
+  },
+  "published_rounded": {
+    "random": 0.6135,
+    "teacher": 0.7427,
+    "m1": 0.589,
+    "m2": 0.5881
+  },
+  "matches_published_rounding": {
+    "random": true,
+    "teacher": true,
+    "m1": true,
+    "m2": true
+  },
+  "by_category_method": {
+    "color": {
+      "m1": 0.6946716666666665,
+      "m2": 0.6929316666666667,
+      "random": 0.6975283333333334,
+      "teacher": 0.7560699999999998
+    },
+    "shape": {
+      "m1": 0.6130683333333333,
+      "m2": 0.6024533333333331,
+      "random": 0.6198316666666667,
+      "teacher": 0.70879
+    },
+    "texture": {
+      "m1": 0.4592633333333333,
+      "m2": 0.4690550000000001,
+      "random": 0.5231683333333333,
+      "teacher": 0.7632800000000002
+    }
+  },
+  "recovery_percent_tau0": {
+    "m1": -18.968727291490225,
+    "m2": -19.63004209539615
+  },
+  "generation_records": {
+    "random": 180,
+    "teacher": 180,
+    "m1": 180,
+    "m2": 180
+  },
+  "selection_val_mse": {
+    "m1": 0.04138825218976486,
+    "m2": 0.04136478772076356,
+    "m3": 1587.7353583560848
+  },
+  "m3": {
+    "images_in_zip": false,
+    "failures_n": 720,
+    "note": "Selected M3 checkpoint yields nonfinite/invalid images; skipped without aborting other methods.",
+    "schema": "heldout-m3-failures-v1",
+    "val_mse": 1587.7353583560848
+  },
+  "latent_vs_initial_sample": {
+    "n_groups": 40,
+    "identical_png_counts": {
+      "m1_eq_random": 0,
+      "m2_eq_random": 0
+    },
+    "mean_mse_m1_vs_initial": 0.00021575683931587263,
+    "mean_mse_m2_vs_initial": 0.00016905686607060488,
+    "interpretation": "M1/M2 outputs stay near the initial noise (MSE\u22482e-4). That is consistent with Equal-cat below random, especially on texture; it is not a swapped teacher/random table."
+  },
+  "limitations": [
+    "This audit recomputes aggregates and checks generation provenance; it does not re-run BLIP-VQA.",
+    "Compatibility-adapted evaluator; official numerical equivalence unverified.",
+    "Do not replace published Equal-cat until a fresh official BLIP re-score completes."
+  ],
+  "next_step": "Run official BLIP re-score over frozen heldout zip (Kaggle CPU/GPU or local CUDA)."
+}

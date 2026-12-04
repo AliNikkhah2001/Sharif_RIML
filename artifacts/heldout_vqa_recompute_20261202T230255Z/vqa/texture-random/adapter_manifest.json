@@ -1,0 +1,50 @@
+{
+  "schema": "t2i-compbench-blip-vqa-interchange-v1",
+  "out_dir": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261202T230255Z/vqa/texture-random",
+  "category": "texture",
+  "method": "random",
+  "source": {
+    "repository": "https://github.com/Karine-Huang/T2I-CompBench",
+    "revision": "4aa404212eb5d06e5adbcd9cee696c750d0d25a5",
+    "verified_files_sha256": {
+      "BLIPvqa_eval/BLIP_vqa.py": "ae9685431d20542cf7b3bf0883736c91fdf2bd648b23b8d38c3a4dbc8696a8a4",
+      "BLIPvqa_eval/BLIP/train_vqa_func.py": "6c908a4bbb296dcf7535a39822f79ad04751e5360bad31f82a7fff89511c904b",
+      "BLIPvqa_eval/models/blip_vqa.py": "4e1ecea6b1adde183193b0a27b74c9d12827c6e0b0ef066bfd70a68e243a604f",
+      "BLIPvqa_eval/data/vqa_dataset.py": "64b568579d1ae29b9c9071069be590c0c01a11341567755d6ac42dd889cc5197",
+      "BLIPvqa_eval/data/utils.py": "302e642338ac2174a70b152e734401bdce443712da7faad25e8b9c84587a6f8a",
+      "BLIPvqa_eval/configs/vqa.yaml": "e156aca60365aceccae0e0b7831ea5bfb2cda5802286baab342369c985ce74c2"
+    },
+    "full_checkout_verified": false,
+    "model_checkpoint_version": "unverified",
+    "spacy_model_version": "unverified",
+    "model_invocation": "unverified"
+  },
+  "records": [
+    {
+      "prompt_id": "texture_val:174",
+      "prompt": "a plastic container and a metallic jewelry",
+      "seed": "10744470318710937525",
+      "image_id": "34209564a49cf749385104224e6c36f234b6af106bb876a1d866c2c374d3faff",
+      "image_path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261202T230255Z/heldout-images/b9bc5343ed79e640893051395ac6ac4312a5b3df4bf0ad8a9e270fae05a7d7a9/random.png",
+      "method": "random",
+      "category": "texture",
+      "group_id": "8f2d7175385f8c18f068bfb16db451f39c2998dac9599c078b4557771464a079",
+      "filename": "a plastic container and a metallic jewelry_0.png",
+      "question_id": 0,
+      "image_sha256": "7beefb7725cc672d6b964f006d8a7eac4238accb7d4af26f25da27b2d1f2fcd1"
+    },
+    {
+      "prompt_id": "texture_val:174",
+      "prompt": "a plastic container and a metallic jewelry",
+      "seed": "11107438217788286711",
+      "image_id": "907a85ec3a2fe0be57a5bc98bf3d99e0a58d2aee436182e82f5c635ef185da9d",
+      "image_path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261202T230255Z/heldout-images/38a5e4fef0b336485e263db43849f10c3f4e7b46969ea6e35c303a23532e0a8c/random.png",
+      "method": "random",
+      "category": "texture",
+      "group_id": "8f2d7175385f8c18f068bfb16db451f39c2998dac9599c078b4557771464a079",
+      "filename": "a plastic container and a metallic jewelry_1.png",
+      "question_id": 1,
+      "image_sha256": "78486c0123281e4a46325983dc5f5f63bd8908d4a5a09157454f5faa27712d42"
+    }
+  ]
+}

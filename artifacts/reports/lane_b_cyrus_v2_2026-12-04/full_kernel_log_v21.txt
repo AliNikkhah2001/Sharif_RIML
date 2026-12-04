@@ -1,0 +1,2649 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+
+0.00s - to python to disable frozen modules.
+
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+
+0.00s - to python to disable frozen modules.
+
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+
+{"ts": "2026-12-03T22:48:22.042596+00:00", "event": "config", "remaining_h": 9.99999973705111, "disk_free_gb": 19.5, "wall_hours": 10.0, "out": "/kaggle/working/clear_feat_longrun", "free_gb": 19.502071380615234}
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+
+I0000 00:00:1796338124.431045      22 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+
+I0000 00:00:1796338124.431045      22 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+
+I0000 00:00:1796338124.431045      22 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+tensorboard_logdir /kaggle/working/clear_feat_longrun/tb
+
+wrote short_reno_gate_entry.py sha256 8f711d3001818d12
+
+wrote clear_feat_wins_entry.py sha256 69c4981accca0ef2
+
+wrote reno_teacher.py sha256 41ea9d7aec57d8b9
+
+wrote sequential_reward_grad.py sha256 0292f89e4ac7df38
+
+wrote requirements-kaggle.txt sha256 25d7bda06a8dc5da
+
+wrote kernel-metadata.json sha256 8dbd42274128a56c
+
+n_embedded 6 meta /kaggle/working/kernel-metadata.json
+
+n_completed 0 rounds 0
+
+cuda True Tesla T4
+
+wrote /kaggle/working/clear_feat_longrun/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
++ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1
+
++ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex>=2024.0.0 fairscale==0.4.13
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+
+grpcio-tools 1.85.1 requires protobuf<8.0.0,>=7.35.1, but you have protobuf 3.20.3 which is incompatible.
+
+a2a-sdk 1.3.1 requires protobuf>=5.29.5, but you have protobuf 3.20.3 which is incompatible.
+
+onnx 1.23.2 requires protobuf>=6.31.1, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-texttospeech 2.38.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-vision 3.16.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+litellm 1.109.1 requires huggingface-hub<2.0,>=0.34.0, but you have huggingface-hub 0.29.3 which is incompatible.
+
+google-cloud-videointelligence 2.21.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+grpc-google-iam-v1 0.14.6 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-functions 1.25.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-bigquery-connection 1.23.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+grpcio-status 1.84.1 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+tensorflow 2.21.0 requires protobuf<8.0.0,>=6.31.1, but you have protobuf 3.20.3 which is incompatible.
+
+grain 0.2.18 requires protobuf>=5.28.3, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-dataproc 5.32.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-language 2.22.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+wandb 0.28.1 requires protobuf!=5.28.0,!=5.29.0,<8,>=5, but you have protobuf 3.20.3 which is incompatible.
+
+googleapis-common-protos 1.76.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 3.20.3 which is incompatible.
+
+tensorboard 2.21.0 requires protobuf<8.0.0,>=6.31.1, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-firestore 2.34.1 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-monitoring 2.32.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+proto-plus 1.29.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.29.3 which is incompatible.
+
+google-cloud-datastore 2.27.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.29.3 which is incompatible.
+
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+
+google-cloud-storage-control 1.17.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-translate 3.28.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-spanner 3.71.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+google-api-core 2.30.3 requires protobuf<8.0.0,>=4.25.8, but you have protobuf 3.20.3 which is incompatible.
+
+google-cloud-resource-manager 1.19.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 3.20.3 which is incompatible.
+
+tensorflow-metadata 1.21.0 requires protobuf>=4.25.2; python_version >= "3.11", but you have protobuf 3.20.3 which is incompatible.
+
++ /usr/bin/python3 -m pip install --quiet --no-deps image-reward==1.5
+
++ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13
+
++ git clone --no-checkout https://github.com/plutonium-239/memsave_torch.git /kaggle/working/memsave_source
+
+Cloning into '/kaggle/working/memsave_source'...
+
++ git -C /kaggle/working/memsave_source checkout --detach 154f88c432c3c7db404d1e96aaad421f168b503a
+
+HEAD is now at 154f88c readme,docs: add pytorch issue info and a note
+
+memsave_dropout_source_patch {"path": "/kaggle/working/memsave_source/memsave_torch/nn/Dropout.py", "replacements": 1, "sha256": "eca33911930fc23d7232cf4a0665b6cdf6c9e1753df6d178a546b3f93b0f8abc"}
+
+memsave_conv_dtype_source_patch {"path": "/kaggle/working/memsave_source/memsave_torch/nn/functional/Conv.py", "sha256": "6085148ad414cb908c853de8ae2820519634978734d60ebdfcf8864b05dce2a2", "has_dtype_cast": true}
+
+memsave_zeros_dtype_source_patch {"memsave_torch/nn/functional/MaxPool.py": {"sha256": "87f92abe3c49ca7eaf39bcd70f8578428074ce759d3aae2ba346d057bf963be9", "patched_zeros": true, "has_ctx_dtype": true}, "memsave_torch/nn/functional/BatchNorm.py": {"sha256": "afe83f4caaeeb97bb76577f32d4cfef991f60518635a835b2547a4e8f1f27d10", "patched_zeros": true, "has_ctx_dtype": true}}
+
++ /usr/bin/python3 -m pip install --quiet /kaggle/working/memsave_source
+
+memsave_dropout_smoke {"ok": true, "p": 0.5, "eval_identity": true}
+
+memsave_conv_dtype_monkeypatch_ok
+
+memsave_zeros_dtype_monkeypatch_ok
+
++ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1
+
++ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)
+
+/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+
+  warnings.warn(
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+
+I0000 00:00:1796338200.275669     261 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py
+
+transformers_autoprocessor_ok <class 'transformers.models.auto.processing_auto.AutoProcessor'>
+
++ git clone --no-checkout https://github.com/ExplainableML/ReNO.git /kaggle/working/reno
+
+Cloning into '/kaggle/working/reno'...
+
++ git -C /kaggle/working/reno checkout --detach bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb
+
+HEAD is now at bd6f6ac Update aesthetic.py
+
+/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+
+  warnings.warn(
+
+
+
+/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+
+  warnings.warn(
+
+/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\$'
+
+  strip = re.compile("([^-_a-zA-Z0-9!@#%&=,/'\";:~`\$\^\*\(\)\+\[\]\.\{\}\|\?\<\>\\]+|[^\s]+)")
+
+/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\['
+
+  ANSI_RE = re.compile('\033\[((?:\d|;)*)([a-zA-Z])')
+
+/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: "is not" with 'str' literal. Did you mean "!="?
+
+  if prompt[-1] is not ' ':
+
+
+
+/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\$'
+
+  strip = re.compile("([^-_a-zA-Z0-9!@#%&=,/'\";:~`\$\^\*\(\)\+\[\]\.\{\}\|\?\<\>\\]+|[^\s]+)")
+
+/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\['
+
+  ANSI_RE = re.compile('\033\[((?:\d|;)*)([a-zA-Z])')
+
+/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: "is not" with 'str' literal. Did you mean "!="?
+
+  if prompt[-1] is not ' ':
+
+/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+
+
+
+/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+
+/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+
+  from pkg_resources import packaging
+
+
+
+/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+
+  from pkg_resources import packaging
+
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+
+
+
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+
+INFO:root:Loaded ViT-H-14 model config.
+
+
+
+INFO:root:Loaded ViT-H-14 model config.
+
+INFO:root:Loading pretrained ViT-H-14 weights (laion2B-s32B-b79K).
+
+
+
+INFO:root:Loading pretrained ViT-H-14 weights (laion2B-s32B-b79K).
+
+load checkpoint from /kaggle/tmp/riml-hf-cache/ImageReward.pt
+
+checkpoint loaded
+
+memsave_dropout_patched {"remaining_memsave_dropout": 0, "replaced": {"clip": 0, "hps": 0, "image_reward": 0, "pickscore": 0, "text_encoder": 0, "unet": 0, "vae": 0}}
+
+dtype_smoke_vae_decode_ok torch.float16
+
+dtype_smoke_apply_backward_ok torch.float16
+
+cached_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=35: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=120: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=86: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=18: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=239: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=171: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=103: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=20035: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=30035: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=40035: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=20120: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=30120: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=40120: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=20086: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=30086: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=40086: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+baseline_finished
+
+{"ts": "2026-12-03T23:07:39.671820+00:00", "event": "baseline_done", "remaining_h": 9.678436063357221, "disk_free_gb": 19.46, "ok": true, "consecutive_fails": 0}
+
+=== round 1 remaining_h=9.68 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_01/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=10042: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=10127: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=10093: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=10025: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=10246: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=10178: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=10110: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=30042: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=40042: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=50042: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=30127: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=40127: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=50127: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=30093: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=40093: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=50093: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_01_ok reuse_or_fresh
+
+{"ts": "2026-12-03T23:21:54.289097+00:00", "event": "round_done", "remaining_h": 9.441042375518055, "disk_free_gb": 19.44, "round": 1, "consecutive_fails": 0}
+
+=== round 2 remaining_h=9.44 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_02/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=20049: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=20134: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=20100: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=20032: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=20253: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=20185: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=20117: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=40049: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=50049: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=60049: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=40134: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=50134: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=60134: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=40100: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=50100: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=60100: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_02_ok reuse_or_fresh
+
+{"ts": "2026-12-03T23:36:07.864032+00:00", "event": "round_done", "remaining_h": 9.203938226825832, "disk_free_gb": 19.43, "round": 2, "consecutive_fails": 0}
+
+=== round 3 remaining_h=9.20 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_03/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=30056: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=30141: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=30107: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=30039: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=30260: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=30192: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=30124: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=50056: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=60056: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=70056: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=50141: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=60141: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=70141: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=50107: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=60107: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=70107: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_03_ok reuse_or_fresh
+
+{"ts": "2026-12-03T23:50:23.046484+00:00", "event": "round_done", "remaining_h": 8.9663875457025, "disk_free_gb": 19.42, "round": 3, "consecutive_fails": 0}
+
+=== round 4 remaining_h=8.97 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_04/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=40063: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=40148: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=40114: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=40046: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=40267: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=40199: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=40131: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=60063: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=70063: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=80063: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=60148: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=70148: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=80148: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=60114: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=70114: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=80114: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_04_ok reuse_or_fresh
+
+{"ts": "2026-12-04T00:04:37.089252+00:00", "event": "round_done", "remaining_h": 8.729153443033333, "disk_free_gb": 19.4, "round": 4, "consecutive_fails": 0}
+
+=== round 5 remaining_h=8.73 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_05/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=50070: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=50155: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=50121: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=50053: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=50274: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=50206: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=50138: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=70070: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=80070: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=90070: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=70155: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=80155: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=90155: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=70121: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=80121: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=90121: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_05_ok reuse_or_fresh
+
+{"ts": "2026-12-04T00:18:51.280134+00:00", "event": "round_done", "remaining_h": 8.491878197802777, "disk_free_gb": 19.39, "round": 5, "consecutive_fails": 0}
+
+=== round 6 remaining_h=8.49 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_06/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=60077: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=60162: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=60128: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=60060: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=60281: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=60213: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=60145: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=80077: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=90077: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=100077: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=80162: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=90162: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=100162: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=80128: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=90128: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=100128: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_06_ok reuse_or_fresh
+
+{"ts": "2026-12-04T00:33:04.997410+00:00", "event": "round_done", "remaining_h": 8.254734509878888, "disk_free_gb": 19.37, "round": 6, "consecutive_fails": 0}
+
+=== round 7 remaining_h=8.25 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_07/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=70084: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=70169: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=70135: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=70067: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=70288: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=70220: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=70152: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=90084: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=100084: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=110084: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=90169: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=100169: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=110169: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=90135: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=100135: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=110135: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_07_ok reuse_or_fresh
+
+{"ts": "2026-12-04T00:47:20.371389+00:00", "event": "round_done", "remaining_h": 8.017130626755, "disk_free_gb": 19.36, "round": 7, "consecutive_fails": 0}
+
+=== round 8 remaining_h=8.02 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_08/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=80091: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=80176: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=80142: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=80074: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=80295: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=80227: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=80159: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=100091: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=110091: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=120091: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=100176: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=110176: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=120176: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=100142: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=110142: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=120142: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_08_ok reuse_or_fresh
+
+{"ts": "2026-12-04T01:01:36.202545+00:00", "event": "round_done", "remaining_h": 7.779399750651943, "disk_free_gb": 19.34, "round": 8, "consecutive_fails": 0}
+
+=== round 9 remaining_h=7.78 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_09/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=90098: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=90183: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=90149: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=90081: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=90302: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=90234: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=90166: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=110098: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=120098: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=130098: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=110183: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=120183: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=130183: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=110149: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=120149: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=130149: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_09_ok reuse_or_fresh
+
+{"ts": "2026-12-04T01:15:51.064329+00:00", "event": "round_done", "remaining_h": 7.54193814325861, "disk_free_gb": 19.33, "round": 9, "consecutive_fails": 0}
+
+=== round 10 remaining_h=7.54 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_10/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=100105: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=100190: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=100156: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=100088: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=100309: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=100241: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=100173: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=120105: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=130105: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=140105: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=120190: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=130190: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=140190: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=120156: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=130156: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=140156: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_10_ok reuse_or_fresh
+
+{"ts": "2026-12-04T01:30:02.995907+00:00", "event": "round_done", "remaining_h": 7.3052904837186095, "disk_free_gb": 19.32, "round": 10, "consecutive_fails": 0}
+
+=== round 11 remaining_h=7.31 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_11/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=110112: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=110197: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=110163: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=110095: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=110316: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=110248: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=110180: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=130112: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=140112: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=150112: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=130197: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=140197: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=150197: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=130163: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=140163: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=150163: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_11_ok reuse_or_fresh
+
+{"ts": "2026-12-04T01:44:15.351458+00:00", "event": "round_done", "remaining_h": 7.068525051957222, "disk_free_gb": 19.3, "round": 11, "consecutive_fails": 0}
+
+=== round 12 remaining_h=7.07 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_12/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=120119: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=120204: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=120170: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=120102: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=120323: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=120255: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=120187: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=140119: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=150119: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=160119: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=140204: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=150204: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=160204: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=140170: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=150170: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=160170: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_12_ok reuse_or_fresh
+
+{"ts": "2026-12-04T01:58:31.003331+00:00", "event": "round_done", "remaining_h": 6.830843976208333, "disk_free_gb": 19.29, "round": 12, "consecutive_fails": 0}
+
+=== round 13 remaining_h=6.83 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_13/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=130126: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=130211: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=130177: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=130109: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=130330: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=130262: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=130194: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=150126: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=160126: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=170126: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=150211: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=160211: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=170211: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=150177: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=160177: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=170177: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_13_ok reuse_or_fresh
+
+{"ts": "2026-12-04T02:12:45.056869+00:00", "event": "round_done", "remaining_h": 6.5936068825391665, "disk_free_gb": 19.27, "round": 13, "consecutive_fails": 0}
+
+=== round 14 remaining_h=6.59 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_14/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=140133: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=140218: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=140184: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=140116: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=140337: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=140269: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=140201: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=160133: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=170133: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=180133: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=160218: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=170218: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=180218: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=160184: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=170184: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=180184: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_14_ok reuse_or_fresh
+
+{"ts": "2026-12-04T02:26:58.629887+00:00", "event": "round_done", "remaining_h": 6.356503266650832, "disk_free_gb": 19.26, "round": 14, "consecutive_fails": 0}
+
+=== round 15 remaining_h=6.36 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_15/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=150140: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=150225: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=150191: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=150123: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=150344: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=150276: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=150208: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=170140: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=180140: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=190140: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=170225: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=180225: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=190225: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=170191: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=180191: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=190191: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_15_ok reuse_or_fresh
+
+{"ts": "2026-12-04T02:41:12.878295+00:00", "event": "round_done", "remaining_h": 6.11921203842361, "disk_free_gb": 19.24, "round": 15, "consecutive_fails": 0}
+
+=== round 16 remaining_h=6.12 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_16/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=160147: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=160232: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=160198: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=160130: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=160351: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=160283: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=160215: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=180147: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=190147: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=200147: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=180232: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=190232: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=200232: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=180198: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=190198: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=200198: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_16_ok reuse_or_fresh
+
+{"ts": "2026-12-04T02:55:25.627268+00:00", "event": "round_done", "remaining_h": 5.88233732798861, "disk_free_gb": 19.23, "round": 16, "consecutive_fails": 0}
+
+=== round 17 remaining_h=5.88 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_17/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=170154: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=170239: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=170205: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=170137: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=170358: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=170290: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=170222: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=190154: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=200154: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=210154: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=190239: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=200239: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=210239: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=190205: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=200205: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=210205: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_17_ok reuse_or_fresh
+
+{"ts": "2026-12-04T03:09:39.682510+00:00", "event": "round_done", "remaining_h": 5.645099760490833, "disk_free_gb": 19.22, "round": 17, "consecutive_fails": 0}
+
+=== round 18 remaining_h=5.65 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_18/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=180161: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=180246: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=180212: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=180144: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=180365: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=180297: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=180229: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=200161: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=210161: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=220161: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=200246: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=210246: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=220246: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=200212: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=210212: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=220212: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_18_ok reuse_or_fresh
+
+{"ts": "2026-12-04T03:23:52.377478+00:00", "event": "round_done", "remaining_h": 5.408240046630555, "disk_free_gb": 19.2, "round": 18, "consecutive_fails": 0}
+
+=== round 19 remaining_h=5.41 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_19/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=190168: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=190253: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=190219: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=190151: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=190372: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=190304: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=190236: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=210168: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=220168: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=230168: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=210253: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=220253: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=230253: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=210219: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=220219: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=230219: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_19_ok reuse_or_fresh
+
+{"ts": "2026-12-04T03:38:06.028304+00:00", "event": "round_done", "remaining_h": 5.171114817975277, "disk_free_gb": 19.19, "round": 19, "consecutive_fails": 0}
+
+=== round 20 remaining_h=5.17 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_20/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=200175: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=200260: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=200226: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=200158: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=200379: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=200311: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=200243: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=220175: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=230175: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=240175: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=220260: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=230260: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=240260: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=220226: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=230226: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=240226: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_20_ok reuse_or_fresh
+
+{"ts": "2026-12-04T03:52:18.034033+00:00", "event": "round_done", "remaining_h": 4.934446559945555, "disk_free_gb": 19.17, "round": 20, "consecutive_fails": 0}
+
+=== round 21 remaining_h=4.93 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_21/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=210182: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=210267: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=210233: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=210165: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=210386: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=210318: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=210250: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=230182: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=240182: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=250182: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=230267: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=240267: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=250267: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=230233: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=240233: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=250233: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_21_ok reuse_or_fresh
+
+{"ts": "2026-12-04T04:06:30.952837+00:00", "event": "round_done", "remaining_h": 4.697524669111943, "disk_free_gb": 19.16, "round": 21, "consecutive_fails": 0}
+
+=== round 22 remaining_h=4.70 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_22/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=220189: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=220274: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=220240: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=220172: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=220393: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=220325: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=220257: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=240189: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=250189: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=260189: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=240274: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=250274: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=260274: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=240240: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=250240: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=260240: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_22_ok reuse_or_fresh
+
+{"ts": "2026-12-04T04:20:47.797289+00:00", "event": "round_done", "remaining_h": 4.459512315881388, "disk_free_gb": 19.14, "round": 22, "consecutive_fails": 0}
+
+=== round 23 remaining_h=4.46 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_23/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=230196: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=230281: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=230247: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=230179: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=230400: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=230332: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=230264: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=250196: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=260196: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=270196: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=250281: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=260281: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=270281: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=250247: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=260247: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=270247: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_23_ok reuse_or_fresh
+
+{"ts": "2026-12-04T04:35:03.560484+00:00", "event": "round_done", "remaining_h": 4.2218003230736105, "disk_free_gb": 19.13, "round": 23, "consecutive_fails": 0}
+
+=== round 24 remaining_h=4.22 fails=0 ===
+
+wrote /kaggle/working/clear_feat_longrun/round_24/plan.json cuda=True
+
+hf_cache_dir /kaggle/tmp/riml-hf-cache
+
+work_dir /kaggle/working
+
+reuse_loaded_models
+
+
+
+=== [1/15] color_val:136 seed=240203: a brown bird and a blue bear ===
+
+
+
+=== [2/15] shape_val:83 seed=240288: a round cookie and a square tin ===
+
+
+
+=== [3/15] shape_val:181 seed=240254: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== [4/15] color_val:134 seed=240186: a yellow book and a red vase ===
+
+
+
+=== [5/15] texture_val:72 seed=240407: a rubber tire and a plastic bottle ===
+
+
+
+=== [6/15] texture_val:132 seed=240339: a rubber tire and a fluffy rug ===
+
+
+
+=== [7/15] shape_val:297 seed=240271: The big elephant and the small mouse made an unlikely pair. ===
+
+
+
+=== required-noun multiseed extras K=4 ===
+
+
+
+=== multiseed color_val:136 c1 seed=260203: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c2 seed=270203: a brown bird and a blue bear ===
+
+
+
+=== multiseed color_val:136 c3 seed=280203: a brown bird and a blue bear ===
+
+
+
+=== multiseed shape_val:83 c1 seed=260288: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c2 seed=270288: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:83 c3 seed=280288: a round cookie and a square tin ===
+
+
+
+=== multiseed shape_val:181 c1 seed=260254: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c2 seed=270254: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+
+
+=== multiseed shape_val:181 c3 seed=280254: a pyramidal mountain and a separate conical erupting volcano with a crater ===
+
+{
+
+  "status": "cuda_complete",
+
+  "n_ok": 7,
+
+  "n_failed": 0,
+
+  "equal_cat_scored": false
+
+}
+
+round_24_ok reuse_or_fresh
+
+{"ts": "2026-12-04T04:49:15.697753+00:00", "event": "round_done", "remaining_h": 3.9850955270072217, "disk_free_gb": 19.12, "round": 24, "consecutive_fails": 0}
+
+rounds_done 24 consecutive_fails 0 remaining_h 3.9850950161041663
+
+wrote /kaggle/working/clear_feat_longrun/REPORT.md n_samples 12
+
+{"ts": "2026-12-04T04:49:17.066514+00:00", "event": "final_checkpoint", "remaining_h": 3.984715315185555, "disk_free_gb": 19.11, "rounds": 24, "fails": 0}
+
+{
+
+  "schema": "clear-feat-ckpt-v2",
+
+  "rounds": 24,
+
+  "consecutive_fails": 0,
+
+  "not_equal_cat_blip": true,
+
+  "finished_at": "2026-12-04T04:49:17.065203+00:00",
+
+  "remaining_seconds": 14344.976404175999
+
+}
+
+DOWNLOAD: clear_feat_longrun/ (REPORT, figures, scores, images, checkpoints)
+
+OPTIONAL: New Dataset from ckpt_upload/ or set RIML_ENABLE_DATASET_VERSION=1
+
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+
+[NbConvertApp] Writing 626844 bytes to __notebook__.ipynb
+
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+
+[NbConvertApp] Writing 861651 bytes to __results__.html

@@ -1,0 +1,72 @@
+{
+  "ts": "2026-12-03T20:52:47Z",
+  "gates": {
+    "tertiary": {
+      "status": "COMPLETE",
+      "failureMessage": "",
+      "n_files": 500,
+      "hasLog": true,
+      "log_len": 26797
+    },
+    "quaternary": {
+      "status": "COMPLETE",
+      "failureMessage": "",
+      "n_files": 500,
+      "hasLog": true,
+      "log_len": 26811
+    }
+  },
+  "downloads": {
+    "cyrus": {
+      "ok": true,
+      "pngs": 48,
+      "latents": 24,
+      "scores_status": "cuda_complete",
+      "n_ok": 15,
+      "n_failed": 0,
+      "equal_cat_scored": false,
+      "phase_a_passed": null,
+      "noun_gate": {
+        "required_prompt_ids": [
+          "color_val:136",
+          "shape_val:83",
+          "shape_val:181"
+        ],
+        "rule": "Phase A passes only when visual_pass is true for every required prompt. null is not a pass. A drop in weighted loss or in any component loss is not a pass.",
+        "n_required": 3,
+        "n_visually_passed": null,
+        "phase_a_passed": null
+      },
+      "summary_ts": "2026-12-03T20:19:41.024377+00:00",
+      "gpu_path_executed": true,
+      "runtime_s": 1763.892078324,
+      "dtype_smoke_ok": true
+    },
+    "meysam": {
+      "ok": true,
+      "pngs": 48,
+      "latents": 24,
+      "scores_status": "cuda_complete",
+      "n_ok": 15,
+      "n_failed": 0,
+      "equal_cat_scored": false,
+      "phase_a_passed": null,
+      "noun_gate": {
+        "required_prompt_ids": [
+          "color_val:136",
+          "shape_val:83",
+          "shape_val:181"
+        ],
+        "rule": "Phase A passes only when visual_pass is true for every required prompt. null is not a pass. A drop in weighted loss or in any component loss is not a pass.",
+        "n_required": 3,
+        "n_visually_passed": null,
+        "phase_a_passed": null
+      },
+      "summary_ts": "2026-12-03T20:17:21.378093+00:00",
+      "gpu_path_executed": true,
+      "runtime_s": 1620.131032179,
+      "dtype_smoke_ok": true
+    }
+  },
+  "monitors": {}
+}

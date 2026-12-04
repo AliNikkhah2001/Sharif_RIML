@@ -3,3 +3,50 @@ You have disabled the safety checker for <class 'models.RewardStableDiffusion.Re
 /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
   warnings.warn(
 sd_clip_ready
+k0: nmin=0.164 nprod=0.0510 [0.3100230097770691, 0.1643964946269989]
+k1: nmin=0.238 nprod=0.0742 [0.311420738697052, 0.23834428191184998]
+k2: nmin=0.222 nprod=0.0684 [0.30874693393707275, 0.22163453698158264]
+k3: nmin=0.218 nprod=0.0662 [0.3038075566291809, 0.21783319115638733]
+k4: nmin=0.198 nprod=0.0627 [0.3161238133907318, 0.19822144508361816]
+k5: nmin=0.230 nprod=0.0704 [0.3061278462409973, 0.22996655106544495]
+k6: nmin=0.196 nprod=0.0616 [0.31429892778396606, 0.1960107982158661]
+k7: nmin=0.171 nprod=0.0542 [0.31694865226745605, 0.17104580998420715]
+k8: nmin=0.260 nprod=0.0703 [0.2702862024307251, 0.2599627673625946]
+k9: nmin=0.169 nprod=0.0516 [0.30496418476104736, 0.1693628430366516]
+k10: nmin=0.165 nprod=0.0515 [0.31173527240753174, 0.16515175998210907]
+k11: nmin=0.210 nprod=0.0626 [0.2976776361465454, 0.21031837165355682]
+k12: nmin=0.170 nprod=0.0532 [0.3122952878475189, 0.17022527754306793]
+k13: nmin=0.200 nprod=0.0612 [0.3053478002548218, 0.20036453008651733]
+k14: nmin=0.183 nprod=0.0540 [0.2948213219642639, 0.18300311267375946]
+k15: nmin=0.185 nprod=0.0574 [0.31070947647094727, 0.18480801582336426]
+k16: nmin=0.186 nprod=0.0592 [0.31762632727622986, 0.1864505112171173]
+k17: nmin=0.169 nprod=0.0521 [0.309161901473999, 0.16865582764148712]
+k18: nmin=0.232 nprod=0.0722 [0.31118059158325195, 0.23194336891174316]
+k19: nmin=0.202 nprod=0.0624 [0.3085489273071289, 0.2023923695087433]
+k20: nmin=0.218 nprod=0.0695 [0.31813350319862366, 0.2184361219406128]
+k21: nmin=0.190 nprod=0.0621 [0.32599547505378723, 0.19042745232582092]
+k22: nmin=0.227 nprod=0.0688 [0.3032159209251404, 0.2269405722618103]
+k23: nmin=0.236 nprod=0.0706 [0.29931366443634033, 0.23580321669578552]
+blip_shortlist=[1, 18, 23, 5, 8, 20, 22, 2]
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+  blip k1: prod=0.7440 [0.9725, 0.765]
+  blip k18: prod=0.4477 [0.9695, 0.4618]
+  blip k23: prod=0.6159 [0.9791, 0.629]
+  blip k5: prod=0.5107 [0.9429, 0.5416]
+  blip k8: prod=0.7411 [0.9748, 0.7603]
+  blip k20: prod=0.7754 [0.9824, 0.7893]
+  blip k22: prod=0.5906 [0.91, 0.649]
+  blip k2: prod=0.6350 [0.9752, 0.6511]
+Traceback (most recent call last):
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/blip_rerank_bon_candidates.py", line 282, in <module>
+    main()
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/blip_rerank_bon_candidates.py", line 274, in main
+    "grid": str(grid_path.relative_to(ROOT)),
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/pathlib.py", line 730, in relative_to
+    raise ValueError("{!r} is not in the subpath of {!r}"
+ValueError: 'artifacts/reports/blip_rerank_wallet_2026-12-02/samples/compare_grid.png' is not in the subpath of '/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro' OR one path is relative and the other is absolute.

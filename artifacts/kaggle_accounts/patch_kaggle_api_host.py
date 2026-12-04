@@ -25,6 +25,8 @@ def _candidate_files() -> list[Path]:
     for root in (
         Path('/opt/homebrew/lib/python3.11/site-packages/kagglesdk/kaggle_env.py'),
         Path('/opt/homebrew/lib/python3.12/site-packages/kagglesdk/kaggle_env.py'),
+        Path('/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/kagglesdk/kaggle_env.py'),
+        Path('/usr/local/lib/python3.11/site-packages/kagglesdk/kaggle_env.py'),
         Path.home() / '.local/lib/python3.11/site-packages/kagglesdk/kaggle_env.py',
     ):
         if root.exists():

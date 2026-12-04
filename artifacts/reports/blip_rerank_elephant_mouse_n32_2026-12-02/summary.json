@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T13:41:06.310736+00:00",
+  "prompt_id": "shape_val:297",
+  "text": "The big elephant and the small mouse made an unlikely pair.",
+  "slots": [
+    "big elephant",
+    "small mouse"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.27997007966041565,
+      0.20732355117797852
+    ],
+    "noun_min": 0.20732355117797852,
+    "noun_product": 0.058044391138778906,
+    "blip_slots": [
+      0.9884,
+      0.2093
+    ],
+    "blip_product": 0.20687212,
+    "path": "artifacts/reports/blip_rerank_elephant_mouse_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 1,
+    "noun_sims": [
+      0.2833316922187805,
+      0.24956996738910675
+    ],
+    "noun_min": 0.24956996738910675,
+    "noun_product": 0.07071108118734148,
+    "blip_slots": [
+      0.9762,
+      0.5031
+    ],
+    "blip_product": 0.49112621999999995,
+    "path": "artifacts/reports/blip_rerank_elephant_mouse_n32_2026-12-02/samples/k01.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 1,
+    "noun_sims": [
+      0.2833316922187805,
+      0.24956996738910675
+    ],
+    "noun_min": 0.24956996738910675,
+    "noun_product": 0.07071108118734148,
+    "blip_slots": [
+      0.9762,
+      0.5031
+    ],
+    "blip_product": 0.49112621999999995,
+    "path": "artifacts/reports/blip_rerank_elephant_mouse_n32_2026-12-02/samples/k01.png"
+  },
+  "pick_blip_rerank": {
+    "k": 23,
+    "noun_sims": [
+      0.28660860657691956,
+      0.2267848402261734
+    ],
+    "noun_min": 0.2267848402261734,
+    "noun_product": 0.06499848704999289,
+    "blip_slots": [
+      0.983,
+      0.8117
+    ],
+    "blip_product": 0.7979010999999999,
+    "path": "artifacts/reports/blip_rerank_elephant_mouse_n32_2026-12-02/samples/k23.png"
+  },
+  "delta_blip_vs_id": 0.5910289799999999,
+  "not_equal_cat_blip": true,
+  "wall_sec": 54.53421401977539,
+  "grid": "artifacts/reports/blip_rerank_elephant_mouse_n32_2026-12-02/samples/compare_grid.png"
+}

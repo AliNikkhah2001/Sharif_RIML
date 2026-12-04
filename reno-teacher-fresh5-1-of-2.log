@@ -1,0 +1,48 @@
+[{"stream_name":"stderr","time":9.372038331,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.372088791,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.372093564,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.372096506,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.088220287,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.088257433,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.088262695,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.088266929,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":1543.827503471,"data":"Preserved output: /kaggle/working/teacher-fresh5-shard-1-of-2.zip\n"}
+,{"stream_name":"stderr","time":1544.871511149,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1544.872358489,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":1544.872380798,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":1544.87241187,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1544.872418111,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":1544.872445245,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":1544.872450798,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1544.87245611,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":1544.872461627,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":1544.87246685,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":1544.872471491,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":1544.872476808,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":1544.872482111,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":1544.872487289,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":1544.872491836,"data":"/tmp/ipykernel_23/3285317541.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":1544.872496884,"data":"     62         # Allow teardown after the cooperative deadline; the watchdog is still\n"}
+,{"stream_name":"stderr","time":1544.87250174,"data":"     63         # needed for blocked CUDA calls and can forcibly kill the subprocess.\n"}
+,{"stream_name":"stderr","time":1544.872506585,"data":"---\u003e 64         watched(cmd, timeout=remaining + 60, env=env, stdout=log, stderr=subprocess.STDOUT)\n"}
+,{"stream_name":"stderr","time":1544.872511685,"data":"     65 except BaseException:\n"}
+,{"stream_name":"stderr","time":1544.872532841,"data":"     66     (root / 'notebook-traceback.txt').write_text(traceback.format_exc())\n"}
+,{"stream_name":"stderr","time":1544.872537121,"data":"\n"}
+,{"stream_name":"stderr","time":1544.872540389,"data":"/tmp/ipykernel_23/3285317541.py in watched(cmd, timeout, **kwargs)\n"}
+,{"stream_name":"stderr","time":1544.872543871,"data":"     15         raise TimeoutError('process watchdog expired')\n"}
+,{"stream_name":"stderr","time":1544.87254781,"data":"     16     if status:\n"}
+,{"stream_name":"stderr","time":1544.872552179,"data":"---\u003e 17         raise RuntimeError(f'process failed with status {status}')\n"}
+,{"stream_name":"stderr","time":1544.87255696,"data":"     18 try:\n"}
+,{"stream_name":"stderr","time":1544.872562301,"data":"     19     for name, item in FILES.items():\n"}
+,{"stream_name":"stderr","time":1544.872566655,"data":"\n"}
+,{"stream_name":"stderr","time":1544.872569954,"data":"RuntimeError: process failed with status 1\n"}
+,{"stream_name":"stderr","time":1544.872574685,"data":"\n"}
+,{"stream_name":"stderr","time":1548.783819813,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1548.783850433,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1549.453589381,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1549.453616934,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1551.202905053,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1551.296554101,"data":"[NbConvertApp] Writing 463961 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1554.5047788,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1555.543499778,"data":"[NbConvertApp] Writing 753491 bytes to __results__.html\n"}
+]

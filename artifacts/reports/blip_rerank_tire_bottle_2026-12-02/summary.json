@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T13:30:53.910190+00:00",
+  "prompt_id": "texture_val:72",
+  "text": "a rubber tire and a plastic bottle",
+  "slots": [
+    "rubber tire",
+    "plastic bottle"
+  ],
+  "n": 16,
+  "shortlist": 6,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.30654630064964294,
+      0.21037261188030243
+    ],
+    "noun_min": 0.21037261188030243,
+    "noun_product": 0.06448894592990984,
+    "blip_slots": [
+      0.9944,
+      0.3939
+    ],
+    "blip_product": 0.39169415999999996,
+    "path": "artifacts/reports/blip_rerank_tire_bottle_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 9,
+    "noun_sims": [
+      0.2861998677253723,
+      0.27695634961128235
+    ],
+    "noun_min": 0.27695634961128235,
+    "noun_product": 0.07926487062445098,
+    "blip_slots": [
+      0.9937,
+      0.9774
+    ],
+    "blip_product": 0.9712423800000001,
+    "path": "artifacts/reports/blip_rerank_tire_bottle_2026-12-02/samples/k09.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 9,
+    "noun_sims": [
+      0.2861998677253723,
+      0.27695634961128235
+    ],
+    "noun_min": 0.27695634961128235,
+    "noun_product": 0.07926487062445098,
+    "blip_slots": [
+      0.9937,
+      0.9774
+    ],
+    "blip_product": 0.9712423800000001,
+    "path": "artifacts/reports/blip_rerank_tire_bottle_2026-12-02/samples/k09.png"
+  },
+  "pick_blip_rerank": {
+    "k": 2,
+    "noun_sims": [
+      0.2651805281639099,
+      0.2584514021873474
+    ],
+    "noun_min": 0.2584514021873474,
+    "noun_product": 0.06853627933674389,
+    "blip_slots": [
+      0.9903,
+      0.9842
+    ],
+    "blip_product": 0.97465326,
+    "path": "artifacts/reports/blip_rerank_tire_bottle_2026-12-02/samples/k02.png"
+  },
+  "delta_blip_vs_id": 0.5829591000000001,
+  "not_equal_cat_blip": true,
+  "wall_sec": 43.130544900894165,
+  "grid": "artifacts/reports/blip_rerank_tire_bottle_2026-12-02/samples/compare_grid.png"
+}

@@ -1,0 +1,49 @@
+resume: 2 prompts already done
+=== shape_train:tiara_bracelet split=train ===
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:00<00:03,  1.06it/s]Loading pipeline components...:  40%|████      | 2/5 [00:02<00:03,  1.31s/it]Loading pipeline components...:  80%|████████  | 4/5 [00:02<00:00,  1.60it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  1.67it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+  sd_clip_ready
+  k0: clip=0.348 nmin=0.260 [0.33199816942214966, 0.25994306802749634]
+  k1: clip=0.327 nmin=0.286 [0.3006029725074768, 0.2857649326324463]
+  k2: clip=0.339 nmin=0.274 [0.30539336800575256, 0.27418166399002075]
+  k3: clip=0.320 nmin=0.260 [0.29959768056869507, 0.26009804010391235]
+  k4: clip=0.331 nmin=0.283 [0.301693856716156, 0.282554566860199]
+  k5: clip=0.335 nmin=0.271 [0.3077560067176819, 0.27112916111946106]
+  k6: clip=0.342 nmin=0.243 [0.32026323676109314, 0.24261288344860077]
+  k7: clip=0.349 nmin=0.264 [0.3229043185710907, 0.2636948227882385]
+  k8: clip=0.338 nmin=0.274 [0.31496384739875793, 0.27421101927757263]
+  k9: clip=0.343 nmin=0.274 [0.30871865153312683, 0.27438437938690186]
+  k10: clip=0.329 nmin=0.263 [0.3074185252189636, 0.2629771828651428]
+  k11: clip=0.340 nmin=0.249 [0.31764984130859375, 0.24863290786743164]
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+  blip_ready
+  blip k1: 0.8686 [0.9161, 0.9482]
+  blip k4: 0.8328 [0.9622, 0.8655]
+  blip k9: 0.4226 [0.9916, 0.4262]
+  blip k8: 0.7863 [0.9821, 0.8006]
+  blip k2: 0.6978 [0.9782, 0.7133]
+  blip k5: 0.5847 [0.9843, 0.594]
+  saved shape_train:tiara_bracelet Δrr=+0.323 wall=36s
+pool_wall=35.8s n=1
+{
+  "schema": "method-comparison-v1",
+  "ts": "2026-12-02T14:08:00.316590+00:00",
+  "n_fresh": 3,
+  "n_archive_eval": 6,
+  "mean_delta_blip_rr_fresh": 0.6736565833333333,
+  "frac_blip_rr_improves": 1.0,
+  "plots": {
+    "method_blip_products": "artifacts/reports/method_comparison_2026-12-02/figures/method_blip_products.png",
+    "blip_rr_delta_vs_id": "artifacts/reports/method_comparison_2026-12-02/figures/blip_rr_delta_vs_id.png",
+    "train_vs_eval_mean_delta": "artifacts/reports/method_comparison_2026-12-02/figures/train_vs_eval_mean_delta.png",
+    "eval_archive_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/eval_archive_deltas.png",
+    "gate15_blip_rr_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/gate15_blip_rr_deltas.png"
+  },
+  "not_equal_cat_blip": true
+}

@@ -1,0 +1,968 @@
+{
+  "schema": "method-comparison-v1",
+  "ts": "2026-12-02T14:26:01.405605+00:00",
+  "n_fresh": 12,
+  "n_archive_eval": 6,
+  "mean_delta_blip_rr_fresh": 0.33125903,
+  "frac_blip_rr_improves": 0.9166666666666666,
+  "plots": {
+    "method_blip_products": "artifacts/reports/method_comparison_2026-12-02/figures/method_blip_products.png",
+    "blip_rr_delta_vs_id": "artifacts/reports/method_comparison_2026-12-02/figures/blip_rr_delta_vs_id.png",
+    "train_vs_eval_mean_delta": "artifacts/reports/method_comparison_2026-12-02/figures/train_vs_eval_mean_delta.png",
+    "eval_archive_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/eval_archive_deltas.png",
+    "gate15_blip_rr_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/gate15_blip_rr_deltas.png"
+  },
+  "not_equal_cat_blip": true,
+  "fresh": [
+    {
+      "prompt_id": "color_train:bench_car",
+      "split": "train",
+      "category": "color",
+      "text": "a green bench and a red car",
+      "slots": [
+        "green bench",
+        "red car"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.3019375205039978,
+        "noun_min": 0.21738047897815704,
+        "noun_sims": [
+          0.21738047897815704,
+          0.26439833641052246
+        ],
+        "blip_product": 0.0725857,
+        "blip_slots": [
+          0.4807,
+          0.151
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_bench_car_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 5,
+        "clip_full": 0.3637828826904297,
+        "noun_min": 0.2683151364326477,
+        "noun_sims": [
+          0.3162558078765869,
+          0.2683151364326477
+        ],
+        "blip_product": 0.9446277500000001,
+        "blip_slots": [
+          0.9845,
+          0.9595
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_bench_car_k05.png"
+      },
+      "pick_noun_min": {
+        "k": 7,
+        "clip_full": 0.3516083061695099,
+        "noun_min": 0.28968024253845215,
+        "noun_sims": [
+          0.29577744007110596,
+          0.28968024253845215
+        ],
+        "blip_product": 0.873278,
+        "blip_slots": [
+          0.98,
+          0.8911
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_bench_car_k07.png"
+      },
+      "pick_blip_rr": {
+        "k": 5,
+        "clip_full": 0.3637828826904297,
+        "noun_min": 0.2683151364326477,
+        "noun_sims": [
+          0.3162558078765869,
+          0.2683151364326477
+        ],
+        "blip_product": 0.9446277500000001,
+        "blip_slots": [
+          0.9845,
+          0.9595
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_bench_car_k05.png"
+      },
+      "delta_blip_nounmin_vs_id": 0.8006923,
+      "delta_blip_rr_vs_id": 0.8720420500000001,
+      "delta_blip_rr_vs_clip": 0.0,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/color_train_bench_car_methods_grid.png"
+    },
+    {
+      "prompt_id": "color_train:dog_horse",
+      "split": "train",
+      "category": "color",
+      "text": "a brown dog and a blue horse",
+      "slots": [
+        "brown dog",
+        "blue horse"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.29093462228775024,
+        "noun_min": 0.24755267798900604,
+        "noun_sims": [
+          0.24755267798900604,
+          0.2643986940383911
+        ],
+        "blip_product": 0.007207900000000001,
+        "blip_slots": [
+          0.0245,
+          0.2942
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_dog_horse_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 3,
+        "clip_full": 0.33334144949913025,
+        "noun_min": 0.2358371913433075,
+        "noun_sims": [
+          0.2358371913433075,
+          0.2871578335762024
+        ],
+        "blip_product": 0.83310675,
+        "blip_slots": [
+          0.8915,
+          0.9345
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_dog_horse_k03.png"
+      },
+      "pick_noun_min": {
+        "k": 4,
+        "clip_full": 0.31084805727005005,
+        "noun_min": 0.2502427101135254,
+        "noun_sims": [
+          0.2502427101135254,
+          0.27969902753829956
+        ],
+        "blip_product": 0.7436505999999999,
+        "blip_slots": [
+          0.946,
+          0.7861
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_dog_horse_k04.png"
+      },
+      "pick_blip_rr": {
+        "k": 3,
+        "clip_full": 0.33334144949913025,
+        "noun_min": 0.2358371913433075,
+        "noun_sims": [
+          0.2358371913433075,
+          0.2871578335762024
+        ],
+        "blip_product": 0.83310675,
+        "blip_slots": [
+          0.8915,
+          0.9345
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_dog_horse_k03.png"
+      },
+      "delta_blip_nounmin_vs_id": 0.7364426999999999,
+      "delta_blip_rr_vs_id": 0.82589885,
+      "delta_blip_rr_vs_clip": 0.0,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/color_train_dog_horse_methods_grid.png"
+    },
+    {
+      "prompt_id": "shape_train:tiara_bracelet",
+      "split": "train",
+      "category": "shape",
+      "text": "a diamond tiara and a round bracelet",
+      "slots": [
+        "diamond tiara",
+        "round bracelet"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.3479870855808258,
+        "noun_min": 0.25994306802749634,
+        "noun_sims": [
+          0.33199816942214966,
+          0.25994306802749634
+        ],
+        "blip_product": 0.54561717,
+        "blip_slots": [
+          0.9879,
+          0.5523
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_tiara_bracelet_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 7,
+        "clip_full": 0.348724901676178,
+        "noun_min": 0.2636948227882385,
+        "noun_sims": [
+          0.3229043185710907,
+          0.2636948227882385
+        ],
+        "blip_product": 0.55659738,
+        "blip_slots": [
+          0.9874,
+          0.5637
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_tiara_bracelet_k07.png"
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "clip_full": 0.327131986618042,
+        "noun_min": 0.2857649326324463,
+        "noun_sims": [
+          0.3006029725074768,
+          0.2857649326324463
+        ],
+        "blip_product": 0.86864602,
+        "blip_slots": [
+          0.9161,
+          0.9482
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_tiara_bracelet_k01.png"
+      },
+      "pick_blip_rr": {
+        "k": 1,
+        "clip_full": 0.327131986618042,
+        "noun_min": 0.2857649326324463,
+        "noun_sims": [
+          0.3006029725074768,
+          0.2857649326324463
+        ],
+        "blip_product": 0.86864602,
+        "blip_slots": [
+          0.9161,
+          0.9482
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_tiara_bracelet_k01.png"
+      },
+      "delta_blip_nounmin_vs_id": 0.32302885000000003,
+      "delta_blip_rr_vs_id": 0.32302885000000003,
+      "delta_blip_rr_vs_clip": 0.31204864,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/shape_train_tiara_bracelet_methods_grid.png"
+    },
+    {
+      "prompt_id": "shape_train:sign_trophy",
+      "split": "train",
+      "category": "shape",
+      "text": "a pentagonal warning sign and a pyramidal trophy",
+      "slots": [
+        "pentagonal warning sign",
+        "pyramidal trophy"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.3239375948905945,
+        "noun_min": 0.2609460949897766,
+        "noun_sims": [
+          0.2609460949897766,
+          0.30905681848526
+        ],
+        "blip_product": 0.5690729600000001,
+        "blip_slots": [
+          0.5732,
+          0.9928
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_sign_trophy_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 1,
+        "clip_full": 0.33956027030944824,
+        "noun_min": 0.2949635088443756,
+        "noun_sims": [
+          0.2949635088443756,
+          0.31582483649253845
+        ],
+        "blip_product": 0.69643788,
+        "blip_slots": [
+          0.7069,
+          0.9852
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_sign_trophy_k01.png"
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "clip_full": 0.33956027030944824,
+        "noun_min": 0.2949635088443756,
+        "noun_sims": [
+          0.2949635088443756,
+          0.31582483649253845
+        ],
+        "blip_product": 0.69643788,
+        "blip_slots": [
+          0.7069,
+          0.9852
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_sign_trophy_k01.png"
+      },
+      "pick_blip_rr": {
+        "k": 6,
+        "clip_full": 0.32993581891059875,
+        "noun_min": 0.28132230043411255,
+        "noun_sims": [
+          0.28132230043411255,
+          0.30243873596191406
+        ],
+        "blip_product": 0.9373023,
+        "blip_slots": [
+          0.9405,
+          0.9966
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_sign_trophy_k06.png"
+      },
+      "delta_blip_nounmin_vs_id": 0.12736491999999988,
+      "delta_blip_rr_vs_id": 0.36822933999999996,
+      "delta_blip_rr_vs_clip": 0.24086442000000008,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/shape_train_sign_trophy_methods_grid.png"
+    },
+    {
+      "prompt_id": "texture_train:gloves_teddy",
+      "split": "train",
+      "category": "texture",
+      "text": "rubber gloves and a fluffy teddy bear",
+      "slots": [
+        "rubber gloves",
+        "fluffy teddy bear"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.3126399517059326,
+        "noun_min": 0.2466297298669815,
+        "noun_sims": [
+          0.2466297298669815,
+          0.2593761682510376
+        ],
+        "blip_product": 0.78560264,
+        "blip_slots": [
+          0.7913,
+          0.9928
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_gloves_teddy_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 6,
+        "clip_full": 0.3210991621017456,
+        "noun_min": 0.24042288959026337,
+        "noun_sims": [
+          0.24430407583713531,
+          0.24042288959026337
+        ],
+        "blip_product": 0.6953678799999999,
+        "blip_slots": [
+          0.7036,
+          0.9883
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_gloves_teddy_k06.png"
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "clip_full": 0.311711847782135,
+        "noun_min": 0.2498815953731537,
+        "noun_sims": [
+          0.2498815953731537,
+          0.2596471309661865
+        ],
+        "blip_product": 0.5362716599999999,
+        "blip_slots": [
+          0.5507,
+          0.9738
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_gloves_teddy_k01.png"
+      },
+      "pick_blip_rr": {
+        "k": 0,
+        "clip_full": 0.3126399517059326,
+        "noun_min": 0.2466297298669815,
+        "noun_sims": [
+          0.2466297298669815,
+          0.2593761682510376
+        ],
+        "blip_product": 0.78560264,
+        "blip_slots": [
+          0.7913,
+          0.9928
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_gloves_teddy_k00.png"
+      },
+      "delta_blip_nounmin_vs_id": -0.2493309800000001,
+      "delta_blip_rr_vs_id": 0.0,
+      "delta_blip_rr_vs_clip": 0.09023476000000008,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/texture_train_gloves_teddy_methods_grid.png"
+    },
+    {
+      "prompt_id": "texture_train:car_desk",
+      "split": "train",
+      "category": "texture",
+      "text": "a metallic car and a wooden desk",
+      "slots": [
+        "metallic car",
+        "wooden desk"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.3051988482475281,
+        "noun_min": 0.20620831847190857,
+        "noun_sims": [
+          0.27355271577835083,
+          0.20620831847190857
+        ],
+        "blip_product": 0.33388035,
+        "blip_slots": [
+          0.9105,
+          0.3667
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_car_desk_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 5,
+        "clip_full": 0.3208902180194855,
+        "noun_min": 0.2348683476448059,
+        "noun_sims": [
+          0.2658441960811615,
+          0.2348683476448059
+        ],
+        "blip_product": 0.08279908,
+        "blip_slots": [
+          0.6877,
+          0.1204
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_car_desk_k05.png"
+      },
+      "pick_noun_min": {
+        "k": 5,
+        "clip_full": 0.3208902180194855,
+        "noun_min": 0.2348683476448059,
+        "noun_sims": [
+          0.2658441960811615,
+          0.2348683476448059
+        ],
+        "blip_product": 0.08279908,
+        "blip_slots": [
+          0.6877,
+          0.1204
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_car_desk_k05.png"
+      },
+      "pick_blip_rr": {
+        "k": 6,
+        "clip_full": 0.28660333156585693,
+        "noun_min": 0.18571007251739502,
+        "noun_sims": [
+          0.2873472571372986,
+          0.18571007251739502
+        ],
+        "blip_product": 0.73645188,
+        "blip_slots": [
+          0.8956,
+          0.8223
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_car_desk_k06.png"
+      },
+      "delta_blip_nounmin_vs_id": -0.25108127,
+      "delta_blip_rr_vs_id": 0.40257152999999996,
+      "delta_blip_rr_vs_clip": 0.6536527999999999,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/texture_train_car_desk_methods_grid.png"
+    },
+    {
+      "prompt_id": "color_val:136",
+      "split": "eval",
+      "category": "color",
+      "text": "a brown bird and a blue bear",
+      "slots": [
+        "brown bird",
+        "blue bear"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.27477559447288513,
+        "noun_min": 0.17112278938293457,
+        "noun_sims": [
+          0.17112278938293457,
+          0.2455800175666809
+        ],
+        "blip_product": 4.41e-05,
+        "blip_slots": [
+          0.0126,
+          0.0035
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_val_136_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 6,
+        "clip_full": 0.32965022325515747,
+        "noun_min": 0.24529647827148438,
+        "noun_sims": [
+          0.24693536758422852,
+          0.24529647827148438
+        ],
+        "blip_product": 0.050848199999999996,
+        "blip_slots": [
+          0.954,
+          0.0533
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_val_136_k06.png"
+      },
+      "pick_noun_min": {
+        "k": 6,
+        "clip_full": 0.32965022325515747,
+        "noun_min": 0.24529647827148438,
+        "noun_sims": [
+          0.24693536758422852,
+          0.24529647827148438
+        ],
+        "blip_product": 0.050848199999999996,
+        "blip_slots": [
+          0.954,
+          0.0533
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_val_136_k06.png"
+      },
+      "pick_blip_rr": {
+        "k": 1,
+        "clip_full": 0.32526248693466187,
+        "noun_min": 0.21222344040870667,
+        "noun_sims": [
+          0.21222344040870667,
+          0.2674604058265686
+        ],
+        "blip_product": 0.25108515000000003,
+        "blip_slots": [
+          0.9147,
+          0.2745
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_val_136_k01.png"
+      },
+      "delta_blip_nounmin_vs_id": 0.0508041,
+      "delta_blip_rr_vs_id": 0.25104105000000004,
+      "delta_blip_rr_vs_clip": 0.20023695000000002,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/color_val_136_methods_grid.png"
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "split": "eval",
+      "category": "texture",
+      "text": "a leather wallet and a glass window",
+      "slots": [
+        "leather wallet",
+        "glass window"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.3102412819862366,
+        "noun_min": 0.16427789628505707,
+        "noun_sims": [
+          0.31000667810440063,
+          0.16427789628505707
+        ],
+        "blip_product": 0.34117475999999997,
+        "blip_slots": [
+          0.9852,
+          0.3463
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_val_15_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 1,
+        "clip_full": 0.34201401472091675,
+        "noun_min": 0.23826740682125092,
+        "noun_sims": [
+          0.3114878535270691,
+          0.23826740682125092
+        ],
+        "blip_product": 0.7439625000000001,
+        "blip_slots": [
+          0.9725,
+          0.765
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_val_15_k01.png"
+      },
+      "pick_noun_min": {
+        "k": 1,
+        "clip_full": 0.34201401472091675,
+        "noun_min": 0.23826740682125092,
+        "noun_sims": [
+          0.3114878535270691,
+          0.23826740682125092
+        ],
+        "blip_product": 0.7439625000000001,
+        "blip_slots": [
+          0.9725,
+          0.765
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_val_15_k01.png"
+      },
+      "pick_blip_rr": {
+        "k": 1,
+        "clip_full": 0.34201401472091675,
+        "noun_min": 0.23826740682125092,
+        "noun_sims": [
+          0.3114878535270691,
+          0.23826740682125092
+        ],
+        "blip_product": 0.7439625000000001,
+        "blip_slots": [
+          0.9725,
+          0.765
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_val_15_k01.png"
+      },
+      "delta_blip_nounmin_vs_id": 0.4027877400000001,
+      "delta_blip_rr_vs_id": 0.4027877400000001,
+      "delta_blip_rr_vs_clip": 0.0,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/texture_val_15_methods_grid.png"
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "split": "eval",
+      "category": "shape",
+      "text": "a round cookie and a square tin",
+      "slots": [
+        "round cookie",
+        "square tin"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.33316102623939514,
+        "noun_min": 0.24269478023052216,
+        "noun_sims": [
+          0.2877182066440582,
+          0.24269478023052216
+        ],
+        "blip_product": 0.42296070999999996,
+        "blip_slots": [
+          0.9721,
+          0.4351
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_val_83_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 7,
+        "clip_full": 0.3504507541656494,
+        "noun_min": 0.27570194005966187,
+        "noun_sims": [
+          0.2763347625732422,
+          0.27570194005966187
+        ],
+        "blip_product": 0.8615811600000001,
+        "blip_slots": [
+          0.9603,
+          0.8972
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_val_83_k07.png"
+      },
+      "pick_noun_min": {
+        "k": 7,
+        "clip_full": 0.3504507541656494,
+        "noun_min": 0.27570194005966187,
+        "noun_sims": [
+          0.2763347625732422,
+          0.27570194005966187
+        ],
+        "blip_product": 0.8615811600000001,
+        "blip_slots": [
+          0.9603,
+          0.8972
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_val_83_k07.png"
+      },
+      "pick_blip_rr": {
+        "k": 7,
+        "clip_full": 0.3504507541656494,
+        "noun_min": 0.27570194005966187,
+        "noun_sims": [
+          0.2763347625732422,
+          0.27570194005966187
+        ],
+        "blip_product": 0.8615811600000001,
+        "blip_slots": [
+          0.9603,
+          0.8972
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_val_83_k07.png"
+      },
+      "delta_blip_nounmin_vs_id": 0.4386204500000001,
+      "delta_blip_rr_vs_id": 0.4386204500000001,
+      "delta_blip_rr_vs_clip": 0.0,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/shape_val_83_methods_grid.png"
+    },
+    {
+      "prompt_id": "color_train:cat_apple",
+      "split": "train",
+      "category": "color",
+      "text": "a purple cat and a green apple",
+      "slots": [
+        "purple cat",
+        "green apple"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.3635423481464386,
+        "noun_min": 0.2884311079978943,
+        "noun_sims": [
+          0.3117564618587494,
+          0.2884311079978943
+        ],
+        "blip_product": 0.62548323,
+        "blip_slots": [
+          0.6343,
+          0.9861
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_cat_apple_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 5,
+        "clip_full": 0.3767531216144562,
+        "noun_min": 0.29336920380592346,
+        "noun_sims": [
+          0.31043171882629395,
+          0.29336920380592346
+        ],
+        "blip_product": 0.45427997000000003,
+        "blip_slots": [
+          0.4933,
+          0.9209
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_cat_apple_k05.png"
+      },
+      "pick_noun_min": {
+        "k": 5,
+        "clip_full": 0.3767531216144562,
+        "noun_min": 0.29336920380592346,
+        "noun_sims": [
+          0.31043171882629395,
+          0.29336920380592346
+        ],
+        "blip_product": 0.45427997000000003,
+        "blip_slots": [
+          0.4933,
+          0.9209
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_cat_apple_k05.png"
+      },
+      "pick_blip_rr": {
+        "k": 3,
+        "clip_full": 0.3561651110649109,
+        "noun_min": 0.2865552604198456,
+        "noun_sims": [
+          0.307070255279541,
+          0.2865552604198456
+        ],
+        "blip_product": 0.66932412,
+        "blip_slots": [
+          0.7507,
+          0.8916
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/color_train_cat_apple_k03.png"
+      },
+      "delta_blip_nounmin_vs_id": -0.1712032599999999,
+      "delta_blip_rr_vs_id": 0.04384089000000002,
+      "delta_blip_rr_vs_clip": 0.21504414999999993,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/color_train_cat_apple_methods_grid.png"
+    },
+    {
+      "prompt_id": "shape_train:egg_pillow",
+      "split": "train",
+      "category": "shape",
+      "text": "an oval egg and a rectangular pillow",
+      "slots": [
+        "oval egg",
+        "rectangular pillow"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.3449218273162842,
+        "noun_min": 0.2586461305618286,
+        "noun_sims": [
+          0.292025089263916,
+          0.2586461305618286
+        ],
+        "blip_product": 0.5530364000000001,
+        "blip_slots": [
+          0.7364,
+          0.751
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_egg_pillow_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 0,
+        "clip_full": 0.3449218273162842,
+        "noun_min": 0.2586461305618286,
+        "noun_sims": [
+          0.292025089263916,
+          0.2586461305618286
+        ],
+        "blip_product": 0.5530364000000001,
+        "blip_slots": [
+          0.7364,
+          0.751
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_egg_pillow_k00.png"
+      },
+      "pick_noun_min": {
+        "k": 0,
+        "clip_full": 0.3449218273162842,
+        "noun_min": 0.2586461305618286,
+        "noun_sims": [
+          0.292025089263916,
+          0.2586461305618286
+        ],
+        "blip_product": 0.5530364000000001,
+        "blip_slots": [
+          0.7364,
+          0.751
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_egg_pillow_k00.png"
+      },
+      "pick_blip_rr": {
+        "k": 6,
+        "clip_full": 0.3194751739501953,
+        "noun_min": 0.2366703748703003,
+        "noun_sims": [
+          0.2879570722579956,
+          0.2366703748703003
+        ],
+        "blip_product": 0.58859733,
+        "blip_slots": [
+          0.6837,
+          0.8609
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/shape_train_egg_pillow_k06.png"
+      },
+      "delta_blip_nounmin_vs_id": 0.0,
+      "delta_blip_rr_vs_id": 0.035560929999999935,
+      "delta_blip_rr_vs_clip": 0.035560929999999935,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/shape_train_egg_pillow_methods_grid.png"
+    },
+    {
+      "prompt_id": "texture_train:marble_fabric",
+      "split": "train",
+      "category": "texture",
+      "text": "a marble statue and a fabric sofa",
+      "slots": [
+        "marble statue",
+        "fabric sofa"
+      ],
+      "identity": {
+        "k": 0,
+        "clip_full": 0.3495437800884247,
+        "noun_min": 0.26314979791641235,
+        "noun_sims": [
+          0.28172194957733154,
+          0.26314979791641235
+        ],
+        "blip_product": 0.91872623,
+        "blip_slots": [
+          0.9827,
+          0.9349
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_marble_fabric_k00.png"
+      },
+      "pick_clip_full": {
+        "k": 6,
+        "clip_full": 0.353842169046402,
+        "noun_min": 0.2639985680580139,
+        "noun_sims": [
+          0.285144180059433,
+          0.2639985680580139
+        ],
+        "blip_product": 0.8081904599999999,
+        "blip_slots": [
+          0.9801,
+          0.8246
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_marble_fabric_k06.png"
+      },
+      "pick_noun_min": {
+        "k": 5,
+        "clip_full": 0.35309040546417236,
+        "noun_min": 0.2740732431411743,
+        "noun_sims": [
+          0.2865290641784668,
+          0.2740732431411743
+        ],
+        "blip_product": 0.78131644,
+        "blip_slots": [
+          0.9818,
+          0.7958
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_marble_fabric_k05.png"
+      },
+      "pick_blip_rr": {
+        "k": 1,
+        "clip_full": 0.3354696035385132,
+        "noun_min": 0.26826611161231995,
+        "noun_sims": [
+          0.27680718898773193,
+          0.26826611161231995
+        ],
+        "blip_product": 0.9302129100000001,
+        "blip_slots": [
+          0.9801,
+          0.9491
+        ],
+        "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/method_comparison_2026-12-02/samples/texture_train_marble_fabric_k01.png"
+      },
+      "delta_blip_nounmin_vs_id": -0.13740978999999998,
+      "delta_blip_rr_vs_id": 0.011486680000000082,
+      "delta_blip_rr_vs_clip": 0.12202245000000012,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples/texture_train_marble_fabric_methods_grid.png"
+    }
+  ],
+  "archive_eval": [
+    {
+      "prompt_id": "color_val:136",
+      "split": "eval",
+      "text": "a brown bird and a blue bear",
+      "source": "archive",
+      "id_product": 4.41e-05,
+      "blip_rr_product": 0.86807661,
+      "delta": 0.86803251,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples_eval_archive/color_val_136_archive_grid.png"
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "split": "eval",
+      "text": "a leather wallet and a glass window",
+      "source": "archive",
+      "id_product": 0.34117475999999997,
+      "blip_rr_product": 0.7754,
+      "delta": 0.43422524,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples_eval_archive/texture_val_15_archive_grid.png"
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "split": "eval",
+      "text": "a round cookie and a square tin",
+      "source": "archive",
+      "id_product": 0.423,
+      "blip_rr_product": 0.8616,
+      "delta": 0.43860000000000005,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples_eval_archive/shape_val_83_archive_grid.png"
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "split": "eval",
+      "text": "a pyramidal mountain and a conical volcano",
+      "source": "archive",
+      "id_product": 0.30236225,
+      "blip_rr_product": 0.6552,
+      "delta": 0.35283775,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples_eval_archive/shape_val_181_archive_grid.png"
+    },
+    {
+      "prompt_id": "color_val:134",
+      "split": "eval",
+      "text": "a yellow book and a red vase",
+      "source": "archive",
+      "id_product": 0.38068698,
+      "blip_rr_product": 0.73340575,
+      "delta": 0.35271876999999996,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples_eval_archive/color_val_134_archive_grid.png"
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "split": "eval",
+      "text": "a plastic container and a glass jar",
+      "source": "archive",
+      "id_product": 0.0317824,
+      "blip_rr_product": 0.6816696,
+      "delta": 0.6498872,
+      "grid": "artifacts/reports/method_comparison_2026-12-02/samples_eval_archive/texture_val_30_archive_grid.png"
+    }
+  ]
+}

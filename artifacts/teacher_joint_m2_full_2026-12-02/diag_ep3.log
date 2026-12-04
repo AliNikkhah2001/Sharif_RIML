@@ -1,0 +1,15 @@
+training m2_w128_ld16_zinit on cpu (720 train / 151 val, 3 ep)
+[m2_w128_ld16_zinit] epoch=1/3 val_mse=0.041076 best=0.041076@ep1 loss=1.0147762298583984
+[m2_w128_ld16_zinit] epoch=2/3 val_mse=0.041088 best=0.041076@ep1 loss=1.0222641229629517
+[m2_w128_ld16_zinit] epoch=3/3 val_mse=0.041080 best=0.041076@ep1 loss=0.9332697987556458
+Traceback (most recent call last):
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/teacher_joint_m2_partial_train.py", line 236, in <module>
+    main()
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/teacher_joint_m2_partial_train.py", line 202, in main
+    train_trial(
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/teacher_joint_m2_partial_train.py", line 130, in train_trial
+    "checkpoint": str(ckpt.relative_to(ROOT)),
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/pathlib.py", line 730, in relative_to
+    raise ValueError("{!r} is not in the subpath of {!r}"
+ValueError: 'artifacts/teacher_joint_m2_full_2026-12-02/m2_w128_ld16_zinit_last.pt' is not in the subpath of '/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro' OR one path is relative and the other is absolute.

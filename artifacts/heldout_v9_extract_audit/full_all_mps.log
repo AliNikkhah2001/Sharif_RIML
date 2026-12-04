@@ -1,0 +1,199 @@
+device=mps out=/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261203T002201Z
+extracting 180 groups
+prepare color-m1 n=60
+{"done": "color-m1", "official_mean": 0.6946716666666665, "n_rows": 60, "seconds": 502.71787779201986}
+prepare color-m2 n=60
+{"done": "color-m2", "official_mean": 0.6929316666666667, "n_rows": 60, "seconds": 546.63128112501}
+prepare color-random n=60
+{"done": "color-random", "official_mean": 0.6975283333333334, "n_rows": 60, "seconds": 445.5830119169841}
+prepare color-teacher n=60
+{"done": "color-teacher", "official_mean": 0.7560699999999998, "n_rows": 60, "seconds": 586.4620699580119}
+prepare shape-m1 n=60
+{"done": "shape-m1", "official_mean": 0.6130683333333333, "n_rows": 60, "seconds": 473.7833525419992}
+prepare shape-m2 n=60
+{"done": "shape-m2", "official_mean": 0.6024533333333331, "n_rows": 60, "seconds": 535.0057404589897}
+prepare shape-random n=60
+{"done": "shape-random", "official_mean": 0.61983, "n_rows": 60, "seconds": 352.3212053749885}
+prepare shape-teacher n=60
+{"done": "shape-teacher", "official_mean": 0.70879, "n_rows": 60, "seconds": 381.00869316700846}
+prepare texture-m1 n=60
+{"done": "texture-m1", "official_mean": 0.459265, "n_rows": 60, "seconds": 567.2462584160094}
+prepare texture-m2 n=60
+{"done": "texture-m2", "official_mean": 0.4690550000000001, "n_rows": 60, "seconds": 396.4163919999846}
+prepare texture-random n=60
+{"done": "texture-random", "official_mean": 0.5231683333333333, "n_rows": 60, "seconds": 421.8367747090233}
+prepare texture-teacher n=60
+{"done": "texture-teacher", "official_mean": 0.7632783333333336, "n_rows": 60, "seconds": 447.64900954201585}
+{
+  "schema": "heldout-vqa-recompute-v1",
+  "ts": "2026-12-03T01:56:20.696645+00:00",
+  "device": "mps",
+  "categories": [
+    "color",
+    "shape",
+    "texture"
+  ],
+  "methods": [
+    "random",
+    "teacher",
+    "m1",
+    "m2"
+  ],
+  "np_num": 8,
+  "limit_per_run": 0,
+  "audited": {
+    "color-m1": {
+      "official_mean": 0.6946716666666665,
+      "n_rows": 60,
+      "seconds": 502.71787779201986
+    },
+    "color-m2": {
+      "official_mean": 0.6929316666666667,
+      "n_rows": 60,
+      "seconds": 546.63128112501
+    },
+    "color-random": {
+      "official_mean": 0.6975283333333334,
+      "n_rows": 60,
+      "seconds": 445.5830119169841
+    },
+    "color-teacher": {
+      "official_mean": 0.7560699999999998,
+      "n_rows": 60,
+      "seconds": 586.4620699580119
+    },
+    "shape-m1": {
+      "official_mean": 0.6130683333333333,
+      "n_rows": 60,
+      "seconds": 473.7833525419992
+    },
+    "shape-m2": {
+      "official_mean": 0.6024533333333331,
+      "n_rows": 60,
+      "seconds": 535.0057404589897
+    },
+    "shape-random": {
+      "official_mean": 0.61983,
+      "n_rows": 60,
+      "seconds": 352.3212053749885
+    },
+    "shape-teacher": {
+      "official_mean": 0.70879,
+      "n_rows": 60,
+      "seconds": 381.00869316700846
+    },
+    "texture-m1": {
+      "official_mean": 0.459265,
+      "n_rows": 60,
+      "seconds": 567.2462584160094
+    },
+    "texture-m2": {
+      "official_mean": 0.4690550000000001,
+      "n_rows": 60,
+      "seconds": 396.4163919999846
+    },
+    "texture-random": {
+      "official_mean": 0.5231683333333333,
+      "n_rows": 60,
+      "seconds": 421.8367747090233
+    },
+    "texture-teacher": {
+      "official_mean": 0.7632783333333336,
+      "n_rows": 60,
+      "seconds": 447.64900954201585
+    }
+  },
+  "by_category_method": {
+    "color": {
+      "m1": 0.6946716666666665,
+      "m2": 0.6929316666666667,
+      "random": 0.6975283333333334,
+      "teacher": 0.7560699999999998
+    },
+    "shape": {
+      "m1": 0.6130683333333333,
+      "m2": 0.6024533333333331,
+      "random": 0.61983,
+      "teacher": 0.70879
+    },
+    "texture": {
+      "m1": 0.459265,
+      "m2": 0.4690550000000001,
+      "random": 0.5231683333333333,
+      "teacher": 0.7632783333333336
+    }
+  },
+  "equal_cat": {
+    "random": 0.613508888888889,
+    "teacher": 0.7427127777777778,
+    "m1": 0.5890016666666666,
+    "m2": 0.5881466666666667
+  },
+  "compare_to_v9_primary": {
+    "color-m1": {
+      "old": 0.6946716666666665,
+      "new": 0.6946716666666665,
+      "abs_delta": 0.0
+    },
+    "color-m2": {
+      "old": 0.6929316666666667,
+      "new": 0.6929316666666667,
+      "abs_delta": 0.0
+    },
+    "color-random": {
+      "old": 0.6975283333333334,
+      "new": 0.6975283333333334,
+      "abs_delta": 0.0
+    },
+    "color-teacher": {
+      "old": 0.7560699999999998,
+      "new": 0.7560699999999998,
+      "abs_delta": 0.0
+    },
+    "shape-m1": {
+      "old": 0.6130683333333333,
+      "new": 0.6130683333333333,
+      "abs_delta": 0.0
+    },
+    "shape-m2": {
+      "old": 0.6024533333333331,
+      "new": 0.6024533333333331,
+      "abs_delta": 0.0
+    },
+    "shape-random": {
+      "old": 0.6198316666666667,
+      "new": 0.61983,
+      "abs_delta": 1.6666666666775853e-06
+    },
+    "shape-teacher": {
+      "old": 0.70879,
+      "new": 0.70879,
+      "abs_delta": 0.0
+    },
+    "texture-m1": {
+      "old": 0.4592633333333333,
+      "new": 0.459265,
+      "abs_delta": 1.6666666666775853e-06
+    },
+    "texture-m2": {
+      "old": 0.4690550000000001,
+      "new": 0.4690550000000001,
+      "abs_delta": 0.0
+    },
+    "texture-random": {
+      "old": 0.5231683333333333,
+      "new": 0.5231683333333333,
+      "abs_delta": 0.0
+    },
+    "texture-teacher": {
+      "old": 0.7632800000000002,
+      "new": 0.7632783333333336,
+      "abs_delta": 1.666666666566563e-06
+    }
+  },
+  "m3_note": "M3 omitted; generation soft-failed (720 invalid images, val MSE\u22481587.7).",
+  "limitations": [
+    "Compatibility-adapted BLIP-VQA on local device; official CUDA numerical equivalence unverified.",
+    "Private evaluator copy with CUDA\u2192device and offline checkpoint patches."
+  ]
+}

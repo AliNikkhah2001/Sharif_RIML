@@ -1,0 +1,38 @@
+{
+  "schema": "heldout-vqa-recompute-v1",
+  "ts": "2026-12-02T23:10:53.716320+00:00",
+  "device": "mps",
+  "categories": [
+    "texture"
+  ],
+  "methods": [
+    "random"
+  ],
+  "np_num": 8,
+  "limit_per_run": 2,
+  "audited": {
+    "texture-random": {
+      "official_mean": 0.9604999999999999,
+      "n_rows": 2,
+      "seconds": 478.2366331249941
+    }
+  },
+  "by_category_method": {
+    "texture": {
+      "random": 0.9604999999999999
+    }
+  },
+  "equal_cat": {},
+  "compare_to_v9_primary": {
+    "texture-random": {
+      "old": 0.5231683333333333,
+      "new": 0.9604999999999999,
+      "abs_delta": 0.43733166666666656
+    }
+  },
+  "m3_note": "M3 omitted; generation soft-failed (720 invalid images, val MSE\u22481587.7).",
+  "limitations": [
+    "Compatibility-adapted BLIP-VQA on local device; official CUDA numerical equivalence unverified.",
+    "Private evaluator copy with CUDA\u2192device and offline checkpoint patches."
+  ]
+}

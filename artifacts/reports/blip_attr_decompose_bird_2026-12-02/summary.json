@@ -1,0 +1,49 @@
+{
+  "schema": "blip-attr-decompose-v1",
+  "ts": "2026-12-02T14:27:38.945119+00:00",
+  "prompt": "a brown bird and a blue bear",
+  "not_equal_cat_blip": true,
+  "delta_compound_product": 0.86803251,
+  "delta_decomp_product": 0.9055746499999999,
+  "rows": {
+    "identity": {
+      "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_bird_bear_n32_fresh_2026-12-02/samples/identity_best.png",
+      "compound": {
+        "brown bird?": 0.0126,
+        "blue bear?": 0.0035
+      },
+      "compound_product": 4.41e-05,
+      "decomposed": {
+        "a bird?": 0.0211,
+        "a brown bird?": 0.0137,
+        "is the bird brown?": 0.2065,
+        "a bear?": 0.9892,
+        "a blue bear?": 0.0064,
+        "is the bear blue?": 0.008
+      },
+      "decomp_bird_bind_min": 0.0137,
+      "decomp_bear_bind_min": 0.0064,
+      "decomp_product": 8.768e-05
+    },
+    "blip_rr": {
+      "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_bird_bear_n32_fresh_2026-12-02/samples/blip_rerank_best.png",
+      "compound": {
+        "brown bird?": 0.9509,
+        "blue bear?": 0.9129
+      },
+      "compound_product": 0.86807661,
+      "decomposed": {
+        "a bird?": 0.959,
+        "a brown bird?": 0.9655,
+        "is the bird brown?": 0.9433,
+        "a bear?": 0.9701,
+        "a blue bear?": 0.9644,
+        "is the bear blue?": 0.9601
+      },
+      "decomp_bird_bind_min": 0.9433,
+      "decomp_bear_bind_min": 0.9601,
+      "decomp_product": 0.90566233
+    }
+  },
+  "note": "If decomposed 'is the bear blue?' stays low while compound 'blue bear?' is high, suspect attribute gaming / leakage."
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "blip-rerank-n32-merge-v1",
+  "n": 4,
+  "mean_delta": 0.5404725225,
+  "rows": [
+    {
+      "name": "bird",
+      "prompt_id": "color_val:136",
+      "delta": 0.86803251,
+      "id": 4.41e-05,
+      "rr": 0.86807661
+    },
+    {
+      "name": "tin",
+      "prompt_id": "shape_val:83",
+      "delta": 0.50673725,
+      "id": 0.42296070999999996,
+      "rr": 0.92969796
+    },
+    {
+      "name": "volcano",
+      "prompt_id": "shape_val:181",
+      "delta": 0.35288677000000007,
+      "id": 0.30236225,
+      "rr": 0.6552490200000001
+    },
+    {
+      "name": "wallet",
+      "prompt_id": "texture_val:15",
+      "delta": 0.4342335600000001,
+      "id": 0.34117475999999997,
+      "rr": 0.77540832
+    }
+  ],
+  "not_equal_cat_blip": true
+}

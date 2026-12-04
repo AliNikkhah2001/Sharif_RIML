@@ -1,0 +1,374 @@
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k00.png: prod=0.0081 min=0.0270 {'a volcano?': 0.027, 'a conical volcano?': 0.4214, 'a cone-shaped mountain?': 0.9614, 'is the volcano conical?': 0.7423}
+k01.png: prod=0.3570 min=0.5479 {'a volcano?': 0.5479, 'a conical volcano?': 0.822, 'a cone-shaped mountain?': 0.9154, 'is the volcano conical?': 0.866}
+k02.png: prod=0.0911 min=0.2577 {'a volcano?': 0.2577, 'a conical volcano?': 0.5759, 'a cone-shaped mountain?': 0.8406, 'is the volcano conical?': 0.7301}
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k00.png: prod=0.0081 min=0.0270 {'a volcano?': 0.027, 'a conical volcano?': 0.4214, 'a cone-shaped mountain?': 0.9614, 'is the volcano conical?': 0.7423}
+chunk_exit scored=1 remaining=31
+resume_partial n=1
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k01.png: prod=0.3570 min=0.5479 {'a volcano?': 0.5479, 'a conical volcano?': 0.822, 'a cone-shaped mountain?': 0.9154, 'is the volcano conical?': 0.866}
+chunk_exit scored=2 remaining=30
+resume_partial n=2
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k02.png: prod=0.0911 min=0.2577 {'a volcano?': 0.2577, 'a conical volcano?': 0.5759, 'a cone-shaped mountain?': 0.8406, 'is the volcano conical?': 0.7301}
+chunk_exit scored=3 remaining=29
+resume_partial n=3
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+resume_partial n=3
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k03.png: prod=0.0951 min=0.1679 {'a volcano?': 0.1679, 'a conical volcano?': 0.7417, 'a cone-shaped mountain?': 0.9387, 'is the volcano conical?': 0.8134}
+chunk_exit scored=4 remaining=28
+resume_partial n=4
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k04.png: prod=0.0010 min=0.0102 {'a volcano?': 0.0102, 'a conical volcano?': 0.2032, 'a cone-shaped mountain?': 0.9319, 'is the volcano conical?': 0.5396}
+chunk_exit scored=5 remaining=27
+resume_partial n=5
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k05.png: prod=0.0591 min=0.1588 {'a volcano?': 0.1588, 'a conical volcano?': 0.5826, 'a cone-shaped mountain?': 0.8761, 'is the volcano conical?': 0.7288}
+chunk_exit scored=6 remaining=26
+resume_partial n=6
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k06.png: prod=0.0330 min=0.0825 {'a volcano?': 0.0825, 'a conical volcano?': 0.5714, 'a cone-shaped mountain?': 0.941, 'is the volcano conical?': 0.7443}
+chunk_exit scored=7 remaining=25
+resume_partial n=7
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k07.png: prod=0.0223 min=0.0585 {'a volcano?': 0.0585, 'a conical volcano?': 0.5392, 'a cone-shaped mountain?': 0.9481, 'is the volcano conical?': 0.7466}
+chunk_exit scored=8 remaining=24
+resume_partial n=8
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k08.png: prod=0.0298 min=0.0961 {'a volcano?': 0.0961, 'a conical volcano?': 0.4809, 'a cone-shaped mountain?': 0.9046, 'is the volcano conical?': 0.7117}
+chunk_exit scored=9 remaining=23
+resume_partial n=9
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k09.png: prod=0.0389 min=0.1128 {'a volcano?': 0.1128, 'a conical volcano?': 0.5486, 'a cone-shaped mountain?': 0.9179, 'is the volcano conical?': 0.6845}
+chunk_exit scored=10 remaining=22
+resume_partial n=10
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k10.png: prod=0.0167 min=0.0468 {'a volcano?': 0.0468, 'a conical volcano?': 0.4836, 'a cone-shaped mountain?': 0.9431, 'is the volcano conical?': 0.7819}
+chunk_exit scored=11 remaining=21
+resume_partial n=11
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k11.png: prod=0.0062 min=0.0317 {'a volcano?': 0.0317, 'a conical volcano?': 0.347, 'a cone-shaped mountain?': 0.9013, 'is the volcano conical?': 0.6253}
+chunk_exit scored=12 remaining=20
+resume_partial n=12
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k12.png: prod=0.0033 min=0.0171 {'a volcano?': 0.0171, 'a conical volcano?': 0.3066, 'a cone-shaped mountain?': 0.9626, 'is the volcano conical?': 0.6479}
+chunk_exit scored=13 remaining=19
+resume_partial n=13
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k13.png: prod=0.0009 min=0.0186 {'a volcano?': 0.0186, 'a conical volcano?': 0.1509, 'a cone-shaped mountain?': 0.8162, 'is the volcano conical?': 0.4083}
+chunk_exit scored=14 remaining=18
+resume_partial n=14
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k14.png: prod=0.0060 min=0.0212 {'a volcano?': 0.0212, 'a conical volcano?': 0.401, 'a cone-shaped mountain?': 0.9357, 'is the volcano conical?': 0.7561}
+chunk_exit scored=15 remaining=17
+resume_partial n=15
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k15.png: prod=0.0916 min=0.1794 {'a volcano?': 0.1794, 'a conical volcano?': 0.7024, 'a cone-shaped mountain?': 0.9157, 'is the volcano conical?': 0.7937}
+chunk_exit scored=16 remaining=16
+resume_partial n=16
+resume_partial n=16
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k16.png: prod=0.0005 min=0.0170 {'a volcano?': 0.017, 'a conical volcano?': 0.1024, 'a cone-shaped mountain?': 0.8971, 'is the volcano conical?': 0.33}
+k17.png: prod=0.0565 min=0.1121 {'a volcano?': 0.1121, 'a conical volcano?': 0.6624, 'a cone-shaped mountain?': 0.9552, 'is the volcano conical?': 0.7969}
+chunk_exit scored=18 remaining=14
+resume_partial n=18
+resume_partial n=18
+resume_partial n=18
+resume_partial n=18
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k18.png: prod=0.1338 min=0.2036 {'a volcano?': 0.2036, 'a conical volcano?': 0.8137, 'a cone-shaped mountain?': 0.9347, 'is the volcano conical?': 0.8643}
+chunk_exit scored=19 remaining=13
+resume_partial n=19
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k19.png: prod=0.2039 min=0.3916 {'a volcano?': 0.3916, 'a conical volcano?': 0.7379, 'a cone-shaped mountain?': 0.8697, 'is the volcano conical?': 0.8114}
+chunk_exit scored=20 remaining=12
+resume_partial n=20
+resume_partial n=20
+resume_partial n=20
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k20.png: prod=0.0014 min=0.0133 {'a volcano?': 0.0133, 'a conical volcano?': 0.1949, 'a cone-shaped mountain?': 0.9369, 'is the volcano conical?': 0.5763}
+chunk_exit scored=21 remaining=11
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k20.png: prod=0.0014 min=0.0133 {'a volcano?': 0.0133, 'a conical volcano?': 0.1949, 'a cone-shaped mountain?': 0.9369, 'is the volcano conical?': 0.5763}
+chunk_exit scored=21 remaining=11
+resume_partial n=21
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k21.png: prod=0.0195 min=0.0590 {'a volcano?': 0.059, 'a conical volcano?': 0.4892, 'a cone-shaped mountain?': 0.9416, 'is the volcano conical?': 0.718}
+chunk_exit scored=22 remaining=10
+resume_partial n=22
+resume_partial n=22
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k22.png: prod=0.0222 min=0.0663 {'a volcano?': 0.0663, 'a conical volcano?': 0.4894, 'a cone-shaped mountain?': 0.9236, 'is the volcano conical?': 0.7402}
+chunk_exit scored=23 remaining=9
+resume_partial n=23
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k23.png: prod=0.0111 min=0.0325 {'a volcano?': 0.0325, 'a conical volcano?': 0.4948, 'a cone-shaped mountain?': 0.95, 'is the volcano conical?': 0.729}
+chunk_exit scored=24 remaining=8
+resume_partial n=24
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+resume_partial n=24
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k24.png: prod=0.1280 min=0.2018 {'a volcano?': 0.2018, 'a conical volcano?': 0.7874, 'a cone-shaped mountain?': 0.916, 'is the volcano conical?': 0.8795}
+chunk_exit scored=25 remaining=7
+resume_partial n=25
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k25.png: prod=0.0786 min=0.1384 {'a volcano?': 0.1384, 'a conical volcano?': 0.7311, 'a cone-shaped mountain?': 0.9155, 'is the volcano conical?': 0.8481}
+chunk_exit scored=26 remaining=6
+resume_partial n=26
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k26.png: prod=0.1612 min=0.2740 {'a volcano?': 0.274, 'a conical volcano?': 0.7622, 'a cone-shaped mountain?': 0.9245, 'is the volcano conical?': 0.8347}
+chunk_exit scored=27 remaining=5
+resume_partial n=27
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k27.png: prod=0.0276 min=0.0719 {'a volcano?': 0.0719, 'a conical volcano?': 0.5621, 'a cone-shaped mountain?': 0.9079, 'is the volcano conical?': 0.7519}
+chunk_exit scored=28 remaining=4
+resume_partial n=28
+resume_partial n=28
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k28.png: prod=0.1262 min=0.2847 {'a volcano?': 0.2847, 'a conical volcano?': 0.6469, 'a cone-shaped mountain?': 0.873, 'is the volcano conical?': 0.7848}
+chunk_exit scored=29 remaining=3
+resume_partial n=29
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k29.png: prod=0.0011 min=0.0113 {'a volcano?': 0.0113, 'a conical volcano?': 0.1938, 'a cone-shaped mountain?': 0.9225, 'is the volcano conical?': 0.5254}
+chunk_exit scored=30 remaining=2
+resume_partial n=30
+resume_partial n=30
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k30.png: prod=0.0088 min=0.0633 {'a volcano?': 0.0633, 'a conical volcano?': 0.309, 'a cone-shaped mountain?': 0.8582, 'is the volcano conical?': 0.5244}
+chunk_exit scored=31 remaining=1
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k30.png: prod=0.0088 min=0.0633 {'a volcano?': 0.0633, 'a conical volcano?': 0.309, 'a cone-shaped mountain?': 0.8582, 'is the volcano conical?': 0.5244}
+resume_partial n=31
+k31.png: prod=0.0542 min=0.1127 {'a volcano?': 0.1127, 'a conical volcano?': 0.6414, 'a cone-shaped mountain?': 0.9279, 'is the volcano conical?': 0.8076}
+{
+  "schema": "blip-decomp-rerank-existing-v1",
+  "ts": "2026-12-02T17:09:29.141537+00:00",
+  "prompt_id": "shape_val:181",
+  "text": "a pyramidal mountain and a conical volcano",
+  "questions": [
+    "a volcano?",
+    "a conical volcano?",
+    "a cone-shaped mountain?",
+    "is the volcano conical?"
+  ],
+  "samples_dir": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples",
+  "n_scored": 32,
+  "identity": {
+    "name": "k00.png",
+    "probs": {
+      "a volcano?": 0.027,
+      "a conical volcano?": 0.4214,
+      "a cone-shaped mountain?": 0.9614,
+      "is the volcano conical?": 0.7423
+    },
+    "decomp_product": 0.008119735339716001,
+    "decomp_min": 0.027,
+    "path": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_decomp": {
+    "name": "k01.png",
+    "probs": {
+      "a volcano?": 0.5479,
+      "a conical volcano?": 0.822,
+      "a cone-shaped mountain?": 0.9154,
+      "is the volcano conical?": 0.866
+    },
+    "decomp_product": 0.35702770486631996,
+    "decomp_min": 0.5479,
+    "path": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/k01.png"
+  },
+  "delta_decomp_product": 0.34890796952660397,
+  "not_equal_cat_blip": true,
+  "grid": "artifacts/reports/blip_decomp_rerank_volcano_n32_2026-12-02/samples/compare_grid.png"
+}
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+k31.png: prod=0.0542 min=0.1127 {'a volcano?': 0.1127, 'a conical volcano?': 0.6414, 'a cone-shaped mountain?': 0.9279, 'is the volcano conical?': 0.8076}
+{
+  "schema": "blip-decomp-rerank-existing-v1",
+  "ts": "2026-12-02T17:09:39.661556+00:00",
+  "prompt_id": "shape_val:181",
+  "text": "a pyramidal mountain and a conical volcano",
+  "questions": [
+    "a volcano?",
+    "a conical volcano?",
+    "a cone-shaped mountain?",
+    "is the volcano conical?"
+  ],
+  "samples_dir": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples",
+  "n_scored": 32,
+  "identity": {
+    "name": "k00.png",
+    "probs": {
+      "a volcano?": 0.027,
+      "a conical volcano?": 0.4214,
+      "a cone-shaped mountain?": 0.9614,
+      "is the volcano conical?": 0.7423
+    },
+    "decomp_product": 0.008119735339716001,
+    "decomp_min": 0.027,
+    "path": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_decomp": {
+    "name": "k01.png",
+    "probs": {
+      "a volcano?": 0.5479,
+      "a conical volcano?": 0.822,
+      "a cone-shaped mountain?": 0.9154,
+      "is the volcano conical?": 0.866
+    },
+    "decomp_product": 0.35702770486631996,
+    "decomp_min": 0.5479,
+    "path": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/k01.png"
+  },
+  "delta_decomp_product": 0.34890796952660397,
+  "not_equal_cat_blip": true,
+  "grid": "artifacts/reports/blip_decomp_rerank_volcano_n32_2026-12-02/samples/compare_grid.png"
+}

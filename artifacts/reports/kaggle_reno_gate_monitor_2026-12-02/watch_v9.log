@@ -1,0 +1,991 @@
+=== 2026-12-02T22:48:13Z poll 1 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.RUNNING"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+=== 2026-12-02T22:49:52Z poll 2 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.RUNNING"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 
+HIT
+19:,{"stream_name":"stdout","time":19.715308743,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0\n"}
+20:,{"stream_name":"stdout","time":53.643493748,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":55.08766144,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex\n"}
+61:,{"stream_name":"stdout","time":64.43452158,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":87.696531636,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":99.85689616,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":99.856934663,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+113:,{"stream_name":"stderr","time":103.63966178,"data":"ModuleNotFoundError                       Traceback (most recent call last)\n"}
+146:,{"stream_name":"stderr","time":103.63977824,"data":"   1087     HPSLoss = _load_checkout_class(checkout, \"rewards\", \"hps\", \"HPSLoss\")\n"}
+148:,{"stream_name":"stderr","time":103.639783299,"data":"   1089     CLIPLoss = _load_checkout_class(checkout, \"rewards\", \"clip\", \"CLIPLoss\")\n"}
+240:,{"stream_name":"stderr","time":103.640082225,"data":"ModuleNotFoundError: No module named 'fairscale'\n"}
+245:,{"stream_name":"stderr","time":105.847786262,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T22:51:32Z poll 3 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.RUNNING"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+=== 2026-12-02T22:53:06Z poll 4 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.RUNNING"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+=== 2026-12-02T22:54:43Z poll 5 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.RUNNING"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+=== 2026-12-02T22:56:19Z poll 6 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.RUNNING"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+=== 2026-12-02T22:57:54Z poll 7 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.RUNNING"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+=== 2026-12-02T23:01:11Z poll 8 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:02:50Z poll 9 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:04:26Z poll 10 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:06:01Z poll 11 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:07:45Z poll 12 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:09:20Z poll 13 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:10:56Z poll 14 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:12:32Z poll 15 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:14:08Z poll 16 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:15:47Z poll 17 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:17:26Z poll 18 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:19:04Z poll 19 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:20:39Z poll 20 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:22:15Z poll 21 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:23:57Z poll 22 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:25:36Z poll 23 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:27:17Z poll 24 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:29:00Z poll 25 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:31:36Z poll 26 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:33:31Z poll 27 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:35:06Z poll 28 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:36:40Z poll 29 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:38:15Z poll 30 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:39:49Z poll 31 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:41:59Z poll 32 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:43:32Z poll 33 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:45:06Z poll 34 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:46:40Z poll 35 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:48:14Z poll 36 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:49:48Z poll 37 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:51:22Z poll 38 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:52:56Z poll 39 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:54:29Z poll 40 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:56:03Z poll 41 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:57:37Z poll 42 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-02T23:59:11Z poll 43 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:00:45Z poll 44 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:02:19Z poll 45 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:03:52Z poll 46 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:05:26Z poll 47 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:07:00Z poll 48 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:08:34Z poll 49 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:10:08Z poll 50 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:11:42Z poll 51 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:13:16Z poll 52 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:14:49Z poll 53 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:16:23Z poll 54 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:17:57Z poll 55 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:19:31Z poll 56 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:21:05Z poll 57 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:22:39Z poll 58 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:24:13Z poll 59 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:25:48Z poll 60 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:27:23Z poll 61 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:28:57Z poll 62 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:30:32Z poll 63 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:32:05Z poll 64 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:33:40Z poll 65 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:35:14Z poll 66 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:36:48Z poll 67 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:38:22Z poll 68 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:39:55Z poll 69 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:41:29Z poll 70 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:43:04Z poll 71 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:44:38Z poll 72 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:46:13Z poll 73 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:47:46Z poll 74 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:49:20Z poll 75 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:50:55Z poll 76 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:52:29Z poll 77 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:54:04Z poll 78 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:55:38Z poll 79 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+=== 2026-12-03T00:57:13Z poll 80 ===
+cyrusgreatpowerful/reno-short-multireward-gate-v1 cyrusgreatpowerful/reno-short-multireward-gate-v1 has status "KernelWorkerStatus.ERROR"
+cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 cyrusgreatpowerful/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+meysamaghili425354/riml-clear-feat-longrun-10h-v1 meysamaghili425354/riml-clear-feat-longrun-10h-v1 has status "KernelWorkerStatus.RUNNING"
+HIT
+19:,{"stream_name":"stdout","time":26.27080646,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+20:,{"stream_name":"stdout","time":73.065846254,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+54:,{"stream_name":"stdout","time":74.029116419,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+61:,{"stream_name":"stdout","time":82.987815084,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+64:,{"stream_name":"stdout","time":111.521292596,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+95:,{"stream_name":"stderr","time":123.201567319,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+98:,{"stream_name":"stderr","time":123.201618878,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+211:,{"stream_name":"stderr","time":377.076794201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+DONE_WATCH

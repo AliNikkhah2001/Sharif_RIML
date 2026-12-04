@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "prompt_id": "texture_val:174",
+      "seed": "10744470318710937525",
+      "method": "random",
+      "category": "texture",
+      "group_id": "8f2d7175385f8c18f068bfb16db451f39c2998dac9599c078b4557771464a079",
+      "image_id": "34209564a49cf749385104224e6c36f234b6af106bb876a1d866c2c374d3faff",
+      "value": 0.9538,
+      "official_answer": "0.9538",
+      "questions": [
+        "a plastic container?",
+        "a metallic jewelry?",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "empty_extraction": false,
+      "possibly_truncated": false
+    },
+    {
+      "prompt_id": "texture_val:174",
+      "seed": "11107438217788286711",
+      "method": "random",
+      "category": "texture",
+      "group_id": "8f2d7175385f8c18f068bfb16db451f39c2998dac9599c078b4557771464a079",
+      "image_id": "907a85ec3a2fe0be57a5bc98bf3d99e0a58d2aee436182e82f5c635ef185da9d",
+      "value": 0.9672,
+      "official_answer": "0.9672",
+      "questions": [
+        "a plastic container?",
+        "a metallic jewelry?",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "empty_extraction": false,
+      "possibly_truncated": false
+    }
+  ],
+  "official_mean": 0.9604999999999999,
+  "np_num": 8,
+  "empty_extraction_count": 0,
+  "possibly_truncated_count": 0,
+  "provenance": {
+    "repository": "https://github.com/Karine-Huang/T2I-CompBench",
+    "revision": "4aa404212eb5d06e5adbcd9cee696c750d0d25a5",
+    "verified_files_sha256": {
+      "BLIPvqa_eval/BLIP_vqa.py": "ae9685431d20542cf7b3bf0883736c91fdf2bd648b23b8d38c3a4dbc8696a8a4",
+      "BLIPvqa_eval/BLIP/train_vqa_func.py": "6c908a4bbb296dcf7535a39822f79ad04751e5360bad31f82a7fff89511c904b",
+      "BLIPvqa_eval/models/blip_vqa.py": "4e1ecea6b1adde183193b0a27b74c9d12827c6e0b0ef066bfd70a68e243a604f",
+      "BLIPvqa_eval/data/vqa_dataset.py": "64b568579d1ae29b9c9071069be590c0c01a11341567755d6ac42dd889cc5197",
+      "BLIPvqa_eval/data/utils.py": "302e642338ac2174a70b152e734401bdce443712da7faad25e8b9c84587a6f8a",
+      "BLIPvqa_eval/configs/vqa.yaml": "e156aca60365aceccae0e0b7831ea5bfb2cda5802286baab342369c985ce74c2"
+    },
+    "full_checkout_verified": false,
+    "model_checkpoint_version": "unverified",
+    "spacy_model_version": "unverified",
+    "model_invocation": "unverified"
+  },
+  "verification_limit": "Output audit only; model invocation, checkpoint, spaCy and environment versions unverified."
+}

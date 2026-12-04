@@ -1,0 +1,36 @@
+{
+  "schema": "tire-rug-attr-decompose-v1",
+  "prompt_id": "texture_val:132",
+  "rows": [
+    {
+      "label": "identity",
+      "path": "artifacts/reports/blip_rerank_tire_rug_n32_2026-12-02/samples/k00.png",
+      "probs": {
+        "compound_rubber_tire": 0.9911,
+        "compound_fluffy_rug": 0.5721,
+        "tire_present": 0.9954,
+        "rug_present": 0.3799,
+        "rug_fluffy": 0.7551
+      },
+      "decomp_product": 0.285542922546,
+      "compound_product": 0.5670083100000001
+    },
+    {
+      "label": "blip_rr",
+      "path": "artifacts/reports/blip_rerank_tire_rug_n32_2026-12-02/samples/k26.png",
+      "probs": {
+        "compound_rubber_tire": 0.9914,
+        "compound_fluffy_rug": 0.9474,
+        "tire_present": 0.9925,
+        "rug_present": 0.9735,
+        "rug_fluffy": 0.9776
+      },
+      "decomp_product": 0.9445558980000002,
+      "compound_product": 0.93925236
+    }
+  ],
+  "delta_decomp": 0.6590129754540002,
+  "delta_compound": 0.37224404999999994,
+  "not_equal_cat_blip": true,
+  "ts": "2026-12-02T15:34:16.664692+00:00"
+}

@@ -1,0 +1,27 @@
+{"out": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_regen_20261203T094100Z", "device": "mps"}
+{"n_pairs": 2}
+/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  80%|████████  | 4/5 [00:00<00:00, 21.69it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 12.45it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+{"pipe": "auto_pipeline", "ckpt_sha256": "e3327f352f1a0ad0b78872c9029eb0ec9c6bac99c1f68dbc62db181d4a4b4cfb"}
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.00s/it]100%|██████████| 1/1 [00:01<00:00,  1.00s/it]
+{"done_pair": 1, "pair": "0132e973f678226dbe0bf211e4175182facfb672addba73ac09c49feead1faff", "n_failures": 0}
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 45.86it/s]
+{"done_pair": 2, "pair": "04963b61f09bf4483119ba749f28364a2b266a212c09e3826249d421bb2fe410", "n_failures": 0}
+{
+  "schema": "heldout-m3-regen-v1",
+  "ts": "2026-12-03T09:41:12.347107+00:00",
+  "device": "mps",
+  "checkpoint": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/m3_retrain_fixed_20261203T092250Z_cont/best.pt",
+  "checkpoint_sha256": "e3327f352f1a0ad0b78872c9029eb0ec9c6bac99c1f68dbc62db181d4a4b4cfb",
+  "sd_turbo": "data/raw/reno-staging/sd_turbo",
+  "pipe": "auto_pipeline",
+  "n_pairs": 2,
+  "n_records": 2,
+  "n_failures": 0,
+  "primary_steps": 4,
+  "steps": [
+    4
+  ]
+}

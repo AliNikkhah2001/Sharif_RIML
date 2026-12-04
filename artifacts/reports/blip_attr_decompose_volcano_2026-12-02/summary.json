@@ -1,0 +1,35 @@
+{
+  "schema": "blip-attr-decompose-volcano-v1",
+  "not_equal_cat_blip": true,
+  "delta_compound": 0.35288677000000007,
+  "delta_volcano_clarity": 0.1766,
+  "rows": {
+    "identity": {
+      "scores": {
+        "pyramidal mountain?": 0.9865,
+        "conical volcano?": 0.3065,
+        "a mountain?": 0.8768,
+        "a volcano?": 0.027,
+        "is the mountain pyramidal?": 0.9852,
+        "is the volcano conical?": 0.7423,
+        "is there a volcano separate from the mountain?": 0.1991
+      },
+      "compound_product": 0.30236225,
+      "volcano_clarity_min": 0.027
+    },
+    "blip_rr": {
+      "scores": {
+        "pyramidal mountain?": 0.9673,
+        "conical volcano?": 0.6774,
+        "a mountain?": 0.9653,
+        "a volcano?": 0.2036,
+        "is the mountain pyramidal?": 0.9653,
+        "is the volcano conical?": 0.8643,
+        "is there a volcano separate from the mountain?": 0.488
+      },
+      "compound_product": 0.6552490200000001,
+      "volcano_clarity_min": 0.2036
+    }
+  },
+  "read_fail_closed": "N=32 peaks still look mostly pyramidal; metric\u2191 alone is not a clear volcano feat"
+}

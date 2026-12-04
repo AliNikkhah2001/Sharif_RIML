@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T14:38:07.441659+00:00",
+  "prompt_id": "texture_val:15",
+  "text": "a leather wallet and a glass window",
+  "slots": [
+    "leather wallet",
+    "glass window"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.31000667810440063,
+      0.16427789628505707
+    ],
+    "noun_min": 0.16427789628505707,
+    "noun_product": 0.0509272449133098,
+    "blip_slots": [
+      0.9852,
+      0.3463
+    ],
+    "blip_product": 0.34117475999999997,
+    "path": "artifacts/reports/blip_rerank_wallet_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 8,
+    "noun_sims": [
+      0.2702506482601166,
+      0.2599104642868042
+    ],
+    "noun_min": 0.2599104642868042,
+    "noun_product": 0.07024097146309671,
+    "blip_slots": [
+      0.9748,
+      0.7603
+    ],
+    "blip_product": 0.74114044,
+    "path": "artifacts/reports/blip_rerank_wallet_n32_2026-12-02/samples/k08.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 1,
+    "noun_sims": [
+      0.3114878535270691,
+      0.23826740682125092
+    ],
+    "noun_min": 0.23826740682125092,
+    "noun_product": 0.07421740311621239,
+    "blip_slots": [
+      0.9725,
+      0.765
+    ],
+    "blip_product": 0.7439625000000001,
+    "path": "artifacts/reports/blip_rerank_wallet_n32_2026-12-02/samples/k01.png"
+  },
+  "pick_blip_rerank": {
+    "k": 20,
+    "noun_sims": [
+      0.31814849376678467,
+      0.21843895316123962
+    ],
+    "noun_min": 0.21843895316123962,
+    "noun_product": 0.06949602392824161,
+    "blip_slots": [
+      0.9824,
+      0.7893
+    ],
+    "blip_product": 0.77540832,
+    "path": "artifacts/reports/blip_rerank_wallet_n32_2026-12-02/samples/k20.png"
+  },
+  "delta_blip_vs_id": 0.4342335600000001,
+  "not_equal_cat_blip": true,
+  "wall_sec": 115.61881709098816,
+  "grid": "artifacts/reports/blip_rerank_wallet_n32_2026-12-02/samples/compare_grid.png"
+}

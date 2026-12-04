@@ -1,0 +1,19 @@
+{
+  "schema": "heldout-vqa-recompute-verified-v1",
+  "source_dir": "artifacts/heldout_vqa_recompute_20261203T002201Z",
+  "device": "mps",
+  "equal_cat": {
+    "random": 0.613508888888889,
+    "teacher": 0.7427127777777778,
+    "m1": 0.5890016666666666,
+    "m2": 0.5881466666666667
+  },
+  "published_equal_cat": {
+    "random": 0.6135,
+    "teacher": 0.7427,
+    "m1": 0.589,
+    "m2": 0.5881
+  },
+  "max_abs_delta_vs_v9": 1.6666666666775853e-06,
+  "verdict": "Official Disentangled BLIP-VQA re-score on frozen heldout_complete_v9 images reproduces published Equal-cat within 2e-6. Scoring path was not the bug. M1/M2 remain below random because mappers are near-identity in latent space. M3 still missing images (broken checkpoint)."
+}

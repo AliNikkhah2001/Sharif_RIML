@@ -1,0 +1,48 @@
+{
+  "schema": "required-noun-n32-comparison-v1",
+  "n": 4,
+  "mean_delta_blip_rr": 0.5404725225,
+  "rows": [
+    {
+      "name": "bird",
+      "prompt_id": "color_val:136",
+      "text": "a brown bird and a blue bear",
+      "id": 4.41e-05,
+      "nounmin": 0.12470064,
+      "rr": 0.86807661,
+      "delta": 0.86803251,
+      "grid": "artifacts/reports/required_noun_n32_comparison_2026-12-02/samples/bird_n32_grid.png"
+    },
+    {
+      "name": "tin",
+      "prompt_id": "shape_val:83",
+      "text": "a round cookie and a square tin",
+      "id": 0.42296070999999996,
+      "nounmin": 0.8615811600000001,
+      "rr": 0.92969796,
+      "delta": 0.50673725,
+      "grid": "artifacts/reports/required_noun_n32_comparison_2026-12-02/samples/tin_n32_grid.png"
+    },
+    {
+      "name": "volcano",
+      "prompt_id": "shape_val:181",
+      "text": "a pyramidal mountain and a conical volcano",
+      "id": 0.30236225,
+      "nounmin": 0.60946215,
+      "rr": 0.6552490200000001,
+      "delta": 0.35288677000000007,
+      "grid": "artifacts/reports/required_noun_n32_comparison_2026-12-02/samples/volcano_n32_grid.png"
+    },
+    {
+      "name": "wallet",
+      "prompt_id": "texture_val:15",
+      "text": "a leather wallet and a glass window",
+      "id": 0.34117475999999997,
+      "nounmin": 0.74114044,
+      "rr": 0.77540832,
+      "delta": 0.4342335600000001,
+      "grid": "artifacts/reports/required_noun_n32_comparison_2026-12-02/samples/wallet_n32_grid.png"
+    }
+  ],
+  "not_equal_cat_blip": true
+}

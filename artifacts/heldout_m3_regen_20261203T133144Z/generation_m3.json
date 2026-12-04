@@ -1,0 +1,41 @@
+{
+  "schema": "heldout-m3-regen-v1",
+  "ts": "2026-12-03T13:31:53.619389+00:00",
+  "device": "mps",
+  "checkpoint": "artifacts/m3_retrain_fixed_20261203T122949Z/best.pt",
+  "checkpoint_sha256": "35e251e6e900feea90c8c15fa962ac30cd29bc450ff7ce880b8bc8e63457e02e",
+  "sd_turbo": "data/raw/reno-staging/sd_turbo",
+  "pipe": "reward_stable_diffusion_apply",
+  "n_pairs": 2,
+  "n_records": 2,
+  "n_failures": 0,
+  "primary_steps": 4,
+  "steps": [
+    4
+  ],
+  "records": [
+    {
+      "prompt_id": "color_val:63",
+      "seed": "11749184592071106744",
+      "prompt": "a red suitcase and a blue vase",
+      "category": "color",
+      "group_id": "aed3e6139b8e613a073115861506105150f1718acaf0c48c0c16639f229fa35e",
+      "method": "m3",
+      "sample_steps": 4,
+      "image_path": "heldout-images/0132e973f678226dbe0bf211e4175182facfb672addba73ac09c49feead1faff/m3_4.png",
+      "image_sha256": "8d3f11c787f4d8297f4287fbc71a95a095ae6dea86b56b62b061f717394d37a2"
+    },
+    {
+      "prompt_id": "texture_val:89",
+      "seed": "7887507925813204173",
+      "prompt": "a rubber band and wooden chopsticks",
+      "category": "texture",
+      "group_id": "cf6b0c7c44122879d95fbfe2eca4e4c974260193bb10ae9e3650b90eefb92b08",
+      "method": "m3",
+      "sample_steps": 4,
+      "image_path": "heldout-images/04963b61f09bf4483119ba749f28364a2b266a212c09e3826249d421bb2fe410/m3_4.png",
+      "image_sha256": "c0cc5c9e64d3ae444c80b2a5f241524fd34af1c360518feff461d98ad1f67cf3"
+    }
+  ],
+  "failures": []
+}

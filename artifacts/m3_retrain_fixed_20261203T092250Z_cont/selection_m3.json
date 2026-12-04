@@ -1,0 +1,16 @@
+{
+  "schema": "mapper-selection-m3-fixed-v1",
+  "selected_m3": {
+    "run": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/m3_retrain_fixed_20261203T092250Z_cont",
+    "checkpoint": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/m3_retrain_fixed_20261203T092250Z_cont/best.pt",
+    "checkpoint_sha256": "e3327f352f1a0ad0b78872c9029eb0ec9c6bac99c1f68dbc62db181d4a4b4cfb",
+    "validation_mse": 0.15562378222470613,
+    "identity_validation_mse": 0.041105020640844106,
+    "passed_strict_gate": true,
+    "fixes": [
+      "alpha_bar.clamp(min=1e-3)",
+      "x0.clamp(-20,20)",
+      "mps-cpu RNG for timesteps"
+    ]
+  }
+}

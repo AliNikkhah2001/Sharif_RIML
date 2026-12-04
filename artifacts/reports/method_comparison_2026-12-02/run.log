@@ -1,0 +1,83 @@
+=== color_train:bench_car split=train ===
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:01<00:06,  1.63s/it]Loading pipeline components...:  40%|████      | 2/5 [00:02<00:03,  1.04s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.69it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.43it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+  sd_clip_ready
+  k0: clip=0.302 nmin=0.217 [0.21738047897815704, 0.26439833641052246]
+  k1: clip=0.320 nmin=0.220 [0.22013166546821594, 0.2803007960319519]
+  k2: clip=0.345 nmin=0.271 [0.2750738859176636, 0.2709868550300598]
+  k3: clip=0.334 nmin=0.266 [0.3060968518257141, 0.26573634147644043]
+  k4: clip=0.311 nmin=0.234 [0.31116336584091187, 0.2344864457845688]
+  k5: clip=0.364 nmin=0.268 [0.3162558078765869, 0.2683151364326477]
+  k6: clip=0.332 nmin=0.257 [0.25724369287490845, 0.27107149362564087]
+  k7: clip=0.352 nmin=0.290 [0.29577744007110596, 0.28968024253845215]
+  k8: clip=0.331 nmin=0.259 [0.25913986563682556, 0.2618037462234497]
+  k9: clip=0.291 nmin=0.250 [0.2705463469028473, 0.2502693831920624]
+  k10: clip=0.354 nmin=0.271 [0.32975465059280396, 0.271321177482605]
+  k11: clip=0.294 nmin=0.186 [0.3322240710258484, 0.18608513474464417]
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+  blip_ready
+  blip k7: 0.8733 [0.98, 0.8911]
+  blip k10: 0.0032 [0.9723, 0.0033]
+  blip k2: 0.8928 [0.9427, 0.9471]
+  blip k5: 0.9446 [0.9845, 0.9595]
+  blip k3: 0.8969 [0.9498, 0.9443]
+  blip k8: 0.4460 [0.939, 0.475]
+  saved color_train:bench_car Δrr=+0.872 wall=38s
+=== color_train:dog_horse split=train ===
+Traceback (most recent call last):
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/build_method_comparison_report.py", line 726, in <module>
+    main()
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/build_method_comparison_report.py", line 701, in main
+    fresh = run_pool(prompts, args.n, args.seed, out, args.shortlist)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/build_method_comparison_report.py", line 396, in run_pool
+    row = run_one_prompt(pinfo, n, seed, samples, shortlist, device, dtype)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/build_method_comparison_report.py", line 271, in run_one_prompt
+    pipe, clip_model, clip_pre = load_sd_clip(device, dtype)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/build_method_comparison_report.py", line 130, in load_sd_clip
+    from models.RewardStableDiffusion import RewardStableDiffusion as RSD
+ModuleNotFoundError: No module named 'models.RewardStableDiffusion'
+resume: 1 prompts already done
+skip color_train:bench_car (resume)
+=== color_train:dog_horse split=train ===
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:02<00:09,  2.33s/it]Loading pipeline components...:  80%|████████  | 4/5 [00:02<00:00,  1.76it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:04<00:00,  1.33it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:04<00:00,  1.24it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+  sd_clip_ready
+  k0: clip=0.291 nmin=0.248 [0.24755267798900604, 0.2643986940383911]
+  k1: clip=0.309 nmin=0.237 [0.24571484327316284, 0.23701734840869904]
+  k2: clip=0.275 nmin=0.229 [0.2456928789615631, 0.22855237126350403]
+  k3: clip=0.333 nmin=0.236 [0.2358371913433075, 0.2871578335762024]
+  k4: clip=0.311 nmin=0.250 [0.2502427101135254, 0.27969902753829956]
+  k5: clip=0.313 nmin=0.232 [0.2317567765712738, 0.273063987493515]
+  k6: clip=0.279 nmin=0.201 [0.266304612159729, 0.20140591263771057]
+  k7: clip=0.264 nmin=0.221 [0.26007044315338135, 0.22134408354759216]
+  k8: clip=0.273 nmin=0.217 [0.2589898109436035, 0.21666142344474792]
+  k9: clip=0.273 nmin=0.224 [0.24896913766860962, 0.22432485222816467]
+  k10: clip=0.279 nmin=0.188 [0.2791960537433624, 0.18750600516796112]
+  k11: clip=0.277 nmin=0.231 [0.23058903217315674, 0.2503354251384735]
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+  blip_ready
+  blip k4: 0.7437 [0.946, 0.7861]
+  blip k0: 0.0072 [0.0245, 0.2942]
+  blip k1: 0.7946 [0.9425, 0.8431]
+  blip k3: 0.8331 [0.8915, 0.9345]
+  blip k5: 0.2386 [0.2604, 0.9163]
+  blip k11: 0.0744 [0.9645, 0.0771]
+  saved color_train:dog_horse Δrr=+0.826 wall=40s
+=== shape_train:tiara_bracelet split=train ===
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:03<00:14,  3.61s/it]Loading pipeline components...:  80%|████████  | 4/5 [00:04<00:00,  1.18it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:06<00:00,  1.33s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:06<00:00,  1.36s/it]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .

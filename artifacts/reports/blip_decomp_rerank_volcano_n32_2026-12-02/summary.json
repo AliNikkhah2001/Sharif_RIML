@@ -1,0 +1,54 @@
+{
+  "schema": "blip-decomp-rerank-existing-v1",
+  "ts": "2026-12-02T17:09:39.661556+00:00",
+  "prompt_id": "shape_val:181",
+  "text": "a pyramidal mountain and a conical volcano",
+  "questions": [
+    "a volcano?",
+    "a conical volcano?",
+    "a cone-shaped mountain?",
+    "is the volcano conical?"
+  ],
+  "samples_dir": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples",
+  "n_scored": 32,
+  "identity": {
+    "name": "k00.png",
+    "probs": {
+      "a volcano?": 0.027,
+      "a conical volcano?": 0.4214,
+      "a cone-shaped mountain?": 0.9614,
+      "is the volcano conical?": 0.7423
+    },
+    "decomp_product": 0.008119735339716001,
+    "decomp_min": 0.027,
+    "path": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_decomp": {
+    "name": "k01.png",
+    "probs": {
+      "a volcano?": 0.5479,
+      "a conical volcano?": 0.822,
+      "a cone-shaped mountain?": 0.9154,
+      "is the volcano conical?": 0.866
+    },
+    "decomp_product": 0.35702770486631996,
+    "decomp_min": 0.5479,
+    "path": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/k01.png"
+  },
+  "delta_decomp_product": 0.34890796952660397,
+  "named": {
+    "blip_rerank_best.png": {
+      "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/blip_rerank_best.png",
+      "probs": {
+        "a volcano?": 0.2036,
+        "a conical volcano?": 0.8137,
+        "a cone-shaped mountain?": 0.9347,
+        "is the volcano conical?": 0.8643
+      },
+      "decomp_product": 0.1338378173150772,
+      "decomp_min": 0.2036
+    }
+  },
+  "not_equal_cat_blip": true,
+  "grid": "artifacts/reports/blip_decomp_rerank_volcano_n32_2026-12-02/samples/compare_grid.png"
+}

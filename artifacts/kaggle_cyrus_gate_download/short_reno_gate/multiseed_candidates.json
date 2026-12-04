@@ -1,0 +1,149 @@
+{
+  "schema": "gate-multiseed-candidates-v1",
+  "k": 4,
+  "required_noun_ids": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181"
+  ],
+  "n_extra_ok": 9,
+  "candidates": [
+    {
+      "prompt_id": "color_val:136",
+      "prompt_index": 2,
+      "candidate_index": 1,
+      "seed": 20035,
+      "best_index": 47,
+      "identity_png": "ms_02_c1_identity.png",
+      "best_png": "ms_02_c1_best.png",
+      "noun_slots": [
+        "brown bird",
+        "blue bear"
+      ],
+      "select_after": "noun_min_or_blip_post_download",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "color_val:136",
+      "prompt_index": 2,
+      "candidate_index": 2,
+      "seed": 30035,
+      "best_index": 49,
+      "identity_png": "ms_02_c2_identity.png",
+      "best_png": "ms_02_c2_best.png",
+      "noun_slots": [
+        "brown bird",
+        "blue bear"
+      ],
+      "select_after": "noun_min_or_blip_post_download",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "color_val:136",
+      "prompt_index": 2,
+      "candidate_index": 3,
+      "seed": 40035,
+      "best_index": 48,
+      "identity_png": "ms_02_c3_identity.png",
+      "best_png": "ms_02_c3_best.png",
+      "noun_slots": [
+        "brown bird",
+        "blue bear"
+      ],
+      "select_after": "noun_min_or_blip_post_download",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "prompt_index": 7,
+      "candidate_index": 1,
+      "seed": 20120,
+      "best_index": 49,
+      "identity_png": "ms_07_c1_identity.png",
+      "best_png": "ms_07_c1_best.png",
+      "noun_slots": [
+        "round cookie",
+        "square tin"
+      ],
+      "select_after": "noun_min_or_blip_post_download",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "prompt_index": 7,
+      "candidate_index": 2,
+      "seed": 30120,
+      "best_index": 49,
+      "identity_png": "ms_07_c2_identity.png",
+      "best_png": "ms_07_c2_best.png",
+      "noun_slots": [
+        "round cookie",
+        "square tin"
+      ],
+      "select_after": "noun_min_or_blip_post_download",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "prompt_index": 7,
+      "candidate_index": 3,
+      "seed": 40120,
+      "best_index": 49,
+      "identity_png": "ms_07_c3_identity.png",
+      "best_png": "ms_07_c3_best.png",
+      "noun_slots": [
+        "round cookie",
+        "square tin"
+      ],
+      "select_after": "noun_min_or_blip_post_download",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "prompt_index": 5,
+      "candidate_index": 1,
+      "seed": 20086,
+      "best_index": 49,
+      "identity_png": "ms_05_c1_identity.png",
+      "best_png": "ms_05_c1_best.png",
+      "noun_slots": [
+        "pyramidal mountain",
+        "conical volcano"
+      ],
+      "select_after": "noun_min_or_blip_post_download",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "prompt_index": 5,
+      "candidate_index": 2,
+      "seed": 30086,
+      "best_index": 49,
+      "identity_png": "ms_05_c2_identity.png",
+      "best_png": "ms_05_c2_best.png",
+      "noun_slots": [
+        "pyramidal mountain",
+        "conical volcano"
+      ],
+      "select_after": "noun_min_or_blip_post_download",
+      "not_equal_cat_blip": true
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "prompt_index": 5,
+      "candidate_index": 3,
+      "seed": 40086,
+      "best_index": 49,
+      "identity_png": "ms_05_c3_identity.png",
+      "best_png": "ms_05_c3_best.png",
+      "noun_slots": [
+        "pyramidal mountain",
+        "conical volcano"
+      ],
+      "select_after": "noun_min_or_blip_post_download",
+      "not_equal_cat_blip": true
+    }
+  ],
+  "post_download": "Pick among baseline best + ms_* bests with noun-min CLIP or BLIP slot-product (src/gate_post_joint_rerank.py / src/blip_rerank_bon_candidates.py). Human Read required. Not Equal-cat 0.6135.",
+  "not_equal_cat_blip": true
+}

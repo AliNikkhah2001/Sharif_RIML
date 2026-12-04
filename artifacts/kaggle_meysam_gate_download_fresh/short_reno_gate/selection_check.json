@@ -1,0 +1,38 @@
+{
+  "kind": "manufactured_tensors",
+  "measured_sd_turbo": false,
+  "gpu_path_executed": false,
+  "mps_touched": false,
+  "call": "reno_teacher.run_trajectory(..., mode='joint', n_points=50)",
+  "joint_best_index": 28,
+  "imagereward_only_best_index": 0,
+  "indices_differ": true,
+  "component_deltas_at_joint_best": {
+    "HPS": -1.846917450428009,
+    "ImageReward": 2.4079729318618774,
+    "CLIP": 0.000701319397194311,
+    "PickScore": 0.000701319397194311
+  },
+  "selection": {
+    "objective": "weighted_reward_loss",
+    "weights": {
+      "HPS": 5.0,
+      "ImageReward": 1.0,
+      "CLIP": 1.0,
+      "PickScore": 0.05
+    },
+    "formula": "HPS*5 + ImageReward*1 + CLIP*1 + PickScore*0.05",
+    "regularizer_excluded": true,
+    "imagereward_only_is_not_the_selection_key": true,
+    "selected_index": 28,
+    "imagereward_only_best_index": 0,
+    "joint_best_idx": 28,
+    "ir_best_idx": 0,
+    "differs_from_imagereward_only": true
+  },
+  "visual_pass": null,
+  "phase_a_passed": null,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "note": "On these tensors the joint best (HPS weight 5) is a worse ImageReward frame than the ImageReward-only best. The PNG and z_best follow the joint index."
+}

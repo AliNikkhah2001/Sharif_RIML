@@ -1,0 +1,46 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T13:17:24.228554+00:00",
+  "prompt_id": "shape_val:83",
+  "text": "a round cookie and a square tin",
+  "slots": [
+    "round cookie",
+    "square tin"
+  ],
+  "n": 24,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "blip_product": 0.423,
+    "blip_slots": [
+      0.9721,
+      0.4351
+    ],
+    "noun_sims": [
+      0.2876961827278137,
+      0.24272307753562927
+    ],
+    "noun_min": 0.24272307753562927,
+    "noun_product": 0.0698,
+    "path": "artifacts/reports/blip_rerank_tin_2026-12-02/samples/k00.png"
+  },
+  "pick_blip_rerank": {
+    "k": 7,
+    "blip_product": 0.8616,
+    "blip_slots": [
+      0.9603,
+      0.8972
+    ],
+    "noun_min": 0.276,
+    "noun_product": 0.0762,
+    "noun_sims": [
+      0.2763266861438751,
+      0.2756618857383728
+    ],
+    "path": "artifacts/reports/blip_rerank_tin_2026-12-02/samples/k07.png"
+  },
+  "delta_blip_vs_id": 0.43860000000000005,
+  "not_equal_cat_blip": true,
+  "recovered_from_log": true,
+  "grid": "artifacts/reports/blip_rerank_tin_2026-12-02/samples/compare_grid.png"
+}

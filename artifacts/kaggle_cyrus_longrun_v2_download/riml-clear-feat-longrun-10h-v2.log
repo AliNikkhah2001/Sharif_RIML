@@ -1,0 +1,1326 @@
+[{"stream_name":"stderr","time":7.701481509,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.701522554,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.690178975,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.690209823,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.690231145,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.690236421,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.331937966,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.331969376,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.33197459,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.331978926,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.512879697,"data":"{\"ts\": \"2026-12-03T22:48:22.042596+00:00\", \"event\": \"config\", \"remaining_h\": 9.99999973705111, \"disk_free_gb\": 19.5, \"wall_hours\": 10.0, \"out\": \"/kaggle/working/clear_feat_longrun\", \"free_gb\": 19.502071380615234}\n"}
+,{"stream_name":"stderr","time":32.980417354,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":32.98045569,"data":"I0000 00:00:1796338124.431045      22 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":33.182327251,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":33.182351858,"data":"I0000 00:00:1796338124.431045      22 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":33.182357397,"data":"\n"}
+,{"stream_name":"stderr","time":33.182361315,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":33.182365125,"data":"I0000 00:00:1796338124.431045      22 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":37.410728667,"data":"tensorboard_logdir /kaggle/working/clear_feat_longrun/tb\n"}
+,{"stream_name":"stdout","time":37.498752418,"data":"wrote short_reno_gate_entry.py sha256 8f711d3001818d12\n"}
+,{"stream_name":"stdout","time":37.49877858,"data":"wrote clear_feat_wins_entry.py sha256 69c4981accca0ef2\n"}
+,{"stream_name":"stdout","time":37.498783716,"data":"wrote reno_teacher.py sha256 41ea9d7aec57d8b9\n"}
+,{"stream_name":"stdout","time":37.498787699,"data":"wrote sequential_reward_grad.py sha256 0292f89e4ac7df38\n"}
+,{"stream_name":"stdout","time":37.498796389,"data":"wrote requirements-kaggle.txt sha256 25d7bda06a8dc5da\n"}
+,{"stream_name":"stdout","time":37.498799192,"data":"wrote kernel-metadata.json sha256 8dbd42274128a56c\n"}
+,{"stream_name":"stdout","time":37.498801874,"data":"n_embedded 6 meta /kaggle/working/kernel-metadata.json\n"}
+,{"stream_name":"stdout","time":37.522317962,"data":"n_completed 0 rounds 0\n"}
+,{"stream_name":"stdout","time":38.129428356,"data":"cuda True Tesla T4\n"}
+,{"stream_name":"stdout","time":44.224064255,"data":"wrote /kaggle/working/clear_feat_longrun/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":44.226627869,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":44.227552942,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":44.228321852,"data":"+ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1\n"}
+,{"stream_name":"stdout","time":46.154651046,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+,{"stream_name":"stdout","time":91.579236625,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":91.579289463,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579294093,"data":"a2a-sdk 1.3.1 requires protobuf\u003e=5.29.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579297324,"data":"onnx 1.23.2 requires protobuf\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579300339,"data":"google-cloud-texttospeech 2.38.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579303478,"data":"google-cloud-vision 3.16.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579306774,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 0.29.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579309848,"data":"google-cloud-videointelligence 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579312848,"data":"grpc-google-iam-v1 0.14.6 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579315788,"data":"google-cloud-functions 1.25.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579318811,"data":"google-cloud-bigquery-connection 1.23.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579321791,"data":"grpcio-status 1.84.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579324726,"data":"tensorflow 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579327929,"data":"grain 0.2.18 requires protobuf\u003e=5.28.3, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579330968,"data":"google-cloud-dataproc 5.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579334125,"data":"google-cloud-language 2.22.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579343294,"data":"wandb 0.28.1 requires protobuf!=5.28.0,!=5.29.0,\u003c8,\u003e=5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579345922,"data":"googleapis-common-protos 1.76.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579349314,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.57935185,"data":"tensorboard 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579354561,"data":"google-cloud-firestore 2.34.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579357013,"data":"google-cloud-monitoring 2.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579359451,"data":"proto-plus 1.29.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579361858,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.29.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579364423,"data":"google-cloud-datastore 2.27.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579366862,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.29.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579369327,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579371791,"data":"google-cloud-storage-control 1.17.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579374309,"data":"google-cloud-translate 3.28.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579376743,"data":"google-cloud-spanner 3.71.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579379181,"data":"google-api-core 2.30.3 requires protobuf\u003c8.0.0,\u003e=4.25.8, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579381767,"data":"google-cloud-resource-manager 1.19.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579384279,"data":"tensorflow-metadata 1.21.0 requires protobuf\u003e=4.25.2; python_version \u003e= \"3.11\", but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":91.579386906,"data":"+ /usr/bin/python3 -m pip install --quiet --no-deps image-reward==1.5\n"}
+,{"stream_name":"stdout","time":92.584424512,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+,{"stream_name":"stdout","time":94.241896366,"data":"+ git clone --no-checkout https://github.com/plutonium-239/memsave_torch.git /kaggle/working/memsave_source\n"}
+,{"stream_name":"stdout","time":95.077845553,"data":"Cloning into '/kaggle/working/memsave_source'...\n"}
+,{"stream_name":"stdout","time":95.077874427,"data":"+ git -C /kaggle/working/memsave_source checkout --detach 154f88c432c3c7db404d1e96aaad421f168b503a\n"}
+,{"stream_name":"stdout","time":95.195498027,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stdout","time":95.195525293,"data":"memsave_dropout_source_patch {\"path\": \"/kaggle/working/memsave_source/memsave_torch/nn/Dropout.py\", \"replacements\": 1, \"sha256\": \"eca33911930fc23d7232cf4a0665b6cdf6c9e1753df6d178a546b3f93b0f8abc\"}\n"}
+,{"stream_name":"stdout","time":95.196528554,"data":"memsave_conv_dtype_source_patch {\"path\": \"/kaggle/working/memsave_source/memsave_torch/nn/functional/Conv.py\", \"sha256\": \"6085148ad414cb908c853de8ae2820519634978734d60ebdfcf8864b05dce2a2\", \"has_dtype_cast\": true}\n"}
+,{"stream_name":"stdout","time":95.198046043,"data":"memsave_zeros_dtype_source_patch {\"memsave_torch/nn/functional/MaxPool.py\": {\"sha256\": \"87f92abe3c49ca7eaf39bcd70f8578428074ce759d3aae2ba346d057bf963be9\", \"patched_zeros\": true, \"has_ctx_dtype\": true}, \"memsave_torch/nn/functional/BatchNorm.py\": {\"sha256\": \"afe83f4caaeeb97bb76577f32d4cfef991f60518635a835b2547a4e8f1f27d10\", \"patched_zeros\": true, \"has_ctx_dtype\": true}}\n"}
+,{"stream_name":"stdout","time":95.19879056,"data":"+ /usr/bin/python3 -m pip install --quiet /kaggle/working/memsave_source\n"}
+,{"stream_name":"stdout","time":99.259715336,"data":"memsave_dropout_smoke {\"ok\": true, \"p\": 0.5, \"eval_identity\": true}\n"}
+,{"stream_name":"stdout","time":99.260827907,"data":"memsave_conv_dtype_monkeypatch_ok\n"}
+,{"stream_name":"stdout","time":99.261772079,"data":"memsave_zeros_dtype_monkeypatch_ok\n"}
+,{"stream_name":"stdout","time":99.262646443,"data":"+ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1\n"}
+,{"stream_name":"stdout","time":101.604950209,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+,{"stream_name":"stdout","time":115.726257412,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n"}
+,{"stream_name":"stdout","time":115.72628537,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":115.72628982,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":115.726293574,"data":"I0000 00:00:1796338200.275669     261 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":115.726297167,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+,{"stream_name":"stdout","time":115.726300588,"data":"transformers_autoprocessor_ok \u003cclass 'transformers.models.auto.processing_auto.AutoProcessor'\u003e\n"}
+,{"stream_name":"stdout","time":115.726304579,"data":"+ git clone --no-checkout https://github.com/ExplainableML/ReNO.git /kaggle/working/reno\n"}
+,{"stream_name":"stdout","time":116.071257715,"data":"Cloning into '/kaggle/working/reno'...\n"}
+,{"stream_name":"stdout","time":116.071284499,"data":"+ git -C /kaggle/working/reno checkout --detach bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb\n"}
+,{"stream_name":"stdout","time":116.275276172,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":116.79033229,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n"}
+,{"stream_name":"stderr","time":116.790376886,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":116.790400204,"data":"\n"}
+,{"stream_name":"stderr","time":116.790403282,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n"}
+,{"stream_name":"stderr","time":116.790406128,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":120.511333128,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n"}
+,{"stream_name":"stderr","time":120.511362312,"data":"  strip = re.compile(\"([^-_a-zA-Z0-9!@#%\u0026=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\\u003c\\\u003e\\\\]+|[^\\s]+)\")\n"}
+,{"stream_name":"stderr","time":120.511366744,"data":"/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n"}
+,{"stream_name":"stderr","time":120.511369449,"data":"  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n"}
+,{"stream_name":"stderr","time":120.511372115,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n"}
+,{"stream_name":"stderr","time":120.511374798,"data":"  if prompt[-1] is not ' ':\n"}
+,{"stream_name":"stderr","time":120.511377017,"data":"\n"}
+,{"stream_name":"stderr","time":120.511379206,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n"}
+,{"stream_name":"stderr","time":120.511381673,"data":"  strip = re.compile(\"([^-_a-zA-Z0-9!@#%\u0026=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\\u003c\\\u003e\\\\]+|[^\\s]+)\")\n"}
+,{"stream_name":"stderr","time":120.511402343,"data":"/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n"}
+,{"stream_name":"stderr","time":120.511418218,"data":"  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n"}
+,{"stream_name":"stderr","time":120.511423202,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n"}
+,{"stream_name":"stderr","time":120.511427901,"data":"  if prompt[-1] is not ' ':\n"}
+,{"stream_name":"stderr","time":123.005310103,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":123.005345102,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":123.005351533,"data":"\n"}
+,{"stream_name":"stderr","time":123.005356388,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":123.005361699,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":123.35677137,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":123.35680742,"data":"  from pkg_resources import packaging\n"}
+,{"stream_name":"stderr","time":123.356813585,"data":"\n"}
+,{"stream_name":"stderr","time":123.35681846,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":123.356846684,"data":"  from pkg_resources import packaging\n"}
+,{"stream_name":"stderr","time":139.094157164,"data":"You have disabled the safety checker for \u003cclass 'models.RewardStableDiffusion.RewardStableDiffusion'\u003e by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"}
+,{"stream_name":"stderr","time":139.094222231,"data":"\n"}
+,{"stream_name":"stderr","time":139.094229151,"data":"You have disabled the safety checker for \u003cclass 'models.RewardStableDiffusion.RewardStableDiffusion'\u003e by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"}
+,{"stream_name":"stderr","time":145.287455157,"data":"INFO:root:Loaded ViT-H-14 model config.\n"}
+,{"stream_name":"stderr","time":145.287488855,"data":"\n"}
+,{"stream_name":"stderr","time":145.287492998,"data":"INFO:root:Loaded ViT-H-14 model config.\n"}
+,{"stream_name":"stderr","time":181.014072836,"data":"INFO:root:Loading pretrained ViT-H-14 weights (laion2B-s32B-b79K).\n"}
+,{"stream_name":"stderr","time":181.014102865,"data":"\n"}
+,{"stream_name":"stderr","time":181.014109119,"data":"INFO:root:Loading pretrained ViT-H-14 weights (laion2B-s32B-b79K).\n"}
+,{"stream_name":"stdout","time":218.424488347,"data":"load checkpoint from /kaggle/tmp/riml-hf-cache/ImageReward.pt\n"}
+,{"stream_name":"stdout","time":228.569254455,"data":"checkpoint loaded\n"}
+,{"stream_name":"stdout","time":301.04930177,"data":"memsave_dropout_patched {\"remaining_memsave_dropout\": 0, \"replaced\": {\"clip\": 0, \"hps\": 0, \"image_reward\": 0, \"pickscore\": 0, \"text_encoder\": 0, \"unet\": 0, \"vae\": 0}}\n"}
+,{"stream_name":"stdout","time":309.805512531,"data":"dtype_smoke_vae_decode_ok torch.float16\n"}
+,{"stream_name":"stdout","time":311.451575161,"data":"dtype_smoke_apply_backward_ok torch.float16\n"}
+,{"stream_name":"stdout","time":311.478843982,"data":"cached_loaded_models\n"}
+,{"stream_name":"stdout","time":311.479792948,"data":"\n"}
+,{"stream_name":"stdout","time":311.479811165,"data":"=== [1/15] color_val:136 seed=35: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":364.43666272,"data":"\n"}
+,{"stream_name":"stdout","time":364.436697847,"data":"=== [2/15] shape_val:83 seed=120: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":418.325073932,"data":"\n"}
+,{"stream_name":"stdout","time":418.325116832,"data":"=== [3/15] shape_val:181 seed=86: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":471.897270456,"data":"\n"}
+,{"stream_name":"stdout","time":471.897306477,"data":"=== [4/15] color_val:134 seed=18: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":525.423245907,"data":"\n"}
+,{"stream_name":"stdout","time":525.423282039,"data":"=== [5/15] texture_val:72 seed=239: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":579.126176779,"data":"\n"}
+,{"stream_name":"stdout","time":579.126231878,"data":"=== [6/15] texture_val:132 seed=171: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":632.771012288,"data":"\n"}
+,{"stream_name":"stdout","time":632.771048402,"data":"=== [7/15] shape_val:297 seed=103: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":686.327879324,"data":"\n"}
+,{"stream_name":"stdout","time":686.32791522,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":686.328831813,"data":"\n"}
+,{"stream_name":"stdout","time":686.328854359,"data":"=== multiseed color_val:136 c1 seed=20035: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":740.156794295,"data":"\n"}
+,{"stream_name":"stdout","time":740.156848258,"data":"=== multiseed color_val:136 c2 seed=30035: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":793.686213834,"data":"\n"}
+,{"stream_name":"stdout","time":793.686247698,"data":"=== multiseed color_val:136 c3 seed=40035: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":847.129003703,"data":"\n"}
+,{"stream_name":"stdout","time":847.12903782,"data":"=== multiseed shape_val:83 c1 seed=20120: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":900.508444592,"data":"\n"}
+,{"stream_name":"stdout","time":900.508492294,"data":"=== multiseed shape_val:83 c2 seed=30120: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":954.404368448,"data":"\n"}
+,{"stream_name":"stdout","time":954.40440747,"data":"=== multiseed shape_val:83 c3 seed=40120: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":1007.6763374,"data":"\n"}
+,{"stream_name":"stdout","time":1007.676372834,"data":"=== multiseed shape_val:181 c1 seed=20086: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":1061.090588594,"data":"\n"}
+,{"stream_name":"stdout","time":1061.0906272,"data":"=== multiseed shape_val:181 c2 seed=30086: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":1115.030978351,"data":"\n"}
+,{"stream_name":"stdout","time":1115.03101648,"data":"=== multiseed shape_val:181 c3 seed=40086: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":1168.147583224,"data":"{\n"}
+,{"stream_name":"stdout","time":1168.147614747,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":1168.147620705,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":1168.147625285,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":1168.147629537,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":1168.147633617,"data":"}\n"}
+,{"stream_name":"stdout","time":1168.148578128,"data":"baseline_finished\n"}
+,{"stream_name":"stdout","time":1168.149576365,"data":"{\"ts\": \"2026-12-03T23:07:39.671820+00:00\", \"event\": \"baseline_done\", \"remaining_h\": 9.678436063357221, \"disk_free_gb\": 19.46, \"ok\": true, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":1168.193552661,"data":"=== round 1 remaining_h=9.68 fails=0 ===\n"}
+,{"stream_name":"stdout","time":1168.342626269,"data":"wrote /kaggle/working/clear_feat_longrun/round_01/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":1168.34371629,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":1168.344945517,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":1168.345862638,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":1168.346683284,"data":"\n"}
+,{"stream_name":"stdout","time":1168.346698421,"data":"=== [1/15] color_val:136 seed=10042: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":1221.4738279,"data":"\n"}
+,{"stream_name":"stdout","time":1221.47386452,"data":"=== [2/15] shape_val:83 seed=10127: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":1275.53294973,"data":"\n"}
+,{"stream_name":"stdout","time":1275.532995826,"data":"=== [3/15] shape_val:181 seed=10093: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":1328.708308771,"data":"\n"}
+,{"stream_name":"stdout","time":1328.708344723,"data":"=== [4/15] color_val:134 seed=10025: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":1382.147921827,"data":"\n"}
+,{"stream_name":"stdout","time":1382.147980549,"data":"=== [5/15] texture_val:72 seed=10246: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":1435.901595164,"data":"\n"}
+,{"stream_name":"stdout","time":1435.901631631,"data":"=== [6/15] texture_val:132 seed=10178: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":1489.233297967,"data":"\n"}
+,{"stream_name":"stdout","time":1489.233343883,"data":"=== [7/15] shape_val:297 seed=10110: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":1542.539744104,"data":"\n"}
+,{"stream_name":"stdout","time":1542.539779013,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":1542.540630358,"data":"\n"}
+,{"stream_name":"stdout","time":1542.540650209,"data":"=== multiseed color_val:136 c1 seed=30042: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":1595.36641164,"data":"\n"}
+,{"stream_name":"stdout","time":1595.366447358,"data":"=== multiseed color_val:136 c2 seed=40042: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":1648.49251553,"data":"\n"}
+,{"stream_name":"stdout","time":1648.492552152,"data":"=== multiseed color_val:136 c3 seed=50042: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":1701.706529073,"data":"\n"}
+,{"stream_name":"stdout","time":1701.706577997,"data":"=== multiseed shape_val:83 c1 seed=30127: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":1755.495972248,"data":"\n"}
+,{"stream_name":"stdout","time":1755.496007003,"data":"=== multiseed shape_val:83 c2 seed=40127: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":1808.928483588,"data":"\n"}
+,{"stream_name":"stdout","time":1808.928519761,"data":"=== multiseed shape_val:83 c3 seed=50127: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":1862.227168588,"data":"\n"}
+,{"stream_name":"stdout","time":1862.227226135,"data":"=== multiseed shape_val:181 c1 seed=30093: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":1915.662052051,"data":"\n"}
+,{"stream_name":"stdout","time":1915.662089065,"data":"=== multiseed shape_val:181 c2 seed=40093: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":1969.467281476,"data":"\n"}
+,{"stream_name":"stdout","time":1969.467318659,"data":"=== multiseed shape_val:181 c3 seed=50093: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":2022.763546537,"data":"{\n"}
+,{"stream_name":"stdout","time":2022.763580004,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":2022.76358694,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":2022.76359226,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":2022.763596243,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":2022.763601041,"data":"}\n"}
+,{"stream_name":"stdout","time":2022.764497701,"data":"round_01_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":2022.765274287,"data":"{\"ts\": \"2026-12-03T23:21:54.289097+00:00\", \"event\": \"round_done\", \"remaining_h\": 9.441042375518055, \"disk_free_gb\": 19.44, \"round\": 1, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":2022.76605057,"data":"=== round 2 remaining_h=9.44 fails=0 ===\n"}
+,{"stream_name":"stdout","time":2022.909342336,"data":"wrote /kaggle/working/clear_feat_longrun/round_02/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":2022.910969103,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":2022.911762348,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":2022.912573652,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":2022.913506816,"data":"\n"}
+,{"stream_name":"stdout","time":2022.913525129,"data":"=== [1/15] color_val:136 seed=20049: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":2076.027693854,"data":"\n"}
+,{"stream_name":"stdout","time":2076.027731166,"data":"=== [2/15] shape_val:83 seed=20134: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":2129.719012596,"data":"\n"}
+,{"stream_name":"stdout","time":2129.719050767,"data":"=== [3/15] shape_val:181 seed=20100: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":2183.031559022,"data":"\n"}
+,{"stream_name":"stdout","time":2183.031610148,"data":"=== [4/15] color_val:134 seed=20032: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":2236.200718817,"data":"\n"}
+,{"stream_name":"stdout","time":2236.200752867,"data":"=== [5/15] texture_val:72 seed=20253: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":2289.847404079,"data":"\n"}
+,{"stream_name":"stdout","time":2289.847438109,"data":"=== [6/15] texture_val:132 seed=20185: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":2343.093517571,"data":"\n"}
+,{"stream_name":"stdout","time":2343.093567441,"data":"=== [7/15] shape_val:297 seed=20117: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":2396.27979161,"data":"\n"}
+,{"stream_name":"stdout","time":2396.279844929,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":2396.280792015,"data":"\n"}
+,{"stream_name":"stdout","time":2396.280812418,"data":"=== multiseed color_val:136 c1 seed=40049: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":2449.237762691,"data":"\n"}
+,{"stream_name":"stdout","time":2449.237795484,"data":"=== multiseed color_val:136 c2 seed=50049: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":2502.361768656,"data":"\n"}
+,{"stream_name":"stdout","time":2502.361797472,"data":"=== multiseed color_val:136 c3 seed=60049: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":2555.508280672,"data":"\n"}
+,{"stream_name":"stdout","time":2555.508317756,"data":"=== multiseed shape_val:83 c1 seed=40134: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":2608.841911594,"data":"\n"}
+,{"stream_name":"stdout","time":2608.841955179,"data":"=== multiseed shape_val:83 c2 seed=50134: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":2662.744357353,"data":"\n"}
+,{"stream_name":"stdout","time":2662.744389259,"data":"=== multiseed shape_val:83 c3 seed=60134: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":2715.904460146,"data":"\n"}
+,{"stream_name":"stdout","time":2715.904496116,"data":"=== multiseed shape_val:181 c1 seed=40100: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":2769.210281098,"data":"\n"}
+,{"stream_name":"stdout","time":2769.210312429,"data":"=== multiseed shape_val:181 c2 seed=50100: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":2822.615989994,"data":"\n"}
+,{"stream_name":"stdout","time":2822.61604101,"data":"=== multiseed shape_val:181 c3 seed=60100: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":2876.341252662,"data":"{\n"}
+,{"stream_name":"stdout","time":2876.341291656,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":2876.341297838,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":2876.341302339,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":2876.341306963,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":2876.341311665,"data":"}\n"}
+,{"stream_name":"stdout","time":2876.3420413,"data":"round_02_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":2876.342936732,"data":"{\"ts\": \"2026-12-03T23:36:07.864032+00:00\", \"event\": \"round_done\", \"remaining_h\": 9.203938226825832, \"disk_free_gb\": 19.43, \"round\": 2, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":2876.343694421,"data":"=== round 3 remaining_h=9.20 fails=0 ===\n"}
+,{"stream_name":"stdout","time":2876.492440634,"data":"wrote /kaggle/working/clear_feat_longrun/round_03/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":2876.493401662,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":2876.494417114,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":2876.495347698,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":2876.496112178,"data":"\n"}
+,{"stream_name":"stdout","time":2876.496127198,"data":"=== [1/15] color_val:136 seed=30056: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":2929.568683395,"data":"\n"}
+,{"stream_name":"stdout","time":2929.568720284,"data":"=== [2/15] shape_val:83 seed=30141: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":2983.0804776209998,"data":"\n"}
+,{"stream_name":"stdout","time":2983.080510907,"data":"=== [3/15] shape_val:181 seed=30107: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":3037.059024021,"data":"\n"}
+,{"stream_name":"stdout","time":3037.059061552,"data":"=== [4/15] color_val:134 seed=30039: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":3090.346196161,"data":"\n"}
+,{"stream_name":"stdout","time":3090.346246329,"data":"=== [5/15] texture_val:72 seed=30260: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":3144.092486527,"data":"\n"}
+,{"stream_name":"stdout","time":3144.092520469,"data":"=== [6/15] texture_val:132 seed=30192: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":3197.388567893,"data":"\n"}
+,{"stream_name":"stdout","time":3197.388601817,"data":"=== [7/15] shape_val:297 seed=30124: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":3250.759280375,"data":"\n"}
+,{"stream_name":"stdout","time":3250.759322342,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":3250.760084222,"data":"\n"}
+,{"stream_name":"stdout","time":3250.760103007,"data":"=== multiseed color_val:136 c1 seed=50056: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":3304.018535312,"data":"\n"}
+,{"stream_name":"stdout","time":3304.018571877,"data":"=== multiseed color_val:136 c2 seed=60056: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":3357.339947543,"data":"\n"}
+,{"stream_name":"stdout","time":3357.339989658,"data":"=== multiseed color_val:136 c3 seed=70056: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":3410.538945387,"data":"\n"}
+,{"stream_name":"stdout","time":3410.53901129,"data":"=== multiseed shape_val:83 c1 seed=50141: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":3463.792938989,"data":"\n"}
+,{"stream_name":"stdout","time":3463.792988233,"data":"=== multiseed shape_val:83 c2 seed=60141: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":3517.618726892,"data":"\n"}
+,{"stream_name":"stdout","time":3517.618763894,"data":"=== multiseed shape_val:83 c3 seed=70141: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":3570.962208964,"data":"\n"}
+,{"stream_name":"stdout","time":3570.962241999,"data":"=== multiseed shape_val:181 c1 seed=50107: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":3624.445063919,"data":"\n"}
+,{"stream_name":"stdout","time":3624.445101294,"data":"=== multiseed shape_val:181 c2 seed=60107: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":3677.775835138,"data":"\n"}
+,{"stream_name":"stdout","time":3677.775872622,"data":"=== multiseed shape_val:181 c3 seed=70107: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":3731.523186488,"data":"{\n"}
+,{"stream_name":"stdout","time":3731.523237218,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":3731.523243696,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":3731.523248705,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":3731.523253196,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":3731.523258122,"data":"}\n"}
+,{"stream_name":"stdout","time":3731.524061741,"data":"round_03_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":3731.52482991,"data":"{\"ts\": \"2026-12-03T23:50:23.046484+00:00\", \"event\": \"round_done\", \"remaining_h\": 8.9663875457025, \"disk_free_gb\": 19.42, \"round\": 3, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":3731.525686399,"data":"=== round 4 remaining_h=8.97 fails=0 ===\n"}
+,{"stream_name":"stdout","time":3731.675910508,"data":"wrote /kaggle/working/clear_feat_longrun/round_04/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":3731.67621246,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":3731.677146014,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":3731.678226837,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":3731.679275223,"data":"\n"}
+,{"stream_name":"stdout","time":3731.679293398,"data":"=== [1/15] color_val:136 seed=40063: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":3784.921361834,"data":"\n"}
+,{"stream_name":"stdout","time":3784.921399049,"data":"=== [2/15] shape_val:83 seed=40148: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":3838.156109982,"data":"\n"}
+,{"stream_name":"stdout","time":3838.156145439,"data":"=== [3/15] shape_val:181 seed=40114: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":3891.784057223,"data":"\n"}
+,{"stream_name":"stdout","time":3891.78409077,"data":"=== [4/15] color_val:134 seed=40046: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":3944.864026967,"data":"\n"}
+,{"stream_name":"stdout","time":3944.86406189,"data":"=== [5/15] texture_val:72 seed=40267: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":3998.434941283,"data":"\n"}
+,{"stream_name":"stdout","time":3998.434995455,"data":"=== [6/15] texture_val:132 seed=40199: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":4051.659733215,"data":"\n"}
+,{"stream_name":"stdout","time":4051.65978841,"data":"=== [7/15] shape_val:297 seed=40131: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":4104.914366904,"data":"\n"}
+,{"stream_name":"stdout","time":4104.91440324,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":4104.915530372,"data":"\n"}
+,{"stream_name":"stdout","time":4104.915551624,"data":"=== multiseed color_val:136 c1 seed=60063: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":4158.030244694,"data":"\n"}
+,{"stream_name":"stdout","time":4158.030278949,"data":"=== multiseed color_val:136 c2 seed=70063: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":4211.344772933,"data":"\n"}
+,{"stream_name":"stdout","time":4211.344805707,"data":"=== multiseed color_val:136 c3 seed=80063: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":4264.585739594,"data":"\n"}
+,{"stream_name":"stdout","time":4264.585775111,"data":"=== multiseed shape_val:83 c1 seed=60148: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":4317.892538447,"data":"\n"}
+,{"stream_name":"stdout","time":4317.892576126,"data":"=== multiseed shape_val:83 c2 seed=70148: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":4371.533833306,"data":"\n"}
+,{"stream_name":"stdout","time":4371.533869806,"data":"=== multiseed shape_val:83 c3 seed=80148: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":4424.952168755,"data":"\n"}
+,{"stream_name":"stdout","time":4424.95222097,"data":"=== multiseed shape_val:181 c1 seed=60114: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":4478.371016836,"data":"\n"}
+,{"stream_name":"stdout","time":4478.371056346,"data":"=== multiseed shape_val:181 c2 seed=70114: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":4531.87579003,"data":"\n"}
+,{"stream_name":"stdout","time":4531.875825477,"data":"=== multiseed shape_val:181 c3 seed=80114: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":4585.567000563,"data":"{\n"}
+,{"stream_name":"stdout","time":4585.567031928,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":4585.567037744,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":4585.567042729,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":4585.567047154,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":4585.567051762,"data":"}\n"}
+,{"stream_name":"stdout","time":4585.567932692,"data":"round_04_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":4585.568759558,"data":"{\"ts\": \"2026-12-04T00:04:37.089252+00:00\", \"event\": \"round_done\", \"remaining_h\": 8.729153443033333, \"disk_free_gb\": 19.4, \"round\": 4, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":4585.569565383,"data":"=== round 5 remaining_h=8.73 fails=0 ===\n"}
+,{"stream_name":"stdout","time":4585.713417351,"data":"wrote /kaggle/working/clear_feat_longrun/round_05/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":4585.71448835,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":4585.715373414,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":4585.716301135,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":4585.717154304,"data":"\n"}
+,{"stream_name":"stdout","time":4585.7171661,"data":"=== [1/15] color_val:136 seed=50070: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":4638.850237397,"data":"\n"}
+,{"stream_name":"stdout","time":4638.85027322,"data":"=== [2/15] shape_val:83 seed=50155: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":4692.413639502,"data":"\n"}
+,{"stream_name":"stdout","time":4692.413676501,"data":"=== [3/15] shape_val:181 seed=50121: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":4746.387818371,"data":"\n"}
+,{"stream_name":"stdout","time":4746.387854251,"data":"=== [4/15] color_val:134 seed=50053: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":4799.743054618,"data":"\n"}
+,{"stream_name":"stdout","time":4799.743087911,"data":"=== [5/15] texture_val:72 seed=50274: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":4853.108393143,"data":"\n"}
+,{"stream_name":"stdout","time":4853.108444924,"data":"=== [6/15] texture_val:132 seed=50206: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":4907.070870509,"data":"\n"}
+,{"stream_name":"stdout","time":4907.07090537,"data":"=== [7/15] shape_val:297 seed=50138: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":4960.350328457,"data":"\n"}
+,{"stream_name":"stdout","time":4960.350368257,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":4960.351281789,"data":"\n"}
+,{"stream_name":"stdout","time":4960.35131785,"data":"=== multiseed color_val:136 c1 seed=70070: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":5013.540944267,"data":"\n"}
+,{"stream_name":"stdout","time":5013.540978741,"data":"=== multiseed color_val:136 c2 seed=80070: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":5066.786620087,"data":"\n"}
+,{"stream_name":"stdout","time":5066.78665786,"data":"=== multiseed color_val:136 c3 seed=90070: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":5119.935274385,"data":"\n"}
+,{"stream_name":"stdout","time":5119.935308709,"data":"=== multiseed shape_val:83 c1 seed=70155: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":5173.141849032,"data":"\n"}
+,{"stream_name":"stdout","time":5173.141907705,"data":"=== multiseed shape_val:83 c2 seed=80155: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":5226.477256046,"data":"\n"}
+,{"stream_name":"stdout","time":5226.477289421,"data":"=== multiseed shape_val:83 c3 seed=90155: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":5280.196001712,"data":"\n"}
+,{"stream_name":"stdout","time":5280.196053861,"data":"=== multiseed shape_val:181 c1 seed=70121: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":5333.369684124,"data":"\n"}
+,{"stream_name":"stdout","time":5333.369718934,"data":"=== multiseed shape_val:181 c2 seed=80121: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":5386.479510121,"data":"\n"}
+,{"stream_name":"stdout","time":5386.479544442,"data":"=== multiseed shape_val:181 c3 seed=90121: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":5439.757003233,"data":"{\n"}
+,{"stream_name":"stdout","time":5439.757035309,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":5439.757041809,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":5439.757046345,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":5439.75705117,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":5439.757055971,"data":"}\n"}
+,{"stream_name":"stdout","time":5439.757990631,"data":"round_05_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":5439.758884351,"data":"{\"ts\": \"2026-12-04T00:18:51.280134+00:00\", \"event\": \"round_done\", \"remaining_h\": 8.491878197802777, \"disk_free_gb\": 19.39, \"round\": 5, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":5439.759768224,"data":"=== round 6 remaining_h=8.49 fails=0 ===\n"}
+,{"stream_name":"stdout","time":5439.905431538,"data":"wrote /kaggle/working/clear_feat_longrun/round_06/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":5439.906481123,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":5439.907472178,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":5439.908422238,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":5439.909461449,"data":"\n"}
+,{"stream_name":"stdout","time":5439.909476191,"data":"=== [1/15] color_val:136 seed=60077: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":5493.35004067,"data":"\n"}
+,{"stream_name":"stdout","time":5493.350074206,"data":"=== [2/15] shape_val:83 seed=60162: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":5546.52785036,"data":"\n"}
+,{"stream_name":"stdout","time":5546.527886476,"data":"=== [3/15] shape_val:181 seed=60128: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":5599.700585021,"data":"\n"}
+,{"stream_name":"stdout","time":5599.700634863,"data":"=== [4/15] color_val:134 seed=60060: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":5653.47649543,"data":"\n"}
+,{"stream_name":"stdout","time":5653.476531064,"data":"=== [5/15] texture_val:72 seed=60281: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":5706.68489631,"data":"\n"}
+,{"stream_name":"stdout","time":5706.684933204,"data":"=== [6/15] texture_val:132 seed=60213: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":5760.337152742,"data":"\n"}
+,{"stream_name":"stdout","time":5760.337207046,"data":"=== [7/15] shape_val:297 seed=60145: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":5813.523142213,"data":"\n"}
+,{"stream_name":"stdout","time":5813.523176045,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":5813.523976724,"data":"\n"}
+,{"stream_name":"stdout","time":5813.524000831,"data":"=== multiseed color_val:136 c1 seed=80077: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":5866.834924353,"data":"\n"}
+,{"stream_name":"stdout","time":5866.834970284,"data":"=== multiseed color_val:136 c2 seed=90077: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":5919.863118921,"data":"\n"}
+,{"stream_name":"stdout","time":5919.863152408,"data":"=== multiseed color_val:136 c3 seed=100077: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":5973.138885556,"data":"\n"}
+,{"stream_name":"stdout","time":5973.138924868,"data":"=== multiseed shape_val:83 c1 seed=80162: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":6026.379056524,"data":"\n"}
+,{"stream_name":"stdout","time":6026.379092271,"data":"=== multiseed shape_val:83 c2 seed=90162: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":6079.583022949,"data":"\n"}
+,{"stream_name":"stdout","time":6079.583058318,"data":"=== multiseed shape_val:83 c3 seed=100162: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":6133.330934603,"data":"\n"}
+,{"stream_name":"stdout","time":6133.330987619,"data":"=== multiseed shape_val:181 c1 seed=80128: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":6186.775583935,"data":"\n"}
+,{"stream_name":"stdout","time":6186.775618819,"data":"=== multiseed shape_val:181 c2 seed=90128: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":6240.097835163,"data":"\n"}
+,{"stream_name":"stdout","time":6240.097869933,"data":"=== multiseed shape_val:181 c3 seed=100128: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":6293.48658118,"data":"{\n"}
+,{"stream_name":"stdout","time":6293.486633268,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":6293.486641048,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":6293.486646843,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":6293.486651775,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":6293.486657197,"data":"}\n"}
+,{"stream_name":"stdout","time":6293.488063045,"data":"round_06_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":6293.489142532,"data":"{\"ts\": \"2026-12-04T00:33:04.997410+00:00\", \"event\": \"round_done\", \"remaining_h\": 8.254734509878888, \"disk_free_gb\": 19.37, \"round\": 6, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":6293.490298313,"data":"=== round 7 remaining_h=8.25 fails=0 ===\n"}
+,{"stream_name":"stdout","time":6293.64749135,"data":"wrote /kaggle/working/clear_feat_longrun/round_07/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":6293.648669919,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":6293.649657303,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":6293.65077389,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":6293.651787102,"data":"\n"}
+,{"stream_name":"stdout","time":6293.65180661,"data":"=== [1/15] color_val:136 seed=70084: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":6347.254034238,"data":"\n"}
+,{"stream_name":"stdout","time":6347.254082878,"data":"=== [2/15] shape_val:83 seed=70169: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":6400.802984926,"data":"\n"}
+,{"stream_name":"stdout","time":6400.803017601,"data":"=== [3/15] shape_val:181 seed=70135: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":6454.28977651,"data":"\n"}
+,{"stream_name":"stdout","time":6454.289811688,"data":"=== [4/15] color_val:134 seed=70067: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":6508.135553377,"data":"\n"}
+,{"stream_name":"stdout","time":6508.13558902,"data":"=== [5/15] texture_val:72 seed=70288: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":6561.464655041,"data":"\n"}
+,{"stream_name":"stdout","time":6561.464700769,"data":"=== [6/15] texture_val:132 seed=70220: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":6615.2993788,"data":"\n"}
+,{"stream_name":"stdout","time":6615.299414046,"data":"=== [7/15] shape_val:297 seed=70152: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":6668.584945325,"data":"\n"}
+,{"stream_name":"stdout","time":6668.584979635,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":6668.586045202,"data":"\n"}
+,{"stream_name":"stdout","time":6668.586068932,"data":"=== multiseed color_val:136 c1 seed=90084: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":6721.743336054,"data":"\n"}
+,{"stream_name":"stdout","time":6721.743386418,"data":"=== multiseed color_val:136 c2 seed=100084: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":6774.884869021,"data":"\n"}
+,{"stream_name":"stdout","time":6774.88490535,"data":"=== multiseed color_val:136 c3 seed=110084: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":6828.162050785,"data":"\n"}
+,{"stream_name":"stdout","time":6828.162082707,"data":"=== multiseed shape_val:83 c1 seed=90169: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":6881.540244759,"data":"\n"}
+,{"stream_name":"stdout","time":6881.540315511,"data":"=== multiseed shape_val:83 c2 seed=100169: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":6934.961389301,"data":"\n"}
+,{"stream_name":"stdout","time":6934.961427073,"data":"=== multiseed shape_val:83 c3 seed=110169: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":6988.608103984,"data":"\n"}
+,{"stream_name":"stdout","time":6988.608135204,"data":"=== multiseed shape_val:181 c1 seed=90135: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":7041.951883232,"data":"\n"}
+,{"stream_name":"stdout","time":7041.951915804,"data":"=== multiseed shape_val:181 c2 seed=100135: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":7095.433954493,"data":"\n"}
+,{"stream_name":"stdout","time":7095.433990826,"data":"=== multiseed shape_val:181 c3 seed=110135: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":7148.852336335,"data":"{\n"}
+,{"stream_name":"stdout","time":7148.85237114,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":7148.852391857,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":7148.852397444,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":7148.852402037,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":7148.852406642,"data":"}\n"}
+,{"stream_name":"stdout","time":7148.853231266,"data":"round_07_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":7148.853922962,"data":"{\"ts\": \"2026-12-04T00:47:20.371389+00:00\", \"event\": \"round_done\", \"remaining_h\": 8.017130626755, \"disk_free_gb\": 19.36, \"round\": 7, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":7148.854790863,"data":"=== round 8 remaining_h=8.02 fails=0 ===\n"}
+,{"stream_name":"stdout","time":7149.000536304,"data":"wrote /kaggle/working/clear_feat_longrun/round_08/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":7149.001629862,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":7149.002863391,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":7149.004113287,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":7149.005064522,"data":"\n"}
+,{"stream_name":"stdout","time":7149.00507819,"data":"=== [1/15] color_val:136 seed=80091: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":7202.663956914,"data":"\n"}
+,{"stream_name":"stdout","time":7202.663987525,"data":"=== [2/15] shape_val:83 seed=80176: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":7256.010716808,"data":"\n"}
+,{"stream_name":"stdout","time":7256.010750556,"data":"=== [3/15] shape_val:181 seed=80142: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":7309.423969516,"data":"\n"}
+,{"stream_name":"stdout","time":7309.424004735,"data":"=== [4/15] color_val:134 seed=80074: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":7363.335440218,"data":"\n"}
+,{"stream_name":"stdout","time":7363.335476351,"data":"=== [5/15] texture_val:72 seed=80295: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":7416.63694612,"data":"\n"}
+,{"stream_name":"stdout","time":7416.636979904,"data":"=== [6/15] texture_val:132 seed=80227: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":7470.015744632,"data":"\n"}
+,{"stream_name":"stdout","time":7470.015778805,"data":"=== [7/15] shape_val:297 seed=80159: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":7524.00036454,"data":"\n"}
+,{"stream_name":"stdout","time":7524.000400273,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":7524.001358356,"data":"\n"}
+,{"stream_name":"stdout","time":7524.001382026,"data":"=== multiseed color_val:136 c1 seed=100091: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":7577.314303036,"data":"\n"}
+,{"stream_name":"stdout","time":7577.314336817,"data":"=== multiseed color_val:136 c2 seed=110091: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":7630.713036126,"data":"\n"}
+,{"stream_name":"stdout","time":7630.713074261,"data":"=== multiseed color_val:136 c3 seed=120091: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":7684.060940546,"data":"\n"}
+,{"stream_name":"stdout","time":7684.060983232,"data":"=== multiseed shape_val:83 c1 seed=100176: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":7737.33042283,"data":"\n"}
+,{"stream_name":"stdout","time":7737.33046307,"data":"=== multiseed shape_val:83 c2 seed=110176: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":7790.69600555,"data":"\n"}
+,{"stream_name":"stdout","time":7790.69603877,"data":"=== multiseed shape_val:83 c3 seed=120176: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":7844.490033572,"data":"\n"}
+,{"stream_name":"stdout","time":7844.490067525,"data":"=== multiseed shape_val:181 c1 seed=100142: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":7897.894672562,"data":"\n"}
+,{"stream_name":"stdout","time":7897.894710328,"data":"=== multiseed shape_val:181 c2 seed=110142: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":7951.340236418,"data":"\n"}
+,{"stream_name":"stdout","time":7951.340266669,"data":"=== multiseed shape_val:181 c3 seed=120142: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":8004.683147101,"data":"{\n"}
+,{"stream_name":"stdout","time":8004.683208418,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":8004.68321707,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":8004.683221658,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":8004.683225704,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":8004.683230161,"data":"}\n"}
+,{"stream_name":"stdout","time":8004.684144226,"data":"round_08_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":8004.684985466,"data":"{\"ts\": \"2026-12-04T01:01:36.202545+00:00\", \"event\": \"round_done\", \"remaining_h\": 7.779399750651943, \"disk_free_gb\": 19.34, \"round\": 8, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":8004.685857013,"data":"=== round 9 remaining_h=7.78 fails=0 ===\n"}
+,{"stream_name":"stdout","time":8004.840024301,"data":"wrote /kaggle/working/clear_feat_longrun/round_09/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":8004.841479141,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":8004.842369895,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":8004.843286447,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":8004.844053367,"data":"\n"}
+,{"stream_name":"stdout","time":8004.844065182,"data":"=== [1/15] color_val:136 seed=90098: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":8058.192635053,"data":"\n"}
+,{"stream_name":"stdout","time":8058.192668229,"data":"=== [2/15] shape_val:83 seed=90183: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":8112.211321092,"data":"\n"}
+,{"stream_name":"stdout","time":8112.211360055,"data":"=== [3/15] shape_val:181 seed=90149: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":8165.66128538,"data":"\n"}
+,{"stream_name":"stdout","time":8165.661321526,"data":"=== [4/15] color_val:134 seed=90081: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":8219.472158559,"data":"\n"}
+,{"stream_name":"stdout","time":8219.472210903,"data":"=== [5/15] texture_val:72 seed=90302: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":8272.770922706,"data":"\n"}
+,{"stream_name":"stdout","time":8272.770963784,"data":"=== [6/15] texture_val:132 seed=90234: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":8326.366468189,"data":"\n"}
+,{"stream_name":"stdout","time":8326.366505533,"data":"=== [7/15] shape_val:297 seed=90166: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":8380.233233743,"data":"\n"}
+,{"stream_name":"stdout","time":8380.233275311,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":8380.234157058,"data":"\n"}
+,{"stream_name":"stdout","time":8380.234192801,"data":"=== multiseed color_val:136 c1 seed=110098: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":8433.664213794,"data":"\n"}
+,{"stream_name":"stdout","time":8433.664246584,"data":"=== multiseed color_val:136 c2 seed=120098: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":8487.028379842,"data":"\n"}
+,{"stream_name":"stdout","time":8487.028435376,"data":"=== multiseed color_val:136 c3 seed=130098: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":8540.27249522,"data":"\n"}
+,{"stream_name":"stdout","time":8540.27252994,"data":"=== multiseed shape_val:83 c1 seed=110183: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":8593.362435164,"data":"\n"}
+,{"stream_name":"stdout","time":8593.362466934,"data":"=== multiseed shape_val:83 c2 seed=120183: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":8646.623263532,"data":"\n"}
+,{"stream_name":"stdout","time":8646.623295961,"data":"=== multiseed shape_val:83 c3 seed=130183: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":8699.719224412,"data":"\n"}
+,{"stream_name":"stdout","time":8699.719268243,"data":"=== multiseed shape_val:181 c1 seed=110149: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":8753.37118148,"data":"\n"}
+,{"stream_name":"stdout","time":8753.371229589,"data":"=== multiseed shape_val:181 c2 seed=120149: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":8806.530333747,"data":"\n"}
+,{"stream_name":"stdout","time":8806.530364724,"data":"=== multiseed shape_val:181 c3 seed=130149: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":8859.551528497,"data":"{\n"}
+,{"stream_name":"stdout","time":8859.551562047,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":8859.551567923,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":8859.551572166,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":8859.551576173,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":8859.551580266,"data":"}\n"}
+,{"stream_name":"stdout","time":8859.552462402,"data":"round_09_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":8859.553252268,"data":"{\"ts\": \"2026-12-04T01:15:51.064329+00:00\", \"event\": \"round_done\", \"remaining_h\": 7.54193814325861, \"disk_free_gb\": 19.33, \"round\": 9, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":8859.553982338,"data":"=== round 10 remaining_h=7.54 fails=0 ===\n"}
+,{"stream_name":"stdout","time":8859.694601584,"data":"wrote /kaggle/working/clear_feat_longrun/round_10/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":8859.695662264,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":8859.696687111,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":8859.697752968,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":8859.698615862,"data":"\n"}
+,{"stream_name":"stdout","time":8859.698632264,"data":"=== [1/15] color_val:136 seed=100105: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":8912.655689106,"data":"\n"}
+,{"stream_name":"stdout","time":8912.655721167,"data":"=== [2/15] shape_val:83 seed=100190: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":8966.390434981,"data":"\n"}
+,{"stream_name":"stdout","time":8966.390475173,"data":"=== [3/15] shape_val:181 seed=100156: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":9019.487690283,"data":"\n"}
+,{"stream_name":"stdout","time":9019.487729273,"data":"=== [4/15] color_val:134 seed=100088: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":9072.611460606,"data":"\n"}
+,{"stream_name":"stdout","time":9072.61149897,"data":"=== [5/15] texture_val:72 seed=100309: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":9126.175433138,"data":"\n"}
+,{"stream_name":"stdout","time":9126.175466169,"data":"=== [6/15] texture_val:132 seed=100241: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":9179.28987037,"data":"\n"}
+,{"stream_name":"stdout","time":9179.289906574,"data":"=== [7/15] shape_val:297 seed=100173: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":9232.949655639,"data":"\n"}
+,{"stream_name":"stdout","time":9232.949688535,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":9232.950635335,"data":"\n"}
+,{"stream_name":"stdout","time":9232.950659703,"data":"=== multiseed color_val:136 c1 seed=120105: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":9286.155482586,"data":"\n"}
+,{"stream_name":"stdout","time":9286.155517608,"data":"=== multiseed color_val:136 c2 seed=130105: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":9339.257128059,"data":"\n"}
+,{"stream_name":"stdout","time":9339.257162695,"data":"=== multiseed color_val:136 c3 seed=140105: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":9392.332422611,"data":"\n"}
+,{"stream_name":"stdout","time":9392.3324873,"data":"=== multiseed shape_val:83 c1 seed=120190: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":9445.523613487,"data":"\n"}
+,{"stream_name":"stdout","time":9445.523645636,"data":"=== multiseed shape_val:83 c2 seed=130190: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":9498.568282067,"data":"\n"}
+,{"stream_name":"stdout","time":9498.568318206,"data":"=== multiseed shape_val:83 c3 seed=140190: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":9551.737071443,"data":"\n"}
+,{"stream_name":"stdout","time":9551.737105496,"data":"=== multiseed shape_val:181 c1 seed=120156: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":9605.241305759,"data":"\n"}
+,{"stream_name":"stdout","time":9605.241337489,"data":"=== multiseed shape_val:181 c2 seed=130156: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":9658.368914822,"data":"\n"}
+,{"stream_name":"stdout","time":9658.368951389,"data":"=== multiseed shape_val:181 c3 seed=140156: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":9711.478420641,"data":"{\n"}
+,{"stream_name":"stdout","time":9711.478460943,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":9711.478468111,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":9711.478473209,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":9711.47847796,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":9711.478482773,"data":"}\n"}
+,{"stream_name":"stdout","time":9711.479256541,"data":"round_10_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":9711.479936541,"data":"{\"ts\": \"2026-12-04T01:30:02.995907+00:00\", \"event\": \"round_done\", \"remaining_h\": 7.3052904837186095, \"disk_free_gb\": 19.32, \"round\": 10, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":9711.480716544,"data":"=== round 11 remaining_h=7.31 fails=0 ===\n"}
+,{"stream_name":"stdout","time":9711.623718066,"data":"wrote /kaggle/working/clear_feat_longrun/round_11/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":9711.624713178,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":9711.625630424,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":9711.626537338,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":9711.62730315,"data":"\n"}
+,{"stream_name":"stdout","time":9711.627319059,"data":"=== [1/15] color_val:136 seed=110112: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":9764.566585274,"data":"\n"}
+,{"stream_name":"stdout","time":9764.566619216,"data":"=== [2/15] shape_val:83 seed=110197: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":9818.183934403,"data":"\n"}
+,{"stream_name":"stdout","time":9818.183969434,"data":"=== [3/15] shape_val:181 seed=110163: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":9871.434603246,"data":"\n"}
+,{"stream_name":"stdout","time":9871.434636655,"data":"=== [4/15] color_val:134 seed=110095: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":9924.508693042,"data":"\n"}
+,{"stream_name":"stdout","time":9924.508726288,"data":"=== [5/15] texture_val:72 seed=110316: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":9978.15935703,"data":"\n"}
+,{"stream_name":"stdout","time":9978.159393195,"data":"=== [6/15] texture_val:132 seed=110248: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":10031.215161905,"data":"\n"}
+,{"stream_name":"stdout","time":10031.215271626,"data":"=== [7/15] shape_val:297 seed=110180: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":10084.184010263,"data":"\n"}
+,{"stream_name":"stdout","time":10084.18404516,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":10084.184931339,"data":"\n"}
+,{"stream_name":"stdout","time":10084.18495293,"data":"=== multiseed color_val:136 c1 seed=130112: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":10137.749947441,"data":"\n"}
+,{"stream_name":"stdout","time":10137.749992843,"data":"=== multiseed color_val:136 c2 seed=140112: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":10190.720139337,"data":"\n"}
+,{"stream_name":"stdout","time":10190.720174872,"data":"=== multiseed color_val:136 c3 seed=150112: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":10243.816977723,"data":"\n"}
+,{"stream_name":"stdout","time":10243.817013714,"data":"=== multiseed shape_val:83 c1 seed=130197: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":10297.027177251,"data":"\n"}
+,{"stream_name":"stdout","time":10297.02723655,"data":"=== multiseed shape_val:83 c2 seed=140197: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":10350.186833405,"data":"\n"}
+,{"stream_name":"stdout","time":10350.186887977,"data":"=== multiseed shape_val:83 c3 seed=150197: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":10403.398942651,"data":"\n"}
+,{"stream_name":"stdout","time":10403.398985865,"data":"=== multiseed shape_val:181 c1 seed=130163: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":10457.223458127,"data":"\n"}
+,{"stream_name":"stdout","time":10457.223495286,"data":"=== multiseed shape_val:181 c2 seed=140163: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":10510.395341012,"data":"\n"}
+,{"stream_name":"stdout","time":10510.395379448,"data":"=== multiseed shape_val:181 c3 seed=150163: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":10563.834913948,"data":"{\n"}
+,{"stream_name":"stdout","time":10563.834947331,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":10563.834953288,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":10563.834958143,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":10563.834962633,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":10563.834967118,"data":"}\n"}
+,{"stream_name":"stdout","time":10563.835825115,"data":"round_11_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":10563.836630446,"data":"{\"ts\": \"2026-12-04T01:44:15.351458+00:00\", \"event\": \"round_done\", \"remaining_h\": 7.068525051957222, \"disk_free_gb\": 19.3, \"round\": 11, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":10563.837440333,"data":"=== round 12 remaining_h=7.07 fails=0 ===\n"}
+,{"stream_name":"stdout","time":10563.982620443,"data":"wrote /kaggle/working/clear_feat_longrun/round_12/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":10563.984338601,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":10563.985296555,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":10563.986309926,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":10563.987353341,"data":"\n"}
+,{"stream_name":"stdout","time":10563.98736652,"data":"=== [1/15] color_val:136 seed=120119: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":10617.317496282,"data":"\n"}
+,{"stream_name":"stdout","time":10617.317538233,"data":"=== [2/15] shape_val:83 seed=120204: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":10670.707903494,"data":"\n"}
+,{"stream_name":"stdout","time":10670.707941505,"data":"=== [3/15] shape_val:181 seed=120170: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":10724.665837428,"data":"\n"}
+,{"stream_name":"stdout","time":10724.665877464,"data":"=== [4/15] color_val:134 seed=120102: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":10778.096849684,"data":"\n"}
+,{"stream_name":"stdout","time":10778.096882382,"data":"=== [5/15] texture_val:72 seed=120323: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":10831.974952428,"data":"\n"}
+,{"stream_name":"stdout","time":10831.974988024,"data":"=== [6/15] texture_val:132 seed=120255: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":10885.385870448,"data":"\n"}
+,{"stream_name":"stdout","time":10885.385902714,"data":"=== [7/15] shape_val:297 seed=120187: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":10938.682551674,"data":"\n"}
+,{"stream_name":"stdout","time":10938.682591548,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":10938.68348432,"data":"\n"}
+,{"stream_name":"stdout","time":10938.683507556,"data":"=== multiseed color_val:136 c1 seed=140119: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":10992.374780489,"data":"\n"}
+,{"stream_name":"stdout","time":10992.374810667,"data":"=== multiseed color_val:136 c2 seed=150119: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":11045.769094738,"data":"\n"}
+,{"stream_name":"stdout","time":11045.769128066,"data":"=== multiseed color_val:136 c3 seed=160119: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":11099.132726097,"data":"\n"}
+,{"stream_name":"stdout","time":11099.132766192,"data":"=== multiseed shape_val:83 c1 seed=140204: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":11152.517305745,"data":"\n"}
+,{"stream_name":"stdout","time":11152.517343487,"data":"=== multiseed shape_val:83 c2 seed=150204: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":11205.940836253,"data":"\n"}
+,{"stream_name":"stdout","time":11205.94086933,"data":"=== multiseed shape_val:83 c3 seed=160204: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":11259.183938082,"data":"\n"}
+,{"stream_name":"stdout","time":11259.183976407,"data":"=== multiseed shape_val:181 c1 seed=140170: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":11312.4833596,"data":"\n"}
+,{"stream_name":"stdout","time":11312.483392924,"data":"=== multiseed shape_val:181 c2 seed=150170: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":11366.315902456,"data":"\n"}
+,{"stream_name":"stdout","time":11366.315951347,"data":"=== multiseed shape_val:181 c3 seed=160170: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":11419.493109716,"data":"{\n"}
+,{"stream_name":"stdout","time":11419.493142797,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":11419.493148679,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":11419.493152961,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":11419.493157118,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":11419.493161391,"data":"}\n"}
+,{"stream_name":"stdout","time":11419.493958033,"data":"round_12_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":11419.494813886,"data":"{\"ts\": \"2026-12-04T01:58:31.003331+00:00\", \"event\": \"round_done\", \"remaining_h\": 6.830843976208333, \"disk_free_gb\": 19.29, \"round\": 12, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":11419.495721934,"data":"=== round 13 remaining_h=6.83 fails=0 ===\n"}
+,{"stream_name":"stdout","time":11419.633931193,"data":"wrote /kaggle/working/clear_feat_longrun/round_13/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":11419.635177168,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":11419.636159684,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":11419.637150946,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":11419.638004034,"data":"\n"}
+,{"stream_name":"stdout","time":11419.638017654,"data":"=== [1/15] color_val:136 seed=130126: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":11473.007104788,"data":"\n"}
+,{"stream_name":"stdout","time":11473.007139844,"data":"=== [2/15] shape_val:83 seed=130211: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":11526.125270283,"data":"\n"}
+,{"stream_name":"stdout","time":11526.125306429,"data":"=== [3/15] shape_val:181 seed=130177: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":11579.859699338,"data":"\n"}
+,{"stream_name":"stdout","time":11579.859742325,"data":"=== [4/15] color_val:134 seed=130109: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":11633.160291567,"data":"\n"}
+,{"stream_name":"stdout","time":11633.16032291,"data":"=== [5/15] texture_val:72 seed=130330: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":11686.50393042,"data":"\n"}
+,{"stream_name":"stdout","time":11686.503966435,"data":"=== [6/15] texture_val:132 seed=130262: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":11740.282085474,"data":"\n"}
+,{"stream_name":"stdout","time":11740.282120441,"data":"=== [7/15] shape_val:297 seed=130194: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":11793.574032635,"data":"\n"}
+,{"stream_name":"stdout","time":11793.574073144,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":11793.575046244,"data":"\n"}
+,{"stream_name":"stdout","time":11793.575068475,"data":"=== multiseed color_val:136 c1 seed=150126: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":11847.169517617,"data":"\n"}
+,{"stream_name":"stdout","time":11847.169551516,"data":"=== multiseed color_val:136 c2 seed=160126: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":11900.40464422,"data":"\n"}
+,{"stream_name":"stdout","time":11900.404683089,"data":"=== multiseed color_val:136 c3 seed=170126: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":11953.632443455,"data":"\n"}
+,{"stream_name":"stdout","time":11953.632478788,"data":"=== multiseed shape_val:83 c1 seed=150211: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":12006.993043374,"data":"\n"}
+,{"stream_name":"stdout","time":12006.993078609,"data":"=== multiseed shape_val:83 c2 seed=160211: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":12060.156318712,"data":"\n"}
+,{"stream_name":"stdout","time":12060.156354821,"data":"=== multiseed shape_val:83 c3 seed=170211: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":12113.376551435,"data":"\n"}
+,{"stream_name":"stdout","time":12113.376586583,"data":"=== multiseed shape_val:181 c1 seed=150177: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":12166.741837922,"data":"\n"}
+,{"stream_name":"stdout","time":12166.74187753,"data":"=== multiseed shape_val:181 c2 seed=160177: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":12220.277190794,"data":"\n"}
+,{"stream_name":"stdout","time":12220.277245342,"data":"=== multiseed shape_val:181 c3 seed=170177: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":12273.539551832,"data":"{\n"}
+,{"stream_name":"stdout","time":12273.539589889,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":12273.539597114,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":12273.53960208,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":12273.539606896,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":12273.539611733,"data":"}\n"}
+,{"stream_name":"stdout","time":12273.540504288,"data":"round_13_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":12273.541273624,"data":"{\"ts\": \"2026-12-04T02:12:45.056869+00:00\", \"event\": \"round_done\", \"remaining_h\": 6.5936068825391665, \"disk_free_gb\": 19.27, \"round\": 13, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":12273.542059506,"data":"=== round 14 remaining_h=6.59 fails=0 ===\n"}
+,{"stream_name":"stdout","time":12273.685268267,"data":"wrote /kaggle/working/clear_feat_longrun/round_14/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":12273.686648845,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":12273.687554362,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":12273.688357442,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":12273.689072188,"data":"\n"}
+,{"stream_name":"stdout","time":12273.689087103,"data":"=== [1/15] color_val:136 seed=140133: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":12326.912931333,"data":"\n"}
+,{"stream_name":"stdout","time":12326.912962096,"data":"=== [2/15] shape_val:83 seed=140218: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":12380.029308055,"data":"\n"}
+,{"stream_name":"stdout","time":12380.029344154,"data":"=== [3/15] shape_val:181 seed=140184: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":12433.671344893,"data":"\n"}
+,{"stream_name":"stdout","time":12433.671379765,"data":"=== [4/15] color_val:134 seed=140116: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":12487.093852222,"data":"\n"}
+,{"stream_name":"stdout","time":12487.093900445,"data":"=== [5/15] texture_val:72 seed=140337: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":12540.439883431,"data":"\n"}
+,{"stream_name":"stdout","time":12540.439929127,"data":"=== [6/15] texture_val:132 seed=140269: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":12594.183143726,"data":"\n"}
+,{"stream_name":"stdout","time":12594.183179876,"data":"=== [7/15] shape_val:297 seed=140201: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":12647.394697575,"data":"\n"}
+,{"stream_name":"stdout","time":12647.394733317,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":12647.395665481,"data":"\n"}
+,{"stream_name":"stdout","time":12647.395686564,"data":"=== multiseed color_val:136 c1 seed=160133: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":12700.551080699,"data":"\n"}
+,{"stream_name":"stdout","time":12700.551114956,"data":"=== multiseed color_val:136 c2 seed=170133: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":12754.256992763,"data":"\n"}
+,{"stream_name":"stdout","time":12754.257029925,"data":"=== multiseed color_val:136 c3 seed=180133: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":12807.481102128,"data":"\n"}
+,{"stream_name":"stdout","time":12807.481135557,"data":"=== multiseed shape_val:83 c1 seed=160218: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":12860.712829835,"data":"\n"}
+,{"stream_name":"stdout","time":12860.712866502,"data":"=== multiseed shape_val:83 c2 seed=170218: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":12914.090973102,"data":"\n"}
+,{"stream_name":"stdout","time":12914.091011587,"data":"=== multiseed shape_val:83 c3 seed=180218: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":12967.165163608,"data":"\n"}
+,{"stream_name":"stdout","time":12967.165213113,"data":"=== multiseed shape_val:181 c1 seed=160184: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":13020.307685657,"data":"\n"}
+,{"stream_name":"stdout","time":13020.307718851,"data":"=== multiseed shape_val:181 c2 seed=170184: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":13073.982903053,"data":"\n"}
+,{"stream_name":"stdout","time":13073.982935855,"data":"=== multiseed shape_val:181 c3 seed=180184: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":13127.127701746,"data":"{\n"}
+,{"stream_name":"stdout","time":13127.127734469,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":13127.127740637,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":13127.127745356,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":13127.127751725,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":13127.127760153,"data":"}\n"}
+,{"stream_name":"stdout","time":13127.128848579,"data":"round_14_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":13127.129945996,"data":"{\"ts\": \"2026-12-04T02:26:58.629887+00:00\", \"event\": \"round_done\", \"remaining_h\": 6.356503266650832, \"disk_free_gb\": 19.26, \"round\": 14, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":13127.130921548,"data":"=== round 15 remaining_h=6.36 fails=0 ===\n"}
+,{"stream_name":"stdout","time":13127.267457409,"data":"wrote /kaggle/working/clear_feat_longrun/round_15/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":13127.268886953,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":13127.269725082,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":13127.270618144,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":13127.271387234,"data":"\n"}
+,{"stream_name":"stdout","time":13127.271401999,"data":"=== [1/15] color_val:136 seed=150140: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":13180.37976031,"data":"\n"}
+,{"stream_name":"stdout","time":13180.379791671,"data":"=== [2/15] shape_val:83 seed=150225: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":13233.742589463,"data":"\n"}
+,{"stream_name":"stdout","time":13233.74262311,"data":"=== [3/15] shape_val:181 seed=150191: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":13287.098631883,"data":"\n"}
+,{"stream_name":"stdout","time":13287.098664507,"data":"=== [4/15] color_val:134 seed=150123: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":13340.813184022,"data":"\n"}
+,{"stream_name":"stdout","time":13340.8132414,"data":"=== [5/15] texture_val:72 seed=150344: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":13393.90560428,"data":"\n"}
+,{"stream_name":"stdout","time":13393.905642929,"data":"=== [6/15] texture_val:132 seed=150276: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":13447.746241664,"data":"\n"}
+,{"stream_name":"stdout","time":13447.746276016,"data":"=== [7/15] shape_val:297 seed=150208: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":13501.121047453,"data":"\n"}
+,{"stream_name":"stdout","time":13501.121083918,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":13501.122004169,"data":"\n"}
+,{"stream_name":"stdout","time":13501.122025325,"data":"=== multiseed color_val:136 c1 seed=170140: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":13554.40946714,"data":"\n"}
+,{"stream_name":"stdout","time":13554.409506686,"data":"=== multiseed color_val:136 c2 seed=180140: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":13607.980458858,"data":"\n"}
+,{"stream_name":"stdout","time":13607.980495175,"data":"=== multiseed color_val:136 c3 seed=190140: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":13661.295292136,"data":"\n"}
+,{"stream_name":"stdout","time":13661.295323191,"data":"=== multiseed shape_val:83 c1 seed=170225: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":13714.502935458,"data":"\n"}
+,{"stream_name":"stdout","time":13714.50297124,"data":"=== multiseed shape_val:83 c2 seed=180225: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":13767.81667239,"data":"\n"}
+,{"stream_name":"stdout","time":13767.816706143,"data":"=== multiseed shape_val:83 c3 seed=190225: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":13821.194936093,"data":"\n"}
+,{"stream_name":"stdout","time":13821.194972097,"data":"=== multiseed shape_val:181 c1 seed=170191: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":13874.346760636,"data":"\n"}
+,{"stream_name":"stdout","time":13874.346798462,"data":"=== multiseed shape_val:181 c2 seed=180191: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":13927.568276424,"data":"\n"}
+,{"stream_name":"stdout","time":13927.56831102,"data":"=== multiseed shape_val:181 c3 seed=190191: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":13981.362685682,"data":"{\n"}
+,{"stream_name":"stdout","time":13981.362731526,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":13981.362738926,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":13981.362743335,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":13981.362747377,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":13981.362751766,"data":"}\n"}
+,{"stream_name":"stdout","time":13981.363639838,"data":"round_15_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":13981.36451438,"data":"{\"ts\": \"2026-12-04T02:41:12.878295+00:00\", \"event\": \"round_done\", \"remaining_h\": 6.11921203842361, \"disk_free_gb\": 19.24, \"round\": 15, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":13981.365434587,"data":"=== round 16 remaining_h=6.12 fails=0 ===\n"}
+,{"stream_name":"stdout","time":13981.506599005,"data":"wrote /kaggle/working/clear_feat_longrun/round_16/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":13981.507699945,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":13981.508737595,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":13981.509731346,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":13981.510624519,"data":"\n"}
+,{"stream_name":"stdout","time":13981.510638836,"data":"=== [1/15] color_val:136 seed=160147: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":14034.740330585,"data":"\n"}
+,{"stream_name":"stdout","time":14034.740380422,"data":"=== [2/15] shape_val:83 seed=160232: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":14087.987046403,"data":"\n"}
+,{"stream_name":"stdout","time":14087.987105242,"data":"=== [3/15] shape_val:181 seed=160198: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":14141.207471769,"data":"\n"}
+,{"stream_name":"stdout","time":14141.207514671,"data":"=== [4/15] color_val:134 seed=160130: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":14194.937432714,"data":"\n"}
+,{"stream_name":"stdout","time":14194.937489953,"data":"=== [5/15] texture_val:72 seed=160351: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":14248.080831472,"data":"\n"}
+,{"stream_name":"stdout","time":14248.080868558,"data":"=== [6/15] texture_val:132 seed=160283: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":14301.132776725,"data":"\n"}
+,{"stream_name":"stdout","time":14301.132808938,"data":"=== [7/15] shape_val:297 seed=160215: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":14354.65747092,"data":"\n"}
+,{"stream_name":"stdout","time":14354.657503271,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":14354.658379834,"data":"\n"}
+,{"stream_name":"stdout","time":14354.658400197,"data":"=== multiseed color_val:136 c1 seed=180147: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":14407.764467779,"data":"\n"}
+,{"stream_name":"stdout","time":14407.764501356,"data":"=== multiseed color_val:136 c2 seed=190147: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":14461.203096112,"data":"\n"}
+,{"stream_name":"stdout","time":14461.203129872,"data":"=== multiseed color_val:136 c3 seed=200147: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":14514.308807688,"data":"\n"}
+,{"stream_name":"stdout","time":14514.308843286,"data":"=== multiseed shape_val:83 c1 seed=180232: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":14567.636903402,"data":"\n"}
+,{"stream_name":"stdout","time":14567.636937255,"data":"=== multiseed shape_val:83 c2 seed=190232: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":14620.783508666,"data":"\n"}
+,{"stream_name":"stdout","time":14620.783541136,"data":"=== multiseed shape_val:83 c3 seed=200232: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":14673.973526282,"data":"\n"}
+,{"stream_name":"stdout","time":14673.973563078,"data":"=== multiseed shape_val:181 c1 seed=180198: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":14727.135731671,"data":"\n"}
+,{"stream_name":"stdout","time":14727.135764459,"data":"=== multiseed shape_val:181 c2 seed=190198: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":14780.354360582,"data":"\n"}
+,{"stream_name":"stdout","time":14780.354396414,"data":"=== multiseed shape_val:181 c3 seed=200198: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":14834.114405161,"data":"{\n"}
+,{"stream_name":"stdout","time":14834.114437588,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":14834.114444469,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":14834.114449698,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":14834.114454979,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":14834.114460646,"data":"}\n"}
+,{"stream_name":"stdout","time":14834.115470369,"data":"round_16_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":14834.116454487,"data":"{\"ts\": \"2026-12-04T02:55:25.627268+00:00\", \"event\": \"round_done\", \"remaining_h\": 5.88233732798861, \"disk_free_gb\": 19.23, \"round\": 16, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":14834.117283815,"data":"=== round 17 remaining_h=5.88 fails=0 ===\n"}
+,{"stream_name":"stdout","time":14834.260032716,"data":"wrote /kaggle/working/clear_feat_longrun/round_17/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":14834.261011217,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":14834.261890282,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":14834.26296137,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":14834.26406625,"data":"\n"}
+,{"stream_name":"stdout","time":14834.264091199,"data":"=== [1/15] color_val:136 seed=170154: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":14887.65156714,"data":"\n"}
+,{"stream_name":"stdout","time":14887.651599553,"data":"=== [2/15] shape_val:83 seed=170239: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":14940.830554297,"data":"\n"}
+,{"stream_name":"stdout","time":14940.8305938,"data":"=== [3/15] shape_val:181 seed=170205: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":14994.092511492,"data":"\n"}
+,{"stream_name":"stdout","time":14994.092549946,"data":"=== [4/15] color_val:134 seed=170137: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":15047.792745136,"data":"\n"}
+,{"stream_name":"stdout","time":15047.79277901,"data":"=== [5/15] texture_val:72 seed=170358: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":15100.862247972,"data":"\n"}
+,{"stream_name":"stdout","time":15100.862286486,"data":"=== [6/15] texture_val:132 seed=170290: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":15154.105927335,"data":"\n"}
+,{"stream_name":"stdout","time":15154.105983501,"data":"=== [7/15] shape_val:297 seed=170222: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":15207.848231397,"data":"\n"}
+,{"stream_name":"stdout","time":15207.848274708,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":15207.849134291,"data":"\n"}
+,{"stream_name":"stdout","time":15207.849156855,"data":"=== multiseed color_val:136 c1 seed=190154: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":15260.963821006,"data":"\n"}
+,{"stream_name":"stdout","time":15260.963855587,"data":"=== multiseed color_val:136 c2 seed=200154: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":15314.66792232,"data":"\n"}
+,{"stream_name":"stdout","time":15314.667955326,"data":"=== multiseed color_val:136 c3 seed=210154: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":15367.936293084,"data":"\n"}
+,{"stream_name":"stdout","time":15367.936327819,"data":"=== multiseed shape_val:83 c1 seed=190239: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":15421.369631223,"data":"\n"}
+,{"stream_name":"stdout","time":15421.369662928,"data":"=== multiseed shape_val:83 c2 seed=200239: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":15474.510248551,"data":"\n"}
+,{"stream_name":"stdout","time":15474.510282709,"data":"=== multiseed shape_val:83 c3 seed=210239: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":15527.790133443,"data":"\n"}
+,{"stream_name":"stdout","time":15527.790172883,"data":"=== multiseed shape_val:181 c1 seed=190205: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":15581.008189863,"data":"\n"}
+,{"stream_name":"stdout","time":15581.008242977,"data":"=== multiseed shape_val:181 c2 seed=200205: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":15634.370416584,"data":"\n"}
+,{"stream_name":"stdout","time":15634.370475419,"data":"=== multiseed shape_val:181 c3 seed=210205: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":15688.169906481,"data":"{\n"}
+,{"stream_name":"stdout","time":15688.169939655,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":15688.169946648,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":15688.169961497,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":15688.169966577,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":15688.169971701,"data":"}\n"}
+,{"stream_name":"stdout","time":15688.170990789,"data":"round_17_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":15688.171909333,"data":"{\"ts\": \"2026-12-04T03:09:39.682510+00:00\", \"event\": \"round_done\", \"remaining_h\": 5.645099760490833, \"disk_free_gb\": 19.22, \"round\": 17, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":15688.172796523,"data":"=== round 18 remaining_h=5.65 fails=0 ===\n"}
+,{"stream_name":"stdout","time":15688.314514181,"data":"wrote /kaggle/working/clear_feat_longrun/round_18/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":15688.315687089,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":15688.316460446,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":15688.317458523,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":15688.318276965,"data":"\n"}
+,{"stream_name":"stdout","time":15688.318293493,"data":"=== [1/15] color_val:136 seed=180161: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":15741.674932824,"data":"\n"}
+,{"stream_name":"stdout","time":15741.674965971,"data":"=== [2/15] shape_val:83 seed=180246: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":15794.898898293,"data":"\n"}
+,{"stream_name":"stdout","time":15794.898931581,"data":"=== [3/15] shape_val:181 seed=180212: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":15848.217248336,"data":"\n"}
+,{"stream_name":"stdout","time":15848.217280517,"data":"=== [4/15] color_val:134 seed=180144: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":15901.839407432,"data":"\n"}
+,{"stream_name":"stdout","time":15901.839451419,"data":"=== [5/15] texture_val:72 seed=180365: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":15955.034165975,"data":"\n"}
+,{"stream_name":"stdout","time":15955.034223722,"data":"=== [6/15] texture_val:132 seed=180297: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":16008.227086991,"data":"\n"}
+,{"stream_name":"stdout","time":16008.227123212,"data":"=== [7/15] shape_val:297 seed=180229: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":16061.805878738,"data":"\n"}
+,{"stream_name":"stdout","time":16061.805911464,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":16061.807124986,"data":"\n"}
+,{"stream_name":"stdout","time":16061.807147147,"data":"=== multiseed color_val:136 c1 seed=200161: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":16115.110539303,"data":"\n"}
+,{"stream_name":"stdout","time":16115.110574231,"data":"=== multiseed color_val:136 c2 seed=210161: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":16168.033788138,"data":"\n"}
+,{"stream_name":"stdout","time":16168.033822927,"data":"=== multiseed color_val:136 c3 seed=220161: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":16221.607932447,"data":"\n"}
+,{"stream_name":"stdout","time":16221.607966976,"data":"=== multiseed shape_val:83 c1 seed=200246: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":16274.91317865,"data":"\n"}
+,{"stream_name":"stdout","time":16274.913245638,"data":"=== multiseed shape_val:83 c2 seed=210246: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":16328.152661328,"data":"\n"}
+,{"stream_name":"stdout","time":16328.152695343,"data":"=== multiseed shape_val:83 c3 seed=220246: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":16381.392769297,"data":"\n"}
+,{"stream_name":"stdout","time":16381.392803868,"data":"=== multiseed shape_val:181 c1 seed=200212: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":16434.69378148,"data":"\n"}
+,{"stream_name":"stdout","time":16434.693815387,"data":"=== multiseed shape_val:181 c2 seed=210212: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":16487.870558323,"data":"\n"}
+,{"stream_name":"stdout","time":16487.870591094,"data":"=== multiseed shape_val:181 c3 seed=220212: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":16540.865990068,"data":"{\n"}
+,{"stream_name":"stdout","time":16540.86602391,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":16540.866030868,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":16540.866035997,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":16540.866040917,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":16540.86604572,"data":"}\n"}
+,{"stream_name":"stdout","time":16540.866965063,"data":"round_18_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":16540.86788977,"data":"{\"ts\": \"2026-12-04T03:23:52.377478+00:00\", \"event\": \"round_done\", \"remaining_h\": 5.408240046630555, \"disk_free_gb\": 19.2, \"round\": 18, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":16540.868796301,"data":"=== round 19 remaining_h=5.41 fails=0 ===\n"}
+,{"stream_name":"stdout","time":16541.015933638,"data":"wrote /kaggle/working/clear_feat_longrun/round_19/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":16541.017140358,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":16541.018148053,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":16541.0192015,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":16541.020065723,"data":"\n"}
+,{"stream_name":"stdout","time":16541.020074114,"data":"=== [1/15] color_val:136 seed=190168: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":16594.495602907,"data":"\n"}
+,{"stream_name":"stdout","time":16594.495639614,"data":"=== [2/15] shape_val:83 seed=190253: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":16647.842429912,"data":"\n"}
+,{"stream_name":"stdout","time":16647.842490733,"data":"=== [3/15] shape_val:181 seed=190219: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":16701.122060702,"data":"\n"}
+,{"stream_name":"stdout","time":16701.122094939,"data":"=== [4/15] color_val:134 seed=190151: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":16754.317620601,"data":"\n"}
+,{"stream_name":"stdout","time":16754.317661951,"data":"=== [5/15] texture_val:72 seed=190372: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":16808.155185924,"data":"\n"}
+,{"stream_name":"stdout","time":16808.155241249,"data":"=== [6/15] texture_val:132 seed=190304: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":16861.317455042,"data":"\n"}
+,{"stream_name":"stdout","time":16861.317488166,"data":"=== [7/15] shape_val:297 seed=190236: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":16914.598853545,"data":"\n"}
+,{"stream_name":"stdout","time":16914.598889151,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":16914.599845058,"data":"\n"}
+,{"stream_name":"stdout","time":16914.599868202,"data":"=== multiseed color_val:136 c1 seed=210168: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":16968.308273817,"data":"\n"}
+,{"stream_name":"stdout","time":16968.308309615,"data":"=== multiseed color_val:136 c2 seed=220168: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":17021.446211352,"data":"\n"}
+,{"stream_name":"stdout","time":17021.446252206,"data":"=== multiseed color_val:136 c3 seed=230168: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":17075.157118234,"data":"\n"}
+,{"stream_name":"stdout","time":17075.157158878,"data":"=== multiseed shape_val:83 c1 seed=210253: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":17128.29539347,"data":"\n"}
+,{"stream_name":"stdout","time":17128.295428796,"data":"=== multiseed shape_val:83 c2 seed=220253: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":17181.461663174,"data":"\n"}
+,{"stream_name":"stdout","time":17181.461696714,"data":"=== multiseed shape_val:83 c3 seed=230253: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":17234.919996892,"data":"\n"}
+,{"stream_name":"stdout","time":17234.920035082,"data":"=== multiseed shape_val:181 c1 seed=210219: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":17288.142847908,"data":"\n"}
+,{"stream_name":"stdout","time":17288.142881313,"data":"=== multiseed shape_val:181 c2 seed=220219: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":17341.415996227,"data":"\n"}
+,{"stream_name":"stdout","time":17341.416022317,"data":"=== multiseed shape_val:181 c3 seed=230219: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":17394.517215094,"data":"{\n"}
+,{"stream_name":"stdout","time":17394.517258365,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":17394.517265729,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":17394.517271288,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":17394.517276666,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":17394.517282132,"data":"}\n"}
+,{"stream_name":"stdout","time":17394.518338634,"data":"round_19_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":17394.519256234,"data":"{\"ts\": \"2026-12-04T03:38:06.028304+00:00\", \"event\": \"round_done\", \"remaining_h\": 5.171114817975277, \"disk_free_gb\": 19.19, \"round\": 19, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":17394.520120523,"data":"=== round 20 remaining_h=5.17 fails=0 ===\n"}
+,{"stream_name":"stdout","time":17394.659634696,"data":"wrote /kaggle/working/clear_feat_longrun/round_20/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":17394.660707749,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":17394.661860668,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":17394.662920806,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":17394.663831923,"data":"\n"}
+,{"stream_name":"stdout","time":17394.663845962,"data":"=== [1/15] color_val:136 seed=200175: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":17448.380057121,"data":"\n"}
+,{"stream_name":"stdout","time":17448.380093281,"data":"=== [2/15] shape_val:83 seed=200260: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":17501.667991916,"data":"\n"}
+,{"stream_name":"stdout","time":17501.668041448,"data":"=== [3/15] shape_val:181 seed=200226: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":17554.789538809,"data":"\n"}
+,{"stream_name":"stdout","time":17554.789577049,"data":"=== [4/15] color_val:134 seed=200158: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":17607.907625564,"data":"\n"}
+,{"stream_name":"stdout","time":17607.907660677,"data":"=== [5/15] texture_val:72 seed=200379: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":17661.60631068,"data":"\n"}
+,{"stream_name":"stdout","time":17661.606356368,"data":"=== [6/15] texture_val:132 seed=200311: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":17714.708605511,"data":"\n"}
+,{"stream_name":"stdout","time":17714.708640439,"data":"=== [7/15] shape_val:297 seed=200243: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":17767.916917985,"data":"\n"}
+,{"stream_name":"stdout","time":17767.91696004,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":17767.917898086,"data":"\n"}
+,{"stream_name":"stdout","time":17767.917920952,"data":"=== multiseed color_val:136 c1 seed=220175: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":17821.436987234,"data":"\n"}
+,{"stream_name":"stdout","time":17821.43701615,"data":"=== multiseed color_val:136 c2 seed=230175: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":17874.480273257,"data":"\n"}
+,{"stream_name":"stdout","time":17874.480312008,"data":"=== multiseed color_val:136 c3 seed=240175: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":17928.170954002,"data":"\n"}
+,{"stream_name":"stdout","time":17928.170991919,"data":"=== multiseed shape_val:83 c1 seed=220260: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":17981.325741196,"data":"\n"}
+,{"stream_name":"stdout","time":17981.325768685,"data":"=== multiseed shape_val:83 c2 seed=230260: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":18034.365663954,"data":"\n"}
+,{"stream_name":"stdout","time":18034.365697322,"data":"=== multiseed shape_val:83 c3 seed=240260: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":18087.373975186,"data":"\n"}
+,{"stream_name":"stdout","time":18087.374008183,"data":"=== multiseed shape_val:181 c1 seed=220226: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":18140.45105667,"data":"\n"}
+,{"stream_name":"stdout","time":18140.451112484,"data":"=== multiseed shape_val:181 c2 seed=230226: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":18193.394727404,"data":"\n"}
+,{"stream_name":"stdout","time":18193.394759419,"data":"=== multiseed shape_val:181 c3 seed=240226: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":18246.522962929,"data":"{\n"}
+,{"stream_name":"stdout","time":18246.523015158,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":18246.523022043,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":18246.523026886,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":18246.523031693,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":18246.523036441,"data":"}\n"}
+,{"stream_name":"stdout","time":18246.523931175,"data":"round_20_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":18246.524805236,"data":"{\"ts\": \"2026-12-04T03:52:18.034033+00:00\", \"event\": \"round_done\", \"remaining_h\": 4.934446559945555, \"disk_free_gb\": 19.17, \"round\": 20, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":18246.525627463,"data":"=== round 21 remaining_h=4.93 fails=0 ===\n"}
+,{"stream_name":"stdout","time":18246.667320866,"data":"wrote /kaggle/working/clear_feat_longrun/round_21/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":18246.668410907,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":18246.669543838,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":18246.670578549,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":18246.671480306,"data":"\n"}
+,{"stream_name":"stdout","time":18246.671493869,"data":"=== [1/15] color_val:136 seed=210182: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":18300.226344121,"data":"\n"}
+,{"stream_name":"stdout","time":18300.226399144,"data":"=== [2/15] shape_val:83 seed=210267: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":18353.453407412,"data":"\n"}
+,{"stream_name":"stdout","time":18353.453439535,"data":"=== [3/15] shape_val:181 seed=210233: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":18406.633876265,"data":"\n"}
+,{"stream_name":"stdout","time":18406.633913721,"data":"=== [4/15] color_val:134 seed=210165: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":18459.795002007,"data":"\n"}
+,{"stream_name":"stdout","time":18459.795040248,"data":"=== [5/15] texture_val:72 seed=210386: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":18513.275468828,"data":"\n"}
+,{"stream_name":"stdout","time":18513.275502165,"data":"=== [6/15] texture_val:132 seed=210318: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":18566.341840909,"data":"\n"}
+,{"stream_name":"stdout","time":18566.341882072,"data":"=== [7/15] shape_val:297 seed=210250: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":18619.475083751,"data":"\n"}
+,{"stream_name":"stdout","time":18619.475121348,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":18619.47598585,"data":"\n"}
+,{"stream_name":"stdout","time":18619.476005339,"data":"=== multiseed color_val:136 c1 seed=230182: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":18672.981501663,"data":"\n"}
+,{"stream_name":"stdout","time":18672.981538053,"data":"=== multiseed color_val:136 c2 seed=240182: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":18726.252257529,"data":"\n"}
+,{"stream_name":"stdout","time":18726.252308563,"data":"=== multiseed color_val:136 c3 seed=250182: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":18779.406034573,"data":"\n"}
+,{"stream_name":"stdout","time":18779.406088221,"data":"=== multiseed shape_val:83 c1 seed=230267: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":18833.084148353,"data":"\n"}
+,{"stream_name":"stdout","time":18833.084181689,"data":"=== multiseed shape_val:83 c2 seed=240267: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":18886.253472986,"data":"\n"}
+,{"stream_name":"stdout","time":18886.25350882,"data":"=== multiseed shape_val:83 c3 seed=250267: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":18939.571598743,"data":"\n"}
+,{"stream_name":"stdout","time":18939.571634777,"data":"=== multiseed shape_val:181 c1 seed=230233: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":18992.777779976,"data":"\n"}
+,{"stream_name":"stdout","time":18992.777831043,"data":"=== multiseed shape_val:181 c2 seed=240233: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":19046.044746703,"data":"\n"}
+,{"stream_name":"stdout","time":19046.044777503,"data":"=== multiseed shape_val:181 c3 seed=250233: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":19099.442275891,"data":"{\n"}
+,{"stream_name":"stdout","time":19099.442307504,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":19099.442313452,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":19099.442317647,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":19099.442321607,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":19099.442326957,"data":"}\n"}
+,{"stream_name":"stdout","time":19099.443237588,"data":"round_21_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":19099.444042311,"data":"{\"ts\": \"2026-12-04T04:06:30.952837+00:00\", \"event\": \"round_done\", \"remaining_h\": 4.697524669111943, \"disk_free_gb\": 19.16, \"round\": 21, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":19099.444858683,"data":"=== round 22 remaining_h=4.70 fails=0 ===\n"}
+,{"stream_name":"stdout","time":19099.580065083,"data":"wrote /kaggle/working/clear_feat_longrun/round_22/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":19099.581714874,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":19099.582796249,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":19099.583691726,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":19099.58459108,"data":"\n"}
+,{"stream_name":"stdout","time":19099.584607869,"data":"=== [1/15] color_val:136 seed=220189: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":19152.856976308,"data":"\n"}
+,{"stream_name":"stdout","time":19152.857012155,"data":"=== [2/15] shape_val:83 seed=220274: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":19206.740136592,"data":"\n"}
+,{"stream_name":"stdout","time":19206.740175248,"data":"=== [3/15] shape_val:181 seed=220240: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":19260.23506409,"data":"\n"}
+,{"stream_name":"stdout","time":19260.235099129,"data":"=== [4/15] color_val:134 seed=220172: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":19313.637945437,"data":"\n"}
+,{"stream_name":"stdout","time":19313.637981121,"data":"=== [5/15] texture_val:72 seed=220393: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":19366.904035188,"data":"\n"}
+,{"stream_name":"stdout","time":19366.904070575,"data":"=== [6/15] texture_val:132 seed=220325: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":19420.898364703,"data":"\n"}
+,{"stream_name":"stdout","time":19420.898399262,"data":"=== [7/15] shape_val:297 seed=220257: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":19474.339337763,"data":"\n"}
+,{"stream_name":"stdout","time":19474.339374232,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":19474.340213071,"data":"\n"}
+,{"stream_name":"stdout","time":19474.340237099,"data":"=== multiseed color_val:136 c1 seed=240189: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":19527.833684555,"data":"\n"}
+,{"stream_name":"stdout","time":19527.833717324,"data":"=== multiseed color_val:136 c2 seed=250189: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":19581.725664388,"data":"\n"}
+,{"stream_name":"stdout","time":19581.72571081,"data":"=== multiseed color_val:136 c3 seed=260189: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":19635.076349832,"data":"\n"}
+,{"stream_name":"stdout","time":19635.076384373,"data":"=== multiseed shape_val:83 c1 seed=240274: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":19689.049804922,"data":"\n"}
+,{"stream_name":"stdout","time":19689.049846958,"data":"=== multiseed shape_val:83 c2 seed=250274: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":19742.505651847,"data":"\n"}
+,{"stream_name":"stdout","time":19742.505686886,"data":"=== multiseed shape_val:83 c3 seed=260274: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":19795.973051575,"data":"\n"}
+,{"stream_name":"stdout","time":19795.973087402,"data":"=== multiseed shape_val:181 c1 seed=240240: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":19849.460057036,"data":"\n"}
+,{"stream_name":"stdout","time":19849.460091581,"data":"=== multiseed shape_val:181 c2 seed=250240: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":19902.851457489,"data":"\n"}
+,{"stream_name":"stdout","time":19902.851491219,"data":"=== multiseed shape_val:181 c3 seed=260240: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":19956.287003632,"data":"{\n"}
+,{"stream_name":"stdout","time":19956.287043832,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":19956.287048958,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":19956.287052982,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":19956.28705728,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":19956.287060773,"data":"}\n"}
+,{"stream_name":"stdout","time":19956.287980289,"data":"round_22_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":19956.288781944,"data":"{\"ts\": \"2026-12-04T04:20:47.797289+00:00\", \"event\": \"round_done\", \"remaining_h\": 4.459512315881388, \"disk_free_gb\": 19.14, \"round\": 22, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":19956.289613122,"data":"=== round 23 remaining_h=4.46 fails=0 ===\n"}
+,{"stream_name":"stdout","time":19956.430933941,"data":"wrote /kaggle/working/clear_feat_longrun/round_23/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":19956.432116736,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":19956.43316547,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":19956.434328769,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":19956.435331259,"data":"\n"}
+,{"stream_name":"stdout","time":19956.435347548,"data":"=== [1/15] color_val:136 seed=230196: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":20009.644233117,"data":"\n"}
+,{"stream_name":"stdout","time":20009.644267298,"data":"=== [2/15] shape_val:83 seed=230281: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":20063.676652884,"data":"\n"}
+,{"stream_name":"stdout","time":20063.676686083,"data":"=== [3/15] shape_val:181 seed=230247: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":20117.072580293,"data":"\n"}
+,{"stream_name":"stdout","time":20117.072618366,"data":"=== [4/15] color_val:134 seed=230179: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":20170.472724517,"data":"\n"}
+,{"stream_name":"stdout","time":20170.472776489,"data":"=== [5/15] texture_val:72 seed=230400: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":20223.914331652,"data":"\n"}
+,{"stream_name":"stdout","time":20223.914368473,"data":"=== [6/15] texture_val:132 seed=230332: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":20277.749592758,"data":"\n"}
+,{"stream_name":"stdout","time":20277.749631706,"data":"=== [7/15] shape_val:297 seed=230264: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":20331.204825903,"data":"\n"}
+,{"stream_name":"stdout","time":20331.204859813,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":20331.205637751,"data":"\n"}
+,{"stream_name":"stdout","time":20331.205661551,"data":"=== multiseed color_val:136 c1 seed=250196: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":20384.469091653,"data":"\n"}
+,{"stream_name":"stdout","time":20384.469128743,"data":"=== multiseed color_val:136 c2 seed=260196: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":20438.079862128,"data":"\n"}
+,{"stream_name":"stdout","time":20438.079895612,"data":"=== multiseed color_val:136 c3 seed=270196: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":20491.415515162,"data":"\n"}
+,{"stream_name":"stdout","time":20491.415544428,"data":"=== multiseed shape_val:83 c1 seed=250281: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":20545.085106221,"data":"\n"}
+,{"stream_name":"stdout","time":20545.085143396,"data":"=== multiseed shape_val:83 c2 seed=260281: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":20598.423360495,"data":"\n"}
+,{"stream_name":"stdout","time":20598.423397033,"data":"=== multiseed shape_val:83 c3 seed=270281: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":20651.765296523,"data":"\n"}
+,{"stream_name":"stdout","time":20651.765345498,"data":"=== multiseed shape_val:181 c1 seed=250247: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":20705.256503505,"data":"\n"}
+,{"stream_name":"stdout","time":20705.256562084,"data":"=== multiseed shape_val:181 c2 seed=260247: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":20758.675264647,"data":"\n"}
+,{"stream_name":"stdout","time":20758.675304472,"data":"=== multiseed shape_val:181 c3 seed=270247: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":20812.060655603,"data":"{\n"}
+,{"stream_name":"stdout","time":20812.060689754,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":20812.060696047,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":20812.060700718,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":20812.060705371,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":20812.060710005,"data":"}\n"}
+,{"stream_name":"stdout","time":20812.061577326,"data":"round_23_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":20812.062426406,"data":"{\"ts\": \"2026-12-04T04:35:03.560484+00:00\", \"event\": \"round_done\", \"remaining_h\": 4.2218003230736105, \"disk_free_gb\": 19.13, \"round\": 23, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":20812.06314762,"data":"=== round 24 remaining_h=4.22 fails=0 ===\n"}
+,{"stream_name":"stdout","time":20812.195743036,"data":"wrote /kaggle/working/clear_feat_longrun/round_24/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":20812.197282394,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":20812.198403441,"data":"work_dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":20812.199329119,"data":"reuse_loaded_models\n"}
+,{"stream_name":"stdout","time":20812.200076609,"data":"\n"}
+,{"stream_name":"stdout","time":20812.200091034,"data":"=== [1/15] color_val:136 seed=240203: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":20865.674275619,"data":"\n"}
+,{"stream_name":"stdout","time":20865.674309285,"data":"=== [2/15] shape_val:83 seed=240288: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":20919.515358587,"data":"\n"}
+,{"stream_name":"stdout","time":20919.515389777,"data":"=== [3/15] shape_val:181 seed=240254: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":20972.920490227,"data":"\n"}
+,{"stream_name":"stdout","time":20972.920529977,"data":"=== [4/15] color_val:134 seed=240186: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":21026.113356197,"data":"\n"}
+,{"stream_name":"stdout","time":21026.11339096,"data":"=== [5/15] texture_val:72 seed=240407: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":21079.274590375,"data":"\n"}
+,{"stream_name":"stdout","time":21079.27462169,"data":"=== [6/15] texture_val:132 seed=240339: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":21132.921591778,"data":"\n"}
+,{"stream_name":"stdout","time":21132.921625378,"data":"=== [7/15] shape_val:297 seed=240271: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":21186.054842684,"data":"\n"}
+,{"stream_name":"stdout","time":21186.054875355,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":21186.055722693,"data":"\n"}
+,{"stream_name":"stdout","time":21186.055743847,"data":"=== multiseed color_val:136 c1 seed=260203: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":21239.118494206,"data":"\n"}
+,{"stream_name":"stdout","time":21239.118529383,"data":"=== multiseed color_val:136 c2 seed=270203: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":21292.614659472,"data":"\n"}
+,{"stream_name":"stdout","time":21292.614702917,"data":"=== multiseed color_val:136 c3 seed=280203: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":21345.640273649,"data":"\n"}
+,{"stream_name":"stdout","time":21345.640314257,"data":"=== multiseed shape_val:83 c1 seed=260288: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":21398.693072124,"data":"\n"}
+,{"stream_name":"stdout","time":21398.693109863,"data":"=== multiseed shape_val:83 c2 seed=270288: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":21452.226801863,"data":"\n"}
+,{"stream_name":"stdout","time":21452.226838133,"data":"=== multiseed shape_val:83 c3 seed=280288: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":21505.213112373,"data":"\n"}
+,{"stream_name":"stdout","time":21505.213143829,"data":"=== multiseed shape_val:181 c1 seed=260254: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":21558.097065213,"data":"\n"}
+,{"stream_name":"stdout","time":21558.097100335,"data":"=== multiseed shape_val:181 c2 seed=270254: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":21611.230343727,"data":"\n"}
+,{"stream_name":"stdout","time":21611.230370813,"data":"=== multiseed shape_val:181 c3 seed=280254: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":21664.18976739,"data":"{\n"}
+,{"stream_name":"stdout","time":21664.189799635,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":21664.189805057,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":21664.189809345,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":21664.189813587,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":21664.189821257,"data":"}\n"}
+,{"stream_name":"stdout","time":21664.190727542,"data":"round_24_ok reuse_or_fresh\n"}
+,{"stream_name":"stdout","time":21664.191966515,"data":"{\"ts\": \"2026-12-04T04:49:15.697753+00:00\", \"event\": \"round_done\", \"remaining_h\": 3.9850955270072217, \"disk_free_gb\": 19.12, \"round\": 24, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":21664.192708167,"data":"rounds_done 24 consecutive_fails 0 remaining_h 3.9850950161041663\n"}
+,{"stream_name":"stdout","time":21665.43489016,"data":"wrote /kaggle/working/clear_feat_longrun/REPORT.md n_samples 12\n"}
+,{"stream_name":"stdout","time":21665.536735952,"data":"{\"ts\": \"2026-12-04T04:49:17.066514+00:00\", \"event\": \"final_checkpoint\", \"remaining_h\": 3.984715315185555, \"disk_free_gb\": 19.11, \"rounds\": 24, \"fails\": 0}\n"}
+,{"stream_name":"stdout","time":21665.538124855,"data":"{\n"}
+,{"stream_name":"stdout","time":21665.538144773,"data":"  \"schema\": \"clear-feat-ckpt-v2\",\n"}
+,{"stream_name":"stdout","time":21665.538150481,"data":"  \"rounds\": 24,\n"}
+,{"stream_name":"stdout","time":21665.538155139,"data":"  \"consecutive_fails\": 0,\n"}
+,{"stream_name":"stdout","time":21665.538165082,"data":"  \"not_equal_cat_blip\": true,\n"}
+,{"stream_name":"stdout","time":21665.538178071,"data":"  \"finished_at\": \"2026-12-04T04:49:17.065203+00:00\",\n"}
+,{"stream_name":"stdout","time":21665.538181343,"data":"  \"remaining_seconds\": 14344.976404175999\n"}
+,{"stream_name":"stdout","time":21665.538195957,"data":"}\n"}
+,{"stream_name":"stdout","time":21665.538214799,"data":"DOWNLOAD: clear_feat_longrun/ (REPORT, figures, scores, images, checkpoints)\n"}
+,{"stream_name":"stdout","time":21665.538220351,"data":"OPTIONAL: New Dataset from ckpt_upload/ or set RIML_ENABLE_DATASET_VERSION=1\n"}
+,{"stream_name":"stderr","time":21671.90073075,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":21671.900766669,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":21672.060985169,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":21672.061010971,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21672.881973743,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":21673.078706346,"data":"[NbConvertApp] Writing 626844 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":21675.626751584,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":21676.242623111,"data":"[NbConvertApp] Writing 861651 bytes to __results__.html\n"}
+]

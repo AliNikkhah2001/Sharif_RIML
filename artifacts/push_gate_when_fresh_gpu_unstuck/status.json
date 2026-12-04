@@ -1,0 +1,20 @@
+{
+  "accounts": {
+    "quaternary": {
+      "smoke": "meysamaghili425354/reno-short-multireward-gate-v1",
+      "status": "RUNNING",
+      "gate_id": "meysamaghili425354/reno-short-multireward-gate-v1",
+      "gate_pushed": false
+    },
+    "tertiary": {
+      "smoke": "cyrusgreatpowerful/reno-short-multireward-gate-v1",
+      "status": "RUNNING",
+      "gate_id": "cyrusgreatpowerful/reno-short-multireward-gate-v1",
+      "gate_pushed": false
+    }
+  },
+  "pushed_gates": [],
+  "note": "Lane-B longrun RUNNING; wait for COMPLETE then download",
+  "ts": "2026-12-02T19:13:27.227867+00:00",
+  "script": "src/push_gate_when_fresh_gpu_unstuck.py"
+}

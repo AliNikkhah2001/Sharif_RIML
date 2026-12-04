@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_24/30361848.py", line 21, in <cell line: 0>
+    cfe.main()
+    ~~~~~~~~^^
+  File "/kaggle/working/clear_feat_wins_entry.py", line 192, in main
+    gate.main()
+    ~~~~~~~~~^^
+  File "/kaggle/working/short_reno_gate_entry.py", line 2086, in main
+    run_cuda(path.parent)
+    ~~~~~~~~^^^^^^^^^^^^^
+  File "/kaggle/working/short_reno_gate_entry.py", line 1779, in run_cuda
+    generate, preprocess, rewards = _load_models(work / "reno", cache)
+                                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/short_reno_gate_entry.py", line 1438, in _load_models
+    RewardStableDiffusion = _load_checkout_class(checkout, "models", "RewardStableDiffusion", "RewardStableDiffusion")
+  File "/kaggle/working/short_reno_gate_entry.py", line 1045, in _load_checkout_class
+    raise RuntimeError(f"unexpected source for {class_name}: {source}")
+RuntimeError: unexpected source for RewardStableDiffusion: /kaggle/working/reno/models/RewardStableDiffusion.py

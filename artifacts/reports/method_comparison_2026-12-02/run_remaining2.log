@@ -1,0 +1,49 @@
+resume: 3 prompts already done
+=== shape_train:sign_trophy split=train ===
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:00<00:03,  1.14it/s]Loading pipeline components...:  40%|████      | 2/5 [00:03<00:06,  2.08s/it]Loading pipeline components...:  80%|████████  | 4/5 [00:04<00:00,  1.08it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:04<00:00,  1.16it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+  sd_clip_ready
+Traceback (most recent call last):
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/build_method_comparison_report.py", line 778, in <module>
+    main()
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/build_method_comparison_report.py", line 771, in main
+    run_pool(prompts, args.n, args.seed, out, args.shortlist)
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/build_method_comparison_report.py", line 411, in run_pool
+    row = run_one_prompt(pinfo, n, seed, samples, shortlist, device, dtype)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/build_method_comparison_report.py", line 305, in run_one_prompt
+    noun = clip_sims(clip_model, clip_pre, pil, slots, device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/build_method_comparison_report.py", line 123, in clip_sims
+    image_f = F.normalize(model.encode_image(image).float(), dim=-1)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/clip/model.py", line 341, in encode_image
+    return self.visual(image.type(self.dtype))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/clip/model.py", line 224, in forward
+    x = self.conv1(x)  # shape = [*, width, grid, grid]
+        ^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/nn/modules/conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/nn/modules/conv.py", line 560, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+RuntimeError: Input type (MPSFloatType) and weight type (torch.FloatTensor) should be the same

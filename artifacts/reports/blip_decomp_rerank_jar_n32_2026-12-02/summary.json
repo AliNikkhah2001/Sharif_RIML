@@ -1,0 +1,54 @@
+{
+  "schema": "blip-decomp-rerank-existing-v1",
+  "ts": "2026-12-02T19:15:47.361761+00:00",
+  "prompt_id": "texture_val:30",
+  "text": "a plastic container and a glass jar",
+  "questions": [
+    "a glass jar?",
+    "a jar?",
+    "is there glass?",
+    "a plastic container?"
+  ],
+  "samples_dir": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_container_jar_n32_2026-12-02/samples",
+  "n_scored": 32,
+  "identity": {
+    "name": "k00.png",
+    "probs": {
+      "a glass jar?": 0.9947,
+      "a jar?": 0.9949,
+      "is there glass?": 0.9976,
+      "a plastic container?": 0.0328
+    },
+    "decomp_product": 0.03238186314419841,
+    "decomp_min": 0.0328,
+    "path": "artifacts/reports/blip_rerank_container_jar_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_decomp": {
+    "name": "k21.png",
+    "probs": {
+      "a glass jar?": 0.9881,
+      "a jar?": 0.9881,
+      "is there glass?": 0.9966,
+      "a plastic container?": 0.8981
+    },
+    "decomp_product": 0.8738711017812006,
+    "decomp_min": 0.8981,
+    "path": "artifacts/reports/blip_rerank_container_jar_n32_2026-12-02/samples/k21.png"
+  },
+  "delta_decomp_product": 0.8414892386370022,
+  "named": {
+    "blip_rerank_best.png": {
+      "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_container_jar_n32_2026-12-02/samples/blip_rerank_best.png",
+      "probs": {
+        "a glass jar?": 0.9933,
+        "a jar?": 0.9909,
+        "is there glass?": 0.9958,
+        "a plastic container?": 0.2059
+      },
+      "decomp_product": 0.2018081645213634,
+      "decomp_min": 0.2059
+    }
+  },
+  "not_equal_cat_blip": true,
+  "grid": "artifacts/reports/blip_decomp_rerank_jar_n32_2026-12-02/samples/compare_grid.png"
+}

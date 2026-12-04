@@ -1034,15 +1034,46 @@ def _pin_package(name: str, module_name: str) -> types.ModuleType:
 
 
 def _load_checkout_class(checkout: Path, package: str, module: str, class_name: str):
+    """Load a class from a ReNO checkout, forcing the module file under ``checkout``.
+
+    Extra Lane-B rounds used to fail here: baseline checked out
+    ``/kaggle/working/reno``, then a nested round checked out
+    ``.../clear_feat_longrun/reno`` while ``sys.modules['models.*']`` still
+    pointed at the first tree → ``unexpected source for RewardStableDiffusion``.
+    Drop stale package/module entries when the path does not match.
+    """
+    checkout = checkout.resolve()
+    expected = (checkout / package / f"{module}.py").resolve()
+    mod_name = f"{package}.{module}"
+    stale = []
+    for key, mod in list(sys.modules.items()):
+        if key != package and not key.startswith(package + "."):
+            continue
+        mod_file = getattr(mod, "__file__", None)
+        if mod_file is None:
+            # Namespace / pin package — refresh __path__ below.
+            continue
+        try:
+            if Path(mod_file).resolve() != expected and key == mod_name:
+                stale.append(key)
+            elif not str(Path(mod_file).resolve()).startswith(str(checkout)):
+                stale.append(key)
+        except OSError:
+            stale.append(key)
+    for key in stale:
+        sys.modules.pop(key, None)
+    if package in stale or package not in sys.modules:
+        sys.modules.pop(package, None)
+
     pkg = _pin_package(package, module)
     pkg.__path__ = [str(checkout / package)]
     pkg.__package__ = package
     sys.modules[package] = pkg
-    loaded = importlib.import_module(f"{package}.{module}")
+    loaded = importlib.import_module(mod_name)
     cls = getattr(loaded, class_name)
     source = Path(loaded.__file__).resolve()
-    if source != (checkout / package / f"{module}.py").resolve():
-        raise RuntimeError(f"unexpected source for {class_name}: {source}")
+    if source != expected:
+        raise RuntimeError(f"unexpected source for {class_name}: {source} (expected {expected})")
     return cls
 
 
@@ -1076,6 +1107,358 @@ def _atomic_torch_save(payload: dict, path: Path) -> None:
     tmp.replace(path)
 
 
+def _fix_memsave_dropout_sources(memsave_root: Path) -> dict:
+    """Rewrite pinned MemSaveDropout: self.train (method) → self.training (bool).
+
+    Upstream commit 154f88c (and current master as of 2026-12-03) still has:
+        return dropoutMemSave(x, self.p, self.train)
+    which crashes torch.dropout with TypeError. Patch before pip install.
+    """
+    path = memsave_root / "memsave_torch" / "nn" / "Dropout.py"
+    if not path.is_file():
+        raise FileNotFoundError(f"missing memsave Dropout.py at {path}")
+    text = path.read_text()
+    buggy = "return dropoutMemSave(x, self.p, self.train)"
+    fixed = "return dropoutMemSave(x, self.p, self.training)"
+    n = text.count(buggy)
+    if n < 1 and "self.training)" not in text:
+        raise RuntimeError(f"memsave Dropout.py has unexpected forward body:\n{text[-400:]}")
+    if n:
+        path.write_text(text.replace(buggy, fixed))
+    after = path.read_text()
+    if buggy in after or "dropoutMemSave(x, self.p, self.training)" not in after:
+        raise RuntimeError("memsave Dropout.py source patch did not stick")
+    return {"path": str(path), "replacements": n, "sha256": _sha256(path)}
+
+
+def _fix_memsave_conv_backward_sources(memsave_root: Path) -> dict:
+    """Pin dtype on memsave Conv backward zeros + casts.
+
+    Upstream ``_MemSaveConv.backward`` builds missing x/weight with
+    ``torch.zeros(..., device=ctx.device)`` (default float32). Under FP16 SD-Turbo
+    that yields: Input type (cuda.FloatTensor) vs weight type (cuda.HalfTensor).
+    Observed 2026-12-03 on Kaggle T4 after dtype_smoke_vae_decode_ok.
+    """
+    path = memsave_root / "memsave_torch" / "nn" / "functional" / "Conv.py"
+    if not path.is_file():
+        raise FileNotFoundError(f"missing memsave Conv.py at {path}")
+    text = path.read_text()
+    marker = "ctx.device = x.device"
+    dtype_line = "ctx.dtype = weight.dtype if weight is not None else x.dtype"
+    if "ctx.dtype" not in text:
+        if marker not in text:
+            raise RuntimeError(f"memsave Conv.py missing setup_context device line:\n{text[200:600]}")
+        text = text.replace(marker, marker + "\n        " + dtype_line, 1)
+    # Replace default float32 zeros with dtype-aware zeros.
+    text2 = text
+    text2 = text2.replace(
+        "x = torch.zeros(ctx.x_shape, device=ctx.device)",
+        "x = torch.zeros(ctx.x_shape, device=ctx.device, dtype=getattr(ctx, 'dtype', None) or torch.float16)",
+    )
+    text2 = text2.replace(
+        "weight = torch.zeros(ctx.weight_shape, device=ctx.device)",
+        "weight = torch.zeros(ctx.weight_shape, device=ctx.device, dtype=getattr(ctx, 'dtype', None) or torch.float16)",
+    )
+    # Inject cast before convolution_backward if not already present.
+    needle = "grad_x, grad_weight, grad_bias = torch.ops.aten.convolution_backward("
+    cast_block = (
+        "dtype = weight.dtype\n"
+        "        if grad_output.dtype != dtype:\n"
+        "            grad_output = grad_output.to(dtype=dtype)\n"
+        "        if x.dtype != dtype:\n"
+        "            x = x.to(dtype=dtype)\n"
+        "        if weight.dtype != dtype:\n"
+        "            weight = weight.to(dtype=dtype)\n"
+        "        grad_x, grad_weight, grad_bias = torch.ops.aten.convolution_backward("
+    )
+    if "grad_output = grad_output.to(dtype=dtype)" not in text2:
+        if needle not in text2:
+            raise RuntimeError("memsave Conv.py missing convolution_backward call")
+        text2 = text2.replace(needle, cast_block, 1)
+    if text2 != text or "ctx.dtype" in text2:
+        path.write_text(text2)
+    after = path.read_text()
+    if "dtype=getattr(ctx, 'dtype'" not in after and "dtype=ctx.dtype" not in after:
+        # Accept either form
+        if "grad_output = grad_output.to(dtype=dtype)" not in after:
+            raise RuntimeError("memsave Conv.py dtype patch did not stick")
+    return {"path": str(path), "sha256": _sha256(path), "has_dtype_cast": "grad_output.to(dtype=dtype)" in after}
+
+
+def _fix_memsave_zeros_dtype_sources(memsave_root: Path) -> dict:
+    """Patch MaxPool/BatchNorm float32 zeros the same way as Conv.
+
+    Upstream also does ``torch.zeros(..., device=ctx.device)`` without dtype in
+    MaxPool and BatchNorm backward — same Half/Float landmine under FP16.
+    """
+    out: dict[str, dict] = {}
+    for rel in (
+        "memsave_torch/nn/functional/MaxPool.py",
+        "memsave_torch/nn/functional/BatchNorm.py",
+    ):
+        path = memsave_root / rel
+        if not path.is_file():
+            raise FileNotFoundError(path)
+        text = path.read_text()
+        marker = "ctx.device = x.device"
+        if "ctx.dtype = x.dtype" not in text and marker in text:
+            text = text.replace(marker, marker + "\n        ctx.dtype = x.dtype", 1)
+        text2 = text.replace(
+            "torch.zeros(ctx.x_shape, device=ctx.device)",
+            "torch.zeros(ctx.x_shape, device=ctx.device, dtype=getattr(ctx, 'dtype', None) or torch.float16)",
+        )
+        text2 = text2.replace(
+            "torch.zeros(ctx.weight_shape, device=ctx.device)",
+            "torch.zeros(ctx.weight_shape, device=ctx.device, dtype=getattr(ctx, 'dtype', None) or torch.float16)",
+        )
+        if text2 != path.read_text():
+            path.write_text(text2)
+        after = path.read_text()
+        out[rel] = {
+            "sha256": _sha256(path),
+            "patched_zeros": "dtype=getattr(ctx, 'dtype'" in after,
+            "has_ctx_dtype": "ctx.dtype = x.dtype" in after,
+        }
+        if not out[rel]["patched_zeros"]:
+            raise RuntimeError(f"memsave zeros dtype patch failed for {rel}")
+    return out
+
+
+def _monkeypatch_memsave_dropout_class() -> None:
+    """Belt-and-suspenders: force installed class to use self.training."""
+    import torch
+    from memsave_torch.nn.Dropout import MemSaveDropout
+
+    def forward(self, x):
+        return torch.dropout(x, self.p, bool(self.training))
+
+    MemSaveDropout.forward = forward  # type: ignore[method-assign]
+
+
+def _monkeypatch_memsave_conv_backward_dtype() -> None:
+    """Runtime belt-and-suspenders for FP16 memsave Conv backward."""
+    import torch
+    from memsave_torch.nn.functional.Conv import _MemSaveConv
+
+    orig_backward = _MemSaveConv.backward
+
+    @staticmethod
+    def backward(ctx, grad_output):  # noqa: ANN001
+        # Reimplement with dtype alignment; keep semantics of upstream 154f88c.
+        x = weight = None
+        current_idx = 0
+        if ctx.needs_input_grad[0]:
+            weight = ctx.saved_tensors[current_idx]
+            current_idx += 1
+        if ctx.needs_input_grad[1]:
+            x = ctx.saved_tensors[current_idx]
+            current_idx += 1
+        dtype = getattr(ctx, "dtype", None)
+        if dtype is None:
+            if weight is not None:
+                dtype = weight.dtype
+            elif x is not None:
+                dtype = x.dtype
+            else:
+                dtype = grad_output.dtype
+        if x is None:
+            x = torch.zeros(ctx.x_shape, device=ctx.device, dtype=dtype)
+        if weight is None:
+            weight = torch.zeros(ctx.weight_shape, device=ctx.device, dtype=dtype)
+        if grad_output.dtype != dtype:
+            grad_output = grad_output.to(dtype=dtype)
+        if x.dtype != dtype:
+            x = x.to(dtype=dtype)
+        if weight.dtype != dtype:
+            weight = weight.to(dtype=dtype)
+        grad_x, grad_weight, grad_bias = torch.ops.aten.convolution_backward(
+            grad_output,
+            x,
+            weight,
+            [weight.shape[0]] if ctx.bias_exists else None,
+            ctx.stride,
+            ctx.padding,
+            ctx.dilation,
+            ctx.transposed,
+            ctx.output_padding,
+            ctx.groups,
+            ctx.needs_input_grad[:3],
+        )
+        return grad_x, grad_weight, grad_bias, None, None, None, None, None, None
+
+    # Also ensure setup_context records dtype.
+    orig_setup = _MemSaveConv.setup_context
+
+    @staticmethod
+    def setup_context(ctx, inputs, output):  # noqa: ANN001
+        orig_setup(ctx, inputs, output)
+        x, weight, *_rest = inputs
+        ctx.dtype = weight.dtype if weight is not None else x.dtype
+
+    _MemSaveConv.setup_context = setup_context  # type: ignore[method-assign]
+    _MemSaveConv.backward = backward  # type: ignore[method-assign]
+    # Keep a reference so linters know orig_backward was considered.
+    _MemSaveConv._riml_orig_backward = staticmethod(orig_backward)  # type: ignore[attr-defined]
+
+
+def _monkeypatch_memsave_zeros_dtype_modules() -> None:
+    """Runtime reimplementation of MaxPool/BatchNorm backward with dtype-aware zeros.
+
+    Source patch already rewrites installed files; this covers cases where the
+    installed module was imported before the patch or the string replace missed.
+    Class names match upstream memsave ``154f88c``: ``_MemSaveMaxPool2d``, ``_MemSaveBatchNorm``.
+    """
+    import torch
+    from memsave_torch.nn.functional.BatchNorm import _MemSaveBatchNorm
+    from memsave_torch.nn.functional.MaxPool import _MemSaveMaxPool2d
+
+    @staticmethod
+    def maxpool_backward(ctx, grad_output, ignored_grad_indices):  # noqa: ANN001, ARG001
+        grad_x = None
+        if ctx.needs_input_grad[0]:
+            dtype = getattr(ctx, "dtype", None) or grad_output.dtype
+            x = torch.zeros(ctx.x_shape, device=ctx.device, dtype=dtype)
+            if grad_output.dtype != dtype:
+                grad_output = grad_output.to(dtype=dtype)
+            grad_x = torch.ops.aten.max_pool2d_with_indices_backward(
+                grad_output,
+                x,
+                ctx.kernel_size,
+                ctx.stride,
+                ctx.padding,
+                ctx.dilation,
+                ctx.ceil_mode,
+                ctx.indices,
+            )
+        return grad_x, None, None, None, None, None
+
+    _orig_mp_fwd = _MemSaveMaxPool2d.forward
+
+    @staticmethod
+    def maxpool_forward(ctx, x, kernel_size, stride, padding, dilation, ceil_mode):  # noqa: ANN001
+        out = _orig_mp_fwd(ctx, x, kernel_size, stride, padding, dilation, ceil_mode)
+        ctx.dtype = x.dtype
+        return out
+
+    _MemSaveMaxPool2d.forward = maxpool_forward  # type: ignore[method-assign]
+    _MemSaveMaxPool2d.backward = maxpool_backward  # type: ignore[method-assign]
+
+    @staticmethod
+    def bn_backward(ctx, grad_output):  # noqa: ANN001
+        x = weight = None
+        current_idx = 0
+        if ctx.needs_input_grad[0]:
+            weight = ctx.saved_tensors[current_idx]
+            current_idx += 1
+            if ctx.training:
+                x = ctx.saved_tensors[current_idx]
+        if ctx.needs_input_grad[3]:
+            x = ctx.saved_tensors[current_idx]
+        dtype = getattr(ctx, "dtype", None)
+        if dtype is None:
+            if weight is not None:
+                dtype = weight.dtype
+            elif x is not None:
+                dtype = x.dtype
+            else:
+                dtype = grad_output.dtype
+        if x is None:
+            x = torch.zeros(ctx.x_shape, device=ctx.device, dtype=dtype)
+        if weight is None:
+            weight = torch.zeros(ctx.weight_shape, device=ctx.device, dtype=dtype)
+        if grad_output.dtype != dtype:
+            grad_output = grad_output.to(dtype=dtype)
+        if x.dtype != dtype:
+            x = x.to(dtype=dtype)
+        if weight.dtype != dtype:
+            weight = weight.to(dtype=dtype)
+        grad_x, grad_weight, grad_bias = torch.ops.aten.native_batch_norm_backward(
+            grad_output,
+            x,
+            weight,
+            ctx.running_mean,
+            ctx.running_var,
+            ctx.save_mean,
+            ctx.save_invstd,
+            ctx.training,
+            ctx.eps,
+            [ctx.needs_input_grad[0], ctx.needs_input_grad[3], ctx.needs_input_grad[4]],
+        )
+        return grad_x, None, None, grad_weight, grad_bias, None, None, None
+
+    _orig_bn_fwd = _MemSaveBatchNorm.forward
+
+    @staticmethod
+    def bn_forward(ctx, x, running_mean, running_var, weight, bias, training, momentum, eps):  # noqa: ANN001
+        out = _orig_bn_fwd(ctx, x, running_mean, running_var, weight, bias, training, momentum, eps)
+        ctx.dtype = x.dtype
+        return out
+
+    _MemSaveBatchNorm.forward = bn_forward  # type: ignore[method-assign]
+    _MemSaveBatchNorm.backward = bn_backward  # type: ignore[method-assign]
+
+
+def _smoke_memsave_dropout() -> dict:
+    """Fail closed before SD/reward download if Dropout still passes a method."""
+    import torch
+    from memsave_torch.nn.Dropout import MemSaveDropout
+
+    layer = MemSaveDropout(0.5).eval()
+    x = torch.ones(4)
+    try:
+        y = layer(x)
+    except TypeError as exc:
+        raise RuntimeError(
+            "memsave Dropout smoke failed (train=method bug still present); "
+            f"{type(exc).__name__}: {exc}"
+        ) from exc
+    if not torch.equal(y, x):
+        raise RuntimeError("memsave Dropout eval smoke did not act as identity")
+    # Also prove training path accepts bool
+    layer.train()
+    _ = layer(x)
+    return {"ok": True, "p": float(layer.p), "eval_identity": True}
+
+
+def _replace_broken_memsave_dropout(root) -> int:
+    """Swap pinned memsave Dropout that passes self.train (method) into torch.dropout.
+
+    Same candidate patch as src/reno_kaggle_diagnostic.py / heldout_images.py.
+    Inlined so the self-contained Kaggle notebook does not need that module.
+    """
+    import torch
+
+    def is_broken(module):
+        return (
+            type(module).__module__ == "memsave_torch.nn.Dropout"
+            and type(module).__name__ == "MemSaveDropout"
+        )
+
+    if is_broken(root):
+        raise ValueError("dropout root cannot be replaced in place")
+    replacements = {}
+    visited = set()
+
+    def visit(module):
+        if id(module) in visited:
+            return
+        visited.add(id(module))
+        for name, child in list(module._modules.items()):
+            if child is None:
+                continue
+            if is_broken(child):
+                if id(child) not in replacements:
+                    replacement = torch.nn.Dropout(p=child.p, inplace=getattr(child, "inplace", False))
+                    replacement.train(child.training)
+                    replacements[id(child)] = replacement
+                setattr(module, name, replacements[id(child)])
+            else:
+                visit(child)
+
+    visit(root)
+    return len(replacements)
+
+
 def _load_models(checkout: Path, cache: Path):
     import torch
     from diffusers import EulerDiscreteScheduler
@@ -1090,17 +1473,37 @@ def _load_models(checkout: Path, cache: Path):
     PickScoreLoss = _load_checkout_class(checkout, "rewards", "pickscore", "PickScoreLoss")
     BaseRewardLoss = _load_checkout_class(checkout, "rewards", "base_reward", "BaseRewardLoss")
 
-    pipe = RewardStableDiffusion.from_pretrained(
-        "stabilityai/sd-turbo",
-        torch_dtype=dtype,
-        variant="fp16",
-        use_safetensors=True,
-        revision=SD_TURBO_REVISION,
-        safety_checker=None,
-        requires_safety_checker=False,
-        memsave=True,
-        cache_dir=str(cache),
-    ).to(device)
+    # memsave convert inside __init__ can leave mixed dtypes; ReNO/HyperNoise cast
+    # with .to(device, dtype) after load. Prefer convert(..., dropout=False) so we
+    # never install MemSaveDropout into the pipe (upstream still has self.train bug).
+    import memsave_torch.nn as _msnn
+
+    # Re-assert runtime patches in case import path reloaded the modules.
+    _monkeypatch_memsave_dropout_class()
+    _monkeypatch_memsave_conv_backward_dtype()
+    _monkeypatch_memsave_zeros_dtype_modules()
+
+    _orig_convert = _msnn.convert_to_memory_saving
+
+    def _convert_no_dropout(model, *args, **kwargs):
+        kwargs.setdefault("dropout", False)
+        return _orig_convert(model, *args, **kwargs)
+
+    _msnn.convert_to_memory_saving = _convert_no_dropout
+    try:
+        pipe = RewardStableDiffusion.from_pretrained(
+            "stabilityai/sd-turbo",
+            torch_dtype=dtype,
+            variant="fp16",
+            use_safetensors=True,
+            revision=SD_TURBO_REVISION,
+            safety_checker=None,
+            requires_safety_checker=False,
+            memsave=True,
+            cache_dir=str(cache),
+        ).to(device, dtype)
+    finally:
+        _msnn.convert_to_memory_saving = _orig_convert
     pipe.set_progress_bar_config(disable=True)
     if not isinstance(pipe.scheduler, EulerDiscreteScheduler) or pipe.scheduler.config.timestep_spacing != "trailing":
         raise RuntimeError("SD-Turbo scheduler is not Euler trailing")
@@ -1111,31 +1514,112 @@ def _load_models(checkout: Path, cache: Path):
         kwargs["weights_only"] = True
         return original_load(*args, **kwargs)
 
+    import memsave_torch.nn as _msnn_rewards
+
+    _orig_convert_r = _msnn_rewards.convert_to_memory_saving
+
+    def _convert_rewards_no_dropout(model, *args, **kwargs):
+        kwargs.setdefault("dropout", False)
+        return _orig_convert_r(model, *args, **kwargs)
+
+    _msnn_rewards.convert_to_memory_saving = _convert_rewards_no_dropout
     torch.load = _weights_only
     try:
         hps = HPSLoss(5.0, dtype, device, str(cache), memsave=True)
+        image_reward = ImageRewardLoss(1.0, dtype, device, str(cache), memsave=True)
+        processor = AutoProcessor.from_pretrained(
+            "laion/CLIP-ViT-H-14-laion2B-s32B-b79K", cache_dir=str(cache)
+        )
+        clip = CLIPLoss(1.0, dtype, device, str(cache), processor, memsave=True)
+        pick = PickScoreLoss.__new__(PickScoreLoss)
+        BaseRewardLoss.__init__(pick, "PickScore", 0.05)
+        pick.tokenizer = processor
+        # Upstream PickScoreLoss calls AutoModel, which walks the timm registry.
+        # The pinned config is a CLIPModel; load that class directly.
+        pick_model = CLIPModel.from_pretrained(
+            "yuvalkirstain/PickScore_v1", cache_dir=str(cache), use_safetensors=True
+        )
+        # Prefer not converting Dropout at all for PickScore; keep other memsave layers.
+        pick.pickscore_model = _msnn_rewards.convert_to_memory_saving(
+            pick_model, dropout=False
+        ).to(device, dtype=dtype)
     finally:
         torch.load = original_load
-    image_reward = ImageRewardLoss(1.0, dtype, device, str(cache), memsave=True)
-    processor = AutoProcessor.from_pretrained(
-        "laion/CLIP-ViT-H-14-laion2B-s32B-b79K", cache_dir=str(cache)
-    )
-    clip = CLIPLoss(1.0, dtype, device, str(cache), processor, memsave=True)
-
-    import memsave_torch.nn
-
-    pick = PickScoreLoss.__new__(PickScoreLoss)
-    BaseRewardLoss.__init__(pick, "PickScore", 0.05)
-    pick.tokenizer = processor
-    # Upstream PickScoreLoss calls AutoModel, which walks the timm registry.
-    # The pinned config is a CLIPModel; load that class directly.
-    pick_model = CLIPModel.from_pretrained(
-        "yuvalkirstain/PickScore_v1", cache_dir=str(cache), use_safetensors=True
-    )
-    pick.pickscore_model = memsave_torch.nn.convert_to_memory_saving(pick_model).to(device, dtype=dtype)
+        _msnn_rewards.convert_to_memory_saving = _orig_convert_r
     pick.pickscore_model.eval()
     BaseRewardLoss.freeze_parameters(pick.pickscore_model.parameters())
     pick.pickscore_model._set_gradient_checkpointing(True)
+
+    # Layer 3: replace any remaining MemSaveDropout modules with nn.Dropout.
+    modules = {
+        "unet": pipe.unet,
+        "vae": pipe.vae,
+        "text_encoder": pipe.text_encoder,
+        "hps": hps.hps_model,
+        "image_reward": image_reward.imagereward_model,
+        "clip": clip.clip_model,
+        "pickscore": pick.pickscore_model,
+    }
+    counts = {name: _replace_broken_memsave_dropout(module) for name, module in modules.items()}
+    # Re-cast after memsave convert + Dropout surgery (mixed FP32/FP16 is a known crash).
+    for name, module in list(modules.items()):
+        modules[name] = module.to(device=device, dtype=dtype)
+    pipe.unet, pipe.vae, pipe.text_encoder = modules["unet"], modules["vae"], modules["text_encoder"]
+    hps.hps_model = modules["hps"]
+    image_reward.imagereward_model = modules["image_reward"]
+    clip.clip_model = modules["clip"]
+    pick.pickscore_model = modules["pickscore"]
+
+    remaining = 0
+    for module in modules.values():
+        for child in module.modules():
+            if (
+                type(child).__module__ == "memsave_torch.nn.Dropout"
+                and type(child).__name__ == "MemSaveDropout"
+            ):
+                remaining += 1
+    pipe._reno_memsave_dropout_replacements = counts
+    pipe._reno_memsave_dropout_remaining = remaining
+    print(
+        "memsave_dropout_patched",
+        json.dumps({"replaced": counts, "remaining_memsave_dropout": remaining}, sort_keys=True),
+        flush=True,
+    )
+
+    # encode_prompt can yield FP32 embeds after memsave; prepare_latents then upcasts
+    # latents to FP32 and UNet (FP16 weights) crashes. Force embeds to pipe dtype.
+    _orig_encode_prompt = pipe.encode_prompt
+
+    def _encode_prompt_fp16(*args, **kwargs):
+        prompt_embeds, negative_prompt_embeds = _orig_encode_prompt(*args, **kwargs)
+        if prompt_embeds is not None:
+            prompt_embeds = prompt_embeds.to(dtype=dtype)
+        if negative_prompt_embeds is not None:
+            negative_prompt_embeds = negative_prompt_embeds.to(dtype=dtype)
+        return prompt_embeds, negative_prompt_embeds
+
+    pipe.encode_prompt = _encode_prompt_fp16  # type: ignore[method-assign]
+
+    # Dtype smokes: VAE decode + full apply (text encode + UNet + decode).
+    with torch.no_grad():
+        z = torch.zeros((1, 4, 64, 64), device=device, dtype=dtype)
+        _ = pipe.decode_latents_tensors(z)
+    print("dtype_smoke_vae_decode_ok", str(dtype), flush=True)
+    z = torch.randn((1, 4, 64, 64), device=device, dtype=dtype, requires_grad=True)
+    gen = torch.Generator(device=device).manual_seed(PIPE_SEED)
+    img = pipe.apply(
+        latents=z,
+        prompt="a red bear and a brown book",
+        generator=gen,
+        num_inference_steps=1,
+        guidance_scale=0.0,
+        height=512,
+        width=512,
+    )
+    if img.dtype != dtype:
+        img = img.to(dtype=dtype)
+    _ = img.sum().backward()
+    print("dtype_smoke_apply_backward_ok", str(img.dtype), flush=True)
 
     bound = [hps, image_reward, clip, pick]
     for obj, (name, weight) in zip(bound, REWARD_WEIGHTS):
@@ -1179,10 +1663,35 @@ def _trace_rows(result) -> list[dict]:
     return rows
 
 
+# Process-level cache so Lane-B extra seed rounds reuse the already-loaded
+# SD-Turbo + reward stack instead of re-pip / re-clone / re-import (which also
+# tripped the nested-checkout ``unexpected source`` bug on 2026-12-03).
+_RUN_CUDA_MODEL_CACHE: tuple | None = None
+
+
+def _work_dir(out: Path) -> Path:
+    """Stable checkout root for ReNO/memsave — never nest under round_XX/.
+
+    Baseline uses ``RIML_GATE_OUT=/kaggle/working/clear_feat_longrun`` so
+    ``out.parent`` is ``/kaggle/working``. Extra rounds set GATE_OUT to
+    ``.../round_0N``, which made ``out.parent`` a *different* tree and broke
+    ``_load_checkout_class`` against the still-cached baseline modules.
+    """
+    override = os.environ.get("RIML_WORK_DIR", "").strip()
+    if override:
+        return Path(override).expanduser().resolve()
+    kaggle = Path("/kaggle/working")
+    if kaggle.is_dir():
+        return kaggle.resolve()
+    return out.resolve().parent
+
+
 def run_cuda(out: Path) -> None:
     import time
 
     import torch
+
+    global _RUN_CUDA_MODEL_CACHE
 
     if not torch.cuda.is_available():
         raise RuntimeError("run_cuda called without CUDA")
@@ -1196,18 +1705,66 @@ def run_cuda(out: Path) -> None:
     if source != (HERE / "reno_teacher.py").resolve():
         raise RuntimeError(f"run_trajectory loaded from {source}")
 
-    work = out.parent
-    cache = work / "hf-cache"
-    cache.mkdir(parents=True, exist_ok=True)
-    os.environ.setdefault("HF_HOME", str(cache))
+    work = _work_dir(out)
+    # Keep HF weights OUT of /kaggle/working so kernel output zips stay small and
+    # downloadable (2026-12-03 ERROR runs wrote ~1.6GB hf-cache into working and
+    # CLI output download 403'd / timed out on cache junk).
+    cache = Path(os.environ.get("RIML_HF_CACHE", "/kaggle/tmp/riml-hf-cache"))
     try:
-        # Kaggle py3.13: image-reward caps protobuf<5 so `pip install -r` dies in
-        # the resolver. transformers→tensorflow ships gencode 6.31.1, so runtime
-        # must be protobuf 6.x (5.29.5 passes runtime_version import then fails
-        # VersionError on attr_value.proto). Order: force protobuf 6.31.1 →
-        # base reqs without image-reward → image-reward --no-deps → memsave →
-        # force protobuf 6.31.1 again → import check.
-        def _force_protobuf(log_name: str) -> None:
+        cache.mkdir(parents=True, exist_ok=True)
+    except OSError:
+        cache = Path("/tmp/riml-hf-cache")
+        cache.mkdir(parents=True, exist_ok=True)
+    os.environ["HF_HOME"] = str(cache)
+    os.environ["HUGGINGFACE_HUB_CACHE"] = str(cache / "hub")
+    os.environ["TRANSFORMERS_CACHE"] = str(cache / "transformers")
+    os.environ["TORCH_HOME"] = str(cache / "torch")
+    print("hf_cache_dir", str(cache), flush=True)
+    print("work_dir", str(work), flush=True)
+
+    if _RUN_CUDA_MODEL_CACHE is not None:
+        generate, preprocess, rewards = _RUN_CUDA_MODEL_CACHE
+        print("reuse_loaded_models", flush=True)
+    else:
+        try:
+            # Kaggle py3.13: image-reward caps protobuf<5 so `pip install -r` dies in
+            # the resolver. transformers→tensorflow ships gencode 6.31.1, so runtime
+            # must be protobuf 6.x (5.29.5 passes runtime_version import then fails
+            # VersionError on attr_value.proto). Order: force protobuf 6.31.1 →
+            # base reqs without image-reward → image-reward --no-deps → memsave →
+            # force protobuf 6.31.1 again → import check.
+            def _force_protobuf(log_name: str) -> None:
+                _run(
+                    [
+                        sys.executable,
+                        "-m",
+                        "pip",
+                        "install",
+                        "--quiet",
+                        "--upgrade",
+                        "--force-reinstall",
+                        "--no-deps",
+                        "protobuf==6.31.1",
+                    ],
+                    timeout=300,
+                    log=out / log_name,
+                )
+
+            _force_protobuf("pip-protobuf-pre.log")
+            req_path = HERE / "requirements-kaggle.txt"
+            base_reqs = []
+            for line in req_path.read_text().splitlines():
+                stripped = line.strip()
+                if not stripped or stripped.startswith("#"):
+                    continue
+                if stripped.lower().startswith("image-reward"):
+                    continue
+                base_reqs.append(stripped)
+            _run(
+                [sys.executable, "-m", "pip", "install", "--quiet", *base_reqs],
+                timeout=900,
+                log=out / "pip-requirements-base.log",
+            )
             _run(
                 [
                     sys.executable,
@@ -1215,82 +1772,90 @@ def run_cuda(out: Path) -> None:
                     "pip",
                     "install",
                     "--quiet",
-                    "--upgrade",
-                    "--force-reinstall",
                     "--no-deps",
-                    "protobuf==6.31.1",
+                    "image-reward==1.5",
                 ],
-                timeout=300,
-                log=out / log_name,
+                timeout=600,
+                log=out / "pip-image-reward.log",
             )
-
-        _force_protobuf("pip-protobuf-pre.log")
-        req_path = HERE / "requirements-kaggle.txt"
-        base_reqs = []
-        for line in req_path.read_text().splitlines():
-            stripped = line.strip()
-            if not stripped or stripped.startswith("#"):
-                continue
-            if stripped.lower().startswith("image-reward"):
-                continue
-            base_reqs.append(stripped)
-        _run(
-            [sys.executable, "-m", "pip", "install", "--quiet", *base_reqs],
-            timeout=900,
-            log=out / "pip-requirements-base.log",
-        )
-        _run(
-            [
-                sys.executable,
-                "-m",
-                "pip",
-                "install",
-                "--quiet",
-                "--no-deps",
-                "image-reward==1.5",
-            ],
-            timeout=600,
-            log=out / "pip-image-reward.log",
-        )
-        _checkout(work / "memsave_source", MEMSAVE_URL, MEMSAVE_COMMIT, out / "memsave-clone.log")
-        _run(
-            [sys.executable, "-m", "pip", "install", "--quiet", str(work / "memsave_source")],
-            timeout=600,
-            log=out / "pip-memsave.log",
-        )
-        _force_protobuf("pip-protobuf-post.log")
-        _run(
-            [
-                sys.executable,
-                "-c",
-                (
-                    "from google.protobuf import runtime_version; "
-                    "import google.protobuf as p; "
-                    "from transformers import AutoProcessor; "
-                    "print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); "
-                    "print('transformers_autoprocessor_ok', AutoProcessor)"
-                ),
-            ],
-            timeout=120,
-            log=out / "pip-protobuf-check.log",
-        )
-        _stage_bpe(out)
-        _checkout(work / "reno", RENO_URL, RENO_COMMIT, out / "reno-clone.log")
-        generate, preprocess, rewards = _load_models(work / "reno", cache)
-    except Exception as exc:
-        payload = plan_payload(True)
-        payload["status"] = "load_failed"
-        payload["error_type"] = type(exc).__name__
-        payload["error"] = str(exc)
-        payload["traceback"] = traceback.format_exc()[-8000:]
-        write_json(out / "summary.json", payload)
-        raise
+            # HPS / CLIP reward path needs openai-clip + fairscale (HPSLoss import).
+            _run(
+                [
+                    sys.executable,
+                    "-m",
+                    "pip",
+                    "install",
+                    "--quiet",
+                    "openai-clip==1.0.1",
+                    "ftfy==6.3.1",
+                    "regex",
+                    "fairscale==0.4.13",
+                ],
+                timeout=600,
+                log=out / "pip-openai-clip.log",
+            )
+            _checkout(work / "memsave_source", MEMSAVE_URL, MEMSAVE_COMMIT, out / "memsave-clone.log")
+            # Layer 1: patch source before install (upstream still ships self.train method bug).
+            memsave_src_fix = _fix_memsave_dropout_sources(work / "memsave_source")
+            write_json(out / "memsave_dropout_source_patch.json", memsave_src_fix)
+            print("memsave_dropout_source_patch", json.dumps(memsave_src_fix), flush=True)
+            # Layer 1b: Conv backward float32 zeros vs FP16 weights (2026-12-03 gate ERROR).
+            memsave_conv_fix = _fix_memsave_conv_backward_sources(work / "memsave_source")
+            write_json(out / "memsave_conv_dtype_source_patch.json", memsave_conv_fix)
+            print("memsave_conv_dtype_source_patch", json.dumps(memsave_conv_fix), flush=True)
+            memsave_zeros_fix = _fix_memsave_zeros_dtype_sources(work / "memsave_source")
+            write_json(out / "memsave_zeros_dtype_source_patch.json", memsave_zeros_fix)
+            print("memsave_zeros_dtype_source_patch", json.dumps(memsave_zeros_fix), flush=True)
+            _run(
+                [sys.executable, "-m", "pip", "install", "--quiet", str(work / "memsave_source")],
+                timeout=600,
+                log=out / "pip-memsave.log",
+            )
+            # Layer 2: monkeypatch installed class + smoke before any HF download.
+            _monkeypatch_memsave_dropout_class()
+            _monkeypatch_memsave_conv_backward_dtype()
+            _monkeypatch_memsave_zeros_dtype_modules()
+            smoke = _smoke_memsave_dropout()
+            write_json(out / "memsave_dropout_smoke.json", smoke)
+            print("memsave_dropout_smoke", json.dumps(smoke), flush=True)
+            print("memsave_conv_dtype_monkeypatch_ok", flush=True)
+            print("memsave_zeros_dtype_monkeypatch_ok", flush=True)
+            _force_protobuf("pip-protobuf-post.log")
+            _run(
+                [
+                    sys.executable,
+                    "-c",
+                    (
+                        "from google.protobuf import runtime_version; "
+                        "import google.protobuf as p; "
+                        "from transformers import AutoProcessor; "
+                        "print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); "
+                        "print('transformers_autoprocessor_ok', AutoProcessor)"
+                    ),
+                ],
+                timeout=120,
+                log=out / "pip-protobuf-check.log",
+            )
+            _stage_bpe(out)
+            _checkout(work / "reno", RENO_URL, RENO_COMMIT, out / "reno-clone.log")
+            generate, preprocess, rewards = _load_models(work / "reno", cache)
+            _RUN_CUDA_MODEL_CACHE = (generate, preprocess, rewards)
+            print("cached_loaded_models", flush=True)
+        except Exception as exc:
+            payload = plan_payload(True)
+            payload["status"] = "load_failed"
+            payload["error_type"] = type(exc).__name__
+            payload["error"] = str(exc)
+            payload["traceback"] = traceback.format_exc()[-8000:]
+            write_json(out / "summary.json", payload)
+            raise
 
     images = out / "images"
     images.mkdir(parents=True, exist_ok=True)
     started = time.monotonic()
     results = []
     failures = []
+    systemic_abort = False
     for index, row in enumerate(GATE_PROMPTS):
         if time.monotonic() - started >= WALL_SECONDS:
             failures.append({"prompt_id": row["prompt_id"], "error_type": "GateDeadline", "error": "wall clock before prompt"})
@@ -1380,7 +1945,22 @@ def run_cuda(out: Path) -> None:
                 }
             )
             print(f"FAILED {row['prompt_id']}: {type(exc).__name__}: {exc}", flush=True)
-            if isinstance(exc, (TimeoutError, torch.cuda.OutOfMemoryError)):
+            # Fail closed early on systemic stack bugs so we do not burn 15 identical errors.
+            msg = str(exc)
+            dtype_mismatch = (
+                isinstance(exc, RuntimeError)
+                and "should be the same" in msg
+                and ("HalfTensor" in msg or "FloatTensor" in msg)
+            )
+            dropout_bool_bug = "must be bool, not method" in msg
+            systemic = (
+                isinstance(exc, (TimeoutError, torch.cuda.OutOfMemoryError))
+                or dtype_mismatch
+                or dropout_bool_bug
+            )
+            if systemic:
+                systemic_abort = True
+                print("abort_systemic_error_after_first_failure", type(exc).__name__, flush=True)
                 break
         write_json(out / "scores.json", score_envelope(results, failures, status="in_progress"))
 
@@ -1389,7 +1969,11 @@ def run_cuda(out: Path) -> None:
     # the baseline 15 score rows and does not clear Equal-cat.
     ms_k = multiseed_k_from_env()
     ms_candidates: list[dict] = []
-    if ms_k > 1 and time.monotonic() - started < WALL_SECONDS:
+    if (
+        ms_k > 1
+        and not systemic_abort
+        and time.monotonic() - started < WALL_SECONDS
+    ):
         print(f"\n=== required-noun multiseed extras K={ms_k} ===", flush=True)
         for job in extra_required_multiseed_jobs(ms_k):
             if time.monotonic() - started >= WALL_SECONDS:

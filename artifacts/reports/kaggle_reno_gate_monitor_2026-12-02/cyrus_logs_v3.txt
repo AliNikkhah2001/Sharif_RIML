@@ -1,0 +1,82 @@
+[kaggle_as] account=tertiary user=cyrusgreatpowerful
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+[{"stream_name":"stderr","time":8.278386617,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.278431944,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.278437539,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.278441397,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.905677414,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.905709488,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.905718782,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.905722588,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.074844946,"data":"wrote short_reno_gate_entry.py 66377\n"}
+,{"stream_name":"stdout","time":10.074868647,"data":"wrote reno_teacher.py 11513\n"}
+,{"stream_name":"stdout","time":10.074872807,"data":"wrote sequential_reward_grad.py 2992\n"}
+,{"stream_name":"stdout","time":10.074876183,"data":"wrote requirements-kaggle.txt 170\n"}
+,{"stream_name":"stdout","time":10.074879507,"data":"wrote kernel-metadata.json synthesized\n"}
+,{"stream_name":"stdout","time":10.075622542,"data":"n_embedded 4\n"}
+,{"stream_name":"stdout","time":22.423889493,"data":"wrote /kaggle/working/short_reno_gate/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":22.426909401,"data":"+ /usr/bin/python3 -m pip install --quiet -r /kaggle/working/requirements-kaggle.txt\n"}
+,{"stream_name":"stdout","time":25.405721984,"data":"ERROR: Cannot install -r /kaggle/working/requirements-kaggle.txt (line 8) and protobuf\u003c6 and \u003e=5.26.1 because these package versions have conflicting dependencies.\n"}
+,{"stream_name":"stdout","time":25.405756166,"data":"ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n"}
+,{"stream_name":"stderr","time":28.475644981,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":28.47627501,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":28.476288258,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":28.476296408,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":28.476304684,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":28.476307587,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":28.47631009,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":28.476312534,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":28.476315147,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":28.476390939,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":28.476416621,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":28.476421522,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":28.476425599,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":28.47643022,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":28.476435246,"data":"/tmp/ipykernel_23/4072342567.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":28.476439484,"data":"      5 if not entry.is_file():\n"}
+,{"stream_name":"stderr","time":28.476443072,"data":"      6     raise FileNotFoundError(\"missing materialized short_reno_gate_entry.py\")\n"}
+,{"stream_name":"stderr","time":28.476446506,"data":"----\u003e 7 runpy.run_path(str(entry), run_name=\"__main__\")\n"}
+,{"stream_name":"stderr","time":28.476450248,"data":"\n"}
+,{"stream_name":"stderr","time":28.476453754,"data":"/usr/lib/python3.13/runpy.py in run_path(path_name, init_globals, run_name)\n"}
+,{"stream_name":"stderr","time":28.4764571,"data":"\n"}
+,{"stream_name":"stderr","time":28.476460398,"data":"/usr/lib/python3.13/runpy.py in _run_module_code(code, init_globals, mod_name, mod_spec, pkg_name, script_name)\n"}
+,{"stream_name":"stderr","time":28.476463988,"data":"\n"}
+,{"stream_name":"stderr","time":28.47646714,"data":"/usr/lib/python3.13/runpy.py in _run_code(code, run_globals, init_globals, mod_name, mod_spec, pkg_name, script_name)\n"}
+,{"stream_name":"stderr","time":28.476471098,"data":"\n"}
+,{"stream_name":"stderr","time":28.476474383,"data":"/kaggle/working/short_reno_gate_entry.py in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":28.476477987,"data":"   1513 \n"}
+,{"stream_name":"stderr","time":28.476481434,"data":"   1514 if __name__ == \"__main__\":\n"}
+,{"stream_name":"stderr","time":28.476485219,"data":"-\u003e 1515     main()\n"}
+,{"stream_name":"stderr","time":28.476489136,"data":"\n"}
+,{"stream_name":"stderr","time":28.476492242,"data":"/kaggle/working/short_reno_gate_entry.py in main()\n"}
+,{"stream_name":"stderr","time":28.4764955,"data":"   1509         print(\"cpu_dry_run_stop_before_model_download\", flush=True)\n"}
+,{"stream_name":"stderr","time":28.476498969,"data":"   1510         return\n"}
+,{"stream_name":"stderr","time":28.476502952,"data":"-\u003e 1511     run_cuda(path.parent)\n"}
+,{"stream_name":"stderr","time":28.476507143,"data":"   1512 \n"}
+,{"stream_name":"stderr","time":28.476511047,"data":"   1513 \n"}
+,{"stream_name":"stderr","time":28.476514691,"data":"\n"}
+,{"stream_name":"stderr","time":28.476518264,"data":"/kaggle/working/short_reno_gate_entry.py in run_cuda(out)\n"}
+,{"stream_name":"stderr","time":28.476522169,"data":"   1202     os.environ.setdefault(\"HF_HOME\", str(cache))\n"}
+,{"stream_name":"stderr","time":28.476525978,"data":"   1203     try:\n"}
+,{"stream_name":"stderr","time":28.476529221,"data":"-\u003e 1204         _run(\n"}
+,{"stream_name":"stderr","time":28.47653253,"data":"   1205             [sys.executable, \"-m\", \"pip\", \"install\", \"--quiet\", \"-r\", str(HERE / \"requirements-kaggle.txt\")],\n"}
+,{"stream_name":"stderr","time":28.476537235,"data":"   1206             timeout=900,\n"}
+,{"stream_name":"stderr","time":28.476540349,"data":"\n"}
+,{"stream_name":"stderr","time":28.476544203,"data":"/kaggle/working/short_reno_gate_entry.py in _run(cmd, cwd, timeout, log)\n"}
+,{"stream_name":"stderr","time":28.476547848,"data":"    991     sys.stdout.write(result.stdout[-4000:])\n"}
+,{"stream_name":"stderr","time":28.476555901,"data":"    992     if result.returncode != 0:\n"}
+,{"stream_name":"stderr","time":28.47656066,"data":"--\u003e 993         raise RuntimeError(f\"command failed ({result.returncode}): {' '.join(cmd[:6])}\")\n"}
+,{"stream_name":"stderr","time":28.47656506,"data":"    994 \n"}
+,{"stream_name":"stderr","time":28.47656894,"data":"    995 \n"}
+,{"stream_name":"stderr","time":28.476581236,"data":"\n"}
+,{"stream_name":"stderr","time":28.476585398,"data":"RuntimeError: command failed (1): /usr/bin/python3 -m pip install --quiet -r\n"}
+,{"stream_name":"stderr","time":28.476589411,"data":"\n"}
+,{"stream_name":"stderr","time":30.803499694,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":30.803525074,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":30.955959097,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":30.955979957,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":31.725861273,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":31.803700205,"data":"[NbConvertApp] Writing 121519 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":34.383934055,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":34.90126911,"data":"[NbConvertApp] Writing 398308 bytes to __results__.html\n"}
+]

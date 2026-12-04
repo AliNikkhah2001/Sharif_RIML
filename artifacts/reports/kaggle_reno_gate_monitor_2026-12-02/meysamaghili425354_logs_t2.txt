@@ -1,0 +1,98 @@
+[kaggle_as] account=quaternary user=meysamaghili425354
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+[{"stream_name":"stderr","time":12.540255045,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.540300669,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.540307561,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.540311948,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.273489443,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.273518596,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.273524216,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.273528854,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.811450961,"data":"wrote short_reno_gate_entry.py 65337\n"}
+,{"stream_name":"stdout","time":14.811474329,"data":"wrote reno_teacher.py 11513\n"}
+,{"stream_name":"stdout","time":14.811478771,"data":"wrote sequential_reward_grad.py 2992\n"}
+,{"stream_name":"stdout","time":14.811482196,"data":"wrote requirements-kaggle.txt 150\n"}
+,{"stream_name":"stdout","time":14.811487498,"data":"n_embedded 4\n"}
+,{"stream_name":"stderr","time":30.848828032,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":30.849554602,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":30.849568363,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":30.849574354,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":30.849579037,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":30.849583222,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":30.849587359,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":30.849591576999998,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":30.849596351,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":30.849617784,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":30.849621723,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":30.849625381,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":30.849630409,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":30.849638057,"data":"FileNotFoundError                         Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":30.849640659,"data":"/tmp/ipykernel_23/4072342567.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":30.8496432,"data":"      5 if not entry.is_file():\n"}
+,{"stream_name":"stderr","time":30.849645551000002,"data":"      6     raise FileNotFoundError(\"missing materialized short_reno_gate_entry.py\")\n"}
+,{"stream_name":"stderr","time":30.849661876,"data":"----\u003e 7 runpy.run_path(str(entry), run_name=\"__main__\")\n"}
+,{"stream_name":"stderr","time":30.849664649,"data":"\n"}
+,{"stream_name":"stderr","time":30.849666831,"data":"/usr/lib/python3.13/runpy.py in run_path(path_name, init_globals, run_name)\n"}
+,{"stream_name":"stderr","time":30.849669132,"data":"\n"}
+,{"stream_name":"stderr","time":30.849671306,"data":"/usr/lib/python3.13/runpy.py in _run_module_code(code, init_globals, mod_name, mod_spec, pkg_name, script_name)\n"}
+,{"stream_name":"stderr","time":30.849673787,"data":"\n"}
+,{"stream_name":"stderr","time":30.849675934,"data":"/usr/lib/python3.13/runpy.py in _run_code(code, run_globals, init_globals, mod_name, mod_spec, pkg_name, script_name)\n"}
+,{"stream_name":"stderr","time":30.849678319,"data":"\n"}
+,{"stream_name":"stderr","time":30.849680704,"data":"/kaggle/working/short_reno_gate_entry.py in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":30.849683291,"data":"   1488 \n"}
+,{"stream_name":"stderr","time":30.849685508,"data":"   1489 if __name__ == \"__main__\":\n"}
+,{"stream_name":"stderr","time":30.849687859,"data":"-\u003e 1490     main()\n"}
+,{"stream_name":"stderr","time":30.849690171,"data":"\n"}
+,{"stream_name":"stderr","time":30.849692319,"data":"/kaggle/working/short_reno_gate_entry.py in main()\n"}
+,{"stream_name":"stderr","time":30.849694579,"data":"   1480 def main() -\u003e None:\n"}
+,{"stream_name":"stderr","time":30.849696934,"data":"   1481     cuda = cuda_available()\n"}
+,{"stream_name":"stderr","time":30.849699157,"data":"-\u003e 1482     path = write_plan(cuda)\n"}
+,{"stream_name":"stderr","time":30.849701452,"data":"   1483     if not cuda:\n"}
+,{"stream_name":"stderr","time":30.849703676,"data":"   1484         print(\"cpu_dry_run_stop_before_model_download\", flush=True)\n"}
+,{"stream_name":"stderr","time":30.849706107,"data":"\n"}
+,{"stream_name":"stderr","time":30.8497082,"data":"/kaggle/working/short_reno_gate_entry.py in write_plan(cuda)\n"}
+,{"stream_name":"stderr","time":30.849710467,"data":"    943 \n"}
+,{"stream_name":"stderr","time":30.849712617,"data":"    944 def write_plan(cuda: bool) -\u003e Path:\n"}
+,{"stream_name":"stderr","time":30.849715006,"data":"--\u003e 945     assert_plan_files()\n"}
+,{"stream_name":"stderr","time":30.849717296,"data":"    946     out = output_dir()\n"}
+,{"stream_name":"stderr","time":30.849719502,"data":"    947     out.mkdir(parents=True, exist_ok=True)\n"}
+,{"stream_name":"stderr","time":30.849721767,"data":"\n"}
+,{"stream_name":"stderr","time":30.849723861,"data":"/kaggle/working/short_reno_gate_entry.py in assert_plan_files()\n"}
+,{"stream_name":"stderr","time":30.849726172,"data":"    766         raise ValueError(f\"gate must stay on the 50-point teacher budget, got {N_POINTS}\")\n"}
+,{"stream_name":"stderr","time":30.849728539,"data":"    767     meta_path = HERE / \"kernel-metadata.json\"\n"}
+,{"stream_name":"stderr","time":30.849730833,"data":"--\u003e 768     meta = json.loads(meta_path.read_text())\n"}
+,{"stream_name":"stderr","time":30.849733142,"data":"    769     expected_meta = {\n"}
+,{"stream_name":"stderr","time":30.849735412,"data":"    770         \"enable_gpu\": True,\n"}
+,{"stream_name":"stderr","time":30.849737766,"data":"\n"}
+,{"stream_name":"stderr","time":30.849739875,"data":"/usr/lib/python3.13/pathlib/_local.py in read_text(self, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":30.849742303,"data":"    544         # appropriate stack level.\n"}
+,{"stream_name":"stderr","time":30.849750236,"data":"    545         encoding = io.text_encoding(encoding)\n"}
+,{"stream_name":"stderr","time":30.849752699,"data":"--\u003e 546         return PathBase.read_text(self, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":30.849755092,"data":"    547 \n"}
+,{"stream_name":"stderr","time":30.849757671,"data":"    548     def write_text(self, data, encoding=None, errors=None, newline=None):\n"}
+,{"stream_name":"stderr","time":30.84976007,"data":"\n"}
+,{"stream_name":"stderr","time":30.849762796,"data":"/usr/lib/python3.13/pathlib/_abc.py in read_text(self, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":30.849766438,"data":"    630         Open the file in text mode, read it, and close the file.\n"}
+,{"stream_name":"stderr","time":30.849769162,"data":"    631         \"\"\"\n"}
+,{"stream_name":"stderr","time":30.849771511,"data":"--\u003e 632         with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n"}
+,{"stream_name":"stderr","time":30.849773882,"data":"    633             return f.read()\n"}
+,{"stream_name":"stderr","time":30.84977612,"data":"    634 \n"}
+,{"stream_name":"stderr","time":30.849778263,"data":"\n"}
+,{"stream_name":"stderr","time":30.849780372,"data":"/usr/lib/python3.13/pathlib/_local.py in open(self, mode, buffering, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":30.849782739,"data":"    535         if \"b\" not in mode:\n"}
+,{"stream_name":"stderr","time":30.849785044,"data":"    536             encoding = io.text_encoding(encoding)\n"}
+,{"stream_name":"stderr","time":30.849787315,"data":"--\u003e 537         return io.open(self, mode, buffering, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":30.849789649999998,"data":"    538 \n"}
+,{"stream_name":"stderr","time":30.849791794,"data":"    539     def read_text(self, encoding=None, errors=None, newline=None):\n"}
+,{"stream_name":"stderr","time":30.849794066,"data":"\n"}
+,{"stream_name":"stderr","time":30.849796173,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/kernel-metadata.json'\n"}
+,{"stream_name":"stderr","time":30.849798467,"data":"\n"}
+,{"stream_name":"stderr","time":33.365740976,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":33.365773746,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":33.582463607,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":33.582498235,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":34.406278037,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":34.485068563,"data":"[NbConvertApp] Writing 123509 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":37.104673143,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":37.653300324,"data":"[NbConvertApp] Writing 398086 bytes to __results__.html\n"}
+]

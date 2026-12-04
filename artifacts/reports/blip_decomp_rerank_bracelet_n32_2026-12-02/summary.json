@@ -1,0 +1,54 @@
+{
+  "schema": "blip-decomp-rerank-existing-v1",
+  "ts": "2026-12-02T19:24:20.556180+00:00",
+  "prompt_id": "texture_val:207",
+  "text": "a metallic bracelet and a fabric jacket",
+  "questions": [
+    "a metallic bracelet?",
+    "a bracelet?",
+    "a fabric jacket?",
+    "a jacket?"
+  ],
+  "samples_dir": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_bracelet_jacket_n32_2026-12-02/samples",
+  "n_scored": 32,
+  "identity": {
+    "name": "k00.png",
+    "probs": {
+      "a metallic bracelet?": 0.9825,
+      "a bracelet?": 0.9802,
+      "a fabric jacket?": 0.979,
+      "a jacket?": 0.9467
+    },
+    "decomp_product": 0.89257008299745,
+    "decomp_min": 0.9467,
+    "path": "artifacts/reports/blip_rerank_bracelet_jacket_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_decomp": {
+    "name": "k02.png",
+    "probs": {
+      "a metallic bracelet?": 0.9706,
+      "a bracelet?": 0.9808,
+      "a fabric jacket?": 0.9864,
+      "a jacket?": 0.9841
+    },
+    "decomp_product": 0.9240873806391552,
+    "decomp_min": 0.9706,
+    "path": "artifacts/reports/blip_rerank_bracelet_jacket_n32_2026-12-02/samples/k02.png"
+  },
+  "delta_decomp_product": 0.03151729764170519,
+  "named": {
+    "blip_rerank_best.png": {
+      "path": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/reports/blip_rerank_bracelet_jacket_n32_2026-12-02/samples/blip_rerank_best.png",
+      "probs": {
+        "a metallic bracelet?": 0.9801,
+        "a bracelet?": 0.9821,
+        "a fabric jacket?": 0.9814,
+        "a jacket?": 0.9695
+      },
+      "decomp_product": 0.915840758226933,
+      "decomp_min": 0.9695
+    }
+  },
+  "not_equal_cat_blip": true,
+  "grid": "artifacts/reports/blip_decomp_rerank_bracelet_n32_2026-12-02/samples/compare_grid.png"
+}

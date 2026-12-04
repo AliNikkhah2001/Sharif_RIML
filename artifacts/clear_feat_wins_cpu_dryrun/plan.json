@@ -1,0 +1,88 @@
+{
+  "schema": "clear-feat-wins-kaggle-plan-v1",
+  "ts": "2026-12-02T16:08:28.669374+00:00",
+  "not_equal_cat_blip": true,
+  "clears_random_0_6135": false,
+  "equal_cat_random": 0.6135,
+  "equal_cat_teacher": 0.7427,
+  "method": "joint four-reward ReNO 50-pt; multiseed on bird/tin/volcano",
+  "clear_feat_ids": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181",
+    "color_val:134",
+    "texture_val:72",
+    "texture_val:132",
+    "shape_val:297"
+  ],
+  "n_prompts": 7,
+  "gate_prompts": [
+    {
+      "prompt_id": "color_val:136",
+      "category": "color",
+      "text": "a brown bird and a blue bear"
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "category": "shape",
+      "text": "a round cookie and a square tin"
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "category": "shape",
+      "text": "a pyramidal mountain and a conical volcano"
+    },
+    {
+      "prompt_id": "color_val:134",
+      "category": "color",
+      "text": "a yellow book and a red vase"
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "category": "texture",
+      "text": "a rubber tire and a plastic bottle"
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "category": "texture",
+      "text": "a rubber tire and a fluffy rug"
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "category": "shape",
+      "text": "The big elephant and the small mouse made an unlikely pair."
+    }
+  ],
+  "offline_evidence": {
+    "bird_blip_rr_delta": 0.868,
+    "tin_square": "0.355\u21920.958",
+    "tire_bottle_present": "0.295\u21920.994",
+    "book_vase_yellow_on_vase": "0.955\u21920.052",
+    "tire_rug_present": "0.380\u21920.974",
+    "mouse_present": "0.104\u21920.817"
+  },
+  "multiseed_k": 4,
+  "status": "cpu_dry_run",
+  "cuda": false,
+  "kernel_id": "cyrusgreatpowerful/reno-clear-feat-wins-v1",
+  "call": "reno_teacher.run_trajectory(..., mode='joint', n_points=50)",
+  "n_points": 50,
+  "reward_weights": {
+    "HPS": 5.0,
+    "ImageReward": 1.0,
+    "CLIP": 1.0,
+    "PickScore": 0.05
+  },
+  "pushed": false,
+  "gpu_path_executed": false,
+  "held_out_vqa": false,
+  "equal_cat_scored": false,
+  "post_hoc_critique": {
+    "role": "post_hoc_critique_metadata",
+    "replaces_gate_prompts": false,
+    "used_as_generation_prompt": false,
+    "attached": false,
+    "n": 0,
+    "artifact": "post_hoc_critique.json"
+  }
+}

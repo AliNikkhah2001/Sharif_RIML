@@ -1,0 +1,106 @@
+=== driver start 2026-12-02T14:06:30Z ===
+prompts:
+color_train:bench_car
+color_train:dog_horse
+shape_train:tiara_bracelet
+shape_train:sign_trophy
+texture_train:gloves_teddy
+texture_train:car_desk
+color_val:134
+color_val:136
+shape_val:181
+=== process color_train:bench_car ===
+resume: 2 prompts already done
+skip color_train:bench_car (resume)
+pool_wall=0.0s n=1
+{
+  "schema": "method-comparison-v1",
+  "ts": "2026-12-02T14:06:36.697684+00:00",
+  "n_fresh": 2,
+  "n_archive_eval": 6,
+  "mean_delta_blip_rr_fresh": 0.84897045,
+  "frac_blip_rr_improves": 1.0,
+  "plots": {
+    "method_blip_products": "artifacts/reports/method_comparison_2026-12-02/figures/method_blip_products.png",
+    "blip_rr_delta_vs_id": "artifacts/reports/method_comparison_2026-12-02/figures/blip_rr_delta_vs_id.png",
+    "train_vs_eval_mean_delta": "artifacts/reports/method_comparison_2026-12-02/figures/train_vs_eval_mean_delta.png",
+    "eval_archive_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/eval_archive_deltas.png",
+    "gate15_blip_rr_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/gate15_blip_rr_deltas.png"
+  },
+  "not_equal_cat_blip": true
+}
+=== process color_train:dog_horse ===
+resume: 2 prompts already done
+skip color_train:dog_horse (resume)
+pool_wall=0.0s n=1
+{
+  "schema": "method-comparison-v1",
+  "ts": "2026-12-02T14:06:40.244833+00:00",
+  "n_fresh": 2,
+  "n_archive_eval": 6,
+  "mean_delta_blip_rr_fresh": 0.84897045,
+  "frac_blip_rr_improves": 1.0,
+  "plots": {
+    "method_blip_products": "artifacts/reports/method_comparison_2026-12-02/figures/method_blip_products.png",
+    "blip_rr_delta_vs_id": "artifacts/reports/method_comparison_2026-12-02/figures/blip_rr_delta_vs_id.png",
+    "train_vs_eval_mean_delta": "artifacts/reports/method_comparison_2026-12-02/figures/train_vs_eval_mean_delta.png",
+    "eval_archive_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/eval_archive_deltas.png",
+    "gate15_blip_rr_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/gate15_blip_rr_deltas.png"
+  },
+  "not_equal_cat_blip": true
+}
+=== process shape_train:tiara_bracelet ===
+resume: 2 prompts already done
+=== shape_train:tiara_bracelet split=train ===
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:00<00:03,  1.15it/s]=== driver start 2026-12-02T14:06:58Z ===
+prompts:
+color_train:bench_car
+color_train:dog_horse
+shape_train:tiara_bracelet
+shape_train:sign_trophy
+texture_train:gloves_teddy
+texture_train:car_desk
+color_val:136
+texture_val:15
+shape_val:83
+=== process color_train:bench_car ===
+resume: 2 prompts already done
+skip color_train:bench_car (resume)
+pool_wall=0.0s n=1
+{
+  "schema": "method-comparison-v1",
+  "ts": "2026-12-02T14:07:04.399731+00:00",
+  "n_fresh": 2,
+  "n_archive_eval": 6,
+  "mean_delta_blip_rr_fresh": 0.84897045,
+  "frac_blip_rr_improves": 1.0,
+  "plots": {
+    "method_blip_products": "artifacts/reports/method_comparison_2026-12-02/figures/method_blip_products.png",
+    "blip_rr_delta_vs_id": "artifacts/reports/method_comparison_2026-12-02/figures/blip_rr_delta_vs_id.png",
+    "train_vs_eval_mean_delta": "artifacts/reports/method_comparison_2026-12-02/figures/train_vs_eval_mean_delta.png",
+    "eval_archive_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/eval_archive_deltas.png",
+    "gate15_blip_rr_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/gate15_blip_rr_deltas.png"
+  },
+  "not_equal_cat_blip": true
+}
+=== process color_train:dog_horse ===
+resume: 2 prompts already done
+skip color_train:dog_horse (resume)
+pool_wall=0.0s n=1
+{
+  "schema": "method-comparison-v1",
+  "ts": "2026-12-02T14:07:07.800393+00:00",
+  "n_fresh": 2,
+  "n_archive_eval": 6,
+  "mean_delta_blip_rr_fresh": 0.84897045,
+  "frac_blip_rr_improves": 1.0,
+  "plots": {
+    "method_blip_products": "artifacts/reports/method_comparison_2026-12-02/figures/method_blip_products.png",
+    "blip_rr_delta_vs_id": "artifacts/reports/method_comparison_2026-12-02/figures/blip_rr_delta_vs_id.png",
+    "train_vs_eval_mean_delta": "artifacts/reports/method_comparison_2026-12-02/figures/train_vs_eval_mean_delta.png",
+    "eval_archive_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/eval_archive_deltas.png",
+    "gate15_blip_rr_deltas": "artifacts/reports/method_comparison_2026-12-02/figures/gate15_blip_rr_deltas.png"
+  },
+  "not_equal_cat_blip": true
+}
+=== process shape_train:tiara_bracelet ===

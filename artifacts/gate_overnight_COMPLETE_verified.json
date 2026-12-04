@@ -1,0 +1,49 @@
+{
+  "ts": "2026-12-03T20:37:25Z",
+  "slots": {
+    "tertiary": {
+      "status": "cuda_complete",
+      "n_ok": 15,
+      "n_failed": 0,
+      "phase_a_passed": null,
+      "equal_cat_scored": false,
+      "clears_random_0_6135": false,
+      "noun_gate": {
+        "required_prompt_ids": [
+          "color_val:136",
+          "shape_val:83",
+          "shape_val:181"
+        ],
+        "rule": "Phase A passes only when visual_pass is true for every required prompt. null is not a pass. A drop in weighted loss or in any component loss is not a pass.",
+        "n_required": 3,
+        "n_visually_passed": null,
+        "phase_a_passed": null
+      },
+      "pngs": 48,
+      "latents": 24,
+      "dest": "artifacts/kaggle_cyrus_gate_download"
+    },
+    "quaternary": {
+      "status": "cuda_complete",
+      "n_ok": 15,
+      "n_failed": 0,
+      "phase_a_passed": null,
+      "equal_cat_scored": false,
+      "clears_random_0_6135": false,
+      "noun_gate": {
+        "required_prompt_ids": [
+          "color_val:136",
+          "shape_val:83",
+          "shape_val:181"
+        ],
+        "rule": "Phase A passes only when visual_pass is true for every required prompt. null is not a pass. A drop in weighted loss or in any component loss is not a pass.",
+        "n_required": 3,
+        "n_visually_passed": null,
+        "phase_a_passed": null
+      },
+      "pngs": 48,
+      "latents": 24,
+      "dest": "artifacts/kaggle_meysam_gate_download"
+    }
+  }
+}

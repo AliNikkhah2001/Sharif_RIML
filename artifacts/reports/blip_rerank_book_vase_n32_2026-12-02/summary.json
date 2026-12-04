@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T14:49:17.650449+00:00",
+  "prompt_id": "color_val:134",
+  "text": "a yellow book and a red vase",
+  "slots": [
+    "yellow book",
+    "red vase"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.2867557406425476,
+      0.33238810300827026
+    ],
+    "noun_min": 0.2867557406425476,
+    "noun_product": 0.09531419665890795,
+    "blip_slots": [
+      0.4701,
+      0.8098
+    ],
+    "blip_product": 0.38068698,
+    "path": "artifacts/reports/blip_rerank_book_vase_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 11,
+    "noun_sims": [
+      0.3082653284072876,
+      0.30148765444755554
+    ],
+    "noun_min": 0.30148765444755554,
+    "noun_product": 0.09293819080901855,
+    "blip_slots": [
+      0.7177,
+      0.8057
+    ],
+    "blip_product": 0.57825089,
+    "path": "artifacts/reports/blip_rerank_book_vase_n32_2026-12-02/samples/k11.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 1,
+    "noun_sims": [
+      0.2842327952384949,
+      0.344476580619812
+    ],
+    "noun_min": 0.2842327952384949,
+    "noun_product": 0.0979115414037679,
+    "blip_slots": [
+      0.8525,
+      0.8603
+    ],
+    "blip_product": 0.73340575,
+    "path": "artifacts/reports/blip_rerank_book_vase_n32_2026-12-02/samples/k01.png"
+  },
+  "pick_blip_rerank": {
+    "k": 20,
+    "noun_sims": [
+      0.28617778420448303,
+      0.3291929066181183
+    ],
+    "noun_min": 0.28617778420448303,
+    "noun_product": 0.09420769659180639,
+    "blip_slots": [
+      0.7731,
+      0.9529
+    ],
+    "blip_product": 0.7366869899999999,
+    "path": "artifacts/reports/blip_rerank_book_vase_n32_2026-12-02/samples/k20.png"
+  },
+  "delta_blip_vs_id": 0.3560000099999999,
+  "not_equal_cat_blip": true,
+  "wall_sec": 184.08521699905396,
+  "grid": "artifacts/reports/blip_rerank_book_vase_n32_2026-12-02/samples/compare_grid.png"
+}

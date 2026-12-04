@@ -1,0 +1,40 @@
+{
+  "schema": "tin-attr-decompose-v1",
+  "prompt_id": "shape_val:83",
+  "rows": [
+    {
+      "label": "identity",
+      "path": "artifacts/reports/blip_rerank_tin_n32_2026-12-02/samples/k00.png",
+      "probs": {
+        "compound_round_cookie": 0.9721,
+        "compound_square_tin": 0.4351,
+        "cookie_present": 0.9922,
+        "cookie_round": 0.937,
+        "tin_present": 0.9966,
+        "tin_square": 0.3552,
+        "tin_round": 0.9743
+      },
+      "decomp_product": 0.329103615570048,
+      "compound_product": 0.42296070999999996
+    },
+    {
+      "label": "blip_rr",
+      "path": "artifacts/reports/blip_rerank_tin_n32_2026-12-02/samples/k29.png",
+      "probs": {
+        "compound_round_cookie": 0.9553,
+        "compound_square_tin": 0.9732,
+        "cookie_present": 0.9922,
+        "cookie_round": 0.8965,
+        "tin_present": 0.9932,
+        "tin_square": 0.9576,
+        "tin_round": 0.9182
+      },
+      "decomp_product": 0.8460000035847358,
+      "compound_product": 0.92969796
+    }
+  ],
+  "delta_decomp": 0.5168963880146877,
+  "delta_compound": 0.50673725,
+  "not_equal_cat_blip": true,
+  "ts": "2026-12-02T15:33:02.953885+00:00"
+}

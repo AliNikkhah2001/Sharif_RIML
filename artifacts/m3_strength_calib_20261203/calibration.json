@@ -1,0 +1,66 @@
+{
+  "schema": "m3-strength-calib-v1",
+  "checkpoint": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/m3_retrain_fixed_20261203T092250Z_cont/best.pt",
+  "checkpoint_sha256": "e3327f352f1a0ad0b78872c9029eb0ec9c6bac99c1f68dbc62db181d4a4b4cfb",
+  "sample_steps": 4,
+  "eval_seed": 1234,
+  "best": {
+    "strength": 0.0,
+    "val_mse": 0.041105020640844106,
+    "identity": 0.041105020640844106
+  },
+  "grid": [
+    {
+      "strength": 0.0,
+      "val_mse": 0.041105020640844106,
+      "identity": 0.041105020640844106
+    },
+    {
+      "strength": 0.05,
+      "val_mse": 0.041439241806416116,
+      "identity": 0.041105020640844106
+    },
+    {
+      "strength": 0.1,
+      "val_mse": 0.04246496016401011,
+      "identity": 0.041105020640844106
+    },
+    {
+      "strength": 0.15,
+      "val_mse": 0.044182175887301924,
+      "identity": 0.041105020640844106
+    },
+    {
+      "strength": 0.2,
+      "val_mse": 0.046590888394854986,
+      "identity": 0.041105020640844106
+    },
+    {
+      "strength": 0.25,
+      "val_mse": 0.04969109806738322,
+      "identity": 0.041105020640844106
+    },
+    {
+      "strength": 0.35,
+      "val_mse": 0.057966008689447415,
+      "identity": 0.041105020640844106
+    },
+    {
+      "strength": 0.5,
+      "val_mse": 0.07556460448150402,
+      "identity": 0.041105020640844106
+    },
+    {
+      "strength": 0.75,
+      "val_mse": 0.11872553987946653,
+      "identity": 0.041105020640844106
+    },
+    {
+      "strength": 1.0,
+      "val_mse": 0.17917390426403892,
+      "identity": 0.041105020640844106
+    }
+  ],
+  "ts": "2026-12-03T12:09:06.407408+00:00",
+  "note": "Strength scales the M3 correction; strength=0 is identity. Selected by minimum validation latent MSE."
+}

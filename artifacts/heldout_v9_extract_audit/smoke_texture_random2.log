@@ -1,0 +1,9 @@
+device=mps out=/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261202T230235Z
+extracting 60 groups
+prepare texture-random n=2
+Traceback (most recent call last):
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/recompute_heldout_blip_vqa_local.py", line 233, in <module>
+    main()
+  File "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/src/recompute_heldout_blip_vqa_local.py", line 176, in main
+    raise RuntimeError(f"BLIP_vqa failed {run_dir.name}; see {log_path}")
+RuntimeError: BLIP_vqa failed texture-random; see /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261202T230235Z/vqa-texture-random.log

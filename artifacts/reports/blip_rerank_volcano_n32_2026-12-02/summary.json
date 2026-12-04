@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T14:35:59.988363+00:00",
+  "prompt_id": "shape_val:181",
+  "text": "a pyramidal mountain and a conical volcano",
+  "slots": [
+    "pyramidal mountain",
+    "conical volcano"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.2934417724609375,
+      0.26645612716674805
+    ],
+    "noun_min": 0.26645612716674805,
+    "noun_product": 0.07818935823888751,
+    "blip_slots": [
+      0.9865,
+      0.3065
+    ],
+    "blip_product": 0.30236225,
+    "path": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 1,
+    "noun_sims": [
+      0.3012009263038635,
+      0.3023393750190735
+    ],
+    "noun_min": 0.3012009263038635,
+    "noun_product": 0.09106489981387611,
+    "blip_slots": [
+      0.8195,
+      0.7437
+    ],
+    "blip_product": 0.60946215,
+    "path": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/k01.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 28,
+    "noun_sims": [
+      0.3066697120666504,
+      0.2985277473926544
+    ],
+    "noun_min": 0.2985277473926544,
+    "noun_product": 0.09154941833681107,
+    "blip_slots": [
+      0.7657,
+      0.5189
+    ],
+    "blip_product": 0.39732173000000004,
+    "path": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/k28.png"
+  },
+  "pick_blip_rerank": {
+    "k": 18,
+    "noun_sims": [
+      0.3079981803894043,
+      0.2805418372154236
+    ],
+    "noun_min": 0.2805418372154236,
+    "noun_product": 0.08640637538545093,
+    "blip_slots": [
+      0.9673,
+      0.6774
+    ],
+    "blip_product": 0.6552490200000001,
+    "path": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/k18.png"
+  },
+  "delta_blip_vs_id": 0.35288677000000007,
+  "not_equal_cat_blip": true,
+  "wall_sec": 128.47845602035522,
+  "grid": "artifacts/reports/blip_rerank_volcano_n32_2026-12-02/samples/compare_grid.png"
+}

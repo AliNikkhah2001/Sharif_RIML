@@ -1,0 +1,377 @@
+[{"stream_name":"stderr","time":6.382444733,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.382504238,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.216328213,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.21635583,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.216360928,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.216370066,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.804140954,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.80417594,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.804180033,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.804182825,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.88302434,"data":"{\"ts\": \"2026-12-03T22:18:03.888887+00:00\", \"event\": \"config\", \"remaining_h\": 9.999999714247778, \"disk_free_gb\": 19.5, \"wall_hours\": 10.0, \"out\": \"/kaggle/working/clear_feat_longrun\", \"free_gb\": 19.50208282470703}\n"}
+,{"stream_name":"stderr","time":28.962308778,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":28.962341364,"data":"I0000 00:00:1796336303.900008      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":29.164857293,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":29.164882562,"data":"I0000 00:00:1796336303.900008      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":29.164887627,"data":"\n"}
+,{"stream_name":"stderr","time":29.164891022,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":29.164894538,"data":"I0000 00:00:1796336303.900008      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":32.962953082,"data":"tensorboard_logdir /kaggle/working/clear_feat_longrun/tb\n"}
+,{"stream_name":"stdout","time":33.042084455,"data":"wrote short_reno_gate_entry.py sha256 8b43e44ddbeeae87\n"}
+,{"stream_name":"stdout","time":33.042112643,"data":"wrote clear_feat_wins_entry.py sha256 2940e6cc1eee16db\n"}
+,{"stream_name":"stdout","time":33.04211785,"data":"wrote reno_teacher.py sha256 41ea9d7aec57d8b9\n"}
+,{"stream_name":"stdout","time":33.042121848,"data":"wrote sequential_reward_grad.py sha256 0292f89e4ac7df38\n"}
+,{"stream_name":"stdout","time":33.042125808,"data":"wrote requirements-kaggle.txt sha256 25d7bda06a8dc5da\n"}
+,{"stream_name":"stdout","time":33.042129666,"data":"wrote kernel-metadata.json sha256 8dbd42274128a56c\n"}
+,{"stream_name":"stdout","time":33.0421335,"data":"n_embedded 6 meta /kaggle/working/kernel-metadata.json\n"}
+,{"stream_name":"stdout","time":33.063363841,"data":"n_completed 0 rounds 0\n"}
+,{"stream_name":"stdout","time":33.684239469,"data":"cuda True Tesla T4\n"}
+,{"stream_name":"stdout","time":39.309117506,"data":"wrote /kaggle/working/clear_feat_longrun/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":39.311791645,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":39.312697539,"data":"+ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1\n"}
+,{"stream_name":"stdout","time":41.195844783,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+,{"stream_name":"stdout","time":81.783794829,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":81.783827006,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783833662,"data":"a2a-sdk 1.3.1 requires protobuf\u003e=5.29.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783840741,"data":"onnx 1.23.2 requires protobuf\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783847881,"data":"google-cloud-texttospeech 2.38.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783854013,"data":"google-cloud-vision 3.16.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783860039,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 0.29.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783865876,"data":"google-cloud-videointelligence 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.78387244,"data":"grpc-google-iam-v1 0.14.6 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783877734,"data":"google-cloud-functions 1.25.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783883428,"data":"google-cloud-bigquery-connection 1.23.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783888637,"data":"grpcio-status 1.84.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783893705,"data":"tensorflow 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783898818,"data":"grain 0.2.18 requires protobuf\u003e=5.28.3, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783903742,"data":"google-cloud-dataproc 5.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783908832,"data":"google-cloud-language 2.22.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.78391391,"data":"wandb 0.28.1 requires protobuf!=5.28.0,!=5.29.0,\u003c8,\u003e=5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783928992,"data":"googleapis-common-protos 1.76.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783951727,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783956634,"data":"tensorboard 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783961311,"data":"google-cloud-firestore 2.34.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783966081,"data":"google-cloud-monitoring 2.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783970823,"data":"proto-plus 1.29.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783975454,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.29.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783979624,"data":"google-cloud-datastore 2.27.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783983616,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.29.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783987529,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783991581,"data":"google-cloud-storage-control 1.17.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783995651,"data":"google-cloud-translate 3.28.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.783999848,"data":"google-cloud-spanner 3.71.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.784003871,"data":"google-api-core 2.30.3 requires protobuf\u003c8.0.0,\u003e=4.25.8, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.784007845,"data":"google-cloud-resource-manager 1.19.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.784012018,"data":"tensorflow-metadata 1.21.0 requires protobuf\u003e=4.25.2; python_version \u003e= \"3.11\", but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":81.784016308,"data":"+ /usr/bin/python3 -m pip install --quiet --no-deps image-reward==1.5\n"}
+,{"stream_name":"stdout","time":82.789158122,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+,{"stream_name":"stdout","time":84.45624054,"data":"+ git clone --no-checkout https://github.com/plutonium-239/memsave_torch.git /kaggle/working/memsave_source\n"}
+,{"stream_name":"stdout","time":85.331619809,"data":"Cloning into '/kaggle/working/memsave_source'...\n"}
+,{"stream_name":"stdout","time":85.331647968,"data":"+ git -C /kaggle/working/memsave_source checkout --detach 154f88c432c3c7db404d1e96aaad421f168b503a\n"}
+,{"stream_name":"stdout","time":85.445052136,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stdout","time":85.445084455,"data":"memsave_dropout_source_patch {\"path\": \"/kaggle/working/memsave_source/memsave_torch/nn/Dropout.py\", \"replacements\": 1, \"sha256\": \"eca33911930fc23d7232cf4a0665b6cdf6c9e1753df6d178a546b3f93b0f8abc\"}\n"}
+,{"stream_name":"stdout","time":85.445974533,"data":"memsave_conv_dtype_source_patch {\"path\": \"/kaggle/working/memsave_source/memsave_torch/nn/functional/Conv.py\", \"sha256\": \"6085148ad414cb908c853de8ae2820519634978734d60ebdfcf8864b05dce2a2\", \"has_dtype_cast\": true}\n"}
+,{"stream_name":"stdout","time":85.447655996,"data":"memsave_zeros_dtype_source_patch {\"memsave_torch/nn/functional/MaxPool.py\": {\"sha256\": \"87f92abe3c49ca7eaf39bcd70f8578428074ce759d3aae2ba346d057bf963be9\", \"patched_zeros\": true, \"has_ctx_dtype\": true}, \"memsave_torch/nn/functional/BatchNorm.py\": {\"sha256\": \"afe83f4caaeeb97bb76577f32d4cfef991f60518635a835b2547a4e8f1f27d10\", \"patched_zeros\": true, \"has_ctx_dtype\": true}}\n"}
+,{"stream_name":"stdout","time":85.448439261,"data":"+ /usr/bin/python3 -m pip install --quiet /kaggle/working/memsave_source\n"}
+,{"stream_name":"stdout","time":89.515317234,"data":"memsave_dropout_smoke {\"ok\": true, \"p\": 0.5, \"eval_identity\": true}\n"}
+,{"stream_name":"stdout","time":89.515349171,"data":"memsave_conv_dtype_monkeypatch_ok\n"}
+,{"stream_name":"stdout","time":89.515999948,"data":"memsave_zeros_dtype_monkeypatch_ok\n"}
+,{"stream_name":"stdout","time":89.516855957,"data":"+ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1\n"}
+,{"stream_name":"stdout","time":91.83582547,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+,{"stream_name":"stdout","time":105.566523942,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n"}
+,{"stream_name":"stdout","time":105.566606489,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":105.566610244,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":105.566613221,"data":"I0000 00:00:1796336373.871643     263 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":105.566616265,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+,{"stream_name":"stdout","time":105.566619094,"data":"transformers_autoprocessor_ok \u003cclass 'transformers.models.auto.processing_auto.AutoProcessor'\u003e\n"}
+,{"stream_name":"stdout","time":105.616696904,"data":"+ git clone --no-checkout https://github.com/ExplainableML/ReNO.git /kaggle/working/reno\n"}
+,{"stream_name":"stdout","time":106.1410782,"data":"Cloning into '/kaggle/working/reno'...\n"}
+,{"stream_name":"stdout","time":106.14110435,"data":"+ git -C /kaggle/working/reno checkout --detach bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb\n"}
+,{"stream_name":"stdout","time":106.342734415,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stderr","time":106.852846577,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n"}
+,{"stream_name":"stderr","time":106.852874518,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":106.852879909,"data":"\n"}
+,{"stream_name":"stderr","time":106.852883899,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n"}
+,{"stream_name":"stderr","time":106.85290951,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":110.551500892,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n"}
+,{"stream_name":"stderr","time":110.551529874,"data":"  strip = re.compile(\"([^-_a-zA-Z0-9!@#%\u0026=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\\u003c\\\u003e\\\\]+|[^\\s]+)\")\n"}
+,{"stream_name":"stderr","time":110.551536967,"data":"/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n"}
+,{"stream_name":"stderr","time":110.551540971,"data":"  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n"}
+,{"stream_name":"stderr","time":110.551544904,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n"}
+,{"stream_name":"stderr","time":110.551549176,"data":"  if prompt[-1] is not ' ':\n"}
+,{"stream_name":"stderr","time":110.551552899,"data":"\n"}
+,{"stream_name":"stderr","time":110.551556336,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n"}
+,{"stream_name":"stderr","time":110.55155985,"data":"  strip = re.compile(\"([^-_a-zA-Z0-9!@#%\u0026=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\\u003c\\\u003e\\\\]+|[^\\s]+)\")\n"}
+,{"stream_name":"stderr","time":110.551564352,"data":"/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n"}
+,{"stream_name":"stderr","time":110.551568169,"data":"  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n"}
+,{"stream_name":"stderr","time":110.551571671,"data":"/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n"}
+,{"stream_name":"stderr","time":110.551575497,"data":"  if prompt[-1] is not ' ':\n"}
+,{"stream_name":"stderr","time":112.874835934,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":112.874864322,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":112.874870667,"data":"\n"}
+,{"stream_name":"stderr","time":112.874874957,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":112.874879655,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":113.164755618,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":113.164792933,"data":"  from pkg_resources import packaging\n"}
+,{"stream_name":"stderr","time":113.164798465,"data":"\n"}
+,{"stream_name":"stderr","time":113.164802647,"data":"/usr/local/lib/python3.13/dist-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":113.164819915,"data":"  from pkg_resources import packaging\n"}
+,{"stream_name":"stderr","time":124.024672592,"data":"You have disabled the safety checker for \u003cclass 'models.RewardStableDiffusion.RewardStableDiffusion'\u003e by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"}
+,{"stream_name":"stderr","time":124.024848801,"data":"\n"}
+,{"stream_name":"stderr","time":124.024855102,"data":"You have disabled the safety checker for \u003cclass 'models.RewardStableDiffusion.RewardStableDiffusion'\u003e by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"}
+,{"stream_name":"stderr","time":134.059404021,"data":"INFO:root:Loaded ViT-H-14 model config.\n"}
+,{"stream_name":"stderr","time":134.059438724,"data":"\n"}
+,{"stream_name":"stderr","time":134.059442896,"data":"INFO:root:Loaded ViT-H-14 model config.\n"}
+,{"stream_name":"stderr","time":171.224072368,"data":"INFO:root:Loading pretrained ViT-H-14 weights (laion2B-s32B-b79K).\n"}
+,{"stream_name":"stderr","time":171.224115817,"data":"\n"}
+,{"stream_name":"stderr","time":171.224122488,"data":"INFO:root:Loading pretrained ViT-H-14 weights (laion2B-s32B-b79K).\n"}
+,{"stream_name":"stdout","time":207.531416866,"data":"load checkpoint from /kaggle/tmp/riml-hf-cache/ImageReward.pt\n"}
+,{"stream_name":"stdout","time":217.98235085,"data":"checkpoint loaded\n"}
+,{"stream_name":"stdout","time":279.775067907,"data":"memsave_dropout_patched {\"remaining_memsave_dropout\": 0, \"replaced\": {\"clip\": 0, \"hps\": 0, \"image_reward\": 0, \"pickscore\": 0, \"text_encoder\": 0, \"unet\": 0, \"vae\": 0}}\n"}
+,{"stream_name":"stdout","time":285.904595246,"data":"dtype_smoke_vae_decode_ok torch.float16\n"}
+,{"stream_name":"stdout","time":287.461758894,"data":"dtype_smoke_apply_backward_ok torch.float16\n"}
+,{"stream_name":"stdout","time":287.489948269,"data":"\n"}
+,{"stream_name":"stdout","time":287.489982617,"data":"=== [1/15] color_val:136 seed=35: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":338.372880419,"data":"\n"}
+,{"stream_name":"stdout","time":338.372920121,"data":"=== [2/15] shape_val:83 seed=120: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":391.693697609,"data":"\n"}
+,{"stream_name":"stdout","time":391.693749906,"data":"=== [3/15] shape_val:181 seed=86: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":444.055028053,"data":"\n"}
+,{"stream_name":"stdout","time":444.055058848,"data":"=== [4/15] color_val:134 seed=18: a yellow book and a red vase ===\n"}
+,{"stream_name":"stdout","time":496.201633215,"data":"\n"}
+,{"stream_name":"stdout","time":496.201668375,"data":"=== [5/15] texture_val:72 seed=239: a rubber tire and a plastic bottle ===\n"}
+,{"stream_name":"stdout","time":548.354244332,"data":"\n"}
+,{"stream_name":"stdout","time":548.354288766,"data":"=== [6/15] texture_val:132 seed=171: a rubber tire and a fluffy rug ===\n"}
+,{"stream_name":"stdout","time":601.119119726,"data":"\n"}
+,{"stream_name":"stdout","time":601.119166493,"data":"=== [7/15] shape_val:297 seed=103: The big elephant and the small mouse made an unlikely pair. ===\n"}
+,{"stream_name":"stdout","time":654.489879671,"data":"\n"}
+,{"stream_name":"stdout","time":654.489922322,"data":"=== required-noun multiseed extras K=4 ===\n"}
+,{"stream_name":"stdout","time":654.491193162,"data":"\n"}
+,{"stream_name":"stdout","time":654.491209352,"data":"=== multiseed color_val:136 c1 seed=20035: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":708.265277315,"data":"\n"}
+,{"stream_name":"stdout","time":708.265320125,"data":"=== multiseed color_val:136 c2 seed=30035: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":761.490294813,"data":"\n"}
+,{"stream_name":"stdout","time":761.490330667,"data":"=== multiseed color_val:136 c3 seed=40035: a brown bird and a blue bear ===\n"}
+,{"stream_name":"stdout","time":814.717597538,"data":"\n"}
+,{"stream_name":"stdout","time":814.717645527,"data":"=== multiseed shape_val:83 c1 seed=20120: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":868.284556297,"data":"\n"}
+,{"stream_name":"stdout","time":868.284595335,"data":"=== multiseed shape_val:83 c2 seed=30120: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":921.77030997,"data":"\n"}
+,{"stream_name":"stdout","time":921.770347223,"data":"=== multiseed shape_val:83 c3 seed=40120: a round cookie and a square tin ===\n"}
+,{"stream_name":"stdout","time":975.483991712,"data":"\n"}
+,{"stream_name":"stdout","time":975.484048233,"data":"=== multiseed shape_val:181 c1 seed=20086: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":1028.474052533,"data":"\n"}
+,{"stream_name":"stdout","time":1028.474084467,"data":"=== multiseed shape_val:181 c2 seed=30086: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":1081.172533992,"data":"\n"}
+,{"stream_name":"stdout","time":1081.172571204,"data":"=== multiseed shape_val:181 c3 seed=40086: a pyramidal mountain and a separate conical erupting volcano with a crater ===\n"}
+,{"stream_name":"stdout","time":1133.685457522,"data":"{\n"}
+,{"stream_name":"stdout","time":1133.685491318,"data":"  \"status\": \"cuda_complete\",\n"}
+,{"stream_name":"stdout","time":1133.685497559,"data":"  \"n_ok\": 7,\n"}
+,{"stream_name":"stdout","time":1133.68550246,"data":"  \"n_failed\": 0,\n"}
+,{"stream_name":"stdout","time":1133.685507322,"data":"  \"equal_cat_scored\": false\n"}
+,{"stream_name":"stdout","time":1133.685511728,"data":"}\n"}
+,{"stream_name":"stdout","time":1133.692168295,"data":"baseline_finished\n"}
+,{"stream_name":"stdout","time":1133.696543132,"data":"{\"ts\": \"2026-12-03T22:36:48.698788+00:00\", \"event\": \"baseline_done\", \"remaining_h\": 9.6875525186825, \"disk_free_gb\": 19.46, \"ok\": true, \"consecutive_fails\": 0}\n"}
+,{"stream_name":"stdout","time":1133.741614044,"data":"=== round 1 remaining_h=9.69 fails=0 ===\n"}
+,{"stream_name":"stdout","time":1133.888279131,"data":"wrote /kaggle/working/clear_feat_longrun/round_01/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":1133.889384341,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":1133.890191052,"data":"+ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1\n"}
+,{"stream_name":"stdout","time":1135.22272397,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+,{"stream_name":"stdout","time":1137.505589156,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":1137.505622665,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.50562942,"data":"a2a-sdk 1.3.1 requires protobuf\u003e=5.29.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505634494,"data":"onnx 1.23.2 requires protobuf\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505639192,"data":"google-cloud-texttospeech 2.38.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505644315,"data":"google-cloud-vision 3.16.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505649706,"data":"google-cloud-videointelligence 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505654515,"data":"grpc-google-iam-v1 0.14.6 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505659445,"data":"google-cloud-functions 1.25.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505664207,"data":"google-cloud-bigquery-connection 1.23.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505669609,"data":"grpcio-status 1.84.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505674192,"data":"tensorflow 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505678749,"data":"grain 0.2.18 requires protobuf\u003e=5.28.3, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.50568388,"data":"google-cloud-dataproc 5.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505689508,"data":"google-cloud-language 2.22.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505694404,"data":"wandb 0.28.1 requires protobuf!=5.28.0,!=5.29.0,\u003c8,\u003e=5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505699183,"data":"googleapis-common-protos 1.76.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505704458,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505710829,"data":"tensorboard 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505716116,"data":"google-cloud-firestore 2.34.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505732182,"data":"google-cloud-monitoring 2.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505736011,"data":"proto-plus 1.29.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505740172,"data":"google-cloud-datastore 2.27.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505744314,"data":"google-cloud-storage-control 1.17.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505747734,"data":"google-cloud-translate 3.28.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505751404,"data":"google-cloud-spanner 3.71.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.50575545,"data":"google-api-core 2.30.3 requires protobuf\u003c8.0.0,\u003e=4.25.8, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505759063,"data":"google-cloud-resource-manager 1.19.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505763693,"data":"tensorflow-metadata 1.21.0 requires protobuf\u003e=4.25.2; python_version \u003e= \"3.11\", but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1137.505768033,"data":"+ /usr/bin/python3 -m pip install --quiet --no-deps image-reward==1.5\n"}
+,{"stream_name":"stdout","time":1138.084278777,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+,{"stream_name":"stdout","time":1139.782915237,"data":"+ git clone --no-checkout https://github.com/plutonium-239/memsave_torch.git /kaggle/working/clear_feat_longrun/memsave_source\n"}
+,{"stream_name":"stdout","time":1140.455435842,"data":"Cloning into '/kaggle/working/clear_feat_longrun/memsave_source'...\n"}
+,{"stream_name":"stdout","time":1140.455464409,"data":"+ git -C /kaggle/working/clear_feat_longrun/memsave_source checkout --detach 154f88c432c3c7db404d1e96aaad421f168b503a\n"}
+,{"stream_name":"stdout","time":1140.566705907,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stdout","time":1140.566731221,"data":"memsave_dropout_source_patch {\"path\": \"/kaggle/working/clear_feat_longrun/memsave_source/memsave_torch/nn/Dropout.py\", \"replacements\": 1, \"sha256\": \"eca33911930fc23d7232cf4a0665b6cdf6c9e1753df6d178a546b3f93b0f8abc\"}\n"}
+,{"stream_name":"stdout","time":1140.567951046,"data":"memsave_conv_dtype_source_patch {\"path\": \"/kaggle/working/clear_feat_longrun/memsave_source/memsave_torch/nn/functional/Conv.py\", \"sha256\": \"6085148ad414cb908c853de8ae2820519634978734d60ebdfcf8864b05dce2a2\", \"has_dtype_cast\": true}\n"}
+,{"stream_name":"stdout","time":1140.569912733,"data":"memsave_zeros_dtype_source_patch {\"memsave_torch/nn/functional/MaxPool.py\": {\"sha256\": \"87f92abe3c49ca7eaf39bcd70f8578428074ce759d3aae2ba346d057bf963be9\", \"patched_zeros\": true, \"has_ctx_dtype\": true}, \"memsave_torch/nn/functional/BatchNorm.py\": {\"sha256\": \"afe83f4caaeeb97bb76577f32d4cfef991f60518635a835b2547a4e8f1f27d10\", \"patched_zeros\": true, \"has_ctx_dtype\": true}}\n"}
+,{"stream_name":"stdout","time":1140.570786472,"data":"+ /usr/bin/python3 -m pip install --quiet /kaggle/working/clear_feat_longrun/memsave_source\n"}
+,{"stream_name":"stdout","time":1144.500746125,"data":"memsave_dropout_smoke {\"ok\": true, \"p\": 0.5, \"eval_identity\": true}\n"}
+,{"stream_name":"stdout","time":1144.501792764,"data":"memsave_conv_dtype_monkeypatch_ok\n"}
+,{"stream_name":"stdout","time":1144.50269546,"data":"memsave_zeros_dtype_monkeypatch_ok\n"}
+,{"stream_name":"stdout","time":1144.503549808,"data":"+ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1\n"}
+,{"stream_name":"stdout","time":1146.825090348,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+,{"stream_name":"stdout","time":1160.906335551,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n"}
+,{"stream_name":"stdout","time":1160.906368291,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1160.906374818,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":1160.906381007,"data":"I0000 00:00:1796337429.530148     442 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":1160.906387286,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+,{"stream_name":"stdout","time":1160.906391467,"data":"transformers_autoprocessor_ok \u003cclass 'transformers.models.auto.processing_auto.AutoProcessor'\u003e\n"}
+,{"stream_name":"stdout","time":1160.906396662,"data":"+ git clone --no-checkout https://github.com/ExplainableML/ReNO.git /kaggle/working/clear_feat_longrun/reno\n"}
+,{"stream_name":"stdout","time":1161.421327029,"data":"Cloning into '/kaggle/working/clear_feat_longrun/reno'...\n"}
+,{"stream_name":"stdout","time":1161.421352587,"data":"+ git -C /kaggle/working/clear_feat_longrun/reno checkout --detach bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb\n"}
+,{"stream_name":"stdout","time":1161.620887534,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stdout","time":1163.490176199,"data":"{\"ts\": \"2026-12-03T22:37:18.495664+00:00\", \"event\": \"round_done\", \"remaining_h\": 9.679275606740834, \"disk_free_gb\": 19.43, \"round\": 1, \"consecutive_fails\": 1}\n"}
+,{"stream_name":"stdout","time":1163.497899001,"data":"=== round 2 remaining_h=9.68 fails=1 ===\n"}
+,{"stream_name":"stdout","time":1163.640152437,"data":"wrote /kaggle/working/clear_feat_longrun/round_02/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":1163.641078069,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":1163.642131469,"data":"+ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1\n"}
+,{"stream_name":"stdout","time":1164.726838449,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+,{"stream_name":"stdout","time":1166.986009695,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":1166.986047511,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986054732,"data":"a2a-sdk 1.3.1 requires protobuf\u003e=5.29.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986069717,"data":"onnx 1.23.2 requires protobuf\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986074537,"data":"google-cloud-texttospeech 2.38.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986079377,"data":"google-cloud-vision 3.16.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986083905,"data":"google-cloud-videointelligence 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986088081,"data":"grpc-google-iam-v1 0.14.6 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986092238,"data":"google-cloud-functions 1.25.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986096569,"data":"google-cloud-bigquery-connection 1.23.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986100969,"data":"grpcio-status 1.84.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986105387,"data":"tensorflow 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986109301,"data":"grain 0.2.18 requires protobuf\u003e=5.28.3, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986113877,"data":"google-cloud-dataproc 5.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986118195,"data":"google-cloud-language 2.22.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986121871,"data":"wandb 0.28.1 requires protobuf!=5.28.0,!=5.29.0,\u003c8,\u003e=5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986125425,"data":"googleapis-common-protos 1.76.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986130032,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986136719,"data":"tensorboard 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986142245,"data":"google-cloud-firestore 2.34.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.9861471,"data":"google-cloud-monitoring 2.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986151437,"data":"proto-plus 1.29.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986154973,"data":"google-cloud-datastore 2.27.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986159043,"data":"google-cloud-storage-control 1.17.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986167651,"data":"google-cloud-translate 3.28.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986171583,"data":"google-cloud-spanner 3.71.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986175472,"data":"google-api-core 2.30.3 requires protobuf\u003c8.0.0,\u003e=4.25.8, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986179459,"data":"google-cloud-resource-manager 1.19.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.98618362,"data":"tensorflow-metadata 1.21.0 requires protobuf\u003e=4.25.2; python_version \u003e= \"3.11\", but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1166.986187911,"data":"+ /usr/bin/python3 -m pip install --quiet --no-deps image-reward==1.5\n"}
+,{"stream_name":"stdout","time":1167.581461231,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+,{"stream_name":"stdout","time":1169.305807624,"data":"+ git clone --no-checkout https://github.com/plutonium-239/memsave_torch.git /kaggle/working/clear_feat_longrun/memsave_source\n"}
+,{"stream_name":"stdout","time":1169.919514567,"data":"Cloning into '/kaggle/working/clear_feat_longrun/memsave_source'...\n"}
+,{"stream_name":"stdout","time":1169.919547218,"data":"+ git -C /kaggle/working/clear_feat_longrun/memsave_source checkout --detach 154f88c432c3c7db404d1e96aaad421f168b503a\n"}
+,{"stream_name":"stdout","time":1170.03436566,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stdout","time":1170.034393948,"data":"memsave_dropout_source_patch {\"path\": \"/kaggle/working/clear_feat_longrun/memsave_source/memsave_torch/nn/Dropout.py\", \"replacements\": 1, \"sha256\": \"eca33911930fc23d7232cf4a0665b6cdf6c9e1753df6d178a546b3f93b0f8abc\"}\n"}
+,{"stream_name":"stdout","time":1170.034459838,"data":"memsave_conv_dtype_source_patch {\"path\": \"/kaggle/working/clear_feat_longrun/memsave_source/memsave_torch/nn/functional/Conv.py\", \"sha256\": \"6085148ad414cb908c853de8ae2820519634978734d60ebdfcf8864b05dce2a2\", \"has_dtype_cast\": true}\n"}
+,{"stream_name":"stdout","time":1170.036510072,"data":"memsave_zeros_dtype_source_patch {\"memsave_torch/nn/functional/MaxPool.py\": {\"sha256\": \"87f92abe3c49ca7eaf39bcd70f8578428074ce759d3aae2ba346d057bf963be9\", \"patched_zeros\": true, \"has_ctx_dtype\": true}, \"memsave_torch/nn/functional/BatchNorm.py\": {\"sha256\": \"afe83f4caaeeb97bb76577f32d4cfef991f60518635a835b2547a4e8f1f27d10\", \"patched_zeros\": true, \"has_ctx_dtype\": true}}\n"}
+,{"stream_name":"stdout","time":1170.037082894,"data":"+ /usr/bin/python3 -m pip install --quiet /kaggle/working/clear_feat_longrun/memsave_source\n"}
+,{"stream_name":"stdout","time":1173.93045613,"data":"memsave_dropout_smoke {\"ok\": true, \"p\": 0.5, \"eval_identity\": true}\n"}
+,{"stream_name":"stdout","time":1173.931672644,"data":"memsave_conv_dtype_monkeypatch_ok\n"}
+,{"stream_name":"stdout","time":1173.93261055,"data":"memsave_zeros_dtype_monkeypatch_ok\n"}
+,{"stream_name":"stdout","time":1173.933331747,"data":"+ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1\n"}
+,{"stream_name":"stdout","time":1176.29438563,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+,{"stream_name":"stdout","time":1186.697720779,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n"}
+,{"stream_name":"stdout","time":1186.697762955,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1186.697767519,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":1186.697771143,"data":"I0000 00:00:1796337457.813737     609 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":1186.697774983,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+,{"stream_name":"stdout","time":1186.697780178,"data":"transformers_autoprocessor_ok \u003cclass 'transformers.models.auto.processing_auto.AutoProcessor'\u003e\n"}
+,{"stream_name":"stdout","time":1186.697787377,"data":"+ git clone --no-checkout https://github.com/ExplainableML/ReNO.git /kaggle/working/clear_feat_longrun/reno\n"}
+,{"stream_name":"stdout","time":1187.181261222,"data":"Cloning into '/kaggle/working/clear_feat_longrun/reno'...\n"}
+,{"stream_name":"stdout","time":1187.181290087,"data":"+ git -C /kaggle/working/clear_feat_longrun/reno checkout --detach bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb\n"}
+,{"stream_name":"stdout","time":1187.381976982,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stdout","time":1191.248691938,"data":"{\"ts\": \"2026-12-03T22:37:46.253711+00:00\", \"event\": \"round_done\", \"remaining_h\": 9.671565037770556, \"disk_free_gb\": 19.43, \"round\": 2, \"consecutive_fails\": 2}\n"}
+,{"stream_name":"stdout","time":1191.256172792,"data":"=== round 3 remaining_h=9.67 fails=2 ===\n"}
+,{"stream_name":"stdout","time":1191.400606115,"data":"wrote /kaggle/working/clear_feat_longrun/round_03/plan.json cuda=True\n"}
+,{"stream_name":"stdout","time":1191.401431183,"data":"hf_cache_dir /kaggle/tmp/riml-hf-cache\n"}
+,{"stream_name":"stdout","time":1191.402184483,"data":"+ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1\n"}
+,{"stream_name":"stdout","time":1192.49076805,"data":"+ /usr/bin/python3 -m pip install --quiet diffusers==0.32.2 transformers==4.49.0 tokenizers==0.21.1 accelerate==1.3.0 huggingface-hub==0.29.3 safetensors==0.5.3 hpsv2==1.2.0 openai-clip==1.0.1 ftfy==6.3.1 regex\u003e=2024.0.0 fairscale==0.4.13\n"}
+,{"stream_name":"stdout","time":1194.756159542,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":1194.756192336,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756199018,"data":"a2a-sdk 1.3.1 requires protobuf\u003e=5.29.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756203969,"data":"onnx 1.23.2 requires protobuf\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756208776,"data":"google-cloud-texttospeech 2.38.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756213813,"data":"google-cloud-vision 3.16.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756218574,"data":"google-cloud-videointelligence 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.75622304,"data":"grpc-google-iam-v1 0.14.6 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756258103,"data":"google-cloud-functions 1.25.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756266357,"data":"google-cloud-bigquery-connection 1.23.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756270866,"data":"grpcio-status 1.84.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756275176,"data":"tensorflow 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756279463,"data":"grain 0.2.18 requires protobuf\u003e=5.28.3, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756283669,"data":"google-cloud-dataproc 5.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.75628806,"data":"google-cloud-language 2.22.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756292963,"data":"wandb 0.28.1 requires protobuf!=5.28.0,!=5.29.0,\u003c8,\u003e=5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756297363,"data":"googleapis-common-protos 1.76.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756302051,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756308894,"data":"tensorboard 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756313222,"data":"google-cloud-firestore 2.34.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756317583,"data":"google-cloud-monitoring 2.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756321818,"data":"proto-plus 1.29.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756326125,"data":"google-cloud-datastore 2.27.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756330489,"data":"google-cloud-storage-control 1.17.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756334837,"data":"google-cloud-translate 3.28.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756339291,"data":"google-cloud-spanner 3.71.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756343624,"data":"google-api-core 2.30.3 requires protobuf\u003c8.0.0,\u003e=4.25.8, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756348391,"data":"google-cloud-resource-manager 1.19.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.75635295,"data":"tensorflow-metadata 1.21.0 requires protobuf\u003e=4.25.2; python_version \u003e= \"3.11\", but you have protobuf 3.20.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1194.756362915,"data":"+ /usr/bin/python3 -m pip install --quiet --no-deps image-reward==1.5\n"}
+,{"stream_name":"stdout","time":1195.328104788,"data":"+ /usr/bin/python3 -m pip install --quiet openai-clip==1.0.1 ftfy==6.3.1 regex fairscale==0.4.13\n"}
+,{"stream_name":"stdout","time":1197.037164554,"data":"+ git clone --no-checkout https://github.com/plutonium-239/memsave_torch.git /kaggle/working/clear_feat_longrun/memsave_source\n"}
+,{"stream_name":"stdout","time":1197.613128972,"data":"Cloning into '/kaggle/working/clear_feat_longrun/memsave_source'...\n"}
+,{"stream_name":"stdout","time":1197.613156687,"data":"+ git -C /kaggle/working/clear_feat_longrun/memsave_source checkout --detach 154f88c432c3c7db404d1e96aaad421f168b503a\n"}
+,{"stream_name":"stdout","time":1197.720891312,"data":"HEAD is now at 154f88c readme,docs: add pytorch issue info and a note\n"}
+,{"stream_name":"stdout","time":1197.720919364,"data":"memsave_dropout_source_patch {\"path\": \"/kaggle/working/clear_feat_longrun/memsave_source/memsave_torch/nn/Dropout.py\", \"replacements\": 1, \"sha256\": \"eca33911930fc23d7232cf4a0665b6cdf6c9e1753df6d178a546b3f93b0f8abc\"}\n"}
+,{"stream_name":"stdout","time":1197.722463766,"data":"memsave_conv_dtype_source_patch {\"path\": \"/kaggle/working/clear_feat_longrun/memsave_source/memsave_torch/nn/functional/Conv.py\", \"sha256\": \"6085148ad414cb908c853de8ae2820519634978734d60ebdfcf8864b05dce2a2\", \"has_dtype_cast\": true}\n"}
+,{"stream_name":"stdout","time":1197.724260823,"data":"memsave_zeros_dtype_source_patch {\"memsave_torch/nn/functional/MaxPool.py\": {\"sha256\": \"87f92abe3c49ca7eaf39bcd70f8578428074ce759d3aae2ba346d057bf963be9\", \"patched_zeros\": true, \"has_ctx_dtype\": true}, \"memsave_torch/nn/functional/BatchNorm.py\": {\"sha256\": \"afe83f4caaeeb97bb76577f32d4cfef991f60518635a835b2547a4e8f1f27d10\", \"patched_zeros\": true, \"has_ctx_dtype\": true}}\n"}
+,{"stream_name":"stdout","time":1197.72503267,"data":"+ /usr/bin/python3 -m pip install --quiet /kaggle/working/clear_feat_longrun/memsave_source\n"}
+,{"stream_name":"stdout","time":1201.545321549,"data":"memsave_dropout_smoke {\"ok\": true, \"p\": 0.5, \"eval_identity\": true}\n"}
+,{"stream_name":"stdout","time":1201.54829436,"data":"memsave_conv_dtype_monkeypatch_ok\n"}
+,{"stream_name":"stdout","time":1201.548323153,"data":"memsave_zeros_dtype_monkeypatch_ok\n"}
+,{"stream_name":"stdout","time":1201.548328697,"data":"+ /usr/bin/python3 -m pip install --quiet --upgrade --force-reinstall --no-deps protobuf==6.31.1\n"}
+,{"stream_name":"stdout","time":1203.821170509,"data":"+ /usr/bin/python3 -c from google.protobuf import runtime_version; import google.protobuf as p; from transformers import AutoProcessor; print('protobuf_runtime_ok', p.__version__, runtime_version.__file__); print('transformers_autoprocessor_ok', AutoProcessor)\n"}
+,{"stream_name":"stdout","time":1214.162003976,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n"}
+,{"stream_name":"stdout","time":1214.162042489,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1214.162055115,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":1214.162062511,"data":"I0000 00:00:1796337485.205418     776 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":1214.162068605,"data":"protobuf_runtime_ok 6.31.1 /usr/local/lib/python3.13/dist-packages/google/protobuf/runtime_version.py\n"}
+,{"stream_name":"stdout","time":1214.162075068,"data":"transformers_autoprocessor_ok \u003cclass 'transformers.models.auto.processing_auto.AutoProcessor'\u003e\n"}
+,{"stream_name":"stdout","time":1214.162092114,"data":"+ git clone --no-checkout https://github.com/ExplainableML/ReNO.git /kaggle/working/clear_feat_longrun/reno\n"}
+,{"stream_name":"stdout","time":1214.677591731,"data":"Cloning into '/kaggle/working/clear_feat_longrun/reno'...\n"}
+,{"stream_name":"stdout","time":1214.677621283,"data":"+ git -C /kaggle/working/clear_feat_longrun/reno checkout --detach bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb\n"}
+,{"stream_name":"stdout","time":1214.878407011,"data":"HEAD is now at bd6f6ac Update aesthetic.py\n"}
+,{"stream_name":"stdout","time":1222.744789335,"data":"{\"ts\": \"2026-12-03T22:38:17.749926+00:00\", \"event\": \"round_done\", \"remaining_h\": 9.662816088993333, \"disk_free_gb\": 19.43, \"round\": 3, \"consecutive_fails\": 3}\n"}
+,{"stream_name":"stdout","time":1222.746351474,"data":"rounds_done 3 consecutive_fails 3 remaining_h 9.662815559824445\n"}
+,{"stream_name":"stdout","time":1222.746382544,"data":"STOP: failure budget exhausted — leaving partial checkpoints for download\n"}
+,{"stream_name":"stdout","time":1223.900757293,"data":"wrote /kaggle/working/clear_feat_longrun/REPORT.md n_samples 12\n"}
+,{"stream_name":"stdout","time":1223.943344885,"data":"{\"ts\": \"2026-12-03T22:38:18.948897+00:00\", \"event\": \"final_checkpoint\", \"remaining_h\": 9.662483044290278, \"disk_free_gb\": 19.43, \"rounds\": 3, \"fails\": 3}\n"}
+,{"stream_name":"stdout","time":1223.945121756,"data":"{\n"}
+,{"stream_name":"stdout","time":1223.945144596,"data":"  \"schema\": \"clear-feat-ckpt-v2\",\n"}
+,{"stream_name":"stdout","time":1223.945170553,"data":"  \"rounds\": 3,\n"}
+,{"stream_name":"stdout","time":1223.945175107,"data":"  \"consecutive_fails\": 3,\n"}
+,{"stream_name":"stdout","time":1223.945178833,"data":"  \"not_equal_cat_blip\": true,\n"}
+,{"stream_name":"stdout","time":1223.945183014,"data":"  \"finished_at\": \"2026-12-03T22:38:18.947098+00:00\",\n"}
+,{"stream_name":"stdout","time":1223.945187539,"data":"  \"remaining_seconds\": 34784.940710712006\n"}
+,{"stream_name":"stdout","time":1223.945191525,"data":"}\n"}
+,{"stream_name":"stdout","time":1223.945195072,"data":"DOWNLOAD: clear_feat_longrun/ (REPORT, figures, scores, images, checkpoints)\n"}
+,{"stream_name":"stdout","time":1223.945198903,"data":"OPTIONAL: New Dataset from ckpt_upload/ or set RIML_ENABLE_DATASET_VERSION=1\n"}
+,{"stream_name":"stderr","time":1230.225910541,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1230.225945131,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1230.372549645,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1230.372575105,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1231.221903443,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1231.36839432,"data":"[NbConvertApp] Writing 584048 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1234.007886939,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1234.635158082,"data":"[NbConvertApp] Writing 825703 bytes to __results__.html\n"}
+]

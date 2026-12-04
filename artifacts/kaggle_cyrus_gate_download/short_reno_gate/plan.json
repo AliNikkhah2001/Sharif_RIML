@@ -1,0 +1,372 @@
+{
+  "schema": "short-reno-gate-kaggle-plan-v1",
+  "ts": "2026-12-03T19:50:51.374446+00:00",
+  "pushed": false,
+  "gpu_path_executed": false,
+  "held_out_vqa": false,
+  "equal_cat_scored": false,
+  "clears_random_0_6135": false,
+  "equal_cat_random": 0.6135,
+  "equal_cat_teacher": 0.7427,
+  "not_sufficient_for_equal_cat": "Phase A is 15 prompts x 1 seed (plus optional REQUIRED_NOUN multiseed extras via RIML_GATE_MULTISEED_K). Equal-cat is the mean of three category means, each over 5 prompts x 12 seeds. Do not compare these scores to 0.6135.",
+  "multiseed_k_env": "RIML_GATE_MULTISEED_K",
+  "multiseed_k_default": 1,
+  "multiseed_k_recommended_for_required_nouns": 4,
+  "multiseed_note": "When RIML_GATE_MULTISEED_K>1, after the baseline 15 trajectories the kernel runs (K-1) extra joint 50-pt seeds for REQUIRED_NOUN_IDS only and writes multiseed_candidates.json + ms_* PNGs for post-download noun-min/BLIP pick.",
+  "status": "cuda_ready",
+  "cuda": true,
+  "kernel_id": "alinikkhah2001/reno-short-multireward-gate-v1",
+  "do_not_push_while_gpu_remaining_is_0": true,
+  "do_not_push_before": "2026-12-05T00:00:00",
+  "push_command": "artifacts/kaggle_accounts/kaggle_as.sh primary kernels push -p notebooks/kaggle_short_reno_gate",
+  "not_this_kernel": "alinikkhah2001/reno-short-tto-priority-v1 is ImageReward-only Adam and is not this screen",
+  "call": "reno_teacher.run_trajectory(..., mode='joint', n_points=50)",
+  "best_latent_selection": {
+    "objective": "argmin of weighted_reward_loss",
+    "formula": "HPS*5 + ImageReward*1 + CLIP*1 + PickScore*0.05",
+    "weights": {
+      "HPS": 5.0,
+      "ImageReward": 1.0,
+      "CLIP": 1.0,
+      "PickScore": 0.05
+    },
+    "regularizer_excluded": true,
+    "imagereward_only_is_logged_not_selected": true
+  },
+  "n_points": 50,
+  "updates": 49,
+  "mode": "joint",
+  "rewards": {
+    "HPS": 5.0,
+    "ImageReward": 1.0,
+    "CLIP": 1.0,
+    "PickScore": 0.05
+  },
+  "optimizer": {
+    "name": "SGD",
+    "lr": 5,
+    "momentum": 0.9,
+    "nesterov": true
+  },
+  "grad_clip": 0.1,
+  "regularizer_weight": 0.01,
+  "guidance_scale": 0.0,
+  "num_inference_steps": 1,
+  "resolution": 512,
+  "budget_rationale": {
+    "raised_from_n_points": 10,
+    "teacher_n_points": 50,
+    "teacher_updates": 49,
+    "why": "Landed color_val:281 teacher seed 4893686914086676541 is joint, 50 points, best index 43, and the PNG shows traffic-signal housings. Indices 0-9 never score that frame. The local 8-step ImageReward pair of the same prompt produced lanterns. The other four landed gate-prompt teachers select best indices 46, 48, 49, and 48.",
+    "teacher_png": "artifacts/gate_teacher_upper_bound_2026-12-01/color_val_281__4893686914086676541.png",
+    "read_notes": "artifacts/gate_teacher_upper_bound_2026-12-01/read_notes.json",
+    "settings_matched_to_teacher": {
+      "mode": "joint",
+      "optimizer": "SGD",
+      "lr": 5,
+      "momentum": 0.9,
+      "nesterov": true,
+      "grad_clip": 0.1,
+      "regularizer_weight": 0.01,
+      "guidance_scale": 0.0,
+      "num_inference_steps": 1,
+      "resolution": 512,
+      "rewards": {
+        "HPS": 5.0,
+        "ImageReward": 1.0,
+        "CLIP": 1.0,
+        "PickScore": 0.05
+      }
+    },
+    "t4_optimization_seconds": {
+      "n_pairs": 1667,
+      "p50": 72.127,
+      "p90": 74.281,
+      "max": 80.293
+    },
+    "phase_a_gpu_hours": {
+      "n_prompts": 15,
+      "hours_at_p50": 0.301,
+      "hours_at_p90": 0.31,
+      "hours_at_max": 0.335,
+      "excludes_model_load": true
+    }
+  },
+  "dtype": "float16",
+  "memsave": true,
+  "base_seed": 1,
+  "pipeline_seed": 2718,
+  "seed_list": [
+    {
+      "index": 0,
+      "prompt_id": "color_val:12",
+      "seed": 1,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 1,
+      "prompt_id": "color_val:134",
+      "seed": 18,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 2,
+      "prompt_id": "color_val:136",
+      "seed": 35,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 3,
+      "prompt_id": "color_val:193",
+      "seed": 52,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 4,
+      "prompt_id": "color_val:281",
+      "seed": 69,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 5,
+      "prompt_id": "shape_val:181",
+      "seed": 86,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 6,
+      "prompt_id": "shape_val:297",
+      "seed": 103,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 7,
+      "prompt_id": "shape_val:83",
+      "seed": 120,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 8,
+      "prompt_id": "shape_val:91",
+      "seed": 137,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 9,
+      "prompt_id": "shape_val:96",
+      "seed": 154,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 10,
+      "prompt_id": "texture_val:132",
+      "seed": 171,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 11,
+      "prompt_id": "texture_val:15",
+      "seed": 188,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 12,
+      "prompt_id": "texture_val:207",
+      "seed": 205,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 13,
+      "prompt_id": "texture_val:30",
+      "seed": 222,
+      "pipeline_seed": 2718
+    },
+    {
+      "index": 14,
+      "prompt_id": "texture_val:72",
+      "seed": 239,
+      "pipeline_seed": 2718
+    }
+  ],
+  "sd_turbo_revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "reno_commit": "bd6f6acfe369ee9c90e2c97c536113bdc1b6dcdb",
+  "gate_digest_sha256": "1baef4609b6c51f05305304f4d4c1e7453500ac7e3171d510f3ca9d447a4910a",
+  "machine_shape": "NvidiaTeslaT4",
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "wall_seconds": 32400,
+  "binding_nouns": {
+    "color_val:136": [
+      "bird"
+    ],
+    "shape_val:83": [
+      "square tin"
+    ],
+    "shape_val:181": [
+      "separate volcano"
+    ]
+  },
+  "scores_schema": "short-reno-gate-scores-v2",
+  "attribute_slots": {
+    "color_val:12": [
+      "red bear",
+      "brown book"
+    ],
+    "color_val:134": [
+      "yellow book",
+      "red vase"
+    ],
+    "color_val:136": [
+      "brown bird",
+      "blue bear"
+    ],
+    "color_val:193": [
+      "yellow leaf",
+      "green butterfly"
+    ],
+    "color_val:281": [
+      "yellow stoplights",
+      "snow covered street"
+    ],
+    "shape_val:181": [
+      "pyramidal mountain",
+      "conical volcano"
+    ],
+    "shape_val:297": [
+      "big elephant",
+      "small mouse"
+    ],
+    "shape_val:83": [
+      "round cookie",
+      "square tin"
+    ],
+    "shape_val:91": [
+      "big tiger",
+      "small kitten"
+    ],
+    "shape_val:96": [
+      "big elephant",
+      "small cricket"
+    ],
+    "texture_val:132": [
+      "rubber tire",
+      "fluffy rug"
+    ],
+    "texture_val:15": [
+      "leather wallet",
+      "glass window"
+    ],
+    "texture_val:207": [
+      "metallic bracelet",
+      "fabric jacket"
+    ],
+    "texture_val:30": [
+      "plastic container",
+      "glass jar"
+    ],
+    "texture_val:72": [
+      "rubber tire",
+      "plastic bottle"
+    ]
+  },
+  "pass_rule": "Human read of the 15 identity-vs-best PNGs. Phase A passes only if the prompts ImageReward left unbound gain the missing noun: bird in color_val:136, square tin in shape_val:83, separate volcano in shape_val:181. Weighted-loss or ImageReward delta alone is not a pass. phase_a_passed stays null in this file.",
+  "phase_a_passed": null,
+  "gate_prompts": [
+    {
+      "prompt_id": "color_val:12",
+      "category": "color",
+      "text": "a red bear and a brown book"
+    },
+    {
+      "prompt_id": "color_val:134",
+      "category": "color",
+      "text": "a yellow book and a red vase"
+    },
+    {
+      "prompt_id": "color_val:136",
+      "category": "color",
+      "text": "a brown bird and a blue bear"
+    },
+    {
+      "prompt_id": "color_val:193",
+      "category": "color",
+      "text": "a yellow leaf and a green butterfly"
+    },
+    {
+      "prompt_id": "color_val:281",
+      "category": "color",
+      "text": "Many stoplights flash yellow on a snow covered street."
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "category": "shape",
+      "text": "a pyramidal mountain and a conical volcano"
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "category": "shape",
+      "text": "The big elephant and the small mouse made an unlikely pair."
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "category": "shape",
+      "text": "a round cookie and a square tin"
+    },
+    {
+      "prompt_id": "shape_val:91",
+      "category": "shape",
+      "text": "a big tiger and a small kitten"
+    },
+    {
+      "prompt_id": "shape_val:96",
+      "category": "shape",
+      "text": "a big elephant and a small cricket"
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "category": "texture",
+      "text": "a rubber tire and a fluffy rug"
+    },
+    {
+      "prompt_id": "texture_val:15",
+      "category": "texture",
+      "text": "a leather wallet and a glass window"
+    },
+    {
+      "prompt_id": "texture_val:207",
+      "category": "texture",
+      "text": "a metallic bracelet and a fabric jacket"
+    },
+    {
+      "prompt_id": "texture_val:30",
+      "category": "texture",
+      "text": "a plastic container and a glass jar"
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "category": "texture",
+      "text": "a rubber tire and a plastic bottle"
+    }
+  ],
+  "artifacts": {
+    "plan": "plan.json",
+    "scores_schema": "scores_schema.json",
+    "selection_check": "selection_check.json",
+    "post_hoc_critique": "post_hoc_critique.json",
+    "scores": "scores.json",
+    "summary": "summary.json",
+    "images": "images/{index:02d}_identity.png and images/{index:02d}_best.png",
+    "latents": "images/{index:02d}_latents.pt (partial file written after each scored point)",
+    "failures": "failures.json"
+  },
+  "follow_on": "src/equal_cat_blip_vqa_followon.py consumes scores.json only after a visual pass, then the 12 manifest seeds",
+  "post_hoc_critique": {
+    "role": "post_hoc_critique_metadata",
+    "replaces_gate_prompts": false,
+    "used_as_generation_prompt": false,
+    "attached": false,
+    "n": 0,
+    "artifact": "post_hoc_critique.json"
+  }
+}

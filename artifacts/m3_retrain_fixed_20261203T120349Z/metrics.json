@@ -1,0 +1,159 @@
+{
+  "best_validation_mse": 0.36259884415271865,
+  "identity_validation_mse": 0.041105020640844106,
+  "gate": 0.08221004128168821,
+  "passed_gate": false,
+  "epochs": [
+    {
+      "epoch": 1,
+      "step": 360,
+      "train_loss_batch_mean": 0.4395789490909212,
+      "validation_mse": 1.2133450925414917,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 22.865293125010794
+    },
+    {
+      "epoch": 2,
+      "step": 720,
+      "train_loss_batch_mean": 0.390830100979656,
+      "validation_mse": 2.1637728310744144,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 44.49676762500894
+    },
+    {
+      "epoch": 3,
+      "step": 1080,
+      "train_loss_batch_mean": 0.37812767466012803,
+      "validation_mse": 0.6980401392598764,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 66.21453787499922
+    },
+    {
+      "epoch": 4,
+      "step": 1440,
+      "train_loss_batch_mean": 0.3754019284983062,
+      "validation_mse": 0.8545391037403581,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 89.66949066601228
+    },
+    {
+      "epoch": 5,
+      "step": 1800,
+      "train_loss_batch_mean": 0.37541021620854736,
+      "validation_mse": 0.7288555860168136,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 111.06161304100533
+    },
+    {
+      "epoch": 6,
+      "step": 2160,
+      "train_loss_batch_mean": 0.335439449067538,
+      "validation_mse": 0.6449857332686744,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 132.82247837499017
+    },
+    {
+      "epoch": 7,
+      "step": 2520,
+      "train_loss_batch_mean": 0.36488507019562855,
+      "validation_mse": 0.8705851525273908,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 153.94631812500302
+    },
+    {
+      "epoch": 8,
+      "step": 2880,
+      "train_loss_batch_mean": 0.3688537439900554,
+      "validation_mse": 0.704650166528384,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 175.4738113330095
+    },
+    {
+      "epoch": 9,
+      "step": 3240,
+      "train_loss_batch_mean": 0.35125473156157466,
+      "validation_mse": 0.5767084405348347,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 196.70117683301214
+    },
+    {
+      "epoch": 10,
+      "step": 3600,
+      "train_loss_batch_mean": 0.3682240311884218,
+      "validation_mse": 0.636006771684214,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 221.1238328749896
+    },
+    {
+      "epoch": 11,
+      "step": 3960,
+      "train_loss_batch_mean": 0.3498998676271488,
+      "validation_mse": 0.7649352857805788,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 247.29086266600643
+    },
+    {
+      "epoch": 12,
+      "step": 4320,
+      "train_loss_batch_mean": 0.3601317924913019,
+      "validation_mse": 0.47506332451409283,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 272.3329352909932
+    },
+    {
+      "epoch": 13,
+      "step": 4680,
+      "train_loss_batch_mean": 0.35720101688574585,
+      "validation_mse": 0.45070250956539426,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 293.30797620801604
+    },
+    {
+      "epoch": 14,
+      "step": 5040,
+      "train_loss_batch_mean": 0.3499990493990481,
+      "validation_mse": 0.63468382927951,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 316.2299763750052
+    },
+    {
+      "epoch": 15,
+      "step": 5400,
+      "train_loss_batch_mean": 0.3518439028515584,
+      "validation_mse": 0.36259884415271865,
+      "identity_validation_mse": 0.041105020640844106,
+      "elapsed_seconds": 337.4734166249982
+    }
+  ],
+  "config": {
+    "model": {
+      "kind": "m3",
+      "channels": 4,
+      "text_dim": 1024,
+      "width": 128,
+      "latent_dim": 16,
+      "diffusion_steps": 50,
+      "beta_kl": 0.001,
+      "kl_warmup_steps": 100,
+      "token_dim": 0,
+      "attention_heads": 1,
+      "routing_blocks": 0,
+      "no_prompt": false,
+      "depth": 2,
+      "cosine_weight": 0.0,
+      "zero_init_output": false
+    },
+    "training": {
+      "batch_size": 2,
+      "learning_rate": 0.0003,
+      "weight_decay": 0.0,
+      "seed": 7
+    },
+    "sample_steps": 4,
+    "device": "mps"
+  },
+  "fixes": [
+    "alpha_bar.clamp(min=1e-3)",
+    "x0.clamp(-20,20) during DDIM"
+  ]
+}

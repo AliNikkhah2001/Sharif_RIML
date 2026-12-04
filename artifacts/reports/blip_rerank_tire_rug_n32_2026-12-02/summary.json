@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T14:54:03.862142+00:00",
+  "prompt_id": "texture_val:132",
+  "text": "a rubber tire and a fluffy rug",
+  "slots": [
+    "rubber tire",
+    "fluffy rug"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.28057360649108887,
+      0.2071642279624939
+    ],
+    "noun_min": 0.2071642279624939,
+    "noun_product": 0.05812481457537899,
+    "blip_slots": [
+      0.9911,
+      0.5721
+    ],
+    "blip_product": 0.5670083100000001,
+    "path": "artifacts/reports/blip_rerank_tire_rug_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 15,
+    "noun_sims": [
+      0.27449965476989746,
+      0.2635103166103363
+    ],
+    "noun_min": 0.2635103166103363,
+    "noun_product": 0.07233349093784369,
+    "blip_slots": [
+      0.992,
+      0.9442
+    ],
+    "blip_product": 0.9366464,
+    "path": "artifacts/reports/blip_rerank_tire_rug_n32_2026-12-02/samples/k15.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 23,
+    "noun_sims": [
+      0.30937230587005615,
+      0.23980829119682312
+    ],
+    "noun_min": 0.23980829119682312,
+    "noun_product": 0.07419004401431906,
+    "blip_slots": [
+      0.9933,
+      0.8429
+    ],
+    "blip_product": 0.83725257,
+    "path": "artifacts/reports/blip_rerank_tire_rug_n32_2026-12-02/samples/k23.png"
+  },
+  "pick_blip_rerank": {
+    "k": 26,
+    "noun_sims": [
+      0.2850085198879242,
+      0.23827111721038818
+    ],
+    "noun_min": 0.23827111721038818,
+    "noun_product": 0.06790929844817484,
+    "blip_slots": [
+      0.9914,
+      0.9474
+    ],
+    "blip_product": 0.93925236,
+    "path": "artifacts/reports/blip_rerank_tire_rug_n32_2026-12-02/samples/k26.png"
+  },
+  "delta_blip_vs_id": 0.37224404999999994,
+  "not_equal_cat_blip": true,
+  "wall_sec": 87.73282504081726,
+  "grid": "artifacts/reports/blip_rerank_tire_rug_n32_2026-12-02/samples/compare_grid.png"
+}

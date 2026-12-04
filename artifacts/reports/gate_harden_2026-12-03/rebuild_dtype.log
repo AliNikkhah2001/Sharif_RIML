@@ -1,0 +1,50 @@
+{
+  "notebooks/kaggle_equal_cat_180": {
+    "embedded": [
+      "notebooks/kaggle_equal_cat_180/equal_cat_180_entry.py",
+      "notebooks/kaggle_equal_cat_180/vendor/reno_teacher.py",
+      "notebooks/kaggle_equal_cat_180/vendor/sequential_reward_grad.py",
+      "notebooks/kaggle_equal_cat_180/vendor/requirements-kaggle.txt",
+      "notebooks/kaggle_equal_cat_180/vendor/short_reno_gate_entry.py",
+      "notebooks/kaggle_short_reno_gate/short_reno_gate_entry.py",
+      "notebooks/kaggle_short_reno_gate/reno_teacher.py",
+      "notebooks/kaggle_short_reno_gate/sequential_reward_grad.py",
+      "src/equal_cat_blip_vqa_followon.py",
+      "src/t2i_blip_vqa_adapter.py",
+      "artifacts/mapper_real_export_v1/manifest.json"
+    ],
+    "kernel_id": "meysamaghili425354/reno-equal-cat-180-v1",
+    "notebook": "equal_cat_180.ipynb"
+  },
+  "notebooks/kaggle_short_reno_gate": {
+    "embedded": [
+      "short_reno_gate_entry.py",
+      "reno_teacher.py",
+      "sequential_reward_grad.py",
+      "requirements-kaggle.txt"
+    ],
+    "kernel_id": "alinikkhah2001/reno-short-multireward-gate-v1",
+    "note": "notebook only; kernel-metadata unchanged",
+    "notebook": "short_reno_gate.ipynb"
+  },
+  "notebooks/kaggle_short_reno_gate_selfcontained_cyrus": {
+    "embedded": [
+      "short_reno_gate_entry.py",
+      "reno_teacher.py",
+      "sequential_reward_grad.py",
+      "requirements-kaggle.txt"
+    ],
+    "kernel_id": "cyrusgreatpowerful/reno-short-multireward-gate-v1",
+    "notebook": "short_reno_gate.ipynb"
+  },
+  "notebooks/kaggle_short_reno_gate_selfcontained_meysam": {
+    "embedded": [
+      "short_reno_gate_entry.py",
+      "reno_teacher.py",
+      "sequential_reward_grad.py",
+      "requirements-kaggle.txt"
+    ],
+    "kernel_id": "meysamaghili425354/reno-short-multireward-gate-v1",
+    "notebook": "short_reno_gate.ipynb"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T15:19:33.026736+00:00",
+  "prompt_id": "color_val:281",
+  "text": "Many stoplights flash yellow on a snow covered street.",
+  "slots": [
+    "yellow stoplights",
+    "snow covered street"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.28339651226997375,
+      0.25651708245277405
+    ],
+    "noun_min": 0.25651708245277405,
+    "noun_product": 0.07269604650478545,
+    "blip_slots": [
+      0.8363,
+      0.958
+    ],
+    "blip_product": 0.8011754,
+    "path": "artifacts/reports/blip_rerank_stoplights_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 21,
+    "noun_sims": [
+      0.2897716760635376,
+      0.2854824662208557
+    ],
+    "noun_min": 0.2854824662208557,
+    "noun_product": 0.08272473272356962,
+    "blip_slots": [
+      0.9548,
+      0.8967
+    ],
+    "blip_product": 0.85616916,
+    "path": "artifacts/reports/blip_rerank_stoplights_n32_2026-12-02/samples/k21.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 2,
+    "noun_sims": [
+      0.3029327690601349,
+      0.27747297286987305
+    ],
+    "noun_min": 0.27747297286987305,
+    "noun_product": 0.08405565601081832,
+    "blip_slots": [
+      0.9637,
+      0.9918
+    ],
+    "blip_product": 0.95579766,
+    "path": "artifacts/reports/blip_rerank_stoplights_n32_2026-12-02/samples/k02.png"
+  },
+  "pick_blip_rerank": {
+    "k": 6,
+    "noun_sims": [
+      0.27942943572998047,
+      0.2935011386871338
+    ],
+    "noun_min": 0.27942943572998047,
+    "noun_product": 0.08201285756945254,
+    "blip_slots": [
+      0.9914,
+      0.9901
+    ],
+    "blip_product": 0.98158514,
+    "path": "artifacts/reports/blip_rerank_stoplights_n32_2026-12-02/samples/k06.png"
+  },
+  "delta_blip_vs_id": 0.18040973999999999,
+  "not_equal_cat_blip": true,
+  "wall_sec": 105.6255156993866,
+  "grid": "artifacts/reports/blip_rerank_stoplights_n32_2026-12-02/samples/compare_grid.png"
+}

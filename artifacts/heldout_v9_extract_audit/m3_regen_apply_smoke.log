@@ -1,0 +1,23 @@
+{"out": "/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_regen_20261203T133144Z", "device": "mps"}
+{"n_pairs": 2}
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  80%|████████  | 4/5 [00:00<00:00, 24.62it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 16.84it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+{"pipe": "reward_stable_diffusion_apply", "ckpt_sha256": "35e251e6e900feea90c8c15fa962ac30cd29bc450ff7ce880b8bc8e63457e02e"}
+{"done_pair": 1, "pair": "0132e973f678226dbe0bf211e4175182facfb672addba73ac09c49feead1faff", "n_failures": 0}
+{"done_pair": 2, "pair": "04963b61f09bf4483119ba749f28364a2b266a212c09e3826249d421bb2fe410", "n_failures": 0}
+{
+  "schema": "heldout-m3-regen-v1",
+  "ts": "2026-12-03T13:31:53.619389+00:00",
+  "device": "mps",
+  "checkpoint": "artifacts/m3_retrain_fixed_20261203T122949Z/best.pt",
+  "checkpoint_sha256": "35e251e6e900feea90c8c15fa962ac30cd29bc450ff7ce880b8bc8e63457e02e",
+  "sd_turbo": "data/raw/reno-staging/sd_turbo",
+  "pipe": "reward_stable_diffusion_apply",
+  "n_pairs": 2,
+  "n_records": 2,
+  "n_failures": 0,
+  "primary_steps": 4,
+  "steps": [
+    4
+  ]
+}

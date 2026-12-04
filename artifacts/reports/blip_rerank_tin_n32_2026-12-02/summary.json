@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T14:33:41.096500+00:00",
+  "prompt_id": "shape_val:83",
+  "text": "a round cookie and a square tin",
+  "slots": [
+    "round cookie",
+    "square tin"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.2877182066440582,
+      0.24269478023052216
+    ],
+    "noun_min": 0.24269478023052216,
+    "noun_product": 0.06982770692979967,
+    "blip_slots": [
+      0.9721,
+      0.4351
+    ],
+    "blip_product": 0.42296070999999996,
+    "path": "artifacts/reports/blip_rerank_tin_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 7,
+    "noun_sims": [
+      0.2763347625732422,
+      0.27570194005966187
+    ],
+    "noun_min": 0.27570194005966187,
+    "noun_product": 0.07618603014736891,
+    "blip_slots": [
+      0.9603,
+      0.8972
+    ],
+    "blip_product": 0.8615811600000001,
+    "path": "artifacts/reports/blip_rerank_tin_n32_2026-12-02/samples/k07.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 13,
+    "noun_sims": [
+      0.29308921098709106,
+      0.26248300075531006
+    ],
+    "noun_min": 0.26248300075531006,
+    "noun_product": 0.07693093558889785,
+    "blip_slots": [
+      0.9497,
+      0.8295
+    ],
+    "blip_product": 0.78777615,
+    "path": "artifacts/reports/blip_rerank_tin_n32_2026-12-02/samples/k13.png"
+  },
+  "pick_blip_rerank": {
+    "k": 29,
+    "noun_sims": [
+      0.28270405530929565,
+      0.2707637548446655
+    ],
+    "noun_min": 0.2707637548446655,
+    "noun_product": 0.07654601152535889,
+    "blip_slots": [
+      0.9553,
+      0.9732
+    ],
+    "blip_product": 0.92969796,
+    "path": "artifacts/reports/blip_rerank_tin_n32_2026-12-02/samples/k29.png"
+  },
+  "delta_blip_vs_id": 0.50673725,
+  "not_equal_cat_blip": true,
+  "wall_sec": 118.70395612716675,
+  "grid": "artifacts/reports/blip_rerank_tin_n32_2026-12-02/samples/compare_grid.png"
+}

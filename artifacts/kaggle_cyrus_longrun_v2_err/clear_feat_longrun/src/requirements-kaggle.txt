@@ -1,0 +1,16 @@
+diffusers==0.32.2
+transformers==4.49.0
+tokenizers==0.21.1
+accelerate==1.3.0
+huggingface-hub==0.29.3
+safetensors==0.5.3
+hpsv2==1.2.0
+image-reward==1.5
+openai-clip==1.0.1
+ftfy==6.3.1
+regex>=2024.0.0
+fairscale==0.4.13
+# Do not `pip install -r` this file as one resolver solve on Kaggle py3.13:
+# image-reward caps protobuf<5; TF gencode on the image needs protobuf 6.x runtime.
+# short_reno_gate_entry: force protobuf==6.31.1 → base deps → image-reward --no-deps
+# → memsave → force protobuf==6.31.1 again → import check.

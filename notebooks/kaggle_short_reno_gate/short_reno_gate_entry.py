@@ -1100,6 +1100,99 @@ def _fix_memsave_dropout_sources(memsave_root: Path) -> dict:
     return {"path": str(path), "replacements": n, "sha256": _sha256(path)}
 
 
+def _fix_memsave_conv_backward_sources(memsave_root: Path) -> dict:
+    """Pin dtype on memsave Conv backward zeros + casts.
+
+    Upstream ``_MemSaveConv.backward`` builds missing x/weight with
+    ``torch.zeros(..., device=ctx.device)`` (default float32). Under FP16 SD-Turbo
+    that yields: Input type (cuda.FloatTensor) vs weight type (cuda.HalfTensor).
+    Observed 2026-12-03 on Kaggle T4 after dtype_smoke_vae_decode_ok.
+    """
+    path = memsave_root / "memsave_torch" / "nn" / "functional" / "Conv.py"
+    if not path.is_file():
+        raise FileNotFoundError(f"missing memsave Conv.py at {path}")
+    text = path.read_text()
+    marker = "ctx.device = x.device"
+    dtype_line = "ctx.dtype = weight.dtype if weight is not None else x.dtype"
+    if "ctx.dtype" not in text:
+        if marker not in text:
+            raise RuntimeError(f"memsave Conv.py missing setup_context device line:\n{text[200:600]}")
+        text = text.replace(marker, marker + "\n        " + dtype_line, 1)
+    # Replace default float32 zeros with dtype-aware zeros.
+    text2 = text
+    text2 = text2.replace(
+        "x = torch.zeros(ctx.x_shape, device=ctx.device)",
+        "x = torch.zeros(ctx.x_shape, device=ctx.device, dtype=getattr(ctx, 'dtype', None) or torch.float16)",
+    )
+    text2 = text2.replace(
+        "weight = torch.zeros(ctx.weight_shape, device=ctx.device)",
+        "weight = torch.zeros(ctx.weight_shape, device=ctx.device, dtype=getattr(ctx, 'dtype', None) or torch.float16)",
+    )
+    # Inject cast before convolution_backward if not already present.
+    needle = "grad_x, grad_weight, grad_bias = torch.ops.aten.convolution_backward("
+    cast_block = (
+        "dtype = weight.dtype\n"
+        "        if grad_output.dtype != dtype:\n"
+        "            grad_output = grad_output.to(dtype=dtype)\n"
+        "        if x.dtype != dtype:\n"
+        "            x = x.to(dtype=dtype)\n"
+        "        if weight.dtype != dtype:\n"
+        "            weight = weight.to(dtype=dtype)\n"
+        "        grad_x, grad_weight, grad_bias = torch.ops.aten.convolution_backward("
+    )
+    if "grad_output = grad_output.to(dtype=dtype)" not in text2:
+        if needle not in text2:
+            raise RuntimeError("memsave Conv.py missing convolution_backward call")
+        text2 = text2.replace(needle, cast_block, 1)
+    if text2 != text or "ctx.dtype" in text2:
+        path.write_text(text2)
+    after = path.read_text()
+    if "dtype=getattr(ctx, 'dtype'" not in after and "dtype=ctx.dtype" not in after:
+        # Accept either form
+        if "grad_output = grad_output.to(dtype=dtype)" not in after:
+            raise RuntimeError("memsave Conv.py dtype patch did not stick")
+    return {"path": str(path), "sha256": _sha256(path), "has_dtype_cast": "grad_output.to(dtype=dtype)" in after}
+
+
+def _fix_memsave_zeros_dtype_sources(memsave_root: Path) -> dict:
+    """Patch MaxPool/BatchNorm float32 zeros the same way as Conv.
+
+    Upstream also does ``torch.zeros(..., device=ctx.device)`` without dtype in
+    MaxPool and BatchNorm backward — same Half/Float landmine under FP16.
+    """
+    out: dict[str, dict] = {}
+    for rel in (
+        "memsave_torch/nn/functional/MaxPool.py",
+        "memsave_torch/nn/functional/BatchNorm.py",
+    ):
+        path = memsave_root / rel
+        if not path.is_file():
+            raise FileNotFoundError(path)
+        text = path.read_text()
+        marker = "ctx.device = x.device"
+        if "ctx.dtype = x.dtype" not in text and marker in text:
+            text = text.replace(marker, marker + "\n        ctx.dtype = x.dtype", 1)
+        text2 = text.replace(
+            "torch.zeros(ctx.x_shape, device=ctx.device)",
+            "torch.zeros(ctx.x_shape, device=ctx.device, dtype=getattr(ctx, 'dtype', None) or torch.float16)",
+        )
+        text2 = text2.replace(
+            "torch.zeros(ctx.weight_shape, device=ctx.device)",
+            "torch.zeros(ctx.weight_shape, device=ctx.device, dtype=getattr(ctx, 'dtype', None) or torch.float16)",
+        )
+        if text2 != path.read_text():
+            path.write_text(text2)
+        after = path.read_text()
+        out[rel] = {
+            "sha256": _sha256(path),
+            "patched_zeros": "dtype=getattr(ctx, 'dtype'" in after,
+            "has_ctx_dtype": "ctx.dtype = x.dtype" in after,
+        }
+        if not out[rel]["patched_zeros"]:
+            raise RuntimeError(f"memsave zeros dtype patch failed for {rel}")
+    return out
+
+
 def _monkeypatch_memsave_dropout_class() -> None:
     """Belt-and-suspenders: force installed class to use self.training."""
     import torch
@@ -1109,6 +1202,169 @@ def _monkeypatch_memsave_dropout_class() -> None:
         return torch.dropout(x, self.p, bool(self.training))
 
     MemSaveDropout.forward = forward  # type: ignore[method-assign]
+
+
+def _monkeypatch_memsave_conv_backward_dtype() -> None:
+    """Runtime belt-and-suspenders for FP16 memsave Conv backward."""
+    import torch
+    from memsave_torch.nn.functional.Conv import _MemSaveConv
+
+    orig_backward = _MemSaveConv.backward
+
+    @staticmethod
+    def backward(ctx, grad_output):  # noqa: ANN001
+        # Reimplement with dtype alignment; keep semantics of upstream 154f88c.
+        x = weight = None
+        current_idx = 0
+        if ctx.needs_input_grad[0]:
+            weight = ctx.saved_tensors[current_idx]
+            current_idx += 1
+        if ctx.needs_input_grad[1]:
+            x = ctx.saved_tensors[current_idx]
+            current_idx += 1
+        dtype = getattr(ctx, "dtype", None)
+        if dtype is None:
+            if weight is not None:
+                dtype = weight.dtype
+            elif x is not None:
+                dtype = x.dtype
+            else:
+                dtype = grad_output.dtype
+        if x is None:
+            x = torch.zeros(ctx.x_shape, device=ctx.device, dtype=dtype)
+        if weight is None:
+            weight = torch.zeros(ctx.weight_shape, device=ctx.device, dtype=dtype)
+        if grad_output.dtype != dtype:
+            grad_output = grad_output.to(dtype=dtype)
+        if x.dtype != dtype:
+            x = x.to(dtype=dtype)
+        if weight.dtype != dtype:
+            weight = weight.to(dtype=dtype)
+        grad_x, grad_weight, grad_bias = torch.ops.aten.convolution_backward(
+            grad_output,
+            x,
+            weight,
+            [weight.shape[0]] if ctx.bias_exists else None,
+            ctx.stride,
+            ctx.padding,
+            ctx.dilation,
+            ctx.transposed,
+            ctx.output_padding,
+            ctx.groups,
+            ctx.needs_input_grad[:3],
+        )
+        return grad_x, grad_weight, grad_bias, None, None, None, None, None, None
+
+    # Also ensure setup_context records dtype.
+    orig_setup = _MemSaveConv.setup_context
+
+    @staticmethod
+    def setup_context(ctx, inputs, output):  # noqa: ANN001
+        orig_setup(ctx, inputs, output)
+        x, weight, *_rest = inputs
+        ctx.dtype = weight.dtype if weight is not None else x.dtype
+
+    _MemSaveConv.setup_context = setup_context  # type: ignore[method-assign]
+    _MemSaveConv.backward = backward  # type: ignore[method-assign]
+    # Keep a reference so linters know orig_backward was considered.
+    _MemSaveConv._riml_orig_backward = staticmethod(orig_backward)  # type: ignore[attr-defined]
+
+
+def _monkeypatch_memsave_zeros_dtype_modules() -> None:
+    """Runtime reimplementation of MaxPool/BatchNorm backward with dtype-aware zeros.
+
+    Source patch already rewrites installed files; this covers cases where the
+    installed module was imported before the patch or the string replace missed.
+    Class names match upstream memsave ``154f88c``: ``_MemSaveMaxPool2d``, ``_MemSaveBatchNorm``.
+    """
+    import torch
+    from memsave_torch.nn.functional.BatchNorm import _MemSaveBatchNorm
+    from memsave_torch.nn.functional.MaxPool import _MemSaveMaxPool2d
+
+    @staticmethod
+    def maxpool_backward(ctx, grad_output, ignored_grad_indices):  # noqa: ANN001, ARG001
+        grad_x = None
+        if ctx.needs_input_grad[0]:
+            dtype = getattr(ctx, "dtype", None) or grad_output.dtype
+            x = torch.zeros(ctx.x_shape, device=ctx.device, dtype=dtype)
+            if grad_output.dtype != dtype:
+                grad_output = grad_output.to(dtype=dtype)
+            grad_x = torch.ops.aten.max_pool2d_with_indices_backward(
+                grad_output,
+                x,
+                ctx.kernel_size,
+                ctx.stride,
+                ctx.padding,
+                ctx.dilation,
+                ctx.ceil_mode,
+                ctx.indices,
+            )
+        return grad_x, None, None, None, None, None
+
+    _orig_mp_fwd = _MemSaveMaxPool2d.forward
+
+    @staticmethod
+    def maxpool_forward(ctx, x, kernel_size, stride, padding, dilation, ceil_mode):  # noqa: ANN001
+        out = _orig_mp_fwd(ctx, x, kernel_size, stride, padding, dilation, ceil_mode)
+        ctx.dtype = x.dtype
+        return out
+
+    _MemSaveMaxPool2d.forward = maxpool_forward  # type: ignore[method-assign]
+    _MemSaveMaxPool2d.backward = maxpool_backward  # type: ignore[method-assign]
+
+    @staticmethod
+    def bn_backward(ctx, grad_output):  # noqa: ANN001
+        x = weight = None
+        current_idx = 0
+        if ctx.needs_input_grad[0]:
+            weight = ctx.saved_tensors[current_idx]
+            current_idx += 1
+            if ctx.training:
+                x = ctx.saved_tensors[current_idx]
+        if ctx.needs_input_grad[3]:
+            x = ctx.saved_tensors[current_idx]
+        dtype = getattr(ctx, "dtype", None)
+        if dtype is None:
+            if weight is not None:
+                dtype = weight.dtype
+            elif x is not None:
+                dtype = x.dtype
+            else:
+                dtype = grad_output.dtype
+        if x is None:
+            x = torch.zeros(ctx.x_shape, device=ctx.device, dtype=dtype)
+        if weight is None:
+            weight = torch.zeros(ctx.weight_shape, device=ctx.device, dtype=dtype)
+        if grad_output.dtype != dtype:
+            grad_output = grad_output.to(dtype=dtype)
+        if x.dtype != dtype:
+            x = x.to(dtype=dtype)
+        if weight.dtype != dtype:
+            weight = weight.to(dtype=dtype)
+        grad_x, grad_weight, grad_bias = torch.ops.aten.native_batch_norm_backward(
+            grad_output,
+            x,
+            weight,
+            ctx.running_mean,
+            ctx.running_var,
+            ctx.save_mean,
+            ctx.save_invstd,
+            ctx.training,
+            ctx.eps,
+            [ctx.needs_input_grad[0], ctx.needs_input_grad[3], ctx.needs_input_grad[4]],
+        )
+        return grad_x, None, None, grad_weight, grad_bias, None, None, None
+
+    _orig_bn_fwd = _MemSaveBatchNorm.forward
+
+    @staticmethod
+    def bn_forward(ctx, x, running_mean, running_var, weight, bias, training, momentum, eps):  # noqa: ANN001
+        out = _orig_bn_fwd(ctx, x, running_mean, running_var, weight, bias, training, momentum, eps)
+        ctx.dtype = x.dtype
+        return out
+
+    _MemSaveBatchNorm.forward = bn_forward  # type: ignore[method-assign]
+    _MemSaveBatchNorm.backward = bn_backward  # type: ignore[method-assign]
 
 
 def _smoke_memsave_dropout() -> dict:
@@ -1190,6 +1446,11 @@ def _load_models(checkout: Path, cache: Path):
     # with .to(device, dtype) after load. Prefer convert(..., dropout=False) so we
     # never install MemSaveDropout into the pipe (upstream still has self.train bug).
     import memsave_torch.nn as _msnn
+
+    # Re-assert runtime patches in case import path reloaded the modules.
+    _monkeypatch_memsave_dropout_class()
+    _monkeypatch_memsave_conv_backward_dtype()
+    _monkeypatch_memsave_zeros_dtype_modules()
 
     _orig_convert = _msnn.convert_to_memory_saving
 
@@ -1389,9 +1650,20 @@ def run_cuda(out: Path) -> None:
         raise RuntimeError(f"run_trajectory loaded from {source}")
 
     work = out.parent
-    cache = work / "hf-cache"
-    cache.mkdir(parents=True, exist_ok=True)
-    os.environ.setdefault("HF_HOME", str(cache))
+    # Keep HF weights OUT of /kaggle/working so kernel output zips stay small and
+    # downloadable (2026-12-03 ERROR runs wrote ~1.6GB hf-cache into working and
+    # CLI output download 403'd / timed out on cache junk).
+    cache = Path(os.environ.get("RIML_HF_CACHE", "/kaggle/tmp/riml-hf-cache"))
+    try:
+        cache.mkdir(parents=True, exist_ok=True)
+    except OSError:
+        cache = Path("/tmp/riml-hf-cache")
+        cache.mkdir(parents=True, exist_ok=True)
+    os.environ["HF_HOME"] = str(cache)
+    os.environ["HUGGINGFACE_HUB_CACHE"] = str(cache / "hub")
+    os.environ["TRANSFORMERS_CACHE"] = str(cache / "transformers")
+    os.environ["TORCH_HOME"] = str(cache / "torch")
+    print("hf_cache_dir", str(cache), flush=True)
     try:
         # Kaggle py3.13: image-reward caps protobuf<5 so `pip install -r` dies in
         # the resolver. transformers→tensorflow ships gencode 6.31.1, so runtime
@@ -1465,6 +1737,13 @@ def run_cuda(out: Path) -> None:
         memsave_src_fix = _fix_memsave_dropout_sources(work / "memsave_source")
         write_json(out / "memsave_dropout_source_patch.json", memsave_src_fix)
         print("memsave_dropout_source_patch", json.dumps(memsave_src_fix), flush=True)
+        # Layer 1b: Conv backward float32 zeros vs FP16 weights (2026-12-03 gate ERROR).
+        memsave_conv_fix = _fix_memsave_conv_backward_sources(work / "memsave_source")
+        write_json(out / "memsave_conv_dtype_source_patch.json", memsave_conv_fix)
+        print("memsave_conv_dtype_source_patch", json.dumps(memsave_conv_fix), flush=True)
+        memsave_zeros_fix = _fix_memsave_zeros_dtype_sources(work / "memsave_source")
+        write_json(out / "memsave_zeros_dtype_source_patch.json", memsave_zeros_fix)
+        print("memsave_zeros_dtype_source_patch", json.dumps(memsave_zeros_fix), flush=True)
         _run(
             [sys.executable, "-m", "pip", "install", "--quiet", str(work / "memsave_source")],
             timeout=600,
@@ -1472,9 +1751,13 @@ def run_cuda(out: Path) -> None:
         )
         # Layer 2: monkeypatch installed class + smoke before any HF download.
         _monkeypatch_memsave_dropout_class()
+        _monkeypatch_memsave_conv_backward_dtype()
+        _monkeypatch_memsave_zeros_dtype_modules()
         smoke = _smoke_memsave_dropout()
         write_json(out / "memsave_dropout_smoke.json", smoke)
         print("memsave_dropout_smoke", json.dumps(smoke), flush=True)
+        print("memsave_conv_dtype_monkeypatch_ok", flush=True)
+        print("memsave_zeros_dtype_monkeypatch_ok", flush=True)
         _force_protobuf("pip-protobuf-post.log")
         _run(
             [

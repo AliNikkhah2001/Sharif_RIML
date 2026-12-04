@@ -1,0 +1,50 @@
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:01<00:05,  1.37s/it]Loading pipeline components...:  40%|████      | 2/5 [00:01<00:02,  1.45it/s]Loading pipeline components...:  80%|████████  | 4/5 [00:03<00:00,  1.31it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.56it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+sd_clip_ready
+k0: nmin=0.215 nprod=0.0555 [0.25829005241394043, 0.2149372100830078]
+k1: nmin=0.219 nprod=0.0579 [0.2641071081161499, 0.21912576258182526]
+k2: nmin=0.203 nprod=0.0535 [0.26400861144065857, 0.2026863396167755]
+k3: nmin=0.227 nprod=0.0606 [0.2671067714691162, 0.22676068544387817]
+k4: nmin=0.218 nprod=0.0597 [0.2735500931739807, 0.21824586391448975]
+k5: nmin=0.217 nprod=0.0587 [0.27081963419914246, 0.21684078872203827]
+k6: nmin=0.205 nprod=0.0559 [0.27339693903923035, 0.2045034021139145]
+k7: nmin=0.199 nprod=0.0537 [0.2700742185115814, 0.19898885488510132]
+k8: nmin=0.190 nprod=0.0498 [0.2626667022705078, 0.18974007666110992]
+k9: nmin=0.225 nprod=0.0593 [0.263925701379776, 0.22477759420871735]
+k10: nmin=0.219 nprod=0.0602 [0.27505698800086975, 0.21882139146327972]
+k11: nmin=0.210 nprod=0.0551 [0.2618119716644287, 0.2103804498910904]
+k12: nmin=0.230 nprod=0.0619 [0.2697679400444031, 0.229557603597641]
+k13: nmin=0.193 nprod=0.0519 [0.2686059772968292, 0.19317874312400818]
+k14: nmin=0.208 nprod=0.0562 [0.2702615559101105, 0.20802444219589233]
+k15: nmin=0.222 nprod=0.0608 [0.2741168737411499, 0.22178620100021362]
+blip_shortlist=[12, 15, 3, 10, 4, 9]
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+  blip k12: prod=0.9783 [0.9853, 0.9929]
+  blip k15: prod=0.9766 [0.9841, 0.9924]
+  blip k3: prod=0.9496 [0.9701, 0.9789]
+  blip k10: prod=0.9770 [0.9863, 0.9906]
+  blip k4: prod=0.9806 [0.9896, 0.9909]
+  blip k9: prod=0.9732 [0.98, 0.9931]
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T13:27:45.852092+00:00",
+  "prompt_id": "shape_val:91",
+  "text": "a big tiger and a small kitten",
+  "slots": [
+    "big tiger",
+    "small kitten"
+  ],
+  "n": 16,
+  "shortlist": 6,
+  "delta_blip_vs_id": 0.08636414000000003,
+  "not_equal_cat_blip": true,
+  "wall_sec": 47.65839171409607,
+  "grid": "artifacts/reports/blip_rerank_tiger_kitten_2026-12-02/samples/compare_grid.png"
+}
+blip_pick {'k': 4, 'noun_sims': [0.2735500931739807, 0.21824586391448975], 'noun_min': 0.21824586391448975, 'noun_product': 0.059701176408644585, 'blip_slots': [0.9896, 0.9909], 'blip_product': 0.9805946400000001, 'path': 'artifacts/reports/blip_rerank_tiger_kitten_2026-12-02/samples/k04.png'}

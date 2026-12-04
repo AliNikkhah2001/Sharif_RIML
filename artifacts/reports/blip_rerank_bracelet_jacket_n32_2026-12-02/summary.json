@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T15:11:30.580489+00:00",
+  "prompt_id": "texture_val:207",
+  "text": "a metallic bracelet and a fabric jacket",
+  "slots": [
+    "metallic bracelet",
+    "fabric jacket"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.30236542224884033,
+      0.21120843291282654
+    ],
+    "noun_min": 0.21120843291282654,
+    "noun_product": 0.06386212700020266,
+    "blip_slots": [
+      0.9861,
+      0.9663
+    ],
+    "blip_product": 0.95286843,
+    "path": "artifacts/reports/blip_rerank_bracelet_jacket_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 27,
+    "noun_sims": [
+      0.27329838275909424,
+      0.2510662376880646
+    ],
+    "noun_min": 0.2510662376880646,
+    "noun_product": 0.0686159967255584,
+    "blip_slots": [
+      0.9486,
+      0.9696
+    ],
+    "blip_product": 0.91976256,
+    "path": "artifacts/reports/blip_rerank_bracelet_jacket_n32_2026-12-02/samples/k27.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 4,
+    "noun_sims": [
+      0.28573715686798096,
+      0.2421199232339859
+    ],
+    "noun_min": 0.2421199232339859,
+    "noun_product": 0.06918265848597294,
+    "blip_slots": [
+      0.9741,
+      0.9632
+    ],
+    "blip_product": 0.9382531199999999,
+    "path": "artifacts/reports/blip_rerank_bracelet_jacket_n32_2026-12-02/samples/k04.png"
+  },
+  "pick_blip_rerank": {
+    "k": 16,
+    "noun_sims": [
+      0.2715294361114502,
+      0.23943698406219482
+    ],
+    "noun_min": 0.23943698406219482,
+    "noun_product": 0.06501418926663405,
+    "blip_slots": [
+      0.9799,
+      0.9783
+    ],
+    "blip_product": 0.9586361699999999,
+    "path": "artifacts/reports/blip_rerank_bracelet_jacket_n32_2026-12-02/samples/k16.png"
+  },
+  "delta_blip_vs_id": 0.00576773999999991,
+  "not_equal_cat_blip": true,
+  "wall_sec": 407.19923090934753,
+  "grid": "artifacts/reports/blip_rerank_bracelet_jacket_n32_2026-12-02/samples/compare_grid.png"
+}

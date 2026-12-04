@@ -1,0 +1,81 @@
+{
+  "schema": "clear-feat-wins-kaggle-plan-v1",
+  "ts": "2026-12-03T22:37:16.488960+00:00",
+  "not_equal_cat_blip": true,
+  "clears_random_0_6135": false,
+  "equal_cat_random": 0.6135,
+  "equal_cat_teacher": 0.7427,
+  "method": "joint four-reward ReNO 50-pt; multiseed on bird/tin/volcano; volcano aug gen_text",
+  "clear_feat_ids": [
+    "color_val:136",
+    "shape_val:83",
+    "shape_val:181",
+    "color_val:134",
+    "texture_val:72",
+    "texture_val:132",
+    "shape_val:297"
+  ],
+  "n_prompts": 7,
+  "gate_prompts": [
+    {
+      "prompt_id": "color_val:136",
+      "category": "color",
+      "text": "a brown bird and a blue bear"
+    },
+    {
+      "prompt_id": "shape_val:83",
+      "category": "shape",
+      "text": "a round cookie and a square tin"
+    },
+    {
+      "prompt_id": "shape_val:181",
+      "category": "shape",
+      "text": "a pyramidal mountain and a separate conical erupting volcano with a crater",
+      "official_text": "a pyramidal mountain and a conical volcano",
+      "gen_text_override": true
+    },
+    {
+      "prompt_id": "color_val:134",
+      "category": "color",
+      "text": "a yellow book and a red vase"
+    },
+    {
+      "prompt_id": "texture_val:72",
+      "category": "texture",
+      "text": "a rubber tire and a plastic bottle"
+    },
+    {
+      "prompt_id": "texture_val:132",
+      "category": "texture",
+      "text": "a rubber tire and a fluffy rug"
+    },
+    {
+      "prompt_id": "shape_val:297",
+      "category": "shape",
+      "text": "The big elephant and the small mouse made an unlikely pair."
+    }
+  ],
+  "aug_gen_text": {
+    "shape_val:181": "a pyramidal mountain and a separate conical erupting volcano with a crater"
+  },
+  "multiseed_k": 4,
+  "status": "load_failed",
+  "cuda": true,
+  "kernel_id": "cyrusgreatpowerful/riml-clear-feat-longrun-10h-v2",
+  "call": "reno_teacher.run_trajectory(..., mode='joint', n_points=50)",
+  "n_points": 50,
+  "reward_weights": {
+    "HPS": 5.0,
+    "ImageReward": 1.0,
+    "CLIP": 1.0,
+    "PickScore": 0.05
+  },
+  "pushed": false,
+  "gpu_path_executed": false,
+  "held_out_vqa": false,
+  "equal_cat_scored": false,
+  "resilience": "metadata_synthesize + caller must enforce failure budget",
+  "error_type": "RuntimeError",
+  "error": "unexpected source for RewardStableDiffusion: /kaggle/working/reno/models/RewardStableDiffusion.py",
+  "traceback": "Traceback (most recent call last):\n  File \"/kaggle/working/short_reno_gate_entry.py\", line 1779, in run_cuda\n    generate, preprocess, rewards = _load_models(work / \"reno\", cache)\n                                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/working/short_reno_gate_entry.py\", line 1438, in _load_models\n    RewardStableDiffusion = _load_checkout_class(checkout, \"models\", \"RewardStableDiffusion\", \"RewardStableDiffusion\")\n  File \"/kaggle/working/short_reno_gate_entry.py\", line 1045, in _load_checkout_class\n    raise RuntimeError(f\"unexpected source for {class_name}: {source}\")\nRuntimeError: unexpected source for RewardStableDiffusion: /kaggle/working/reno/models/RewardStableDiffusion.py\n"
+}

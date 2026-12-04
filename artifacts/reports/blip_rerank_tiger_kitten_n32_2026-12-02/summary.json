@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T15:04:31.463647+00:00",
+  "prompt_id": "shape_val:91",
+  "text": "a big tiger and a small kitten",
+  "slots": [
+    "big tiger",
+    "small kitten"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.25829005241394043,
+      0.2149372100830078
+    ],
+    "noun_min": 0.2149372100830078,
+    "noun_product": 0.05551614325804621,
+    "blip_slots": [
+      0.9881,
+      0.905
+    ],
+    "blip_product": 0.8942305,
+    "path": "artifacts/reports/blip_rerank_tiger_kitten_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 16,
+    "noun_sims": [
+      0.2797482907772064,
+      0.23352958261966705
+    ],
+    "noun_min": 0.23352958261966705,
+    "noun_product": 0.06532950158376627,
+    "blip_slots": [
+      0.9795,
+      0.9931
+    ],
+    "blip_product": 0.97274145,
+    "path": "artifacts/reports/blip_rerank_tiger_kitten_n32_2026-12-02/samples/k16.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 16,
+    "noun_sims": [
+      0.2797482907772064,
+      0.23352958261966705
+    ],
+    "noun_min": 0.23352958261966705,
+    "noun_product": 0.06532950158376627,
+    "blip_slots": [
+      0.9795,
+      0.9931
+    ],
+    "blip_product": 0.97274145,
+    "path": "artifacts/reports/blip_rerank_tiger_kitten_n32_2026-12-02/samples/k16.png"
+  },
+  "pick_blip_rerank": {
+    "k": 22,
+    "noun_sims": [
+      0.2682466506958008,
+      0.23042729496955872
+    ],
+    "noun_min": 0.23042729496955872,
+    "noun_product": 0.06181135010447747,
+    "blip_slots": [
+      0.9884,
+      0.9911
+    ],
+    "blip_product": 0.9796032399999999,
+    "path": "artifacts/reports/blip_rerank_tiger_kitten_n32_2026-12-02/samples/k22.png"
+  },
+  "delta_blip_vs_id": 0.08537273999999984,
+  "not_equal_cat_blip": true,
+  "wall_sec": 105.7749388217926,
+  "grid": "artifacts/reports/blip_rerank_tiger_kitten_n32_2026-12-02/samples/compare_grid.png"
+}

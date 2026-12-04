@@ -1,0 +1,47 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 5,
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    },
+    "language_info": {
+      "name": "python",
+      "pygments_lexer": "ipython3"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "# 180-image joint ReNO, only after the noun gate\n",
+        "\n",
+        "Do not push this kernel while primary GPU remaining is **0.00h**. Do not add it to `src/push_reno_gate_when_quota.py`. The gate autopush sends `notebooks/kaggle_short_reno_gate` only.\n",
+        "\n",
+        "This notebook is the post-noun-gate grid: **12 manifest seeds × 15 prompts = 180 images**, `reno_teacher.run_trajectory(..., mode='joint', n_points=50)` (49 SGD steps). Same weights, optimizer, clip, guidance, and 512 one-step decode as the 15-prompt gate. Phase A seeds are not in this grid.\n",
+        "\n",
+        "Measured optimization time, model load excluded: about **3.606 h** at the median pair and **4.015 h** at the max. The 15-prompt gate plus this grid is about **3.907–4.349 GPU-hours**, against the quota card's weekly **30.00h**. That leaves about **25.7 h** at the max estimate before model load, BLIP scoring, and the texture-resume kernels. The 9-hour wall is a deadline. The process exits when the loop finishes.\n",
+        "\n",
+        "Without `noun_gate_pass.json` (`phase_a_passed` true, equal-cat flags false, a non-empty read for the bird, the square tin, and the separate volcano) a CUDA session writes `refused_noun_gate` and does not download SD-Turbo. Without CUDA the entry writes `plan.json` and `layout.json` and stops. It does not score BLIP. Fifteen Phase A images are not this mean, and this grid does not clear **0.6135** until official BLIP-VQA says so.\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "execution_count": null,
+      "outputs": [],
+      "source": [
+        "import runpy\n",
+        "from pathlib import Path\n",
+        "\n",
+        "entry = Path('equal_cat_180_entry.py')\n",
+        "if not entry.is_file():\n",
+        "    entry = Path('/kaggle/working/equal_cat_180_entry.py')\n",
+        "runpy.run_path(str(entry), run_name='__main__')\n"
+      ]
+    }
+  ]
+}

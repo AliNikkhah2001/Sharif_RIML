@@ -1,0 +1,76 @@
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T15:02:32.453338+00:00",
+  "prompt_id": "color_val:193",
+  "text": "a yellow leaf and a green butterfly",
+  "slots": [
+    "yellow leaf",
+    "green butterfly"
+  ],
+  "n": 32,
+  "shortlist": 8,
+  "identity": {
+    "k": 0,
+    "noun_sims": [
+      0.2437599003314972,
+      0.31478798389434814
+    ],
+    "noun_min": 0.2437599003314972,
+    "noun_product": 0.07673268757963925,
+    "blip_slots": [
+      0.9792,
+      0.9784
+    ],
+    "blip_product": 0.95804928,
+    "path": "artifacts/reports/blip_rerank_leaf_butterfly_n32_2026-12-02/samples/k00.png"
+  },
+  "pick_clip_nounmin": {
+    "k": 12,
+    "noun_sims": [
+      0.28817012906074524,
+      0.3076852262020111
+    ],
+    "noun_min": 0.28817012906074524,
+    "noun_product": 0.08866569134471813,
+    "blip_slots": [
+      0.9819,
+      0.9638
+    ],
+    "blip_product": 0.9463552199999999,
+    "path": "artifacts/reports/blip_rerank_leaf_butterfly_n32_2026-12-02/samples/k12.png"
+  },
+  "pick_clip_nounprod": {
+    "k": 12,
+    "noun_sims": [
+      0.28817012906074524,
+      0.3076852262020111
+    ],
+    "noun_min": 0.28817012906074524,
+    "noun_product": 0.08866569134471813,
+    "blip_slots": [
+      0.9819,
+      0.9638
+    ],
+    "blip_product": 0.9463552199999999,
+    "path": "artifacts/reports/blip_rerank_leaf_butterfly_n32_2026-12-02/samples/k12.png"
+  },
+  "pick_blip_rerank": {
+    "k": 23,
+    "noun_sims": [
+      0.2489124834537506,
+      0.32519447803497314
+    ],
+    "noun_min": 0.2489124834537506,
+    "noun_product": 0.08094496513313132,
+    "blip_slots": [
+      0.9751,
+      0.972
+    ],
+    "blip_product": 0.9477971999999999,
+    "path": "artifacts/reports/blip_rerank_leaf_butterfly_n32_2026-12-02/samples/k23.png"
+  },
+  "delta_blip_vs_id": -0.010252080000000108,
+  "not_equal_cat_blip": true,
+  "wall_sec": 104.43133068084717,
+  "grid": "artifacts/reports/blip_rerank_leaf_butterfly_n32_2026-12-02/samples/compare_grid.png"
+}

@@ -1,0 +1,50 @@
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  4.27it/s]Loading pipeline components...:  80%|████████  | 4/5 [00:00<00:00,  4.81it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.15it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.58it/s]
+You have disabled the safety checker for <class 'models.RewardStableDiffusion.RewardStableDiffusion'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/.venv-tto/lib/python3.11/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+sd_clip_ready
+k0: nmin=0.211 nprod=0.0639 [0.30236542224884033, 0.21120843291282654]
+k1: nmin=0.217 nprod=0.0647 [0.29807543754577637, 0.21717655658721924]
+k2: nmin=0.211 nprod=0.0554 [0.2629726827144623, 0.21055133640766144]
+k3: nmin=0.201 nprod=0.0578 [0.2871805429458618, 0.20135048031806946]
+k4: nmin=0.242 nprod=0.0692 [0.28573715686798096, 0.2421199232339859]
+k5: nmin=0.208 nprod=0.0603 [0.2901812195777893, 0.20795446634292603]
+k6: nmin=0.218 nprod=0.0621 [0.28502339124679565, 0.21778379380702972]
+k7: nmin=0.228 nprod=0.0643 [0.2818898558616638, 0.22814598679542542]
+k8: nmin=0.207 nprod=0.0594 [0.2876264452934265, 0.206621915102005]
+k9: nmin=0.213 nprod=0.0627 [0.29419785737991333, 0.2130655199289322]
+k10: nmin=0.193 nprod=0.0552 [0.28651362657546997, 0.1925281137228012]
+k11: nmin=0.238 nprod=0.0680 [0.28619393706321716, 0.2375703901052475]
+k12: nmin=0.224 nprod=0.0650 [0.29027724266052246, 0.22394831478595734]
+k13: nmin=0.214 nprod=0.0637 [0.29721009731292725, 0.21419267356395721]
+k14: nmin=0.227 nprod=0.0600 [0.2646900713443756, 0.22669482231140137]
+k15: nmin=0.219 nprod=0.0660 [0.3015822768211365, 0.21892555058002472]
+blip_shortlist=[4, 11, 15, 12, 1, 7]
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_base_vqa_capfilt_large.pth
+  blip k4: prod=0.9383 [0.9741, 0.9632]
+  blip k11: prod=0.8985 [0.9184, 0.9783]
+  blip k15: prod=0.9375 [0.9734, 0.9631]
+  blip k12: prod=0.9547 [0.9737, 0.9805]
+  blip k1: prod=0.9172 [0.9468, 0.9687]
+  blip k7: prod=0.9128 [0.9464, 0.9645]
+{
+  "schema": "blip-rerank-bon-v1",
+  "ts": "2026-12-02T13:29:20.390156+00:00",
+  "prompt_id": "texture_val:207",
+  "text": "a metallic bracelet and a fabric jacket",
+  "slots": [
+    "metallic bracelet",
+    "fabric jacket"
+  ],
+  "n": 16,
+  "shortlist": 6,
+  "delta_blip_vs_id": 0.0018444200000000688,
+  "not_equal_cat_blip": true,
+  "wall_sec": 42.82627320289612,
+  "grid": "artifacts/reports/blip_rerank_bracelet_jacket_2026-12-02/samples/compare_grid.png"
+}
+blip_pick {'k': 12, 'noun_sims': [0.29027724266052246, 0.22394831478595734], 'noun_min': 0.22394831478595734, 'noun_product': 0.06500709931453841, 'blip_slots': [0.9737, 0.9805], 'blip_product': 0.9547128500000001, 'path': 'artifacts/reports/blip_rerank_bracelet_jacket_2026-12-02/samples/k12.png'}

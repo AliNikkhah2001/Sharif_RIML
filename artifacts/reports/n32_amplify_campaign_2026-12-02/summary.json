@@ -1,0 +1,131 @@
+{
+  "schema": "n32-amplify-campaign-v1",
+  "ts": "2026-12-02T15:19:40.256187+00:00",
+  "n": 15,
+  "mean_delta": 0.3603708153333333,
+  "rows": [
+    {
+      "name": "bird",
+      "prompt_id": "color_val:136",
+      "delta": 0.86803251,
+      "id": 4.41e-05,
+      "rr": 0.86807661,
+      "read": "clear blue bear + brown birds"
+    },
+    {
+      "name": "tin",
+      "prompt_id": "shape_val:83",
+      "delta": 0.50673725,
+      "id": 0.42296070999999996,
+      "rr": 0.92969796,
+      "read": "clear square tin + round cookie"
+    },
+    {
+      "name": "volcano",
+      "prompt_id": "shape_val:181",
+      "delta": 0.35288677000000007,
+      "id": 0.30236225,
+      "rr": 0.6552490200000001,
+      "read": "FAIL-CLOSED \u2014 pyramidal peaks"
+    },
+    {
+      "name": "wallet",
+      "prompt_id": "texture_val:15",
+      "delta": 0.4342335600000001,
+      "id": 0.34117475999999997,
+      "rr": 0.77540832,
+      "read": "FAIL-CLOSED separate window \u2014 ID-window/fused leather-window; id_card_risk~0.52"
+    },
+    {
+      "name": "book_vase",
+      "prompt_id": "color_val:134",
+      "delta": 0.3560000099999999,
+      "id": 0.38068698,
+      "rr": 0.7366869899999999,
+      "read": "color rebinding: yellow moves book\u2190vase (decomp confirms)"
+    },
+    {
+      "name": "container_jar",
+      "prompt_id": "texture_val:30",
+      "delta": 0.24857153000000004,
+      "id": 0.0317824,
+      "rr": 0.28035393000000003,
+      "read": "strong dual-container lift (prior clear feat)"
+    },
+    {
+      "name": "tire_bottle",
+      "prompt_id": "texture_val:72",
+      "delta": 0.59862864,
+      "id": 0.39169415999999996,
+      "rr": 0.9903228,
+      "read": "clear tire + bottle recovery"
+    },
+    {
+      "name": "tire_rug",
+      "prompt_id": "texture_val:132",
+      "delta": 0.37224404999999994,
+      "id": 0.5670083100000001,
+      "rr": 0.93925236,
+      "read": "tire + fluffy rug"
+    },
+    {
+      "name": "elephant_mouse",
+      "prompt_id": "shape_val:297",
+      "delta": 0.5910289799999999,
+      "id": 0.20687212,
+      "rr": 0.7979010999999999,
+      "read": "partial rodent; anatomy imperfect"
+    },
+    {
+      "name": "bear_book",
+      "prompt_id": "color_val:12",
+      "delta": 0.06098401999999992,
+      "id": 0.8326999700000001,
+      "rr": 0.89368399,
+      "read": "red bear + brown book"
+    },
+    {
+      "name": "leaf_butterfly",
+      "prompt_id": "color_val:193",
+      "delta": -0.010252080000000108,
+      "id": 0.95804928,
+      "rr": 0.9477971999999999,
+      "read": "identity already high; gate-15 was slight negative"
+    },
+    {
+      "name": "tiger_kitten",
+      "prompt_id": "shape_val:91",
+      "delta": 0.08537273999999984,
+      "id": 0.8942305,
+      "rr": 0.9796032399999999,
+      "read": "size binding tiger/kitten"
+    },
+    {
+      "name": "bracelet_jacket",
+      "prompt_id": "texture_val:207",
+      "delta": 0.00576773999999991,
+      "id": 0.95286843,
+      "rr": 0.9586361699999999,
+      "read": "flat \u2014 identity already clear metallic bracelet + fabric jacket"
+    },
+    {
+      "name": "elephant_cricket",
+      "prompt_id": "shape_val:96",
+      "delta": 0.75491677,
+      "id": null,
+      "rr": null,
+      "read": "FAIL-CLOSED Read \u2014 BLIP\u2191 but cricket still glitch/blob, not clear insect"
+    },
+    {
+      "name": "stoplights",
+      "prompt_id": "color_val:281",
+      "delta": 0.18040973999999999,
+      "id": null,
+      "rr": null,
+      "read": "moderate lift; matches N=16 (~+0.18); yellow/snow already partly in pool"
+    }
+  ],
+  "not_equal_cat_blip": true,
+  "equal_cat_blocked_until": "2026-12-05T00:00:00",
+  "next": "joint ReNO gate with RIML_GATE_MULTISEED_K=4 then Equal-cat"
+}

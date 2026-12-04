@@ -1,0 +1,109 @@
+  0%|          | 0/8 [00:00<?, ?it/s]start VQA1/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Generate VQA test result:  [0/2]  eta: 0:00:17    time: 8.5547  data: 2.6963
+Generate VQA test result:  [1/2]  eta: 0:00:05    time: 5.9087  data: 1.3498
+Generate VQA test result: Total time: 0:00:16 (8.4127 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261203T002201Z/vqa/shape-m1/annotation1_blip/VQA/result/vqa_result.json
+Training time 0:00:16
+end VQA1/8!
+ 12%|█▎        | 1/8 [00:24<02:49, 24.27s/it]start VQA2/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Generate VQA test result:  [0/2]  eta: 0:00:38    time: 19.3183  data: 4.1221
+Generate VQA test result:  [1/2]  eta: 0:00:14    time: 14.6236  data: 2.0666
+Generate VQA test result: Total time: 0:00:34 (17.1368 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261203T002201Z/vqa/shape-m1/annotation2_blip/VQA/result/vqa_result.json
+Training time 0:00:34
+end VQA2/8!
+ 25%|██▌       | 2/8 [01:09<03:39, 36.62s/it]start VQA3/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Python(43672) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Generate VQA test result:  [0/2]  eta: 0:01:10    time: 35.4124  data: 4.4734
+Generate VQA test result:  [1/2]  eta: 0:00:22    time: 22.1702  data: 2.2741
+Generate VQA test result: Total time: 0:00:49 (24.6955 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261203T002201Z/vqa/shape-m1/annotation3_blip/VQA/result/vqa_result.json
+Training time 0:00:49
+end VQA3/8!
+ 38%|███▊      | 3/8 [02:10<03:58, 47.73s/it]start VQA4/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Python(44138) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Generate VQA test result:  [0/2]  eta: 0:01:13    time: 36.7570  data: 4.1160
+Generate VQA test result:  [1/2]  eta: 0:00:21    time: 21.9534  data: 2.0646
+Generate VQA test result: Total time: 0:00:48 (24.4689 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261203T002201Z/vqa/shape-m1/annotation4_blip/VQA/result/vqa_result.json
+Training time 0:00:48
+end VQA4/8!
+ 50%|█████     | 4/8 [03:11<03:31, 52.82s/it]start VQA5/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Python(44612) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Generate VQA test result:  [0/2]  eta: 0:01:19    time: 39.8715  data: 4.0813
+Generate VQA test result:  [1/2]  eta: 0:00:27    time: 27.6870  data: 2.0507
+Generate VQA test result: Total time: 0:01:00 (30.2083 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261203T002201Z/vqa/shape-m1/annotation5_blip/VQA/result/vqa_result.json
+Training time 0:01:00
+end VQA5/8!
+ 62%|██████▎   | 5/8 [04:22<02:58, 59.64s/it]start VQA6/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Python(45186) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Generate VQA test result:  [0/2]  eta: 0:01:46    time: 53.1889  data: 4.2021
+Generate VQA test result:  [1/2]  eta: 0:00:33    time: 33.4426  data: 2.1169
+Generate VQA test result: Total time: 0:01:11 (35.9785 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261203T002201Z/vqa/shape-m1/annotation6_blip/VQA/result/vqa_result.json
+Training time 0:01:11
+end VQA6/8!
+ 75%|███████▌  | 6/8 [05:49<02:17, 68.88s/it]start VQA7/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Python(45845) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Generate VQA test result:  [0/2]  eta: 0:01:12    time: 36.1893  data: 4.2237
+Generate VQA test result:  [1/2]  eta: 0:00:21    time: 21.5307  data: 2.1259
+Generate VQA test result: Total time: 0:00:48 (24.0512 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261203T002201Z/vqa/shape-m1/annotation7_blip/VQA/result/vqa_result.json
+Training time 0:00:48
+end VQA7/8!
+ 88%|████████▊ | 7/8 [06:49<01:05, 65.93s/it]start VQA8/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Python(46316) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Generate VQA test result:  [0/2]  eta: 0:01:14    time: 37.3165  data: 4.1548
+Generate VQA test result:  [1/2]  eta: 0:00:21    time: 21.2052  data: 2.0944
+Generate VQA test result: Total time: 0:00:47 (23.7220 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_vqa_recompute_20261203T002201Z/vqa/shape-m1/annotation8_blip/VQA/result/vqa_result.json
+Training time 0:00:47
+end VQA8/8!
+100%|██████████| 8/8 [07:47<00:00, 63.41s/it]100%|██████████| 8/8 [07:47<00:00, 58.44s/it]
+BLIP-VQA score: 0.6130683333333333 !
+

@@ -1,0 +1,103 @@
+  0%|          | 0/8 [00:00<?, ?it/s]start VQA1/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+BertLMHeadModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Generate VQA test result:  [0/2]  eta: 0:00:16    time: 8.3047  data: 2.8154
+Generate VQA test result:  [1/2]  eta: 0:00:05    time: 5.9219  data: 1.4103
+Generate VQA test result: Total time: 0:00:16 (8.4279 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_vqa_20261203T110320Z/vqa/texture-m3/annotation1_blip/VQA/result/vqa_result.json
+Training time 0:00:16
+end VQA1/8!
+ 12%|█▎        | 1/8 [00:24<02:50, 24.39s/it]start VQA2/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Generate VQA test result:  [0/2]  eta: 0:00:47    time: 23.7015  data: 4.3119
+Generate VQA test result:  [1/2]  eta: 0:00:17    time: 17.1564  data: 2.1653
+Generate VQA test result: Total time: 0:00:39 (19.6761 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_vqa_20261203T110320Z/vqa/texture-m3/annotation2_blip/VQA/result/vqa_result.json
+Training time 0:00:39
+end VQA2/8!
+ 25%|██▌       | 2/8 [01:15<04:00, 40.02s/it]start VQA3/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Generate VQA test result:  [0/2]  eta: 0:05:21    time: 160.5044  data: 4.4788
+Generate VQA test result:  [1/2]  eta: 0:01:26    time: 86.3141  data: 2.2531
+Generate VQA test result: Total time: 0:02:57 (88.8440 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_vqa_20261203T110320Z/vqa/texture-m3/annotation3_blip/VQA/result/vqa_result.json
+Training time 0:02:57
+end VQA3/8!
+ 38%|███▊      | 3/8 [04:25<09:02, 108.50s/it]start VQA4/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Generate VQA test result:  [0/2]  eta: 0:01:47    time: 53.9349  data: 4.4760
+Generate VQA test result:  [1/2]  eta: 0:00:29    time: 29.7256  data: 2.3569
+Generate VQA test result: Total time: 0:01:04 (32.2913 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_vqa_20261203T110320Z/vqa/texture-m3/annotation4_blip/VQA/result/vqa_result.json
+Training time 0:01:04
+end VQA4/8!
+ 50%|█████     | 4/8 [05:41<06:23, 95.80s/it] start VQA5/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Generate VQA test result:  [0/2]  eta: 0:06:52    time: 206.4965  data: 4.5100
+Generate VQA test result:  [1/2]  eta: 0:02:07    time: 127.1751  data: 2.2672
+Generate VQA test result: Total time: 0:04:19 (129.6983 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_vqa_20261203T110320Z/vqa/texture-m3/annotation5_blip/VQA/result/vqa_result.json
+Training time 0:04:19
+end VQA5/8!
+ 62%|██████▎   | 5/8 [10:12<07:56, 158.83s/it]start VQA6/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Generate VQA test result:  [0/2]  eta: 0:13:24    time: 402.3770  data: 4.4949
+Generate VQA test result:  [1/2]  eta: 0:04:17    time: 257.7455  data: 2.2717
+Generate VQA test result: Total time: 0:08:40 (260.2747 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_vqa_20261203T110320Z/vqa/texture-m3/annotation6_blip/VQA/result/vqa_result.json
+Training time 0:08:40
+end VQA6/8!
+ 75%|███████▌  | 6/8 [19:04<09:31, 285.81s/it]start VQA7/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Generate VQA test result:  [0/2]  eta: 0:14:09    time: 424.8478  data: 4.2513
+Generate VQA test result:  [1/2]  eta: 0:03:50    time: 230.4307  data: 2.1356
+Generate VQA test result: Total time: 0:07:45 (232.9648 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_vqa_20261203T110320Z/vqa/texture-m3/annotation7_blip/VQA/result/vqa_result.json
+Training time 0:07:45
+end VQA7/8!
+ 88%|████████▊ | 7/8 [27:25<05:56, 356.10s/it]start VQA8/8!
+Number of Processed Images: 60
+Creating vqa datasets
+Creating model
+load checkpoint from /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/data/external/blip/model_base_vqa_capfilt_large.pth
+Start training
+Generate VQA test result:  [0/2]  eta: 0:13:56    time: 418.3689  data: 4.5651
+Generate VQA test result:  [1/2]  eta: 0:04:00    time: 240.9192  data: 2.2937
+Generate VQA test result: Total time: 0:08:06 (243.4938 s / it)
+result file saved to /Users/alinikkhah/Documents/02 Research/Labs/RIML Sharif/Intro/artifacts/heldout_m3_vqa_20261203T110320Z/vqa/texture-m3/annotation8_blip/VQA/result/vqa_result.json
+Training time 0:08:07
+end VQA8/8!
+100%|██████████| 8/8 [35:46<00:00, 402.14s/it]100%|██████████| 8/8 [35:46<00:00, 268.27s/it]
+BLIP-VQA score: 0.26555833333333323 !
+
