@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-05T17:43:30.713490+00:00",
+  "generated_at": "2026-12-05T18:13:35.149147+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
@@ -24,11 +24,11 @@
         "n": 9636,
         "point_estimate": 0.518887505188875,
         "ci_95": [
-          0.5087173100871731,
+          0.5091324200913242,
           0.5285388127853882
         ],
         "draws": 2000,
-        "seed": 20267429,
+        "seed": 20266761,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -36,11 +36,11 @@
         "n": 9636,
         "point_estimate": 0.3321917808219178,
         "ci_95": [
-          0.3227480282274803,
-          0.3414279784142798
+          0.32243669572436695,
+          0.3410128684101287
         ],
         "draws": 2000,
-        "seed": 20284429,
+        "seed": 20283761,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -79,11 +79,11 @@
         "n": 457,
         "point_estimate": 0.4288840262582057,
         "ci_95": [
-          0.38074398249452956,
-          0.474835886214442
+          0.3851203501094092,
+          0.4726477024070022
         ],
         "draws": 2000,
-        "seed": 20268808,
+        "seed": 20263958,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -92,10 +92,10 @@
         "point_estimate": 0.2844638949671772,
         "ci_95": [
           0.24507658643326038,
-          0.3304157549234136
+          0.32603938730853393
         ],
         "draws": 2000,
-        "seed": 20285808,
+        "seed": 20280958,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -160,7 +160,7 @@
         "pass": true,
         "ci_95": [
           0.24507658643326038,
-          0.3304157549234136
+          0.32603938730853393
         ],
         "skipped_bootstrap": false
       }
