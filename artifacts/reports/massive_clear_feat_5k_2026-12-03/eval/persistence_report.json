@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-05T12:34:08.582865+00:00",
+  "generated_at": "2026-12-05T13:04:14.378801+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
@@ -24,11 +24,11 @@
         "n": 9636,
         "point_estimate": 0.518887505188875,
         "ci_95": [
-          0.5081984225819842,
-          0.5285388127853882
+          0.5087147156496472,
+          0.5286425902864259
         ],
         "draws": 2000,
-        "seed": 20267806,
+        "seed": 20266670,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -36,11 +36,11 @@
         "n": 9636,
         "point_estimate": 0.3321917808219178,
         "ci_95": [
-          0.3229555832295558,
-          0.3414279784142798
+          0.3232643212951432,
+          0.34174190535491905
         ],
         "draws": 2000,
-        "seed": 20284806,
+        "seed": 20283670,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -79,11 +79,11 @@
         "n": 457,
         "point_estimate": 0.4288840262582057,
         "ci_95": [
-          0.38293216630196936,
-          0.47702407002188185
+          0.387253829321663,
+          0.474835886214442
         ],
         "draws": 2000,
-        "seed": 20261740,
+        "seed": 20261489,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -91,11 +91,11 @@
         "n": 457,
         "point_estimate": 0.2844638949671772,
         "ci_95": [
-          0.24288840262582057,
-          0.32603938730853393
+          0.24507658643326038,
+          0.3238512035010941
         ],
         "draws": 2000,
-        "seed": 20278740,
+        "seed": 20278489,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -159,8 +159,8 @@
         "id": "G6_val_major_bootstrap_ci_lb_gt_0",
         "pass": true,
         "ci_95": [
-          0.24288840262582057,
-          0.32603938730853393
+          0.24507658643326038,
+          0.3238512035010941
         ],
         "skipped_bootstrap": false
       }
