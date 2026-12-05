@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-05T22:44:13.942681+00:00",
+  "generated_at": "2026-12-05T23:14:18.171699+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
@@ -24,11 +24,11 @@
         "n": 9636,
         "point_estimate": 0.518887505188875,
         "ci_95": [
-          0.5084059775840598,
-          0.528123702781237
+          0.5093399750933998,
+          0.5285388127853882
         ],
         "draws": 2000,
-        "seed": 20266243,
+        "seed": 20266595,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -36,11 +36,11 @@
         "n": 9636,
         "point_estimate": 0.3321917808219178,
         "ci_95": [
-          0.3226442507264425,
-          0.34163812785388126
+          0.32285180572851807,
+          0.34163553341635533
         ],
         "draws": 2000,
-        "seed": 20283243,
+        "seed": 20283595,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -79,11 +79,11 @@
         "n": 457,
         "point_estimate": 0.4288840262582057,
         "ci_95": [
-          0.3851203501094092,
+          0.38293216630196936,
           0.4726477024070022
         ],
         "draws": 2000,
-        "seed": 20264156,
+        "seed": 20268838,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -92,10 +92,10 @@
         "point_estimate": 0.2844638949671772,
         "ci_95": [
           0.24288840262582057,
-          0.32603938730853393
+          0.3282275711159737
         ],
         "draws": 2000,
-        "seed": 20281156,
+        "seed": 20285838,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -160,7 +160,7 @@
         "pass": true,
         "ci_95": [
           0.24288840262582057,
-          0.32603938730853393
+          0.3282275711159737
         ],
         "skipped_bootstrap": false
       }
