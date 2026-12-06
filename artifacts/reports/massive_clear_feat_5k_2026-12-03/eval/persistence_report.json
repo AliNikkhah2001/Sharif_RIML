@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-06T23:22:45.869166+00:00",
+  "generated_at": "2026-12-06T23:52:50.983820+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
@@ -24,11 +24,11 @@
         "n": 9636,
         "point_estimate": 0.518887505188875,
         "ci_95": [
-          0.5095449356579493,
-          0.5284350352843503
+          0.5094411581569116,
+          0.5291614777916148
         ],
         "draws": 2000,
-        "seed": 20265610,
+        "seed": 20270845,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -36,11 +36,11 @@
         "n": 9636,
         "point_estimate": 0.3321917808219178,
         "ci_95": [
-          0.3227480282274803,
-          0.3410128684101287
+          0.3226442507264425,
+          0.3412204234122042
         ],
         "draws": 2000,
-        "seed": 20282610,
+        "seed": 20287845,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -79,11 +79,11 @@
         "n": 457,
         "point_estimate": 0.4288840262582057,
         "ci_95": [
-          0.38074398249452956,
+          0.38293216630196936,
           0.474835886214442
         ],
         "draws": 2000,
-        "seed": 20269919,
+        "seed": 20263740,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -91,11 +91,11 @@
         "n": 457,
         "point_estimate": 0.2844638949671772,
         "ci_95": [
-          0.24288840262582057,
+          0.24726477024070023,
           0.32603938730853393
         ],
         "draws": 2000,
-        "seed": 20286919,
+        "seed": 20280740,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -159,7 +159,7 @@
         "id": "G6_val_major_bootstrap_ci_lb_gt_0",
         "pass": true,
         "ci_95": [
-          0.24288840262582057,
+          0.24726477024070023,
           0.32603938730853393
         ],
         "skipped_bootstrap": false
