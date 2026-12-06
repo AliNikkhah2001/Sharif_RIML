@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-06T14:25:47.241692+00:00",
+  "generated_at": "2026-12-06T14:55:52.163782+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
@@ -24,11 +24,11 @@
         "n": 9636,
         "point_estimate": 0.518887505188875,
         "ci_95": [
-          0.5092361975923619,
-          0.5290602947281029
+          0.5091324200913242,
+          0.5283312577833126
         ],
         "draws": 2000,
-        "seed": 20270487,
+        "seed": 20265965,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -36,11 +36,11 @@
         "n": 9636,
         "point_estimate": 0.3321917808219178,
         "ci_95": [
-          0.3230567662930677,
-          0.3412204234122042
+          0.3227480282274803,
+          0.34080531340805315
         ],
         "draws": 2000,
-        "seed": 20287487,
+        "seed": 20282965,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -79,11 +79,11 @@
         "n": 457,
         "point_estimate": 0.4288840262582057,
         "ci_95": [
-          0.3851203501094092,
-          0.4726477024070022
+          0.38293216630196936,
+          0.474835886214442
         ],
         "draws": 2000,
-        "seed": 20269880,
+        "seed": 20265261,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -92,10 +92,10 @@
         "point_estimate": 0.2844638949671772,
         "ci_95": [
           0.24507658643326038,
-          0.3238512035010941
+          0.32603938730853393
         ],
         "draws": 2000,
-        "seed": 20286880,
+        "seed": 20282261,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -160,7 +160,7 @@
         "pass": true,
         "ci_95": [
           0.24507658643326038,
-          0.3238512035010941
+          0.32603938730853393
         ],
         "skipped_bootstrap": false
       }
