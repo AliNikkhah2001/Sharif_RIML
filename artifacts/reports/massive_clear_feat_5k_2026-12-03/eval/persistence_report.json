@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-06T00:14:26.721247+00:00",
+  "generated_at": "2026-12-06T00:45:12.576570+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
@@ -24,11 +24,11 @@
         "n": 9636,
         "point_estimate": 0.518887505188875,
         "ci_95": [
-          0.509233603154836,
-          0.5287463677874636
+          0.508818493150685,
+          0.5292652552926526
         ],
         "draws": 2000,
-        "seed": 20268210,
+        "seed": 20264950,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -36,11 +36,11 @@
         "n": 9636,
         "point_estimate": 0.3321917808219178,
         "ci_95": [
-          0.3226442507264425,
-          0.34132679535076793
+          0.32337069323370693,
+          0.34174190535491905
         ],
         "draws": 2000,
-        "seed": 20285210,
+        "seed": 20281950,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -79,11 +79,11 @@
         "n": 457,
         "point_estimate": 0.4288840262582057,
         "ci_95": [
-          0.3851203501094092,
+          0.38293216630196936,
           0.4726477024070022
         ],
         "draws": 2000,
-        "seed": 20266231,
+        "seed": 20270526,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -91,11 +91,11 @@
         "n": 457,
         "point_estimate": 0.2844638949671772,
         "ci_95": [
-          0.24507658643326038,
-          0.3282275711159737
+          0.24288840262582057,
+          0.32603938730853393
         ],
         "draws": 2000,
-        "seed": 20283231,
+        "seed": 20287526,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -159,8 +159,8 @@
         "id": "G6_val_major_bootstrap_ci_lb_gt_0",
         "pass": true,
         "ci_95": [
-          0.24507658643326038,
-          0.3282275711159737
+          0.24288840262582057,
+          0.32603938730853393
         ],
         "skipped_bootstrap": false
       }
