@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-06T07:24:36.852229+00:00",
+  "generated_at": "2026-12-06T07:55:23.772429+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
@@ -24,11 +24,11 @@
         "n": 9636,
         "point_estimate": 0.518887505188875,
         "ci_95": [
-          0.508818493150685,
-          0.5291640722291407
+          0.5088210875882109,
+          0.5289539227895392
         ],
         "draws": 2000,
-        "seed": 20268057,
+        "seed": 20262496,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -36,11 +36,11 @@
         "n": 9636,
         "point_estimate": 0.3321917808219178,
         "ci_95": [
-          0.3229555832295558,
-          0.341324200913242
+          0.3230593607305936,
+          0.3422607928601079
         ],
         "draws": 2000,
-        "seed": 20285057,
+        "seed": 20279496,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -79,11 +79,11 @@
         "n": 457,
         "point_estimate": 0.4288840262582057,
         "ci_95": [
-          0.38293216630196936,
+          0.3851203501094092,
           0.47702407002188185
         ],
         "draws": 2000,
-        "seed": 20264430,
+        "seed": 20266059,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -92,10 +92,10 @@
         "point_estimate": 0.2844638949671772,
         "ci_95": [
           0.24507658643326038,
-          0.3282275711159737
+          0.32603938730853393
         ],
         "draws": 2000,
-        "seed": 20281430,
+        "seed": 20283059,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -160,7 +160,7 @@
         "pass": true,
         "ci_95": [
           0.24507658643326038,
-          0.3282275711159737
+          0.32603938730853393
         ],
         "skipped_bootstrap": false
       }
