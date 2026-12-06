@@ -1,6 +1,6 @@
 {
   "schema": "massive-clear-feat-persistence-eval-v1",
-  "generated_at": "2026-12-06T16:56:09.852469+00:00",
+  "generated_at": "2026-12-06T17:50:07.992576+00:00",
   "not_equal_cat_blip": true,
   "equal_cat_blip_claimed": false,
   "ledger_schema": "massive-clear-feat-ledger-v1",
@@ -24,11 +24,11 @@
         "n": 9636,
         "point_estimate": 0.518887505188875,
         "ci_95": [
-          0.5090260481527605,
-          0.5287463677874636
+          0.5084059775840598,
+          0.5284350352843503
         ],
         "draws": 2000,
-        "seed": 20268248,
+        "seed": 20262292,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -36,11 +36,11 @@
         "n": 9636,
         "point_estimate": 0.3321917808219178,
         "ci_95": [
-          0.3227480282274803,
-          0.34194686591946866
+          0.32285180572851807,
+          0.34132679535076793
         ],
         "draws": 2000,
-        "seed": 20285248,
+        "seed": 20279292,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -79,11 +79,11 @@
         "n": 457,
         "point_estimate": 0.4288840262582057,
         "ci_95": [
-          0.3851203501094092,
+          0.3828774617067834,
           0.474835886214442
         ],
         "draws": 2000,
-        "seed": 20263537,
+        "seed": 20269905,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -92,10 +92,10 @@
         "point_estimate": 0.2844638949671772,
         "ci_95": [
           0.24288840262582057,
-          0.3238512035010941
+          0.32603938730853393
         ],
         "draws": 2000,
-        "seed": 20280537,
+        "seed": 20286905,
         "method": "iid_bernoulli_resample",
         "numpy_version": "2.4.6"
       },
@@ -160,7 +160,7 @@
         "pass": true,
         "ci_95": [
           0.24288840262582057,
-          0.3238512035010941
+          0.32603938730853393
         ],
         "skipped_bootstrap": false
       }
