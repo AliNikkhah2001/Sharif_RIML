@@ -1,6 +1,6 @@
 # Massive clear-feat — val persistence eval
 
-Updated: 2026-12-06T09:55:06.571556+00:00
+Updated: 2026-12-06T10:25:11.394146+00:00
 Schema: `massive-clear-feat-persistence-eval-v1`
 
 ## Metric honesty
